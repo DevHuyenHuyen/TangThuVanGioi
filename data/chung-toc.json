@@ -1369,33 +1369,64 @@
       "khoa_huyen",
       "fantasy"
     ],
+    "pham_vi": "Bao gồm dị nhân như nhóm/quần thể có ý nghĩa xã hội trong tác phẩm. Không bao gồm biến dị nhỏ thông thường hay một phép biến hình ma thuật tạm thời.",
     "mo_ta": "Những cá thể mang đột biến sinh học khiến họ khác biệt rõ rệt về năng lực hoặc ngoại hình so với loài gốc. Dị nhân thường là mô-típ để nói về khác biệt, kỳ thị, tiến hóa và xung đột xã hội.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dị nhân là những cá thể thuộc một loài quen thuộc nhưng mang đột biến khiến cơ thể hoặc năng lực vượt khỏi chuẩn của loài gốc. Đột biến có thể đến từ gen tự nhiên, phóng xạ, thí nghiệm hay môi trường độc hại, nhưng điểm quan trọng là nó tạo ra một nhóm người không còn được xã hội nhìn như bình thường. Khi số lượng đủ lớn, dị nhân không còn là tai nạn cá nhân mà trở thành một quần thể phải tự định nghĩa chỗ đứng của mình.\n\nMô-típ này thường dùng sinh học để nói về xã hội. Câu hỏi không chỉ là dị nhân mạnh đến đâu, mà là người thường phản ứng ra sao khi kẻ bên cạnh mình bỗng có khả năng đọc tâm trí hoặc bắn lửa. Dị nhân vì thế gắn với kỳ thị, sợ hãi và quyền công dân. Trong nhiều truyện, sức mạnh của họ vừa là lý do bị ghét vừa là công cụ để đòi quyền được sống."
+      },
+      {
+        "tieu_de": "Nguồn gốc & đột biến",
+        "noi_dung": "Nguồn gốc đột biến quyết định sắc thái của câu chuyện. Dạng tiến hóa tự nhiên xem dị nhân là bước tiếp theo của loài người, khiến xung đột giống cuộc tranh chỗ giữa hai thế hệ sinh học. Dạng tai nạn hoặc thí nghiệm biến dị nhân thành nạn nhân của con người, kéo câu chuyện về trách nhiệm khoa học. Dạng hậu tận thế dùng phóng xạ và chất độc để cho thấy môi trường đã phản công lại chính loài tạo ra nó.\n\nCơ chế đột biến cũng khác nhau. Có bản phát hiện năng lực ở tuổi dậy thì, có bản kích hoạt khi bị stress, có bản biểu hiện ngay từ khi sinh. Tính di truyền đôi khi rõ ràng, đôi khi hoàn toàn ngẫu nhiên. Sự bất định này làm gia đình trở thành nơi kịch tính: cha mẹ bình thường có thể sinh ra dị nhân, và một đứa trẻ có thể bị xem là mối đe dọa chỉ vì thứ nó không chọn."
+      },
+      {
+        "tieu_de": "Năng lực & biểu hiện",
+        "noi_dung": "Năng lực dị nhân rất đa dạng, từ thay đổi nhỏ như màu mắt hay khả năng chịu đau đến năng lực lớn như điều khiển kim loại, dịch chuyển tức thời hay đọc suy nghĩ. Ngoài năng lực, dị nhân còn có thể mang dị dạng cơ thể: da xanh, đuôi, vảy, cánh hoặc cấu trúc xương khác thường. Các tác phẩm thường chia ranh giới giữa dị nhân có thể hòa nhập ngoại hình và dị nhân không thể giấu mình, vì sự khác biệt nhìn thấy được quyết định mức độ bị kỳ thị.\n\nNăng lực đi kèm giới hạn. Một dị nhân quá mạnh có thể không kiểm soát được năng lượng của mình, gây nguy hiểm cho người thân. Dị nhân có ngoại hình khác biệt lại có thể không có sức chiến đấu nào, nhưng chịu phần lớn định kiến. Cách truyện cân bằng giữa lợi ích và cái giá giúp dị nhân không trở thành siêu anh hùng đơn thuần. Họ là những người phải sống với biến đổi mà không ai hỏi ý kiến trước."
+      },
+      {
+        "tieu_de": "Xã hội & ranh giới",
+        "noi_dung": "Khi dị nhân đủ đông, xã hội bắt đầu phân loại họ: đăng ký, cách ly, tuyển dụng, hay săn đuổi. Một số tác phẩm xây trường học và cộng đồng riêng để dị nhân học kiểm soát năng lực; số khác xây trại giam hoặc khu ổ chuột. Những thiết chế này biến dị nhân thành chủng tộc xã hội, không chỉ là danh sách năng lực. Đối lập với họ thường là người thường sợ bị thay thế, hoặc chính dị nhân cực đoan tin rằng mình ưu việt hơn.\n\nRanh giới cần giữ rõ với các mô-típ gần. Dị nhân khác sinh vật đột biến quái dị ở chỗ trọng tâm là con người hoặc cá thể có đời sống xã hội, thường vẫn nói, suy nghĩ và chịu áp lực cộng đồng. Dị nhân cũng khác người nhận phép thuật tạm thời hay người dùng công nghệ cấy ghép. Đột biến phải nằm trong thân thể hoặc di truyền và tạo ra hệ quả xã hội đủ lớn để được nhìn như một nhóm."
+      }
+    ],
     "dac_diem": [
-      "Đột biến xuất hiện do gen, phóng xạ, thí nghiệm hoặc tiến hóa",
-      "Có thể sở hữu năng lực vượt trội hoặc dị dạng cơ thể",
-      "Thường bị xã hội sợ hãi hoặc phân biệt đối xử",
-      "Khả năng di truyền hoặc lây lan không đồng nhất",
-      "Ranh giới với siêu anh hùng hoặc hậu nhân loài khác đôi khi mờ"
+      "Đột biến sinh học tạo khác biệt rõ rệt so với loài gốc",
+      "Nguồn gốc có thể là gen, phóng xạ, thí nghiệm hoặc môi trường độc hại",
+      "Năng lực đa dạng, từ nhỏ đến mức thay đổi cục diện xã hội",
+      "Thường chịu kỳ thị, bị đăng ký, cách ly hoặc bị săn đuổi",
+      "Có thể hình thành cộng đồng, trường học hoặc phong trào riêng",
+      "Khác quái vật đột biến ở chỗ giữ đời sống và xung đột xã hội"
     ],
     "vi_du": [
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Mutant là Homo superior mang gene X, là phép ẩn dụ nổi tiếng về khác biệt và quyền dân sự."
+        "chi_tiet": "Mutant mang gene X, bị xã hội sợ hãi và chia rẽ giữa con đường hòa hợp và con đường đối đầu."
       },
       {
         "tac_pham": "Fallout (Bethesda)",
-        "chi_tiet": "Super Mutant và các dị nhân do phóng xạ/F.E.V. cho thấy hậu quả biến đổi sinh học hậu tận thế."
+        "chi_tiet": "Super Mutant và các dị nhân do phóng xạ cho thấy hậu quả biến đổi sinh học trong thế giới hậu tận thế."
       },
       {
         "tac_pham": "Teenage Mutant Ninja Turtles",
-        "chi_tiet": "Đột biến biến động vật thành sinh thể có trí tuệ và hình dạng lai người."
+        "chi_tiet": "Đột biến biến động vật thành sinh thể có trí tuệ và hình dạng lai người, tạo một nhóm ngoài lề xã hội."
       },
       {
         "tac_pham": "The Hills Have Eyes (1977)",
-        "chi_tiet": "Nhóm mutant do phóng xạ trở thành mối đe dọa kinh dị với cộng đồng bên ngoài."
+        "chi_tiet": "Nhóm người đột biến do phóng xạ trở thành cộng đồng bị cô lập và nguy hiểm với người ngoài."
+      },
+      {
+        "tac_pham": "Akira (Katsuhiro Otomo)",
+        "chi_tiet": "Thí nghiệm và năng lực tâm linh vượt kiểm soát cho thấy mặt bi thảm của đột biến ở con người."
       }
     ],
-    "bien_the": "Dị nhân tiến hóa tự nhiên (X-gene), dị nhân do tai nạn/thí nghiệm, và dị nhân hậu tận thế do môi trường độc hại. Một số tác phẩm dùng mutant như chủng tộc mới, số khác chỉ là cá thể đột biến rời rạc.",
+    "bien_the": "Dị nhân tiến hóa tự nhiên như X-gene, dị nhân do tai nạn hoặc thí nghiệm, và dị nhân hậu tận thế do môi trường độc hại. Một số tác phẩm coi họ là chủng tộc mới, số khác là các cá thể rời rạc phải tự tìm nhau để sống sót.",
+    "lien_quan": [
+      "sinh-vat-dot-bien",
+      "sieu-suc-manh",
+      "thuc-tinh",
+      "dich-benh-toan-cau",
+      "cyborg"
+    ],
     "tags": [
       "mutant",
       "di_nhan",
@@ -1405,11 +1436,9 @@
     "nguon": [
       "Wikipedia (Mutant)",
       "Marvel Database (Mutants)",
-      "TV Tropes (Mutants)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Bao gồm dị nhân như nhóm/quần thể có ý nghĩa xã hội trong tác phẩm. Không bao gồm biến dị nhỏ thông thường hay một phép biến hình ma thuật tạm thời."
+      "TV Tropes (Mutants)",
+      "Fallout Wiki (Super mutant)"
+    ]
   },
   {
     "id": "gnome",
@@ -1426,33 +1455,64 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Chỉ gnome như chủng tộc/tinh linh có mô-típ lặp lại. Không bao gồm tượng gnome trang trí hay các sinh vật nhỏ khác như dwarf/halfling.",
     "mo_ta": "Chủng tộc nhỏ bé trong folklore và fantasy, thường gắn với đất, thủ công, ảo thuật hoặc máy móc tinh xảo. Gnome khác dwarf ở vóc dáng nhẹ hơn và xu hướng tinh nghịch, tò mò.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Gnome là chủng tộc nhỏ bé xuất hiện từ folklore châu Âu rồi được fantasy hiện đại mở rộng thành dân tộc của phát minh, ảo ảnh và sự tò mò. Trong truyền thống cũ, gnome gắn với đất, khoáng vật và những nơi dưới lòng đất. Trong trò chơi và tiểu thuyết, họ thường sống trong xưởng, khu rừng hoặc khu phố nhỏ, nơi có thể thử những ý tưởng người khác cho là vô ích. Mô-típ này không nhấn vào sức mạnh cơ bắp mà vào trí óc và bàn tay khéo.\n\nKhác với dwarf nặng nề và nghiêm nghị, gnome thường được viết nhẹ hơn, hay đặt câu hỏi và thích thử sai. Họ có thể gây rối vì tò mò, nhưng cũng là người nhìn ra cơ chế mà người khác bỏ qua. Vì vậy gnome vừa mang nét hài vừa có vai trò kỹ thuật trong nhóm phiêu lưu: sửa khóa, chế dụng cụ, tạo ảo ảnh hoặc giải thích một cỗ máy cổ."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Gnome có thân hình nhỏ, thường thấp hơn người lớn và nhẹ hơn dwarf. Đặc điểm dễ nhận là tai nhọn, mũi lớn hoặc khuôn mặt biểu cảm mạnh, tùy truyền thống. Trang phục thường có mũ, túi đồ nghề và áo khoác nhiều ngăn để đựng dụng cụ nhỏ. Trong dị bản rừng, gnome hòa vào cây cỏ và đất ẩm; trong dị bản đá hoặc xưởng, họ sống gần hang động, đường hầm và bàn nguội.\n\nMôi trường sống phản ánh nghề của họ. Gnome rừng quen nói chuyện với thú nhỏ, trồng cây và dùng ảo ảnh để tránh kẻ săn đuổi. Gnome đá và gnome tinker sống gần kim loại, đá quý và cơ cấu máy. Dù ở đâu, nơi ở của gnome thường có dấu hiệu của sự thử nghiệm: một cánh cửa mở theo cách lạ, một chiếc hộp phát nhạc, hoặc một cái bẫy vô hại để dọa khách bất ngờ."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Văn hóa gnome đề cao sự tò mò và tay nghề. Một phát minh thất bại không phải điều đáng xấu hổ mà là dữ liệu cho lần thử sau. Vì thế cộng đồng gnome thường đầy tiếng cười, tranh luận và những mẩu linh kiện lăn trên sàn. Trong D&D, rock gnome gắn với chế tác còn forest gnome gắn với ảo thuật và giao tiếp với thú. Ở Dragonlance, tinker gnome nổi tiếng vì những cỗ máy phức tạp đôi khi hỏng nhưng luôn giàu ý tưởng.\n\nXã hội gnome ít khi xây đế chế lớn. Họ sống thành gia đình, phường nghề hoặc khu xưởng nhỏ, giữ bí mật bằng sự kín đáo và những trò đánh lạc hướng. Khi hợp tác với chủng tộc khác, gnome thường đóng vai thợ máy, người giữ bản đồ cơ khí hoặc chuyên gia giải câu đố. Điều này làm họ trở thành nhịp nhẹ trong thế giới fantasy, nhưng vẫn có giá trị thực tế trong hành trình."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Năng lực của gnome nằm ở trí tuệ ứng dụng. Họ giỏi cơ khí nhỏ, bẫy, đồng hồ, thuốc nổ nhẹ, ảo ảnh và những mẹo khiến đối thủ nhìn sai hướng. Thay vì đối đầu trực diện, gnome thắng bằng chuẩn bị: đặt bẫy đúng chỗ, sửa cây cầu đúng lúc, hoặc tạo tiếng động khiến kẻ địch tự lộ mình. Trong nhiều hệ thống, họ có kháng cự với ma thuật hoặc khả năng nói chuyện với sinh vật nhỏ, phù hợp với thân hình và lối sống.\n\nGiới hạn đến từ kích thước và sự bốc đồng. Gnome không phù hợp chiến đấu sức mạnh, dễ bị xem thường và đôi khi hại mình bằng chính phát minh. Họ cũng dễ nhầm với dwarf hoặc halfling nếu chỉ nhìn chiều cao. Ranh giới của hồ sơ là sự gắn với đất, thủ công tinh xảo và tính tò mò. Gnome không chỉ nhỏ bé; họ là người biến sự nhỏ bé thành lợi thế bằng ý tưởng và dụng cụ."
+      }
+    ],
     "dac_diem": [
-      "Thân hình nhỏ, thường có mũi hoặc tai đặc trưng",
-      "Gắn với đất, vườn, rừng hoặc xưởng chế tác",
-      "Khéo tay, thích phát minh hoặc ảo ảnh",
-      "Tính cách tò mò, tinh nghịch hoặc lập dị",
-      "Đôi khi sống ẩn khỏi con người"
+      "Thân hình nhỏ, nhẹ hơn dwarf và rất linh hoạt",
+      "Gắn với đất, rừng, xưởng chế tác hoặc hang khoáng",
+      "Giỏi phát minh, cơ khí tinh xảo và ảo ảnh đánh lạc hướng",
+      "Tính tò mò, thích thử nghiệm và chấp nhận thất bại",
+      "Thường sống ẩn hoặc trong cộng đồng nhỏ khép kín",
+      "Khác dwarf và halfling ở thiên hướng sáng chế và tinh nghịch"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Gnome là chủng tộc nhỏ bé, thông minh, có nhánh forest gnome và rock gnome."
+        "chi_tiet": "Gnome có các nhánh forest và rock, nổi bật với trí tuệ, ảo ảnh và khả năng chế tác nhỏ."
       },
       {
         "tac_pham": "World of Warcraft",
-        "chi_tiet": "Gnome là tộc tinker có nền công nghệ kỳ quặc và các phát minh mạo hiểm."
+        "chi_tiet": "Gnome là tộc tinker với các phát minh kỳ quặc, vừa hài hước vừa hữu dụng trong chiến tranh."
       },
       {
         "tac_pham": "European folklore",
-        "chi_tiet": "Gnome/gnomus được mô tả như tinh linh đất canh giữ khoáng vật và lòng đất."
+        "chi_tiet": "Gnome được mô tả như tinh linh đất canh giữ khoáng vật và những lối đi dưới lòng đất."
       },
       {
         "tac_pham": "Dragonlance (Margaret Weis & Tracy Hickman)",
-        "chi_tiet": "Tinker gnome nổi tiếng với những phát minh phức tạp, hay hỏng nhưng giàu sáng tạo."
+        "chi_tiet": "Tinker gnome nổi tiếng với máy móc phức tạp, thể hiện cực điểm của mô-típ sáng chế."
+      },
+      {
+        "tac_pham": "Artemis Fowl (Eoin Colfer)",
+        "chi_tiet": "Mulch Diggums là dwarf lai gnome trong cảm giác dân gian hiện đại, nhưng gợi rõ nét tinh ranh và kỹ năng đào đất."
       }
     ],
-    "bien_the": "Gnome vườn dân gian thiên về thần lùn đất; gnome fantasy có thể là pháp sư ảo ảnh hoặc kỹ sư. Mức độ nghiêm túc và công nghệ khác nhau mạnh giữa các thế giới.",
+    "bien_the": "Gnome vườn dân gian thiên về thần lùn đất và bảo vệ nhà cửa; gnome fantasy có thể là pháp sư ảo ảnh hoặc kỹ sư cơ khí. Mức độ nghiêm túc thay đổi mạnh: có bản gần truyện cổ tích, có bản là dân tộc công nghệ trong thế giới chiến tranh.",
+    "lien_quan": [
+      "dwarf",
+      "halfling",
+      "golem",
+      "sang-tao",
+      "me-thien-nhien"
+    ],
     "tags": [
       "gnome",
       "nguoi_lun_dat",
@@ -1462,11 +1522,9 @@
     "nguon": [
       "Wikipedia (Gnome)",
       "D&D Beyond (Gnome)",
-      "WoW Wiki (Gnome)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ gnome như chủng tộc/tinh linh có mô-típ lặp lại. Không bao gồm tượng gnome trang trí hay các sinh vật nhỏ khác như dwarf/halfling."
+      "WoW Wiki (Gnome)",
+      "Dragonlance (Tinker gnome)"
+    ]
   },
   {
     "id": "harpy",
@@ -1483,22 +1541,42 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Bao gồm nhân điểu/harpy như mô-típ chủng tộc lặp lại. Không bao gồm chim thường, người đeo cánh cơ khí hay phép biến hình tạm thời.",
     "mo_ta": "Chủng tộc có đặc điểm chim trên cơ thể humanoid, thường có cánh, lông vũ và khả năng bay. Hình ảnh nhân điểu dao động từ harpy săn mồi nguy hiểm đến tộc chim nhân có văn hóa hiệp sĩ hoặc thảo nguyên trời.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhân điểu là những chủng tộc mang đặc điểm chim trên cơ thể có dáng người. Cánh, lông vũ, móng vuốt và thị lực xa tạo ra một kiểu sinh tồn gắn với bầu trời, vách núi và gió. Trong thần thoại Hy Lạp, harpy là sinh vật nữ đầu người cánh chim gắn với bão và sự cướp đoạt. Trong fantasy hiện đại, mô-típ được mở rộng thành các tộc chim có văn hóa riêng, đôi khi hiền hòa, đôi khi hung hãn.\n\nSự khác biệt giữa các dị bản nằm ở cách nhìn về bầu trời. Có thế giới xem nhân điểu là kẻ săn mồi từ trên cao, có thế giới xem họ là người đưa thư, lính trinh sát hoặc hiệp sĩ gió. Dù sắc thái nào, họ luôn mang lại cảm giác ba chiều cho bản đồ: không chỉ có đường bộ và đường thủy, mà còn có những tuyến đường trên không mà chỉ ai có cánh mới đi được."
+      },
+      {
+        "tieu_de": "Hình thái & khả năng bay",
+        "noi_dung": "Cấu trúc cơ thể nhân điểu là sự pha trộn giữa người và chim. Cánh có thể mọc ở lưng hoặc thay cho tay, chân có móng vuốt, xương nhẹ để giảm trọng lượng. Lông vũ không chỉ để bay mà còn giữ nhiệt, che mưa và biểu thị tuổi tác hay địa vị. Một số dị bản giữ mặt người hoàn toàn, số khác có mỏ hoặc mắt chim. Dù hình dạng ra sao, khả năng bay hoặc lượn vẫn là trung tâm của mô-típ.\n\nBay tạo lợi thế chiến thuật rõ rệt. Nhân điểu quan sát từ cao, tấn công chớp nhoáng, mang tin tức nhanh và rút lui khỏi địa hình nguy hiểm. Đổi lại, họ cần không gian cất cánh, dễ bị tổn thương khi cánh bị ướt hoặc gãy, và khó mang giáp nặng. Những ràng buộc này làm cho các thành phố trên vách đá, tháp gió và cầu treo trở thành bối cảnh tự nhiên của họ."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Xã hội nhân điểu thường xây quanh tổ, đàn và lãnh thổ bầu trời. Nơi ở có thể là tổ trên vách núi, làng treo trên cây cao hoặc đền gió trên đảo. Trật tự xã hội có thể dựa trên kỹ năng bay, tiếng hót, hay vai trò bảo vệ trứng và con non. Với các dị bản văn minh như aarakocra hay Rito, nghề nghiệp gắn với gió: đưa thư, canh gác, săn mồi trên không và nghi lễ gọi bão.\n\nHarpy thần thoại lại gần với hình ảnh săn mồi và bão tố hơn. Chúng có thể dùng tiếng kêu mê hoặc, cướp thức ăn hoặc mang người đi. Fantasy hiện đại đôi khi giữ nét nguy hiểm này ở một nhánh, còn nhánh khác là tộc chim hiệp sĩ. Sự phân nhánh giúp mô-típ linh hoạt: cùng một hình dạng có thể là mối đe dọa trên đèo hoặc đồng minh dẫn đường qua vùng núi."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Ngoài bay, nhân điểu thường có thị lực xa, khả năng cảm gió và tiếng kêu mang xa. Một số bản cho họ giọng hát mê hoặc, móng vuốt sắc hoặc khả năng tạo lốc nhỏ. Trong chiến đấu, họ tránh đối đầu trực diện lâu, thích đánh tầm cao, thả đá, lao xuống rồi bay lên. Trong đời sống, họ dùng lợi thế không gian để vận chuyển và do thám, trở thành mắt của cộng đồng.\n\nGiới hạn rõ ràng nhất là cánh. Cánh bị thương đồng nghĩa mất tự do; thời tiết xấu, lưới và mũi tên tầm cao đều nguy hiểm. Nhân điểu cũng dễ bị hiểu nhầm là quái vật chỉ vì có móng và tiếng kêu lạ. Ranh giới của hồ sơ cần tách họ khỏi chim thường, người đeo cánh cơ khí và phép biến hình tạm thời. Nhân điểu là chủng tộc/quần thể có đời sống ổn định, không phải một bộ trang bị có thể tháo ra."
+      }
+    ],
     "dac_diem": [
-      "Có cánh, lông vũ, móng vuốt hoặc mỏ tùy dị bản",
-      "Khả năng bay hoặc lượn là đặc trưng chính",
-      "Xương nhẹ, thị lực xa, giọng hú/tiếng kêu đặc biệt",
-      "Sống ở vách núi, bầu trời, rừng cao hoặc đảo gió",
-      "Tính chất có thể là săn mồi, du mục hoặc hiệp sĩ"
+      "Có cánh, lông vũ và đặc điểm chim trên cơ thể humanoid",
+      "Bay hoặc lượn là lợi thế sinh tồn và chiến thuật chính",
+      "Thị lực xa, cảm gió tốt và tiếng kêu đặc trưng",
+      "Sống ở vách núi, cây cao, đảo gió hoặc tháp trên không",
+      "Dao động từ harpy săn mồi đến birdfolk văn minh",
+      "Dễ tổn thương khi cánh bị thương hoặc bị hạn chế không gian"
     ],
     "vi_du": [
       {
-        "tac_pham": "Greek mythology",
-        "chi_tiet": "Harpy là sinh vật nữ đầu người cánh chim, gắn với bão và việc bắt cóc linh hồn/thức ăn."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Harpy là sinh vật nữ đầu người cánh chim, gắn với bão và việc cướp đoạt thức ăn hay linh hồn."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Harpy là quái vật biết bay dùng bài hát mê hoặc; các bản mở rộng cũng có aarakocra như birdfolk văn minh."
+        "chi_tiet": "Harpy dùng bài hát mê hoặc; các dòng như aarakocra mở rộng mô-típ thành tộc chim văn minh."
       },
       {
         "tac_pham": "The Legend of Zelda: Breath of the Wild",
@@ -1506,10 +1584,21 @@
       },
       {
         "tac_pham": "Monster Musume (Okayado)",
-        "chi_tiet": "Papi là harpy mang mô-típ nhân điểu theo hướng đời sống hằng ngày."
+        "chi_tiet": "Papi là harpy mang mô-típ nhân điểu vào bối cảnh đời sống hằng ngày."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Nhân điểu thường làm trinh sát, đưa thư hoặc canh gác nhờ lợi thế quan sát từ trên cao."
       }
     ],
-    "bien_the": "Harpy thần thoại thường hung hãn và gắn bão tố; aarakocra/rito thiên về văn minh trên không. Một số thiết lập dùng 'harpy' cho mọi nhân điểu, số khác phân biệt rõ theo tính chất.",
+    "bien_the": "Harpy thần thoại thường hung hãn và gắn bão tố; aarakocra hay rito thiên về văn minh trên không. Một số thiết lập dùng harpy cho mọi nhân điểu, số khác phân biệt rõ theo tính chất và văn hóa. Cánh có thể thay tay hoặc mọc ở lưng tùy thế giới.",
+    "lien_quan": [
+      "gio",
+      "mua-mang",
+      "beastfolk",
+      "fae",
+      "dragonkin"
+    ],
     "tags": [
       "harpy",
       "nhan_dieu",
@@ -1519,11 +1608,9 @@
     "nguon": [
       "Wikipedia (Harpy)",
       "Theoi Project (Harpyiai)",
-      "D&D Beyond (Aarakocra)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Bao gồm nhân điểu/harpy như mô-típ chủng tộc lặp lại. Không bao gồm chim thường, người đeo cánh cơ khí hay phép biến hình tạm thời."
+      "D&D Beyond (Aarakocra)",
+      "Zelda Wiki (Rito)"
+    ]
   },
   {
     "id": "insectoid",
@@ -1540,33 +1627,64 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Chỉ các chủng tộc nhân côn trùng có hành vi xã hội/quân thể rõ. Không bao gồm côn trùng khổng lồ đơn thuần hay ký sinh trùng không có xã hội humanoid.",
     "mo_ta": "Chủng tộc humanoid mang đặc điểm côn trùng như càng, vỏ kitin, nhiều chân hoặc mắt kép. Nhân côn trùng thường được dùng để khám phá xã hội bầy đàn, bản năng tổ và cảm giác sinh học xa lạ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhân côn trùng là các chủng tộc humanoid mang đặc điểm của côn trùng: vỏ kitin, râu, càng, cánh mỏng hoặc mắt kép. Điểm hấp dẫn của mô-típ là sự xa lạ có cấu trúc. Một nhân vật có càng và giáp tự nhiên đã khác người ở hình dáng, nhưng khi cả cộng đồng của họ vận hành như tổ ong hay đàn kiến, sự khác biệt còn đi sâu vào cách suy nghĩ, giao tiếp và tổ chức xã hội.\n\nFantasy dùng nhân côn trùng để tạo các thành phố ngầm, vương quốc hang động và nền văn minh dựa trên pheromone. Khoa học viễn tưởng dùng họ để hỏi về ý thức tập thể và ranh giới giữa cá nhân với bầy đàn. Dù bối cảnh nào, mô-típ vẫn cần giữ yếu tố xã hội: có vai trò, nghề, luật và lịch sử, không chỉ là một con bọ to biết đánh nhau."
+      },
+      {
+        "tieu_de": "Hình thái & sinh học",
+        "noi_dung": "Hình thái nhân côn trùng lấy cảm hứng từ nhiều loài: bọ ngựa, kiến, ong, bọ cánh cứng, ve sầu. Cơ thể có thể có hai tay như người cộng thêm hai càng, hoặc sáu chi với cách đi khác hẳn. Vỏ kitin đóng vai trò giáp tự nhiên, có thể dày ở vai và lưng nhưng mềm ở khớp. Mắt kép cho góc nhìn rộng, râu cảm nhận rung động, còn cánh cho phép bay ngắn hoặc lượn.\n\nSinh học của họ tạo ra nhu cầu khác người. Nhân côn trùng có thể cần nhiệt độ ổn định, ẩm độ cao, thức ăn giàu khoáng hoặc chu kỳ lột xác. Lột xác là chi tiết giàu kịch tính vì nó vừa là phát triển vừa là lúc yếu nhất. Một chiến binh mạnh có thể phải ẩn mình nhiều ngày khi vỏ mới còn mềm, tạo cơ hội cho xung đột và cho những câu chuyện về chăm sóc cộng đồng."
+      },
+      {
+        "tieu_de": "Xã hội & giao tiếp",
+        "noi_dung": "Nhiều xã hội nhân côn trùng tổ chức theo tổ hoặc đàn. Có vai trò thợ xây, thợ săn, người chăm ấu trùng, chiến binh và người dẫn đàn. Tuy nhiên, bầy đàn không có nghĩa là không có cá nhân. Các tác phẩm hay thường để một nhân vật tách khỏi vai trò được giao và phải học nói bằng ngôn ngữ của người ngoài, tạo ra va chạm giữa bản năng tập thể và mong muốn cá nhân.\n\nGiao tiếp có thể bằng pheromone, rung chân, tiếng cọ cánh hoặc mùi. Điều này khiến nhân côn trùng khó bị hiểu ngay cả khi họ không thù địch. Một cử chỉ thân thiện của người có thể bị đọc như mùi đe dọa. Ngược lại, sự im lặng của họ có thể bị hiểu nhầm là ngu xuẩn. Mô-típ vì thế rất hợp để viết về khác biệt giao tiếp và về nỗ lực dịch nghĩa giữa hai nền văn minh."
+      },
+      {
+        "tieu_de": "Năng lực & ranh giới",
+        "noi_dung": "Năng lực thường đến từ sinh học: giáp kitin, càng kẹp mạnh, leo tường, nhảy xa, bay ngắn hoặc tiết chất dính. Một số loài có nọc nhẹ hoặc khả năng đào hang nhanh. Khi sống theo tổ, họ còn có lợi thế số lượng và phối hợp. Trong chiến đấu, nhân côn trùng đáng sợ vì không cần vũ khí phức tạp; cơ thể họ đã là công cụ.\n\nGiới hạn nằm ở môi trường và định kiến. Lạnh có thể làm họ chậm, lửa đe dọa cánh và vỏ, còn mùi hóa chất có thể phá giao tiếp pheromone. Ranh giới của hồ sơ là phải có hành vi xã hội hoặc quân thể rõ ràng, không chỉ là côn trùng khổng lồ tấn công thành phố. Ký sinh trùng thuần sinh học cũng không thuộc nhóm này nếu không có đời sống humanoid và xã hội có thể nhận diện."
+      }
+    ],
     "dac_diem": [
-      "Vỏ kitin, râu, càng hoặc cánh côn trùng",
-      "Cảm nhận thế giới khác người (pheromone, rung động, mắt kép)",
-      "Thường có cấu trúc xã hội tổ/đàn/bầy",
-      "Sức mạnh thể chất hoặc khả năng chuyên biệt theo loài",
-      "Dễ bị nhìn như quái vật do khác biệt sinh học"
+      "Mang vỏ kitin, càng, râu, cánh hoặc mắt kép đặc trưng",
+      "Cảm nhận thế giới qua pheromone, rung động và mùi",
+      "Thường có tổ chức xã hội theo tổ, đàn hoặc bầy",
+      "Có thể lột xác, tạo điểm mạnh nhưng cũng là lúc yếu",
+      "Giao tiếp khác người nên dễ bị hiểu nhầm là thù địch",
+      "Khác côn trùng khổng lồ đơn thuần ở chỗ có xã hội rõ"
     ],
     "vi_du": [
       {
         "tac_pham": "Hollow Knight (Team Cherry)",
-        "chi_tiet": "Hallownest là xã hội của các bugfolk có văn hóa, nghề nghiệp và lịch sử riêng."
+        "chi_tiet": "Hallownest là xã hội bugfolk có lịch sử, nghề nghiệp và tôn giáo riêng, vượt khỏi hình ảnh quái vật côn trùng đơn giản."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Thri-kreen là tộc nhân bọ ngựa bốn tay, có tư duy bầy đàn và giao tiếp pheromone."
+        "chi_tiet": "Thri-kreen là tộc nhân bọ ngựa bốn tay, giao tiếp bằng pheromone và có tư duy bầy đàn."
       },
       {
         "tac_pham": "Starcraft (Blizzard)",
-        "chi_tiet": "Zerg có yếu tố insectoid và hive mind, dù thiên về chủng loài ngoài hành tinh hơn xã hội humanoid."
+        "chi_tiet": "Zerg mang hình ảnh insectoid và tổ chức bầy đàn, ảnh hưởng mạnh đến cách sci-fi hình dung sinh vật côn trùng."
       },
       {
         "tac_pham": "Warhammer 40,000",
-        "chi_tiet": "Tyranid là chủng loài ngoài hành tinh mang đặc điểm côn trùng và tổ chức bầy đàn, thường dùng làm hình mẫu insectoid trong sci-fi."
+        "chi_tiet": "Tyranid là chủng loài ngoài hành tinh có đặc điểm côn trùng và tổ chức nuốt chửng theo đàn."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Các tộc kiến người hoặc ong người thường được dùng để xây thành phố ngầm và văn minh theo vai trò tổ."
       }
     ],
-    "bien_the": "Có dị bản bugfolk văn minh (Hollow Knight), dị bản chiến binh tổ ong/kiến, và dị bản ngoài hành tinh. Mức độ nhân tính dao động từ rất người đến gần côn trùng hoàn toàn.",
+    "bien_the": "Có dị bản bugfolk văn minh như thành phố côn trùng, dị bản chiến binh tổ ong hoặc kiến, và dị bản ngoài hành tinh. Mức độ nhân tính dao động từ rất gần người đến gần côn trùng hoàn toàn. Một số thế giới cho phép cá nhân tách bầy, số khác xem bầy là danh tính duy nhất.",
+    "lien_quan": [
+      "ky-sinh-trung",
+      "beastfolk",
+      "lizardfolk",
+      "sinh-vat-dot-bien",
+      "dich-benh-toan-cau"
+    ],
     "tags": [
       "insectoid",
       "nhan_con_trung",
@@ -1576,11 +1694,9 @@
     "nguon": [
       "TV Tropes (Insectoid Aliens)",
       "D&D Beyond (Thri-kreen)",
-      "Hollow Knight Wiki"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ các chủng tộc nhân côn trùng có hành vi xã hội/quân thể rõ. Không bao gồm côn trùng khổng lồ đơn thuần hay ký sinh trùng không có xã hội humanoid."
+      "Hollow Knight Wiki",
+      "Warhammer 40k (Tyranids)"
+    ]
   },
   {
     "id": "elemental",
@@ -1597,13 +1713,33 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Chỉ các sinh thể nguyên tố có ý thức như chủng loài/nhóm tồn tại. Không bao gồm phép thuật nguyên tố do người thi triển hay hiệu ứng tự nhiên vô tri.",
     "mo_ta": "Thực thể được cấu thành từ một nguyên tố tự nhiên như lửa, nước, đất, khí hoặc sét. Nguyên tố linh thường có ý thức riêng, hành vi phản ánh bản chất nguyên tố và tồn tại như một chủng loài hoặc nhóm sinh thể siêu nhiên.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nguyên tố linh là sinh thể có ý thức được tạo thành từ một nguyên tố tự nhiên thay vì thịt xương. Lửa biết bốc lên, nước biết uốn theo dòng, đất biết đứng im và chịu lực, khí biết di chuyển không nhìn thấy. Khi những chất này được nhân cách hóa, truyện có một dạng sống không cần tim phổi nhưng vẫn có ý chí. Mô-típ này vừa thuộc thần thoại vừa thuộc fantasy, vì nó giúp thế giới tự nhiên trở thành nhân vật.\n\nKhông phải mọi ngọn lửa hay cơn gió đều là nguyên tố linh. Hồ sơ này chỉ nói đến những thực thể có ý thức, có thể phản ứng, giao tiếp hoặc bị triệu hồi. Chúng có thể là cư dân của một mặt phẳng nguyên tố, linh canh giữ suối nguồn, hoặc những khối vật chất được phép thuật đánh thức. Trọng tâm là sự sống của nguyên tố, không phải phép thuật nguyên tố do người khác phóng ra."
+      },
+      {
+        "tieu_de": "Hình thái & bản chất",
+        "noi_dung": "Hình dạng của nguyên tố linh thường phản ánh trạng thái vật chất. Linh lửa có thể là ngọn đuốc biết đi, linh nước là xoáy nước giữ hình người, linh đất là khối đá có mắt sáng, linh khí là cơn lốc có tiếng thì thầm. Nhiều tác phẩm cho chúng hình người để dễ giao tiếp, nhưng cũng có bản giữ hình khối hoặc hình thú để nhấn mạnh sự xa lạ. Cơ thể của chúng không bị tổn thương như sinh vật thường; chém vào lửa hay nước không để lại vết thương theo cách quen thuộc.\n\nBản chất nguyên tố ảnh hưởng đến hành vi. Linh lửa thường bốc đồng, linh đất chậm và bền, linh khí khó nắm bắt, linh nước linh hoạt và dễ thích nghi. Đây không phải luật cứng nhưng là cách kể chuyện tiện dụng để gắn tính cách với vật chất. Khi nhiều nguyên tố cùng xuất hiện, mối quan hệ giữa chúng tạo thành một hệ sinh thái siêu nhiên: đối lập, khắc chế hoặc cần nhau để cân bằng."
+      },
+      {
+        "tieu_de": "Triệu hồi & quan hệ với người",
+        "noi_dung": "Trong fantasy, nguyên tố linh thường bị triệu hồi, trói buộc hoặc ký giao ước. Pháp sư gọi chúng để chiến đấu, bảo vệ đền hoặc vận hành cỗ máy cổ. Quan hệ này có thể là hợp tác, mua bán hoặc cưỡng ép. Khi bị ép phục vụ, nguyên tố linh trở thành phép thử đạo đức: người triệu hồi đang dùng một công cụ hay đang sai khiến một sinh thể có ý thức.\n\nMột số truyền thống dân gian và giả kim xem nguyên tố linh là cư dân tự nhiên của thế giới. Salamander gắn với lửa, undine với nước, sylph với khí, gnome đất với khoáng vật. Cách nhìn này làm nguyên tố linh gần với tinh linh tự nhiên hơn là quái vật triệu hồi. Dù theo hướng nào, truyện vẫn cần quy tắc rõ: ai gọi được, bằng giá nào, và điều gì xảy ra khi giao ước bị phá."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Sức mạnh của nguyên tố linh rất lớn trong môi trường phù hợp nhưng giảm nhanh khi bị đặt vào thế đối lập. Lửa yếu trước nước lớn, nước bị đóng băng hoặc bốc hơi, đất bị xói mòn và khí bị giam trong không gian kín. Những giới hạn này giữ cho chúng không trở thành đe dọa tuyệt đối. Chúng cũng thường bị ràng bởi rune, vòng tròn triệu hồi hoặc vật chứa, vì hình thể vật chất khiến chúng khó thoát khỏi các ranh giới được thiết kế đúng.\n\nRanh giới với phép thuật nguyên tố phải rõ. Một cầu lửa do pháp sư ném ra là hiệu ứng; một sinh thể lửa biết giận, biết trả lời và biết rút lui là nguyên tố linh. Tương tự, bão tự nhiên hay núi lửa phun trào không phải chủng loài có ý thức. Hồ sơ này chỉ dành cho thực thể nguyên tố có ý chí, có thể tồn tại như cá nhân hoặc nhóm và tương tác có chủ đích với thế giới."
+      }
+    ],
     "dac_diem": [
-      "Cơ thể cấu tạo từ nguyên tố thay vì mô sinh học",
-      "Tính cách và hành vi phản ánh nguyên tố (lửa bốc, đất bền...)",
-      "Có thể miễn nhiễm sát thương thường thuộc loại nguyên tố của mình",
-      "Thường bị khắc chế bởi nguyên tố đối lập",
-      "Có thể được triệu hồi, trói buộc hoặc giao ước"
+      "Cơ thể cấu tạo từ nguyên tố tự nhiên thay vì mô sinh học",
+      "Có ý thức, phản ứng và có thể giao tiếp hoặc ký giao ước",
+      "Tính cách thường phản ánh bản chất của nguyên tố",
+      "Mạnh trong môi trường phù hợp, yếu trước nguyên tố đối lập",
+      "Có thể bị triệu hồi, trói buộc hoặc giam trong vật chứa",
+      "Khác phép thuật nguyên tố vì là sinh thể có ý chí riêng"
     ],
     "vi_du": [
       {
@@ -1612,18 +1748,29 @@
       },
       {
         "tac_pham": "Avatar: The Last Airbender",
-        "chi_tiet": "Các linh như Hei Bai hay linh đại dương thể hiện thực thể nguyên tố/tự nhiên có ý chí riêng."
+        "chi_tiet": "Các linh như Hei Bai hay linh đại dương thể hiện thực thể tự nhiên có ý chí riêng."
       },
       {
-        "tac_pham": "Paracelsus (alchemy tradition)",
-        "chi_tiet": "Hệ thống salamander (lửa), undine (nước), sylph (khí), gnome (đất) là nguồn gốc mô-típ elemental trong văn hóa Tây phương."
+        "tac_pham": "Truyền thống giả kim của Paracelsus",
+        "chi_tiet": "Salamander, undine, sylph và gnome đất là hệ thống nguyên tố linh kinh điển của văn hóa Tây phương."
       },
       {
         "tac_pham": "Frozen II (Disney)",
-        "chi_tiet": "Bốn linh nguyên tố gió, lửa, nước, đất đại diện cho sức mạnh tự nhiên cần được cân bằng."
+        "chi_tiet": "Bốn linh gió, lửa, nước, đất đại diện cho sức mạnh tự nhiên cần được cân bằng."
+      },
+      {
+        "tac_pham": "Genshin Impact / nhiều fantasy game",
+        "chi_tiet": "Slime và linh nguyên tố được dùng như sinh thể mang bản chất nguyên tố rõ ràng."
       }
     ],
-    "bien_the": "Có dị bản elemental thuần (khối nguyên tố có ý thức), dị bản tinh linh nhân hình, và dị bản elemental khổng lồ như hóa thân thiên nhiên. Một số thế giới phân loại theo cấp độ từ tiểu linh đến elemental lord.",
+    "bien_the": "Có dị bản nguyên tố thuần là khối vật chất có ý thức, dị bản tinh linh nhân hình, và dị bản nguyên tố khổng lồ như hóa thân thiên nhiên. Một số thế giới phân cấp từ tiểu linh đến chúa tể nguyên tố; số khác gắn nguyên tố linh với giả kim, triệu hồi hoặc canh giữ địa danh.",
+    "lien_quan": [
+      "lua",
+      "gio",
+      "bien",
+      "me-thien-nhien",
+      "golem"
+    ],
     "tags": [
       "elemental",
       "nguyen_to",
@@ -1633,11 +1780,9 @@
     "nguon": [
       "Wikipedia (Elemental)",
       "D&D Beyond (Elementals)",
-      "TV Tropes (Elemental Embodiment)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ các sinh thể nguyên tố có ý thức như chủng loài/nhóm tồn tại. Không bao gồm phép thuật nguyên tố do người thi triển hay hiệu ứng tự nhiên vô tri."
+      "TV Tropes (Elemental Embodiment)",
+      "Paracelsus (elementals)"
+    ]
   },
   {
     "id": "construct",

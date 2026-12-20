@@ -909,8 +909,8 @@
       "dot_bien",
       "ky_thi"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "gnome",
@@ -925,8 +925,8 @@
       "phat_minh",
       "fantasy"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "harpy",
@@ -941,8 +941,8 @@
       "birdfolk",
       "bay"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "insectoid",
@@ -957,8 +957,8 @@
       "bugfolk",
       "bay_dan"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "elemental",
@@ -973,8 +973,8 @@
       "tinh_linh",
       "tu_nhien"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "construct",
