@@ -759,44 +759,80 @@
       "litrpg",
       "mat_the"
     ],
+    "pham_vi": "Lợi thế đặc biệt chỉ nhân vật chính hoặc một nhóm rất nhỏ sở hữu, đủ để tạo khác biệt vượt trội so với người cùng thế giới. Không dùng cho mọi năng lực mạnh thông thường hay vật phẩm quý ai cũng có thể có.",
     "mo_ta": "Năng lực hoặc vật phẩm đặc biệt chỉ nhân vật chính sở hữu, giúp vượt trội so với người khác. Là mô-típ quen thuộc của web novel.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bàn tay vàng là lợi thế bất thường được trao cho nhân vật chính ngay từ đầu hoặc ở bước ngoặt. Nó có thể là một hệ thống, ký ức kiếp trước, con mắt đặc biệt, kho đồ vô hạn hay khả năng nhìn thấy thông tin mà người khác không thấy. Điểm chung không nằm ở hình thức, mà ở hiệu quả: nó bẻ lệch đường đua, khiến nhân vật có cơ hội vượt qua thế giới vốn không ưu ái họ.\n\nMô-típ này đặc biệt phổ biến trong web novel, isekai và LitRPG. Người đọc thường đến với nó để xem lợi thế nhỏ được dùng thế nào thành bước ngoặt lớn. Bàn tay vàng vì vậy là động cơ khởi động câu chuyện: nó mở cửa, nhưng phần thú vị nằm ở cách nhân vật bước qua cánh cửa đó."
+      },
+      {
+        "tieu_de": "Các dạng phổ biến",
+        "noi_dung": "Bàn tay vàng có thể là thông tin, công cụ hoặc quy tắc. Kiểu thông tin gồm ký ức tương lai, hiểu biết khoa học hiện đại, bản đồ game hay dữ liệu kẻ địch. Kiểu công cụ gồm hệ thống, vật phẩm thần kỳ, sư phụ ẩn mình hoặc thân phận đặc biệt. Kiểu quy tắc là những ưu đãi cơ học như tăng trưởng gấp đôi, sao chép kỹ năng, hoặc miễn phí hồi sinh.\n\nMỗi dạng tạo nhịp truyện khác nhau. Bàn tay vàng kiểu thông tin hợp với mưu kế và xây dựng. Kiểu hệ thống hợp với tăng cấp rõ ràng. Kiểu vật phẩm tạo các nút bùng nổ. Dạng nào cũng cần một giới hạn, nếu không xung đột sẽ biến mất quá sớm. Giới hạn tốt khiến lợi thế vẫn đáng ghen tị nhưng chưa phải lời giải cho mọi việc."
+      },
+      {
+        "tieu_de": "Tác dụng trong cốt truyện",
+        "noi_dung": "Bàn tay vàng giúp tác giả trao cho nhân vật một điểm tựa để đối đầu với thế giới lớn hơn. Nó giải thích vì sao một người mới đến, người yếu hay người bị coi thường lại có thể chen vào cuộc chơi. Đồng thời nó tạo nhịp thỏa mãn: người đọc thấy nhân vật dùng hiểu biết hoặc lợi thế độc nhất để làm điều mà người xung quanh không làm được.\n\nNhưng nếu chỉ có bàn tay vàng, câu chuyện sẽ phẳng. Vì vậy nhiều tác phẩm đặt cái giá kèm theo: bị nghi ngờ, bị truy lùng, bị hệ thống ép nhiệm vụ, hoặc phải giữ bí mật. Lợi thế càng lớn, áp lực xã hội càng cao. Bàn tay vàng tốt nhất không thay nhân vật sống, mà buộc nhân vật phải chọn cách sống với đặc quyền đó."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Ranh giới của bàn tay vàng nằm ở tính độc quyền và tính lệch cán cân. Một thanh kiếm mạnh nhưng ai cũng mua được thì chỉ là trang bị tốt. Một kỹ năng hiếm nhưng vẫn nằm trong luật chung có thể chưa phải bàn tay vàng. Khi lợi thế gần như chỉ mình nhân vật chính có và nó định hình quỹ đạo câu chuyện, đó là bàn tay vàng.\n\nGiới hạn nên đến từ ba phía: tài nguyên, thông tin và đạo đức. Nhân vật có thể có công cụ mạnh nhưng thiếu mana, thiếu đồng minh hoặc không thể dùng nó công khai. Giới hạn như vậy giữ được cảm giác vượt cấp mà vẫn còn rủi ro. Bàn tay vàng vì thế là một thỏa thuận với người đọc: tôi cho nhân vật lợi thế, nhưng tôi vẫn sẽ thử thách họ."
+      }
+    ],
     "dac_diem": [
-      "Chỉ nhân vật chính có",
-      "Vượt trội hoặc độc nhất",
-      "Thường là hệ thống hoặc ký ức"
+      "Là lợi thế độc quyền hoặc cực hiếm của nhân vật chính",
+      "Có thể ở dạng hệ thống, ký ức, vật phẩm, huyết mạch hoặc quy tắc đặc biệt",
+      "Tạo bước ngoặt sớm và đòn bẩy tăng trưởng vượt trội",
+      "Dễ gây áp lực xã hội như bị nghi ngờ, ganh ghét hoặc truy lùng",
+      "Cần giới hạn về tài nguyên, bí mật hoặc cái giá để giữ kịch tính",
+      "Khác trang bị mạnh thông thường ở tính độc quyền và vai trò mở đầu"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều web novel",
-        "chi_tiet": "Nhân vật chính nhận hệ thống hoặc ký ức kiếp trước."
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Hệ thống tăng trưởng riêng của Sung Jin-Woo biến anh từ thợ săn yếu nhất thành trường hợp duy nhất có thể tiến hóa."
       },
       {
-        "tac_pham": "LitRPG",
-        "chi_tiet": "Kỹ năng độc nhất phá vỡ cân bằng game."
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Rimuru sở hữu các kỹ năng độc nhất và hệ hỗ trợ đặc biệt ngay từ đầu chuyển sinh."
       },
       {
-        "tac_pham": "Isekai",
-        "chi_tiet": "Nhân vật được ban năng lực đặc biệt khi chuyển sinh."
+        "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
+        "chi_tiet": "Ký ức kiếp trước và sự hiểu biết sớm trở thành lợi thế nền tảng của nhân vật chính."
+      },
+      {
+        "tac_pham": "Nhiều web novel isekai",
+        "chi_tiet": "Nhân vật được ban hệ thống, shop, hoặc năng lực ngoại lệ khi sang thế giới mới."
       }
     ],
-    "bien_the": "Có thể là hệ thống, vật phẩm, ký ức hoặc năng khiếu bẩm sinh.",
+    "bien_the": "Có thể là hệ thống, ký ức tiền kiếp, năng lực độc nhất, vật phẩm ràng buộc linh hồn hoặc quyền hạn quản trị thế giới. Một số bàn tay vàng công khai, số khác phải giấu để sống sót.",
+    "lien_quan": [
+      "he-thong-giang-lam",
+      "ky-nang-doc-nhat",
+      "bang-trang-thai",
+      "isekai",
+      "ky-nang"
+    ],
     "tags": [
       "ban_tay_vang",
-      "cheat"
+      "cheat",
+      "golden_finger",
+      "web_novel"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Story-Breaker Power)",
+      "Solo Leveling",
+      "Mushoku Tensei",
+      "That Time I Got Reincarnated as a Slime"
+    ]
   },
   {
     "id": "ky-nang-doc-nhat",
     "ten": "Kỹ Năng Độc Nhất",
     "ten_khac": [
       "Unique Skill",
-      "Độc Nhất Kỹ Năng"
+      "Độc Nhất Kỹ Năng",
+      "Unique Ability"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 129,
@@ -806,44 +842,80 @@
       "huyen_huyen",
       "mat_the"
     ],
+    "pham_vi": "Kỹ năng chỉ một cá nhân hoặc một thực thể sở hữu trong phạm vi thế giới/câu chuyện, với hiệu ứng không thể sao chép bình thường. Không dùng cho kỹ năng hiếm nhưng vẫn có nhiều người học được.",
     "mo_ta": "Kỹ năng chỉ một người sở hữu, thường rất mạnh hoặc có hiệu ứng đặc biệt không thể sao chép.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kỹ năng độc nhất là năng lực có chữ ký riêng. Người khác có thể có kỹ năng lửa, kiếm thuật hay hồi phục, nhưng kỹ năng độc nhất chỉ gắn với một người, một linh hồn hoặc một điều kiện duy nhất. Nó giống như dấu vân tay của hệ thống sức mạnh: nhìn vào hiệu ứng, người ta biết ngay ai đang ra tay.\n\nMô-típ này thường xuất hiện trong LitRPG, web novel và fantasy hệ thống hóa. Nó tạo cảm giác sở hữu rõ ràng và khiến nhân vật nổi bật giữa biển kỹ năng chung. Nhưng điều quan trọng không chỉ là hiếm. Kỹ năng độc nhất còn phải mở ra cách chơi riêng, buộc thế giới phản ứng lại chủ sở hữu nó."
+      },
+      {
+        "tieu_de": "Cơ chế hình thành",
+        "noi_dung": "Kỹ năng độc nhất có thể được hệ thống ban khi nhân vật đáp ứng điều kiện cực hiếm, do linh hồn sinh ra, do một biến cố không lặp lại, hoặc do nhân vật tự sáng tạo ra một kỹ thuật chưa từng tồn tại. Nguồn gốc càng đặc biệt, kỹ năng càng khó bị sao chép. Nhiều truyện dùng đây là phần thưởng cho lựa chọn khác người.\n\nCơ chế độc nhất cũng có thể nằm ở luật. Kỹ năng không chỉ mạnh hơn mà còn có quy tắc riêng: ăn cấp độ kẻ địch, biến bóng thành quân đội, đóng băng khái niệm. Khi luật của kỹ năng khác với luật chung, người sở hữu buộc mọi trận đấu phải chơi theo trò chơi của mình. Đây là lý do kỹ năng độc nhất dễ trở thành trung tâm chiến thuật."
+      },
+      {
+        "tieu_de": "Lợi thế & rủi ro",
+        "noi_dung": "Lợi thế của kỹ năng độc nhất là sự bất ngờ. Đối thủ không có dữ liệu, không có cách luyện đối phó phổ thông, và thường đánh giá sai ngay lần đầu. Chỉ cần lộ một phần hiệu ứng đúng lúc, kỹ năng độc nhất có thể lật thế yếu thành chiến thắng. Nó cũng tạo bản sắc chiến đấu rất rõ cho nhân vật.\n\nRủi ro đi kèm là bị chú ý. Một kỹ năng ai cũng có thể bị bỏ qua; một kỹ năng duy nhất sẽ bị săn lùng, nghiên cứu, sao chép hoặc phong ấn. Ngoài ra, nếu nhân vật phụ thuộc quá nhiều vào kỹ năng độc nhất, họ sẽ gặp nguy khi bị khóa kỹ năng hoặc rơi vào môi trường khắc chế. Độc nhất không có nghĩa là vô hạn."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Bàn Tay Vàng nằm ở phạm vi. Bàn tay vàng là lợi thế tổng thể của nhân vật chính, có thể gồm nhiều thứ; kỹ năng độc nhất chỉ là một năng lực cụ thể. Một nhân vật có bàn tay vàng có thể sở hữu kỹ năng độc nhất, nhưng hai khái niệm không trùng nhau.\n\nBiến thể gồm kỹ năng độc nhất chiến đấu, hỗ trợ, sản xuất hoặc khái niệm. Có loại mạnh ngay từ đầu, có loại tưởng vô dụng nhưng cực hiếm. Giá trị của nó phụ thuộc vào cách dùng và mức độ tương thích với người sở hữu. Khi một kỹ năng chỉ có một người có và không thể học lại bằng cách thường, đó là kỹ năng độc nhất."
+      }
+    ],
     "dac_diem": [
-      "Chỉ một người sở hữu",
-      "Hiệu ứng đặc biệt",
-      "Không thể sao chép"
+      "Chỉ một cá nhân hoặc thực thể sở hữu trong phạm vi câu chuyện",
+      "Hiệu ứng hoặc luật vận hành khác biệt với kỹ năng phổ thông",
+      "Khó sao chép, khó dự đoán và khó xây đối sách ban đầu",
+      "Tạo bản sắc chiến đấu và vai trò riêng cho nhân vật",
+      "Dễ khiến chủ sở hữu bị chú ý, săn lùng hoặc phong ấn",
+      "Hẹp hơn Bàn Tay Vàng vì chỉ là một kỹ năng cụ thể"
     ],
     "vi_du": [
       {
-        "tac_pham": "That Time I Got Reincarnated as a Slime",
-        "chi_tiet": "Nhân vật chính sở hữu nhiều kỹ năng độc nhất."
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Các Unique Skill như Predator hay Great Sage tạo lợi thế riêng biệt và có thể tiến hóa thành dạng cao hơn."
       },
       {
-        "tac_pham": "Nhiều web novel",
-        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh."
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Khả năng tăng trưởng riêng của Sung Jin-Woo hoạt động như một kỹ năng ngoại lệ so với thợ săn thông thường."
       },
       {
-        "tac_pham": "LitRPG",
-        "chi_tiet": "Kỹ năng độc nhất mở khóa nhánh sức mạnh riêng."
+        "tac_pham": "Overlord (Kugane Maruyama)",
+        "chi_tiet": "Nhiều năng lực đặc thù gắn với chủng tộc hoặc cá nhân khiến lối chơi của từng nhân vật không thể thay thế."
+      },
+      {
+        "tac_pham": "Nhiều web novel LitRPG",
+        "chi_tiet": "Kỹ năng độc nhất thường là phần thưởng hiếm khi mở khóa điều kiện đặc biệt."
       }
     ],
-    "bien_the": "Có thể do hệ thống ban hoặc do nhân vật tự sáng tạo.",
+    "bien_the": "Có thể là kỹ năng chiến đấu, sản xuất, khái niệm, hấp thụ hoặc chỉ huy. Một số kỹ năng độc nhất có thể tiến hóa, hợp nhất hoặc thức tỉnh dạng cao hơn.",
+    "lien_quan": [
+      "ky-nang",
+      "ban-tay-vang",
+      "he-thong-cap-do",
+      "bang-trang-thai",
+      "thuc-tinh"
+    ],
     "tags": [
-      "ky_nang",
-      "doc_nhat"
+      "ky_nang_doc_nhat",
+      "unique_skill",
+      "litrpg",
+      "ngoai_le"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Unique Protagonist Asset)",
+      "That Time I Got Reincarnated as a Slime",
+      "Solo Leveling",
+      "Overlord"
+    ]
   },
   {
     "id": "dot-bien-gen",
     "ten": "Đột Biến Gen",
     "ten_khac": [
       "Genetic Mutation",
-      "Biến Đổi Gen"
+      "Biến Đổi Gen",
+      "Mutagenesis"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 130,
@@ -853,38 +925,72 @@
       "mat_the",
       "sieu_nhien"
     ],
+    "pham_vi": "Cơ chế thay đổi di truyền khiến sinh vật phát sinh năng lực, dị dạng hoặc đặc tính mới. Trọng tâm là biến đổi ở cấp gen/sinh học; không dùng cho phép thuật thuần túy không có nền tảng sinh học trong câu chuyện.",
     "mo_ta": "Sự thay đổi gen tạo ra năng lực hoặc dị dạng, thường do phóng xạ, virus hoặc thí nghiệm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đột biến gen là mô-típ dùng sinh học để giải thích sự khác thường. Một thay đổi trong mã di truyền có thể tạo ra đôi mắt nhìn đêm, khả năng tự hồi phục, xương mọc lệch hoặc trí năng vượt trội. Trong hư cấu, đột biến thường bị đẩy xa hơn đời thực: nó không chỉ gây bệnh mà còn tạo siêu năng lực hoặc sinh vật mới.\n\nMô-típ này mạnh vì nó nghe có vẻ hợp lý. Khán giả quen với ý niệm gen, virus và tiến hóa, nên một bước nhảy sang dị năng hay quái vật trở nên dễ tin. Từ phòng thí nghiệm đến vùng phóng xạ, đột biến gen là cây cầu giữa khoa học và tưởng tượng."
+      },
+      {
+        "tieu_de": "Nguyên nhân & cơ chế",
+        "noi_dung": "Nguyên nhân đột biến trong truyện thường là phóng xạ, virus, hóa chất, thí nghiệm chỉnh sửa gen, hoặc tác nhân ngoài hành tinh. Một số tác phẩm chọn hướng tự nhiên, nơi đột biến xuất hiện như bước tiến hóa hiếm. Số khác chọn hướng nhân tạo, nơi con người chủ động can thiệp rồi mất kiểm soát.\n\nCơ chế kể chuyện thường đơn giản hóa khoa học để tạo kết quả rõ ràng. Một thay đổi gen dẫn tới một khả năng mới, đôi khi đi kèm tác dụng phụ. Sự đơn giản này không phải lỗi nếu được giữ nhất quán. Người đọc cần biết đột biến đến từ đâu, lây theo cách nào, và vì sao nó tạo ra khả năng chứ không chỉ tạo bệnh."
+      },
+      {
+        "tieu_de": "Hệ quả cá nhân & xã hội",
+        "noi_dung": "Ở cấp cá nhân, đột biến gen có thể là món quà hoặc án phạt. Nhân vật có thể thức tỉnh sức mạnh nhưng mất ngoại hình bình thường, bị đau, hoặc bị cô lập. Cơ thể họ trở thành chiến trường giữa năng lực mới và hậu quả sinh học. Đây là nguồn bi kịch rất hiệu quả cho truyện siêu anh hùng và kinh dị.\n\nỞ cấp xã hội, đột biến tạo ra nhóm người khác biệt. Họ có thể bị sợ hãi, bị nghiên cứu, bị quân sự hóa hoặc bị săn lùng. Khi đột biến lây lan, nó còn trở thành vấn đề y tế công cộng. Vì vậy mô-típ này không chỉ nói về sức mạnh, mà còn nói về kỳ thị, kiểm soát cơ thể và ranh giới giữa chữa trị và cải tạo."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Đột biến gen gần với Dị Năng và Mutant nhưng không đồng nhất. Dị năng là tên gọi của năng lực; đột biến gen là cơ chế giải thích. Mutant là chủng thể hoặc thân phận xã hội của người mang đột biến. Một dị nhân có thể có dị năng do đột biến gen, nhưng không phải dị năng nào cũng cần cơ chế gen.\n\nBiến thể gồm đột biến tự nhiên, đột biến do virus, đột biến phóng xạ và chỉnh sửa gen chủ động. Có bản anh hùng, có bản kinh dị cơ thể, có bản mạt thế. Khi câu chuyện nhấn vào DNA, biến đổi sinh học và khả năng di truyền, đó là đột biến gen."
+      }
+    ],
     "dac_diem": [
-      "Thay đổi gen",
-      "Tạo năng lực hoặc dị dạng",
-      "Có thể di truyền"
+      "Giải thích sức mạnh hoặc dị dạng bằng thay đổi di truyền/sinh học",
+      "Có thể do phóng xạ, virus, hóa chất, tiến hóa hoặc chỉnh sửa gen",
+      "Tạo ra dị năng, biến dị cơ thể hoặc đặc tính mới có thể di truyền",
+      "Dễ kéo theo hậu quả xã hội như kỳ thị, kiểm soát và săn lùng",
+      "Thường đi kèm tác dụng phụ hoặc mất ổn định sinh học",
+      "Là cơ chế nền; khác Dị Năng (năng lực) và Mutant (chủng thể)"
     ],
     "vi_du": [
       {
-        "tac_pham": "X-Men",
-        "chi_tiet": "Gen đột biến tạo ra dị nhân."
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Đột biến gen tạo ra dị nhân với năng lực đa dạng, đồng thời kéo theo xung đột xã hội và chính trị."
       },
       {
         "tac_pham": "Resident Evil",
-        "chi_tiet": "Virus biến đổi gen tạo quái vật."
+        "chi_tiet": "Virus và tác nhân sinh học gây đột biến cơ thể, tạo ra quái vật và thảm họa ngoài kiểm soát."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Chỉnh sửa gen để tạo siêu người."
+        "tac_pham": "Godzilla (1954)",
+        "chi_tiet": "Phóng xạ hạt nhân được dùng như nguyên nhân kích hoạt sinh vật đột biến khổng lồ."
+      },
+      {
+        "tac_pham": "Heroes (TV series)",
+        "chi_tiet": "Sự tiến hóa/đột biến tạo ra người thường mang năng lực siêu nhiên trong xã hội hiện đại."
       }
     ],
-    "bien_the": "Có thể là tiến hóa tự nhiên hoặc can thiệp nhân tạo.",
+    "bien_the": "Có thể là đột biến bẩm sinh, đột biến do tai nạn, đột biến truyền nhiễm hoặc chỉnh sửa gen có chủ đích. Một số bản thiên tiến hóa, số khác thiên dị dạng kinh dị.",
+    "lien_quan": [
+      "di-nang",
+      "mutant",
+      "sinh-vat-dot-bien",
+      "thuc-tinh",
+      "dich-benh-toan-cau"
+    ],
     "tags": [
       "dot_bien",
-      "gen"
+      "gen",
+      "mutation",
+      "sinh_hoc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Mutation in fiction)",
+      "TV Tropes (Lego Genetics)",
+      "X-Men",
+      "Resident Evil"
+    ]
   },
   {
     "id": "y-chi",
@@ -902,37 +1008,72 @@
       "huyen_huyen",
       "sieu_nhien"
     ],
+    "pham_vi": "Hệ thống hoặc nguồn sức mạnh dựa trên tinh thần, nghị lực và sự kiên định của cá nhân. Không dùng cho ý chí theo nghĩa động lực đời thường nếu không tạo hiệu ứng cơ học rõ trong truyện.",
     "mo_ta": "Sức mạnh tinh thần có thể cường hóa cơ thể, chống lại thao túng hoặc áp đảo kẻ khác bằng uy áp.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ý chí trong hư cấu là tinh thần được biến thành lực. Nhân vật không chỉ cố gắng hơn, mà còn dùng nghị lực để chống lại đau đớn, phá ảo giác, đứng dậy sau đòn chí mạng hoặc khiến đối thủ yếu hơn khuỵu xuống. Khi được hệ thống hóa, ý chí trở thành một chỉ số thật sự của sức mạnh, không còn là câu nói động viên suông.\n\nMô-típ này hấp dẫn vì nó gắn sức mạnh với bản lĩnh. Một nhân vật có thể yếu hơn về cơ thể, nhưng vẫn không bị bẻ gãy. Ý chí cho phép truyện thưởng cho sự kiên định, niềm tin và khả năng chịu đựng, nhưng chỉ khi nó được đặt ra giới hạn rõ."
+      },
+      {
+        "tieu_de": "Biểu hiện & cơ chế",
+        "noi_dung": "Ý chí có thể biểu hiện dưới nhiều hình thức. Ở mức cơ bản, nó giúp nhân vật giữ tỉnh táo trước đau đớn hoặc sợ hãi. Ở mức cao hơn, nó tạo uy áp tinh thần khiến kẻ yếu run rẩy, chống lại thôi miên, hoặc biến thành áo giáp tinh thần. Một số thế giới gọi đó là haki, sát khí, thần thức hay uy thế.\n\nCơ chế thường dựa trên xung đột nội tâm. Ý chí mạnh lên khi nhân vật có mục tiêu rõ, niềm tin không vỡ và khả năng chịu đựng. Nhưng nó cũng có thể cạn. Sợ hãi, tuyệt vọng, dao động đạo đức hoặc mệt mỏi kéo dài đều có thể làm ý chí sụp. Vì vậy ý chí không phải bùa miễn nhiễm; nó là cơ bắp tinh thần, có thể rèn và có thể rách."
+      },
+      {
+        "tieu_de": "Vai trò trong chiến đấu",
+        "noi_dung": "Trong chiến đấu, ý chí quyết định khoảnh khắc cuối. Hai người ngang sức có thể phân thắng bại ở việc ai còn giữ được ý định chiến đấu sau cú đánh tàn bạo. Ý chí cũng là khắc chế tự nhiên của các năng lực thao túng tinh thần, ảo ảnh hay uy áp. Một ánh mắt không lùi có thể kể nhiều hơn một đòn đánh.\n\nÝ chí còn ảnh hưởng đến đồng đội. Người có ý chí mạnh thường trở thành trụ cột tinh thần của nhóm. Họ không nhất thiết ồn ào, nhưng sự có mặt của họ giữ cho đội hình không tan. Trong các hệ thống có uy áp, ý chí còn là hàng rào phân tầng: chỉ người đủ bản lĩnh mới đứng vững trước khí thế của cường giả."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Ý chí không nên được dùng như phép chữa mọi thứ. Một nhân vật có ý chí mạnh vẫn có thể bị thương, bị thua hoặc chết. Ý chí giúp họ đi xa hơn giới hạn bình thường, không phải xóa bỏ luật vật lý. Khi truyện cho ý chí thắng mọi thứ mà không cần cái giá, nó mất sức nặng.\n\nRanh giới với Ngoại Cảm hay Điều Khiển Tâm Trí nằm ở vai trò. Ngoại cảm là năng lực tác động/nhận tín hiệu; ý chí là sức chống đỡ và áp đặt tinh thần. Ranh giới với Khí là khí thường gắn năng lượng thân thể, còn ý chí gắn tinh thần. Hai thứ có thể cộng hưởng, nhưng không phải một."
+      }
+    ],
     "dac_diem": [
-      "Cường hóa cơ thể",
-      "Chống thao túng tâm trí",
-      "Uy áp hoặc áp chế kẻ yếu"
+      "Biến tinh thần, nghị lực và bản lĩnh thành sức mạnh có hiệu ứng",
+      "Có thể chống đau đớn, ảo ảnh, sợ hãi hoặc thao túng tinh thần",
+      "Tạo uy áp tinh thần làm đối thủ yếu ý chí nao núng",
+      "Có thể rèn luyện nhưng cũng có thể cạn kiệt khi tuyệt vọng hoặc mệt mỏi",
+      "Thường là yếu tố phân định thắng bại ở cảnh giới ngang nhau",
+      "Khác khí và ngoại cảm ở chỗ nhấn vào sức bền và uy thế tinh thần"
     ],
     "vi_du": [
       {
-        "tac_pham": "One Piece",
-        "chi_tiet": "Haki là sức mạnh ý chí và uy áp."
+        "tac_pham": "One Piece (Eiichiro Oda)",
+        "chi_tiet": "Haki thể hiện ý chí dưới dạng uy áp, cảm nhận và cường hóa, là năng lực tinh thần ảnh hưởng trực tiếp chiến đấu."
       },
       {
-        "tac_pham": "Bleach",
-        "chi_tiet": "Reiatsu là áp lực tinh thần."
+        "tac_pham": "Bleach (Tite Kubo)",
+        "chi_tiet": "Reiatsu và áp lực tinh thần cho thấy ý chí/sức mạnh tinh thần có thể đè bẹp đối thủ yếu hơn."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Ý chí mạnh phá vỡ ảo giác và lời nguyền."
+        "tac_pham": "Green Lantern (DC Comics)",
+        "chi_tiet": "Nhẫn năng lượng vận hành bằng willpower, biến ý chí thành nguồn năng lượng tạo dựng."
+      },
+      {
+        "tac_pham": "Berserk (Kentaro Miura)",
+        "chi_tiet": "Guts tiếp tục chiến đấu bằng ý chí sống và thù hận, dù cơ thể bị tàn phá."
       }
     ],
-    "bien_the": "Có thể là năng lực riêng hoặc nền tảng cho mọi sức mạnh khác.",
+    "bien_the": "Có thể là uy áp tinh thần, chống thao túng, ý chí chiến đấu, hoặc năng lượng tạo dựng từ nghị lực. Một số hệ gọi là Haki, Reiatsu, Willpower hoặc Thần Thức.",
+    "lien_quan": [
+      "tu-luyen",
+      "khi",
+      "linh-hon",
+      "dieu-khien-tam-tri",
+      "can-bang"
+    ],
     "tags": [
       "y_chi",
+      "willpower",
+      "haki",
       "tinh_than"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Heroic Willpower)",
+      "One Piece",
+      "Bleach",
+      "Green Lantern"
+    ]
   },
   {
     "id": "cong-huong",
@@ -950,37 +1091,72 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Cơ chế liên kết hai hoặc nhiều cá thể để chia sẻ cảm xúc, ý nghĩ, năng lượng hoặc trạng thái. Trọng tâm là sự đồng bộ có phản hồi hai chiều; không dùng cho mệnh lệnh một chiều đơn thuần.",
     "mo_ta": "Năng lực liên kết tâm trí hoặc năng lượng giữa nhiều cá thể, cho phép chia sẻ sức mạnh, cảm xúc hoặc suy nghĩ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cộng hưởng là khi hai hay nhiều cá thể không còn hoạt động như những đơn vị tách rời. Họ chia sẻ một nhịp: cảm xúc, ý định, dòng năng lượng hoặc hình ảnh trong đầu. Trong chiến đấu, cộng hưởng giúp phối hợp hoàn hảo. Trong quan hệ, nó tạo sự thân mật sâu nhưng cũng xóa nhòa ranh giới cá nhân.\n\nMô-típ này xuất hiện ở fantasy, khoa học viễn tưởng và huyền huyễn. Nó có thể là liên kết linh hồn giữa người và linh thú, mạng thần giao giữa phi hành đoàn, hay sự đồng bộ năng lượng giữa hai chiến binh. Dù hình thức nào, cộng hưởng biến mối quan hệ thành một cơ chế sức mạnh."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Cộng hưởng thường cần sự tương thích. Hai người có thể phải cùng tần số tinh thần, cùng ký ức, cùng mục tiêu hoặc cùng loại năng lượng. Một số hệ cần nghi thức kết nối, vật dẫn hoặc huấn luyện dài. Nếu độ tương thích thấp, liên kết sẽ nhiễu, gây đau đầu hoặc phản xạ sai.\n\nLiên kết cũng có nhiều mức. Mức thấp chia sẻ cảm xúc mơ hồ. Mức giữa truyền ý nghĩ hoặc hình ảnh. Mức cao cho phép mượn sức mạnh, phối hợp cơ thể như một. Mức càng sâu thì lợi ích càng lớn, nhưng nguy cơ hòa tan ranh giới cá nhân càng cao. Cộng hưởng mạnh không chỉ cần sức mạnh, mà cần sự tin tưởng."
+      },
+      {
+        "tieu_de": "Lợi ích & nguy cơ",
+        "noi_dung": "Lợi ích rõ nhất là phối hợp. Các cá thể cộng hưởng có thể hiểu ý nhau không cần nói, phản ứng gần như cùng lúc và bù lỗ hổng cho nhau. Trong thế giới có linh thú, cộng hưởng còn giúp chủ và thú chia sẻ giác quan. Trong sci-fi, nó tạo thành đội hình mạng lưới xử lý nhanh hơn từng cá nhân.\n\nNguy cơ là tổn thương dây chuyền. Một người bị đau, người kia cũng nhận cú vọng. Một người hoảng loạn, cả liên kết nhiễu loạn. Kẻ địch có thể tấn công mắt xích yếu nhất để hạ toàn bộ. Cộng hưởng cũng có thể bị lạm dụng để xâm phạm riêng tư, biến sự gần gũi thành mất tự do."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Cộng hưởng khác Điều Khiển Tâm Trí ở tính hai chiều. Điều khiển là một bên áp đặt; cộng hưởng là kết nối, dù có thể không cân bằng hoàn toàn. Nó cũng khác liên lạc viễn thông đơn thuần vì thường có sự chia sẻ năng lượng/cảm xúc thật sự, không chỉ truyền thông tin.\n\nBiến thể gồm cộng hưởng chiến đấu, cộng hưởng linh hồn, cộng hưởng cơ giới, và cộng hưởng cộng đồng. Có loại tạm thời khi đánh chung, có loại vĩnh viễn như khế ước song sinh. Khi câu chuyện nhấn vào sự đồng bộ và phản hồi giữa các cá thể, đó là cộng hưởng."
+      }
+    ],
     "dac_diem": [
-      "Chia sẻ tâm trí hoặc cảm xúc",
-      "Kết hợp sức mạnh",
-      "Có thể gây tổn thương ngược"
+      "Liên kết hai hay nhiều cá thể thành một nhịp chung",
+      "Có thể chia sẻ cảm xúc, ý nghĩ, giác quan hoặc năng lượng",
+      "Đòi hỏi sự tương thích, tin tưởng hoặc nghi thức kết nối",
+      "Tăng khả năng phối hợp và bù điểm yếu giữa các cá thể",
+      "Có nguy cơ phản hồi tổn thương và xâm phạm ranh giới cá nhân",
+      "Khác điều khiển tâm trí ở tính hai chiều và tính đồng bộ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Cặp đôi chiến binh cộng hưởng để mạnh hơn."
+        "tac_pham": "Pacific Rim (Guillermo del Toro)",
+        "chi_tiet": "Drift buộc hai phi công cộng hưởng thần kinh để điều khiển Jaeger, đòi hỏi tương thích sâu."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Liên kết thần giao giữa phi hành đoàn."
+        "tac_pham": "Neon Genesis Evangelion",
+        "chi_tiet": "Sự đồng bộ giữa phi công và EVA là dạng cộng hưởng người-máy với rủi ro tâm lý lớn."
       },
       {
-        "tac_pham": "Huyền huyễn",
-        "chi_tiet": "Linh thú và chủ nhân cộng hưởng sức mạnh."
+        "tac_pham": "Avatar (James Cameron)",
+        "chi_tiet": "Liên kết tsaheylu cho phép chia sẻ tín hiệu thần kinh giữa sinh vật và với hệ sinh thái Pandora."
+      },
+      {
+        "tac_pham": "Nhiều truyện linh thú huyền huyễn",
+        "chi_tiet": "Chủ nhân và linh thú cộng hưởng để chia sẻ cảm giác chiến đấu và khuếch đại sức mạnh."
       }
     ],
-    "bien_the": "Có thể là mối liên kết bền vững hoặc tạm thời.",
+    "bien_the": "Có cộng hưởng tinh thần, cộng hưởng linh hồn, cộng hưởng năng lượng hoặc đồng bộ người-máy. Liên kết có thể tạm thời theo trận hoặc vĩnh viễn như khế ước.",
+    "lien_quan": [
+      "linh-hon",
+      "ngoai-cam",
+      "ky-uc",
+      "khi",
+      "thoi-mien"
+    ],
     "tags": [
       "cong_huong",
-      "lien_ket"
+      "resonance",
+      "lien_ket",
+      "dong_bo"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Synchronization)",
+      "Pacific Rim",
+      "Neon Genesis Evangelion",
+      "Avatar (2009)"
+    ]
   },
   {
     "id": "bang-trang-thai",

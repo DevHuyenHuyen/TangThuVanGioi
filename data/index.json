@@ -2784,10 +2784,12 @@
     "ma_ho_so": "№128HE10",
     "tags": [
       "ban_tay_vang",
-      "cheat"
+      "cheat",
+      "golden_finger",
+      "web_novel"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ky-nang-doc-nhat",
@@ -2797,11 +2799,13 @@
     "so_trong_nhom": 11,
     "ma_ho_so": "№129HE11",
     "tags": [
-      "ky_nang",
-      "doc_nhat"
+      "ky_nang_doc_nhat",
+      "unique_skill",
+      "litrpg",
+      "ngoai_le"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dot-bien-gen",
@@ -2812,10 +2816,12 @@
     "ma_ho_so": "№130HE12",
     "tags": [
       "dot_bien",
-      "gen"
+      "gen",
+      "mutation",
+      "sinh_hoc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "y-chi",
@@ -2826,10 +2832,12 @@
     "ma_ho_so": "№131HE13",
     "tags": [
       "y_chi",
+      "willpower",
+      "haki",
       "tinh_than"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "cong-huong",
@@ -2840,10 +2848,12 @@
     "ma_ho_so": "№132HE14",
     "tags": [
       "cong_huong",
-      "lien_ket"
+      "resonance",
+      "lien_ket",
+      "dong_bo"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bang-trang-thai",
