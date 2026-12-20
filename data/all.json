@@ -15225,44 +15225,80 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Vật nhỏ mang ý nghĩa bảo hộ, xua tà, cầu may hoặc chống nguyền trong văn hóa và hư cấu. Không dùng cho mọi trang bị phòng thủ thông thường không có yếu tố hộ mệnh/tâm linh.",
     "mo_ta": "Vật nhỏ mang năng lực bảo vệ, chữa bệnh hoặc xua tà. Thường được đeo bên người như lá bùa may mắn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bùa hộ mệnh là vật nhỏ nhưng được giao một nhiệm vụ lớn: đứng giữa con người và điều xấu. Nó có thể là lá bùa giấy, mặt dây chuyền, túi thảo mộc, viên đá khắc ký tự hay đồng xu cũ được truyền qua nhiều đời. Trong hư cấu, bùa hộ mệnh biến nỗi sợ vô hình thành thứ có thể cầm trên tay, đeo lên cổ và bấu vào khi nguy hiểm đến.\n\nĐiểm mạnh của mô-típ này là sự thân mật. Không phải ai cũng có gươm thần hay vương miện, nhưng ai cũng có thể giữ một món đồ hộ thân. Vì thế bùa hộ mệnh thường gắn với ký ức gia đình, niềm tin dân gian và cảm giác an ủi. Chỉ cần nó còn trên người, nhân vật còn cảm thấy mình chưa bị bỏ mặc."
+      },
+      {
+        "tieu_de": "Cơ chế & niềm tin",
+        "noi_dung": "Bùa hộ mệnh hoạt động theo nhiều cơ chế. Có loại thật sự chứa phép, được khắc rune, niệm chú hoặc tẩm sức mạnh linh thiêng. Có loại chỉ có tác dụng vì người mang tin vào nó, nhưng niềm tin đó lại giúp họ giữ bình tĩnh, không bị thao túng hay vượt qua nỗi sợ. Hư cấu thường chơi ở ranh giới này: bùa là phép thật hay là chỗ dựa tinh thần?\n\nTrong thế giới có ma quỷ, bùa hộ mệnh thường tạo ra ranh giới. Quỷ không bước qua cửa có bùa, lời nguyền trượt khỏi người đeo, hoặc ảo ảnh bị vỡ khi chạm vào ký hiệu thiêng. Cơ chế càng rõ thì càng dễ tạo luật chơi. Bùa có thể cần được sạc lại, phải giữ sạch, hoặc chỉ chống được một loại nguy hiểm nhất định."
+      },
+      {
+        "tieu_de": "Giới hạn & cái giá",
+        "noi_dung": "Một bùa hộ mệnh hay không nên bất tử. Nó có thể nứt sau một đòn, cháy đen khi chặn lời nguyền, hoặc mất linh khi người mang phản bội điều mình thề. Giới hạn này tạo kịch tính: bùa cho nhân vật một cơ hội, không phải sự miễn nhiễm. Khoảnh khắc bùa vỡ thường là khoảnh khắc câu chuyện buộc nhân vật tự đứng vững.\n\nCũng có bùa hộ mệnh giả hoặc độc. Kẻ bán bùa có thể lợi dụng nỗi sợ, còn bùa thật nhưng tà có thể bảo vệ theo cách méo mó. Người đeo được cứu khỏi quỷ ngoài nhưng dần bị bùa ăn mòn ý chí. Vì vậy bùa hộ mệnh không chỉ là lớp giáp; nó còn là câu hỏi về niềm tin đặt đúng chỗ."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Bùa hộ mệnh khác áo giáp hay khiên ở chỗ nó thường nhỏ, mang tính biểu tượng và nhắm vào nguy hiểm siêu nhiên như tà khí, nguyền rủa, ám ảnh. Nó cũng khác Bùa Phong Ấn quy mô lớn: hộ mệnh bảo vệ cá nhân, còn phong ấn nhằm giam giữ mục tiêu. Khi vật phẩm được đeo để che chở người mang khỏi điều vô hình, đó là bùa hộ mệnh.\n\nBiến thể gồm bùa hộ thân dân gian, thánh vật tôn giáo, mặt dây chuyền chống ma cà rồng, lá bùa giấy, hoặc charm may mắn. Có loại dùng một lần, có loại truyền đời. Dù hình thức nào, bùa hộ mệnh luôn kể câu chuyện về mong muốn được bình an trong thế giới đầy rủi ro."
+      }
+    ],
     "dac_diem": [
-      "Bảo vệ chủ nhân",
-      "Xua tà hoặc chữa bệnh",
-      "Có thể hết tác dụng sau một lần"
+      "Vật nhỏ mang ý nghĩa bảo hộ, thường đeo sát người",
+      "Nhắm vào nguy hiểm siêu nhiên như tà khí, nguyền, ám ảnh",
+      "Có thể hoạt động bằng phép thật, nghi thức hoặc niềm tin",
+      "Thường có giới hạn sử dụng, điều kiện bảo quản hoặc phạm vi bảo vệ",
+      "Dễ gắn với ký ức cá nhân, gia đình và văn hóa dân gian",
+      "Khác bùa phong ấn hay khiên ở quy mô và mục đích bảo hộ cá nhân"
     ],
     "vi_du": [
       {
-        "tac_pham": "Văn hóa dân gian",
-        "chi_tiet": "Bùa hộ mệnh xua đuổi tà ma."
+        "tac_pham": "Văn hóa dân gian Đông Á",
+        "chi_tiet": "Bùa giấy, lá ngải hoặc vật hộ thân được dùng để xua tà, cầu bình an và chống điềm xấu."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Bùa bảo vệ khỏi phép thuật và lời nguyền."
+        "tac_pham": "Dracula (Bram Stoker)",
+        "chi_tiet": "Thánh giá, tỏi và vật thiêng được dùng như lớp bảo hộ trước ma cà rồng."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Bùa là thứ duy nhất chống lại thực thể bóng tối."
+        "tac_pham": "The Mummy (1999)",
+        "chi_tiet": "Bùa hộ mệnh gắn với nghi lễ Ai Cập cổ, vừa là vật bảo vệ vừa là dấu ấn số phận."
+      },
+      {
+        "tac_pham": "Nhiều truyện kinh dị",
+        "chi_tiet": "Một lá bùa trên cửa hoặc vật đeo cổ trở thành ranh giới mong manh giữa người sống và thực thể đêm tối."
       }
     ],
-    "bien_the": "Có thể là vật linh thiêng hoặc mê tín vô dụng.",
+    "bien_the": "Có thể là bùa giấy, mặt dây chuyền thánh, charm may mắn, đá hộ thân hoặc thánh tích gia truyền. Một số bùa thật sự linh nghiệm, số khác chỉ có giá trị tâm lý.",
+    "lien_quan": [
+      "loi-nguyen",
+      "linh-hon",
+      "phong-an",
+      "quy",
+      "ma-thuat"
+    ],
     "tags": [
       "bua",
-      "ho_menh"
+      "ho_menh",
+      "talisman",
+      "amulet"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Amulet)",
+      "Wikipedia (Talisman)",
+      "Dracula",
+      "The Mummy (1999)"
+    ]
   },
   {
     "id": "nhan-quyen-nang",
     "ten": "Nhẫn Quyền Năng",
     "ten_khac": [
       "Ring of Power",
-      "Nhẫn Thần"
+      "Nhẫn Thần",
+      "Ma Nhẫn"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 139,
@@ -15270,45 +15306,80 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Chiếc nhẫn ma thuật ban quyền năng lớn hoặc ảnh hưởng vượt thường, thường đi kèm ràng buộc, nguyền hoặc sự tha hóa. Không dùng cho nhẫn trang sức bình thường hay nhẫn tăng chỉ số nhỏ không có vai trò truyện.",
     "mo_ta": "Chiếc nhẫn ban sức mạnh hoặc quyền năng lớn, thường đi kèm lời nguyền và sự tha hóa chủ nhân.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhẫn quyền năng là cổ vật nhỏ vừa tay nhưng nặng như một vận mệnh. Chiếc nhẫn dễ đeo, dễ giấu, dễ mang theo, nên quyền năng nó ban ra cũng lặng lẽ len vào cuộc sống người sở hữu. Không cần vương miện hay ngai vàng, chỉ một vòng kim loại trên ngón tay cũng đủ khiến một người thường bước vào cuộc chơi của quyền lực.\n\nMô-típ này thường gắn với sự tha hóa. Vì chiếc nhẫn ở quá gần cơ thể và quá tiện dùng, nó mời gọi chủ nhân dựa vào nó nhiều hơn mức cần. Quyền năng đến nhanh, cái giá đến chậm, và đến lúc nhận ra thì ranh giới giữa người đeo nhẫn và ý muốn của chiếc nhẫn đã mờ đi."
+      },
+      {
+        "tieu_de": "Quyền năng & cám dỗ",
+        "noi_dung": "Nhẫn quyền năng có thể ban tàng hình, điều khiển người khác, tăng phép thuật, mở cổng, hay ban điều ước. Nhưng điều khiến nó đáng nhớ không phải danh sách năng lực, mà là cám dỗ. Nhẫn thường hứa cho người đeo đúng thứ họ thiếu: sức mạnh, sự an toàn, tình yêu, địa vị hay cơ hội sửa sai.\n\nSức hút của chiếc nhẫn còn nằm ở tính riêng tư. Người khác chưa chắc thấy nó hoạt động, nhưng người đeo biết. Mỗi lần dùng, họ có thêm lý do để dùng lần nữa. Dần dần chiếc nhẫn không còn là công cụ, mà trở thành một mối quan hệ bí mật. Người đeo bắt đầu sợ mất nó hơn sợ hậu quả."
+      },
+      {
+        "tieu_de": "Lời nguyền & ý chí riêng",
+        "noi_dung": "Nhiều nhẫn quyền năng có ý chí hoặc dấu ấn của chủ cũ. Nó có thể thì thầm, kéo chủ nhân tới nơi nguy hiểm, hoặc tìm cách quay về người mạnh hơn. Khi đó chiếc nhẫn giống một nhân vật phản diện đội lốt vật phẩm. Nó không ép bằng bạo lực ngay lập tức; nó dụ dỗ bằng tiện lợi.\n\nLời nguyền có thể biểu hiện thành tha hóa, nghiện sử dụng, kéo dài tuổi thọ theo cách méo mó, hoặc biến chủ nhân thành nô lệ. Một số truyện cho phép vứt bỏ nhẫn, nhưng hành động đó lại đòi sức mạnh tinh thần lớn. Nhẫn quyền năng vì vậy thường là bài kiểm tra về ý chí nhiều hơn là bài kiểm tra sức mạnh."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với các nhẫn ma thuật thông thường nằm ở quy mô ảnh hưởng. Một chiếc nhẫn tăng sức nhảy không phải nhẫn quyền năng. Nhẫn quyền năng phải tạo ra bước ngoặt về quyền lực, vận mệnh hoặc đạo đức của người đeo. Nó cũng thường có cái giá tương xứng, không chỉ là lợi ích thuần túy.\n\nBiến thể gồm nhẫn điều ước, nhẫn thống trị, nhẫn ký sinh, nhẫn phong ấn linh hồn và nhẫn gia truyền. Có bản ban sức mạnh thật, có bản chỉ phóng đại dục vọng có sẵn. Dù theo hướng nào, chiếc nhẫn vẫn là biểu tượng gọn nhất của câu hỏi: nếu quyền năng nằm ngay trên tay bạn, bạn sẽ buông nó khi nào?"
+      }
+    ],
     "dac_diem": [
-      "Ban sức mạnh lớn",
-      "Có thể có ý chí riêng",
-      "Thường gây tha hóa"
+      "Vật phẩm nhỏ gọn nhưng mang quyền năng hoặc ảnh hưởng rất lớn",
+      "Thường đi kèm cám dỗ, nghiện dùng, lời nguyền hoặc tha hóa",
+      "Có thể có ý chí riêng, dấu ấn chủ cũ hoặc liên kết số phận",
+      "Dễ giấu và dễ lạm dụng vì được đeo trực tiếp trên người",
+      "Thường trở thành trung tâm xung đột đạo đức và quyền lực",
+      "Khác nhẫn ma thuật thông thường ở quy mô tác động và cái giá"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Lord of the Rings",
-        "chi_tiet": "Chúa Nhẫn tha hóa và khao khát trở về chủ nhân."
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Chúa Nhẫn ban quyền năng nhưng tha hóa người mang và luôn tìm cách quay về Sauron."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Nhẫn cổ ban phép thuật nhưng đòi giá."
+        "tac_pham": "Aladdin (truyện Nghìn lẻ một đêm)",
+        "chi_tiet": "Nhẫn thần ban phép màu cứu chủ nhân, thể hiện biến thể nhẫn trợ giúp ít đen tối hơn."
       },
       {
-        "tac_pham": "Truyện dân gian",
-        "chi_tiet": "Nhẫn thần ban điều ước."
+        "tac_pham": "The Green Lantern (DC Comics)",
+        "chi_tiet": "Nhẫn năng lượng ban quyền năng lớn nhưng đòi ý chí và trách nhiệm của người đeo."
+      },
+      {
+        "tac_pham": "Nhiều tác phẩm fantasy",
+        "chi_tiet": "Ma nhẫn gia truyền hứa ban sức mạnh nhưng dần bào mòn nhân tính người sở hữu."
       }
     ],
-    "bien_the": "Có thể là công cụ quyền lực hoặc cái bẫy tâm linh.",
+    "bien_the": "Có thể là nhẫn điều ước, nhẫn tàng hình, nhẫn khống chế, nhẫn phong ấn hoặc nhẫn linh hồn. Một số bản trung tính, số khác mang ý chí tà ác.",
+    "lien_quan": [
+      "loi-nguyen",
+      "vuong-mien",
+      "di-vat-nguyen-rua",
+      "linh-hon",
+      "ma-thuat"
+    ],
     "tags": [
       "nhan",
-      "quyen_nang"
+      "quyen_nang",
+      "artifact",
+      "tha_hoa"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Ring of Power)",
+      "The Lord of the Rings",
+      "One Thousand and One Nights",
+      "Green Lantern"
+    ]
   },
   {
     "id": "vuong-mien",
     "ten": "Vương Miện",
     "ten_khac": [
       "Crown Artifact",
-      "Vương Miện Thần"
+      "Vương Miện Thần",
+      "Crown"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 140,
@@ -15317,44 +15388,80 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Vương miện ma thuật hoặc biểu tượng có quyền năng, dùng để xác lập vương quyền, ban uy quyền hay ràng buộc người đội. Không dùng cho vương miện trang sức thuần nghi lễ không có vai trò trong truyện.",
     "mo_ta": "Vật phẩm biểu tượng vương quyền, thường ban quyền năng hoặc sự công nhận của thần linh cho người đội.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vương miện là vật phẩm đặt ở điểm cao nhất của cơ thể, và cũng thường đặt ở điểm cao nhất của quyền lực. Trong hư cấu, một chiếc vương miện có thể chỉ là biểu tượng, nhưng cũng có thể là thánh vật chọn vua, khóa phong ấn, hoặc kênh dẫn sức mạnh của quốc gia. Chỉ cần đội lên đầu, nhân vật lập tức mang theo ánh nhìn của lịch sử và kỳ vọng của đám đông.\n\nKhác với nhẫn hay bùa vốn kín đáo, vương miện được tạo ra để nhìn thấy. Nó nói công khai: người này có quyền đứng đây. Vì vậy vương miện vừa là phần thưởng vừa là mục tiêu. Ai muốn ngai vàng sẽ muốn chiếc vương miện; ai muốn lật đổ trật tự cũng biết phải đánh vào nó."
+      },
+      {
+        "tieu_de": "Công nhận & sức mạnh",
+        "noi_dung": "Nhiều câu chuyện dùng vương miện như cơ chế công nhận. Người được vương miện chấp nhận có thể điều khiển quân đội, mở kho báu, dùng phép bảo hộ vương quốc hoặc nhận lời thề trung thành. Ở hướng này, vương miện giống một chìa khóa pháp lý lẫn ma thuật. Không có nó, người soán ngôi vẫn chỉ là kẻ mạnh.\n\nVương miện cũng có thể mang sức mạnh chủ động. Nó ban uy áp khiến người khác quỳ xuống, khuếch đại ma thuật, liên kết với thần linh bảo hộ, hoặc cho thấy ai nói dối trước ngai. Nhưng sức mạnh đi kèm sự phơi bày: đội vương miện là đứng vào vị trí bị thử thách liên tục."
+      },
+      {
+        "tieu_de": "Nguyền rủa & gánh nặng",
+        "noi_dung": "Vương miện không phải lúc nào cũng đáng thèm muốn. Có những vương miện nguyền rủa khiến người đội không bao giờ ngủ yên, bị ám bởi các vua trước, hoặc bị trói vào vận mệnh triều đại. Có những vương miện chỉ có thể cởi khi chết. Khi đó quyền lực trở thành một chiếc gông đẹp đẽ.\n\nGánh nặng này làm vương miện thú vị hơn trang sức. Nó đại diện cho trách nhiệm nặng đè lên đầu theo nghĩa đen. Người đội có thể có quyền ra lệnh, nhưng cũng phải chịu mọi hậu quả của mệnh lệnh. Mô-típ vương miện hay thường hỏi: bạn muốn trị vì, hay chỉ muốn được nhìn như người trị vì?"
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với vương miện bình thường nằm ở tác động thực trong truyện. Nếu nó chỉ để đội lên cho đẹp, đó là đạo cụ nghi lễ. Nếu nó chọn vua, ban sức mạnh, giữ phong ấn, hoặc ràng buộc lời thề, nó là vật phẩm mô-típ. Ranh giới với Nhẫn Quyền Năng nằm ở tính công khai: nhẫn thường là quyền lực bí mật, còn vương miện là quyền lực được trưng ra.\n\nBiến thể gồm vương miện thần thánh, vương miện đen nguyền rủa, mão tế tự, và vương miện gắn với linh hồn tổ tiên. Có bản ban quyền hợp pháp, có bản là cạm bẫy ngai vàng. Điểm chung là vật phẩm này luôn gắn với câu hỏi ai có quyền đứng đầu."
+      }
+    ],
     "dac_diem": [
-      "Biểu tượng quyền lực",
-      "Ban sức mạnh hoặc uy quyền",
-      "Có thể bị nguyền rủa"
+      "Biểu tượng vương quyền gắn trực tiếp với quyền lực và tính chính danh",
+      "Có thể chọn người đội, ban uy quyền hoặc mở khóa sức mạnh vương triều",
+      "Luôn ở vị trí công khai, dễ trở thành mục tiêu tranh đoạt",
+      "Có thể mang nguyền rủa, gánh nặng tinh thần hoặc ràng buộc số phận",
+      "Thường liên kết với thần linh, tổ tiên hoặc luật kế vị",
+      "Khác nhẫn quyền năng ở tính công khai và tính biểu tượng trị vì"
     ],
     "vi_du": [
       {
+        "tac_pham": "Truyền thuyết và lịch sử châu Âu",
+        "chi_tiet": "Vương miện đăng quang là dấu hiệu công nhận quyền vua, gắn nghi lễ với tính chính danh."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Vương miện và biểu trưng vương quyền gắn với sự trở lại của dòng vua chính thống."
+      },
+      {
+        "tac_pham": "Thor (Marvel)",
+        "chi_tiet": "Vương miện/biểu vật trị vì của Asgard gắn với quyền lực và trách nhiệm người đứng đầu."
+      },
+      {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Vương miện chọn vua và ban quyền năng."
-      },
-      {
-        "tac_pham": "Thần thoại",
-        "chi_tiet": "Vương miện của thần ban sự bất tử."
-      },
-      {
-        "tac_pham": "Game",
-        "chi_tiet": "Vương miện là trang bị tăng chỉ số."
+        "chi_tiet": "Vương miện cổ vật chọn người kế vị hoặc ban sức mạnh bảo hộ cho vương quốc."
       }
     ],
-    "bien_the": "Có thể là biểu tượng thuần túy hoặc cổ vật ma thuật.",
+    "bien_the": "Có thể là vương miện đăng quang, mão thần thánh, vòng nguyệt quế quyền năng hoặc vương miện nguyền rủa. Một số bản là chìa khóa phong ấn, số khác là dấu ấn thần linh.",
+    "lien_quan": [
+      "guom-than",
+      "nhan-quyen-nang",
+      "dinh-menh",
+      "thien-dao",
+      "chien-tranh"
+    ],
     "tags": [
       "vuong_mien",
-      "vuong_quyen"
+      "vuong_quyen",
+      "crown",
+      "chinh_danh"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Cool Crown)",
+      "Wikipedia (Crown)",
+      "The Lord of the Rings",
+      "Marvel (Thor)"
+    ]
   },
   {
     "id": "guong-than",
     "ten": "Gương Thần",
     "ten_khac": [
       "Magic Mirror",
-      "Gương Ma Thuật"
+      "Gương Ma Thuật",
+      "Truth Mirror"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 141,
@@ -15363,45 +15470,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Gương ma thuật có khả năng soi hiện sự thật, quá khứ, tương lai, nơi xa hoặc kết nối thế giới khác. Không dùng cho gương thông thường hay camera quan sát công nghệ.",
     "mo_ta": "Gương có khả năng hiển thị sự thật, tương lai hoặc thế giới khác. Đôi khi là cổng dẫn tới chiều không gian khác.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Gương thần là vật phẩm biến hành động soi mình thành hành động đối diện với điều bị che giấu. Thay vì chỉ phản chiếu khuôn mặt, nó phản chiếu sự thật, ký ức, tương lai, hoặc một nơi khác đang tồn tại song song. Cái quen thuộc của chiếc gương khiến nó rất đáng sợ: vật mà ai cũng dùng hằng ngày bỗng có thể nhìn ngược lại.\n\nTrong fantasy, gương thần thường là công cụ tiên tri hoặc hỏi đáp. Trong kinh dị, nó là lỗ hổng giữa hai thế giới. Điểm chung là gương không trung lập. Nó cho thấy thứ người nhìn muốn biết, nhưng cũng có thể cho thấy thứ họ không sẵn sàng chịu đựng."
+      },
+      {
+        "tieu_de": "Những gì gương soi ra",
+        "noi_dung": "Một chiếc gương thần có thể soi hiện sự thật về lòng người, vị trí của kẻ thù, hình ảnh tương lai, hoặc bóng ma của quá khứ. Có gương chỉ trả lời câu hỏi. Có gương cho thấy điều người hỏi thực sự khao khát. Có gương mở ra cảnh tượng ở nơi xa như một cửa sổ phép thuật. Mỗi kiểu soi tạo một kiểu truyện khác nhau.\n\nĐiều thú vị là gương không nhất thiết nói thật theo cách dễ hiểu. Nó có thể phản chiếu đúng nhưng gây hiểu lầm, hiển thị một khả năng chứ không phải kết quả chắc chắn, hoặc chỉ cho thấy phần sự thật có lợi cho nó. Vì vậy nhân vật cần học cách đọc gương, giống như đọc lời tiên tri."
+      },
+      {
+        "tieu_de": "Cổng và cái bẫy",
+        "noi_dung": "Nhiều gương thần còn là cổng. Bề mặt gương trở thành màng mỏng giữa hai không gian: bước qua là sang thế giới khác, hoặc để thứ bên kia bước vào. Biến thể này biến gương thành vật phẩm cực nguy hiểm trong kinh dị. Thứ phản chiếu có thể không bắt chước bạn, mà đang chờ bạn lơ là.\n\nGương cũng là cái bẫy hoàn hảo cho sự ám ảnh. Người đứng trước gương quá lâu có thể bị kéo vào hình ảnh của chính mình, bị đánh đổi thân phận với bản phản chiếu, hoặc bị thao túng bởi câu trả lời họ muốn nghe. Mô-típ này khai thác rất mạnh nhu cầu được nhìn thấy và được xác nhận."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Quả Cầu Tiên Tri nằm ở hình thức và cách dùng. Quả cầu thường dùng để quan sát/tìm kiếm từ xa hoặc bói; gương thần gắn với phản chiếu, chân dung, sự thật nội tâm và ranh giới hai thế giới. Gương cũng gần với cổng dịch chuyển, nhưng không phải mọi cổng đều là gương.\n\nBiến thể gồm gương nói thật, gương soi quá khứ, gương dẫn sang thế giới gương, gương nhốt linh hồn và gương dự báo. Có bản trung lập, có bản ác ý. Điểm chung là chiếc gương biến việc nhìn thành một sự kiện có hậu quả."
+      }
+    ],
     "dac_diem": [
-      "Hiển thị sự thật hoặc tương lai",
-      "Có thể là cổng dịch chuyển",
-      "Có thể đánh lừa người nhìn"
+      "Phản chiếu vượt khỏi hình ảnh bề mặt: sự thật, quá khứ, tương lai hoặc thế giới khác",
+      "Có thể dùng để hỏi đáp, do thám, tiên tri hoặc kết nối chiều không gian",
+      "Dễ khai thác chủ đề bản ngã, ảo ảnh và sự thật khó chịu",
+      "Có thể bị thao túng, nói thật nửa vời hoặc trở thành cổng nguy hiểm",
+      "Thường gắn với kinh dị, cổ tích và fantasy nghi lễ",
+      "Khác quả cầu tiên tri ở tính phản chiếu và mô-típ bản sao/đối xứng"
     ],
     "vi_du": [
       {
-        "tac_pham": "Bạch Tuyết",
-        "chi_tiet": "Gương thần trả lời câu hỏi của hoàng hậu."
+        "tac_pham": "Snow White (truyện cổ Grimm)",
+        "chi_tiet": "Gương thần trả lời câu hỏi của hoàng hậu, trở thành hình ảnh kinh điển về gương biết nói thật."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Gương phản chiếu sự thật hoặc thế giới khác."
+        "tac_pham": "Harry Potter and the Philosopher's Stone (J.K. Rowling)",
+        "chi_tiet": "Gương Erised không cho thấy tương lai mà cho thấy khao khát sâu nhất của người nhìn."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Gương là cổng cho thực thể bước qua."
+        "tac_pham": "Oculus (2013)",
+        "chi_tiet": "Chiếc gương ma quái bóp méo nhận thức và gieo ảo ảnh chết người cho nạn nhân."
+      },
+      {
+        "tac_pham": "Through the Looking-Glass (Lewis Carroll)",
+        "chi_tiet": "Gương trở thành lối sang thế giới đảo lộn, biến bề mặt phản chiếu thành cánh cổng."
       }
     ],
-    "bien_the": "Có thể là công cụ trung lập hoặc cánh cổng nguy hiểm.",
+    "bien_the": "Có thể là gương hỏi đáp, gương tiên tri, gương nhốt linh hồn, gương nối thế giới hoặc gương ám ảnh. Một số bản trung thực tuyệt đối, số khác nuôi sống bằng nỗi ám ảnh của người nhìn.",
+    "lien_quan": [
+      "qua-cau-tien-tri",
+      "su-that",
+      "cong-khong-gian",
+      "linh-hon",
+      "tien-tri-ung-nghiem"
+    ],
     "tags": [
       "guong",
-      "chan_ly"
+      "magic_mirror",
+      "chan_ly",
+      "phan_chieu"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Magic Mirror)",
+      "TV Tropes (Magic Mirror)",
+      "Snow White",
+      "Harry Potter"
+    ]
   },
   {
     "id": "qua-cau-tien-tri",
     "ten": "Quả Cầu Tiên Tri",
     "ten_khac": [
       "Crystal Ball",
-      "Orb of Prophecy"
+      "Orb of Prophecy",
+      "Seer's Orb"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 142,
@@ -15410,37 +15552,72 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Vật phẩm dùng để bói, quan sát từ xa, soi tương lai hoặc liên lạc linh thị. Không dùng cho thiết bị giám sát công nghệ hay màn hình hiển thị thông thường.",
     "mo_ta": "Quả cầu dùng để nhìn thấy tương lai, quan sát từ xa hoặc liên lạc với thực thể khác.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Quả cầu tiên tri là hình ảnh quen thuộc của người nhìn thấy điều người khác không thấy. Một quả cầu thủy tinh trong suốt, đặt trên giá đỡ, bên trong dần hiện mây, ánh sáng hay cảnh tượng xa. Vật phẩm này biến khả năng tiên tri thành hành động cụ thể: ngồi xuống, tập trung, và nhìn vào lòng cầu.\n\nSức hấp dẫn của nó nằm ở sự mơ hồ. Quả cầu không phải cuốn sách in sẵn câu trả lời. Nó cho hình ảnh, gợi ý, bóng dáng và dấu hiệu. Người dùng phải diễn giải. Vì vậy quả cầu tiên tri không chỉ là công cụ biết trước, mà còn là công cụ tạo tranh luận: hình vừa thấy có thật không, hay là điều mình sợ nhất?"
+      },
+      {
+        "tieu_de": "Cách sử dụng",
+        "noi_dung": "Quả cầu có thể dùng để nhìn tương lai, tìm người mất tích, theo dõi chiến trường hoặc liên lạc với thực thể linh thiêng. Một số nhân vật cần năng lực ngoại cảm đi kèm; quả cầu chỉ là vật khuếch đại. Số khác có thể chạm vào là thấy, nhưng phải trả giá bằng sức lực, ký ức hoặc tuổi thọ.\n\nTrong truyện, quả cầu thường đặt ra giới hạn rất quan trọng. Nó có thể chỉ cho thấy mảnh ghép, không cho thấy tên người, bị nhiễu bởi phép bảo hộ, hoặc chỉ hoạt động ở thời điểm nhất định. Nếu nó trả lời mọi thứ, bí ẩn sẽ chết. Nếu nó chỉ gợi ý vừa đủ, nó trở thành động cơ đẩy nhân vật đi tiếp."
+      },
+      {
+        "tieu_de": "Rủi ro của việc nhìn trước",
+        "noi_dung": "Nhìn trước tương lai không phải lúc nào cũng là lợi thế. Người dùng quả cầu có thể thấy một thảm họa nhưng không hiểu ngữ cảnh, khiến hành động ngăn chặn lại vô tình gây ra đúng thảm họa đó. Hình ảnh tương lai cũng có thể bị kẻ khác cấy vào, biến quả cầu thành công cụ lừa đảo. Thứ nguy hiểm nhất không phải là không thấy, mà là tin rằng mình đã thấy đủ.\n\nCó truyện còn cho quả cầu gây nghiện. Người sở hữu nhìn vào nó để kiểm soát mọi lựa chọn, dần mất khả năng sống với điều chưa biết. Như vậy quả cầu tiên tri trở thành tấm gương của sự bất an: càng sợ tương lai, càng muốn nhìn; càng nhìn, càng sợ."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Gương Thần nằm ở mô-típ. Quả cầu nhấn vào bói toán, quan sát và hội tụ hình ảnh trong lòng vật thể; gương nhấn vào phản chiếu và ranh giới bản ngã/thế giới. Ranh giới với Tiên Tri như năng lực nằm ở công cụ: quả cầu là vật phẩm hỗ trợ hoặc trung gian.\n\nBiến thể gồm crystal ball của phù thủy, orb chiếu chiến trường, quả cầu liên lạc linh hồn và quả cầu phong ấn tiên đoán. Có bản cần nghi thức, có bản phản ứng với dòng máu. Dù có hình thức nào, quả cầu tiên tri luôn biến tương lai thành thứ có thể nhìn nhưng khó nắm."
+      }
+    ],
     "dac_diem": [
-      "Nhìn thấy tương lai hoặc nơi xa",
-      "Liên lạc với thực thể",
-      "Có thể bị thao túng"
+      "Vật phẩm dùng để soi tương lai, nơi xa hoặc dấu vết linh thị",
+      "Thường cho hình ảnh mơ hồ, cần diễn giải thay vì đáp án đầy đủ",
+      "Có thể khuếch đại năng lực tiên tri hoặc tạo kênh liên lạc",
+      "Bị giới hạn bởi nhiễu ma thuật, thời điểm, cái giá hoặc góc nhìn",
+      "Dễ tạo nghịch lý khi người dùng cố sửa tương lai đã thấy",
+      "Khác gương thần ở hình thức hội tụ hình ảnh và mô-típ bói quan sát"
     ],
     "vi_du": [
       {
+        "tac_pham": "Truyền thống bói toán phương Tây",
+        "chi_tiet": "Crystal ball gắn với hình ảnh nhà tiên tri nhìn vào cầu thủy tinh để thấy điềm báo."
+      },
+      {
+        "tac_pham": "The Wizard of Oz (L. Frank Baum)",
+        "chi_tiet": "Phù thủy dùng quả cầu để quan sát và gây ấn tượng quyền năng vượt khoảng cách."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Palantír là biến thể quả cầu soi, cho phép quan sát từ xa nhưng có thể bị kẻ mạnh thao túng."
+      },
+      {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư dùng quả cầu để quan sát kẻ thù."
-      },
-      {
-        "tac_pham": "Thần thoại",
-        "chi_tiet": "Quả cầu tiên tri dự báo số phận."
-      },
-      {
-        "tac_pham": "Game",
-        "chi_tiet": "Quả cầu là vật phẩm tiên tri."
+        "chi_tiet": "Quả cầu tiên tri hiện cảnh tương lai mờ ảo, buộc nhân vật tự giải mã điềm báo."
       }
     ],
-    "bien_the": "Có thể chỉ hiển thị hình ảnh hoặc thực sự mở ra tương lai.",
+    "bien_the": "Có thể là quả cầu thủy tinh, palantír, orb ma thuật, mắt đá tiên tri hoặc quả cầu gọi hồn. Một số bản chỉ xem, số khác cho phép liên lạc hai chiều.",
+    "lien_quan": [
+      "tien-tri",
+      "tien-tri-ung-nghiem",
+      "guong-than",
+      "ngoai-cam",
+      "dinh-menh"
+    ],
     "tags": [
       "qua_cau",
-      "tien_tri"
+      "crystal_ball",
+      "tien_tri",
+      "boi_toan"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Crystal ball)",
+      "TV Tropes (Crystal Ball)",
+      "The Wizard of Oz",
+      "The Lord of the Rings"
+    ]
   },
   {
     "id": "binh-chua-linh-hon",

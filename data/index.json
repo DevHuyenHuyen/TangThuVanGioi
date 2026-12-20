@@ -3029,10 +3029,12 @@
     "ma_ho_so": "№138VP6",
     "tags": [
       "bua",
-      "ho_menh"
+      "ho_menh",
+      "talisman",
+      "amulet"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "nhan-quyen-nang",
@@ -3043,10 +3045,12 @@
     "ma_ho_so": "№139VP7",
     "tags": [
       "nhan",
-      "quyen_nang"
+      "quyen_nang",
+      "artifact",
+      "tha_hoa"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "vuong-mien",
@@ -3057,10 +3061,12 @@
     "ma_ho_so": "№140VP8",
     "tags": [
       "vuong_mien",
-      "vuong_quyen"
+      "vuong_quyen",
+      "crown",
+      "chinh_danh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "guong-than",
@@ -3071,10 +3077,12 @@
     "ma_ho_so": "№141VP9",
     "tags": [
       "guong",
-      "chan_ly"
+      "magic_mirror",
+      "chan_ly",
+      "phan_chieu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "qua-cau-tien-tri",
@@ -3085,10 +3093,12 @@
     "ma_ho_so": "№142VP10",
     "tags": [
       "qua_cau",
-      "tien_tri"
+      "crystal_ball",
+      "tien_tri",
+      "boi_toan"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "binh-chua-linh-hon",
