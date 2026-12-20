@@ -1799,33 +1799,64 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Chỉ sinh thể nhân tạo có thân xác vật chất và tồn tại như thực thể. Không bao gồm AI thuần phần mềm, robot công nghiệp thông thường không có yếu tố mô-típ, hay ảo ảnh.",
     "mo_ta": "Sinh thể được tạo ra từ vật chất vô tri như đá, đất sét, kim loại hoặc thịt ghép, nhờ phép thuật, nghi lễ hoặc công nghệ. Cấu tạo thể thường không có sinh học thông thường và tồn tại để phục vụ mục đích của người tạo ra.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cấu tạo thể là sinh thể có thân xác nhưng không sinh ra theo cách sinh học. Nó được lắp ráp, nặn, khắc chữ, ghép mô hoặc kích hoạt bằng nghi lễ, rồi bắt đầu hành động như một thực thể riêng. Vật liệu có thể là đất sét, đá, gỗ, kim loại, thủy tinh hay thịt ghép; nguồn sức sống có thể là phép thuật, thần danh, điện năng hoặc giả kim. Điểm chung là có người làm ra nó và đặt cho nó một mục đích.\n\nMô-típ này đứng giữa công cụ và sinh thể. Một cấu tạo thể có thể chỉ là cỗ máy biết đi, nhưng cũng có thể học hỏi, phẫn nộ và đặt câu hỏi về lý do mình tồn tại. Vì vậy truyện dùng cấu tạo thể để bàn về lao động, quyền sở hữu và trách nhiệm của người tạo ra. Khi thứ được tạo ra bắt đầu đòi được nhìn như một người, ranh giới giữa chế tạo và sinh nở trở nên mong manh."
+      },
+      {
+        "tieu_de": "Nguồn gốc & cách tạo tác",
+        "noi_dung": "Cách tạo tác thường quyết định tính cách của câu chuyện. Trong dân gian Do Thái, golem đất sét được đánh thức bằng chữ thiêng và phục vụ cộng đồng; chỉ một chữ hoặc một nghi lễ sai cũng có thể làm nó mất kiểm soát. Trong gothic khoa học, Frankenstein ghép mô người và dùng khoa học để kích hoạt sự sống, biến phòng thí nghiệm thành nơi đặt câu hỏi đạo đức. Trong fantasy trò chơi, construct có thể được khắc rune, gắn lõi năng lượng hoặc ràng buộc bằng mệnh lệnh.\n\nQuy trình tạo tác luôn có điều kiện. Người tạo cần vật liệu phù hợp, công thức, nguồn năng lượng và một cơ chế điều khiển. Cơ chế này có thể là lời lệnh bằng miệng, ký tự trên trán, viên đá lõi hay một giao ước phép thuật. Nhờ các điều kiện đó, cấu tạo thể có điểm yếu rõ ràng: phá lõi, xóa chữ, cắt nguồn năng lượng hoặc làm hỏng nghi thức ràng buộc. Đây là khác biệt lớn so với sinh vật tự nhiên."
+      },
+      {
+        "tieu_de": "Chức năng & hành vi",
+        "noi_dung": "Cấu tạo thể thường được tạo ra để làm việc nguy hiểm: canh cổng, khuân vật nặng, chiến đấu, bảo vệ kho báu hoặc thực hiện nhiệm vụ mà người sống không chịu nổi. Vì không cần ăn ngủ và ít bị đau, nó phù hợp với những vai trò lặp lại và khắc nghiệt. Nhiều thế giới dùng cấu tạo thể như lính gác không mệt mỏi, trong khi chủ nhân chỉ phải trả chi phí tạo tác và bảo trì.\n\nHành vi của chúng phụ thuộc vào mức độ tự chủ. Dạng đơn giản chỉ hiểu mệnh lệnh theo nghĩa đen, nên một câu lệnh mơ hồ có thể gây tai họa. Dạng phức tạp có thể ghi nhớ, học thói quen và phản ứng linh hoạt hơn người tạo mong đợi. Khi được giao tiếp lâu dài, một số cấu tạo thể phát triển thói quen riêng, lòng trung thành hoặc sự oán giận. Chính khoảnh khắc đó biến chúng từ tài sản thành nhân vật."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của cấu tạo thể nằm ở vật liệu và mệnh lệnh. Thân đất sét nứt khi khô, thân gỗ cháy, thân kim loại gỉ hoặc bị từ tính khống chế, còn thân ghép có thể phân hủy. Chúng cũng dễ bị khai thác nếu ai đó biết câu lệnh gốc hoặc chiếm được vật chứa linh hồn. Dù bền bỉ, cấu tạo thể hiếm khi linh hoạt như sinh vật sống khi gặp tình huống ngoài dự tính.\n\nRanh giới với các mô-típ gần cần rõ. Golem thường là một dạng cấu tạo thể dân gian hoặc fantasy, còn cấu tạo thể là nhóm rộng hơn. Android có thể là máy móc hình người nhưng thường được đặt trong bối cảnh khoa học và ý thức nhân tạo; cấu tạo thể không nhất thiết giống người hay dùng công nghệ. Bù nhìn, hình nhân và giáp sống cũng có thể là cấu tạo thể nếu chúng có thân xác vật chất và được tạo tác có chủ đích."
+      }
+    ],
     "dac_diem": [
-      "Được chế tạo, không sinh sản tự nhiên",
-      "Cơ thể làm từ vật liệu vô tri hoặc ghép",
-      "Thường tuân lệnh người tạo hoặc ký tự điều khiển",
-      "Không cần ăn ngủ, có thể không có cảm xúc",
-      "Có thể mất kiểm soát nếu bị hỏng lệnh hoặc bị phản bội"
+      "Được chế tạo từ vật liệu vô tri hoặc mô ghép, không sinh sản tự nhiên",
+      "Hoạt động nhờ phép thuật, nghi lễ, lõi năng lượng hoặc khoa học",
+      "Thường phục vụ mục đích cụ thể của người tạo ra",
+      "Có thể hiểu mệnh lệnh theo nghĩa đen và gây tai họa ngoài ý muốn",
+      "Không cần ăn ngủ, nhưng phụ thuộc vào vật liệu và cơ chế điều khiển",
+      "Có thể vượt khỏi vai trò công cụ khi phát triển ý chí riêng"
     ],
     "vi_du": [
       {
-        "tac_pham": "Jewish folklore (Golem of Prague)",
-        "chi_tiet": "Golem đất sét được Rabbi Judah Loew tạo ra và điều khiển bằng chữ trên trán để bảo vệ cộng đồng."
+        "tac_pham": "Dân gian Do Thái (Golem of Prague)",
+        "chi_tiet": "Golem đất sét được Rabbi Judah Loew tạo ra để bảo vệ cộng đồng và điều khiển bằng chữ thiêng."
       },
       {
         "tac_pham": "Frankenstein (Mary Shelley)",
-        "chi_tiet": "Sinh thể ghép từ mô người được tạo ra bằng khoa học, đặt câu hỏi về trách nhiệm của người tạo."
+        "chi_tiet": "Sinh thể ghép từ mô người được kích hoạt bằng khoa học, đặt câu hỏi về trách nhiệm của người tạo ra."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Construct là nhóm sinh thể như golem, homunculus, animated armor, thường miễn nhiễm nhiều hiệu ứng sinh học."
+        "chi_tiet": "Construct gồm golem, homunculus và giáp sống, thường miễn nhiễm nhiều hiệu ứng sinh học và tuân lệnh chủ nhân."
       },
       {
         "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
-        "chi_tiet": "Homunculus và các tạo vật giả kim cho thấy biến thể cấu tạo thể gắn với luật tương đương và ý chí."
+        "chi_tiet": "Các tạo vật giả kim cho thấy cấu tạo thể có thể gắn với luật tương đương, lõi linh hồn và ý chí riêng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Cấu tạo thể canh gác đền đài hoặc kho báu, chỉ dừng lại khi lõi điều khiển bị phá hủy."
       }
     ],
-    "bien_the": "Golem đất sét gắn với chữ thần; automaton cơ khí gắn với bánh răng; homunculus gắn giả kim. Một số tác phẩm cho construct phát triển ý chí riêng, vượt khỏi công cụ ban đầu.",
+    "bien_the": "Golem đất sét gắn chữ thần và luật phục tùng; automaton cơ khí vận hành bằng bánh răng; homunculus gắn giả kim hoặc mẫu sinh học. Có dị bản trung thành tuyệt đối, có dị bản mất kiểm soát khi mệnh lệnh mâu thuẫn.",
+    "lien_quan": [
+      "golem",
+      "android",
+      "linh-hon",
+      "sang-tao",
+      "bu-nhin"
+    ],
     "tags": [
       "construct",
       "golem",
@@ -1835,11 +1866,9 @@
     "nguon": [
       "Wikipedia (Golem)",
       "D&D Beyond (Constructs)",
-      "TV Tropes (Golem)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ sinh thể nhân tạo có thân xác vật chất và tồn tại như thực thể. Không bao gồm AI thuần phần mềm, robot công nghiệp thông thường không có yếu tố mô-típ, hay ảo ảnh."
+      "TV Tropes (Golem)",
+      "Frankenstein"
+    ]
   },
   {
     "id": "fungal",
@@ -1856,33 +1885,60 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Chỉ chủng tộc/sinh thể nấm có tính mô-típ xã hội hoặc ký sinh lặp lại. Không bao gồm nấm ăn thông thường hay độc tố nấm đơn thuần không tạo sinh thể.",
     "mo_ta": "Chủng tộc có sinh học dựa trên nấm, thường sống trong hang tối, rừng ẩm hoặc mạng lưới bào tử dưới đất. Nhân nấm gắn với ý niệm cộng sinh, phân hủy và ý thức tập thể qua mạng mycelium.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhân nấm là các sinh thể hoặc chủng tộc có cơ thể dựa trên nấm, bào tử và sợi mycelium. Chúng thường xuất hiện ở nơi tối ẩm: hang động, tầng rừng mục, lòng đất hay khu vực bị ô nhiễm sinh học. Thay vì da và xương như người, nhân nấm có mũ nấm, thân xốp, sợi rễ lan rộng và khả năng phát tán bào tử. Hình ảnh này vừa lạ vừa quen, vì nấm trong đời thực vốn nằm giữa cây và động vật.\n\nTrong hư cấu, nhân nấm có hai hướng chính. Hướng fantasy coi họ là một dân tộc có văn hóa riêng, sống chậm và giao tiếp bằng bào tử. Hướng kinh dị biến nấm thành lực lượng ký sinh, bám vào vật chủ và thay đổi hành vi. Dù theo hướng nào, mô-típ vẫn nhấn vào một ý: nấm không chỉ mọc lên, nó còn nối vào mạng lưới bên dưới và biến cái chết thành chất nuôi cho thứ khác."
+      },
+      {
+        "tieu_de": "Sinh học & môi trường",
+        "noi_dung": "Cơ thể nhân nấm thường không có ranh giới rõ như động vật. Phần nhìn thấy có thể chỉ là quả thể, còn phần lớn sinh khối nằm dưới đất dưới dạng sợi nấm. Vì vậy một cá thể đứng trước mặt nhân vật chưa chắc là toàn bộ sinh thể; có thể cả khu rừng phía sau đều là cùng một mạng sống. Cơ chế này tạo cảm giác khó tiêu diệt: chặt một thân nấm không đồng nghĩa với việc mạng lưới đã chết.\n\nMôi trường tối ẩm là điều kiện lý tưởng. Nấm hấp thụ chất hữu cơ từ xác chết, gỗ mục và đất bẩn, nên nơi nhân nấm sinh sống thường đầy vật chất đang phân hủy. Bào tử có thể dùng để sinh sản, cảnh báo, gây ảo giác hoặc truyền thông tin. Một số dị bản còn cho phép nhân nấm tái mọc từ mảnh vụn, miễn là mạng mycelium còn sống. Khả năng này làm chúng vừa kiên cường vừa đáng sợ."
+      },
+      {
+        "tieu_de": "Xã hội & giao tiếp",
+        "noi_dung": "Khi được viết như chủng tộc, nhân nấm thường có xã hội chậm rãi và thực dụng. Myconid trong D&D sống theo vòng cộng đồng dưới lòng đất, tránh bạo lực và chỉ phản ứng mạnh khi lãnh thổ bị xâm phạm. Việc giao tiếp bằng bào tử tạo ra một kiểu ngôn ngữ khác lời nói: cảm xúc, hình ảnh và cảnh báo được truyền như mùi hoặc như một ý niệm ngắn. Người ngoài muốn thương lượng phải học cách không làm nhiễu mạng lưới đó.\n\nỞ hướng tập thể, ranh giới cá nhân rất mỏng. Một nhân nấm có thể xem mình là phần của khu vườn, của đàn hay của ký ức chung. Điều này tạo ra xã hội ít tham lam cá nhân nhưng cũng khó hiểu với con người. Người ngoài có thể coi họ là ôn hòa, còn nhân nấm có thể coi việc phân hủy xác chết là một nghĩa vụ tự nhiên. Xung đột thường đến từ khác biệt về khái niệm sống và chết."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể ôn hòa nhấn vào cộng sinh: nhân nấm chăm rừng, phân hủy chất thải và giữ cân bằng đất. Biến thể kinh dị nhấn vào ký sinh: bào tử xâm nhập vật chủ, bám vào thần kinh và điều khiển hành vi, như hình ảnh nấm Cordyceps trong The Last of Us. Cũng có biến thể trung gian, nơi nấm không ác nhưng vẫn nguy hiểm vì bào tử của nó làm người lạ mất phương hướng hoặc bị đồng hóa.\n\nRanh giới với bệnh dịch và quái vật cần giữ rõ. Một bệnh nấm chỉ là tác nhân gây bệnh; nhân nấm là sinh thể hoặc chủng tộc có hành vi lặp lại. Một côn trùng bị nấm điều khiển có thể là ví dụ liên quan, nhưng không tự động biến cả mô-típ thành ký sinh trùng. Khi một thế giới có xã hội nấm, giao tiếp, lãnh thổ và vai trò xã hội, đó mới là nhân nấm theo đúng nghĩa chủng tộc."
+      }
+    ],
     "dac_diem": [
-      "Cơ thể làm từ mô nấm, bào tử và sợi nấm",
-      "Giao tiếp bằng bào tử, mùi hoặc mạng lưới dưới đất",
-      "Thích nghi môi trường tối, ẩm, giàu chất hữu cơ",
-      "Có thể phân hủy, hồi sinh hoặc ký sinh",
-      "Tư duy tập thể hoặc xa lạ với con người"
+      "Cơ thể dựa trên nấm, bào tử và mạng sợi mycelium",
+      "Sống ở nơi tối ẩm, giàu chất hữu cơ và vật chất phân hủy",
+      "Có thể giao tiếp bằng bào tử, mùi hoặc mạng lưới dưới đất",
+      "Tư duy tập thể hoặc ranh giới cá nhân mỏng hơn con người",
+      "Có khả năng phân hủy, tái mọc hoặc ký sinh tùy dị bản",
+      "Dễ giao với kinh dị dịch bệnh nhưng vẫn khác bệnh nấm đơn thuần"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Myconid là tộc nhân nấm sống ở Underdark, giao tiếp bằng bào tử báo cáo và hòa hợp."
+        "chi_tiet": "Myconid là tộc nhân nấm ở Underdark, giao tiếp bằng bào tử và sống theo cộng đồng hòa hợp."
       },
       {
         "tac_pham": "The Last of Us (Naughty Dog)",
-        "chi_tiet": "Cordyceps biến người thành vật chủ bị điều khiển, thể hiện mặt kinh dị ký sinh của mô-típ nấm."
+        "chi_tiet": "Nấm Cordyceps lây nhiễm và điều khiển vật chủ, thể hiện mặt ký sinh kinh dị của mô-típ nấm."
       },
       {
         "tac_pham": "Warhammer 40,000",
-        "chi_tiet": "Ork có sinh học nấm (fungal) giúp chúng sinh sôi và hình thành xã hội chiến tranh."
+        "chi_tiet": "Ork có sinh học nấm giúp chúng sinh sôi, cho thấy mô-típ nấm ở quy mô chủng loài chiến tranh."
       },
       {
         "tac_pham": "Nausicaä of the Valley of the Wind (Hayao Miyazaki)",
-        "chi_tiet": "Khu rừng độc Sea of Corruption lan bằng bào tử và phân hủy thế giới cũ, thể hiện hệ sinh thái nấm ở quy mô hành tinh."
+        "chi_tiet": "Rừng Sea of Corruption lan bằng bào tử và phân hủy ô nhiễm, thể hiện hệ sinh thái nấm ở quy mô hành tinh."
       }
     ],
-    "bien_the": "Có dị bản myconid ôn hòa, dị bản ký sinh kinh dị chiếm vật chủ, và dị bản mạng lưới ý thức tập thể. Ranh giới giữa chủng tộc nấm và bệnh nấm thay đổi theo tác phẩm.",
+    "bien_the": "Có dị bản myconid ôn hòa, dị bản ký sinh chiếm vật chủ, và dị bản mạng lưới ý thức tập thể. Ranh giới giữa chủng tộc nấm và bệnh nấm thay đổi theo tác phẩm, nhưng mô-típ này luôn đặt bào tử và phân hủy ở trung tâm.",
+    "lien_quan": [
+      "ky-sinh-trung",
+      "dich-benh-toan-cau",
+      "sinh-vat-dot-bien",
+      "me-thien-nhien",
+      "insectoid"
+    ],
     "tags": [
       "fungal",
       "nhan_nam",
@@ -1892,11 +1948,9 @@
     "nguon": [
       "D&D Beyond (Myconid)",
       "TV Tropes (Fungus Humongous)",
-      "The Last of Us Wiki"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ chủng tộc/sinh thể nấm có tính mô-típ xã hội hoặc ký sinh lặp lại. Không bao gồm nấm ăn thông thường hay độc tố nấm đơn thuần không tạo sinh thể."
+      "The Last of Us Wiki",
+      "Nausicaä of the Valley of the Wind"
+    ]
   },
   {
     "id": "celestial",
@@ -1913,33 +1967,64 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Chỉ thiên thần/celestial như mô-típ chủng loài hoặc thực thể lặp lại trong hư cấu và thần thoại. Không bao gồm người tốt bụng được gọi ẩn dụ là thiên thần.",
     "mo_ta": "Thực thể đến từ cõi trên hoặc lĩnh vực thần thánh, thường mang hình ảnh cánh, ánh sáng và sứ mệnh bảo hộ trật tự. Thiên thần trong mô-típ hư cấu có thể là chủng loài, quân đoàn hoặc sứ giả của đấng tối cao.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thiên thần là những thực thể gắn với cõi trên, ánh sáng và ý chí thần thánh. Trong nhiều truyền thống, họ là sứ giả mang thông điệp, thi hành phán quyết hoặc bảo vệ con người khỏi tai họa. Trong fantasy hiện đại, thiên thần còn được xây dựng như một chủng loài hoàn chỉnh với cấp bậc, quân đoàn và văn hóa riêng. Dù là sứ giả đơn lẻ hay cả một dân tộc trời, họ luôn đại diện cho một trật tự cao hơn đời người.\n\nHình ảnh thiên thần không chỉ dịu dàng. Nhiều mô tả cổ nhấn vào sự đáng sợ: nhiều mắt, nhiều cánh, giọng nói như sấm và sự hiện diện khiến con người quỳ xuống. Vì vậy mô-típ thiên thần chứa cả an ủi lẫn kinh sợ. Truyện dùng họ để đặt câu hỏi về đức tin, luật lệ và việc phục tùng một mệnh lệnh dù nó vượt quá cảm xúc con người."
+      },
+      {
+        "tieu_de": "Hình thái & phẩm cấp",
+        "noi_dung": "Hình dạng phổ biến là humanoid có cánh và hào quang, nhưng không phải chuẩn duy nhất. Kinh điển phương Tây có thiên sứ mang hình người, còn các dị bản biblic và fantasy có thể có vòng lửa, nhiều mặt, cánh phủ đầy mắt hoặc cơ thể ánh sáng khó nhìn thẳng. Cánh và ánh sáng không chỉ để trang trí; chúng là dấu hiệu của nguồn gốc siêu nhiên và quyền lực vượt thế giới phàm.\n\nPhẩm cấp là yếu tố quan trọng. Truyền thống tôn giáo và nhiều tác phẩm fantasy chia thiên thần thành hàng ngũ: sứ giả, người bảo hộ, chiến binh, người gác ngai. D&D dùng thuật ngữ celestial để gom nhiều loại thực thể thượng giới, còn Diablo dựng các hội đồng thiên thần với vai trò vũ trụ rõ ràng. Sự phân cấp giúp thiên thần không chỉ là một cá thể tốt bụng, mà là bộ máy của một trật tự lớn."
+      },
+      {
+        "tieu_de": "Sứ mệnh & xung đột",
+        "noi_dung": "Sứ mệnh của thiên thần thường là bảo hộ, truyền tin, chữa lành hoặc trừng phạt. Họ xuất hiện ở ngưỡng cửa của những quyết định lớn: sinh tử, phán xét, chiến tranh, giao ước. Khi bảo vệ con người, thiên thần mang lại cảm giác được che chở. Khi thi hành án phạt, họ cho thấy mặt nghiêm khắc của luật thiêng. Cả hai vai trò đều hướng đến việc giữ một trật tự được xem là đúng.\n\nXung đột thú vị nảy sinh khi mệnh lệnh trời trái với tình cảm cá nhân. Một thiên thần có thể bắt đầu nghi ngờ nhiệm vụ, che giấu một người phàm, hoặc từ chối phá hủy một thành phố. Những câu chuyện như Good Omens khai thác nét cá nhân này để làm mềm mô-típ. Ngược lại, các thiên thần tuyệt đối tuân lệnh tạo ra cảm giác xa lạ: họ không ác, nhưng cũng không đặt con người ở trung tâm mọi quyết định."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của thiên thần phụ thuộc vào luật thế giới. Có bản họ chỉ có thể hành động khi được triệu hồi hoặc khi có lời cầu nguyện; có bản họ bị ràng bởi cấp bậc và không được tự ý can thiệp. Sức mạnh ánh sáng, chữa lành hay phán xét thường mạnh với tà ác hoặc undead, nhưng không phải lúc nào cũng giải quyết được xung đột đạo đức. Một thiên thần thắng trận chưa chắc đã hiểu được nỗi đau của người phàm.\n\nRanh giới cần rõ với thần linh và tinh linh ánh sáng. Thần linh thường là đối tượng thờ phụng ở quy mô lớn hơn, còn thiên thần thường là sứ giả, quân đoàn hoặc chủng loài phục vụ trật tự thần thánh. Tinh linh ánh sáng có thể chỉ là sinh thể nguyên tố hay ma thuật, không mang sứ mệnh phán xét. Hồ sơ này dùng cho thiên thần như mô-típ lặp lại, không dùng cho phép ẩn dụ về người tốt bụng."
+      }
+    ],
     "dac_diem": [
-      "Gắn với ánh sáng, bầu trời, thánh khiết hoặc luật lệ",
-      "Thường có cánh, hào quang hoặc hình dạng siêu nhiên",
-      "Đóng vai trò sứ giả, người bảo hộ hoặc đao phủ thần thánh",
-      "Sức mạnh gắn với phán xét, chữa lành hoặc trừng phạt",
-      "Có thể xa lạ với đạo đức con người"
+      "Gắn với cõi trên, ánh sáng, sứ mệnh và trật tự thần thánh",
+      "Có thể mang hình người có cánh hoặc hình thái siêu nhiên nhiều mắt nhiều cánh",
+      "Thường đóng vai sứ giả, người bảo hộ, thẩm phán hoặc chiến binh",
+      "Sức mạnh gắn với chữa lành, phán xét, ánh sáng và trừng phạt tà ác",
+      "Có thể nhân từ với con người hoặc lạnh lùng theo luật lệ tuyệt đối",
+      "Khác thần linh ở vai trò sứ giả/quân đoàn và khác ẩn dụ đời thường"
     ],
     "vi_du": [
       {
-        "tac_pham": "Abrahamic religions / Bible",
-        "chi_tiet": "Thiên sứ như Michael hay Gabriel là sứ giả của Thượng Đế, nền tảng cho hình ảnh thiên thần phương Tây."
+        "tac_pham": "Kinh thánh / truyền thống Abraham",
+        "chi_tiet": "Michael và Gabriel là các thiên sứ truyền tin và thi hành ý chí thần thánh, nền tảng cho hình ảnh thiên thần phương Tây."
       },
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Celestial gồm angel, archon, deva... là các thực thể thượng giới gắn với thiện lương và trật tự."
+        "chi_tiet": "Celestial gồm deva, archon và các thực thể thượng giới gắn với thiện lương, ánh sáng và trật tự."
       },
       {
         "tac_pham": "Good Omens (Neil Gaiman & Terry Pratchett)",
-        "chi_tiet": "Aziraphale là thiên thần với tính cách cá nhân hóa, cho thấy mô-típ thiên thần trong hiện đại."
+        "chi_tiet": "Aziraphale là thiên thần có cá tính riêng, cho thấy mô-típ thiên thần có thể vừa trung thành vừa do dự."
       },
       {
         "tac_pham": "Diablo (Blizzard)",
-        "chi_tiet": "Angiris Council đại diện các thiên thần trong cuộc chiến vũ trụ với Địa ngục."
+        "chi_tiet": "Angiris Council đại diện các thiên thần trong cuộc chiến vũ trụ với Địa ngục và các thế lực hỗn mang."
+      },
+      {
+        "tac_pham": "Supernatural (TV series)",
+        "chi_tiet": "Các thiên thần xuất hiện như đội quân có cấp bậc, vừa cứu giúp vừa ép con người theo kế hoạch thiên thượng."
       }
     ],
-    "bien_the": "Có dị bản sứ giả nhân từ, dị bản chiến thần nhiều mắt nhiều cánh đáng sợ, và dị bản thiên quân tuân lệnh tuyệt đối. Ranh giới với thần linh nhỏ hoặc spirit ánh sáng tùy theo thế giới.",
+    "bien_the": "Có dị bản sứ giả nhân từ, dị bản chiến thần đáng sợ nhiều mắt nhiều cánh, và dị bản thiên quân tuân lệnh tuyệt đối. Ranh giới với thần linh nhỏ hoặc tinh linh ánh sáng thay đổi theo thế giới, nhưng trọng tâm vẫn là sứ mệnh và trật tự.",
+    "lien_quan": [
+      "anh-sang",
+      "mat-troi",
+      "dinh-menh",
+      "chien-tranh",
+      "cai-chet"
+    ],
     "tags": [
       "celestial",
       "thien_than",
@@ -1949,10 +2034,8 @@
     "nguon": [
       "Wikipedia (Angel)",
       "D&D Beyond (Celestials)",
-      "TV Tropes (Our Angels Are Different)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ thiên thần/celestial như mô-típ chủng loài hoặc thực thể lặp lại trong hư cấu và thần thoại. Không bao gồm người tốt bụng được gọi ẩn dụ là thiên thần."
+      "TV Tropes (Our Angels Are Different)",
+      "Good Omens"
+    ]
   }
 ]

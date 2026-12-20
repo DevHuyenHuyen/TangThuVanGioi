@@ -989,8 +989,8 @@
       "tao_tac",
       "nhan_tao"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "fungal",
@@ -1006,7 +1006,7 @@
       "bao_tu"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "celestial",
@@ -1021,8 +1021,8 @@
       "anh_sang",
       "than_thoai"
     ],
-    "so_vi_du": 4,
-    "so_muc": 0
+    "so_vi_du": 5,
+    "so_muc": 4
   },
   {
     "id": "ky-lan",
@@ -1779,10 +1779,11 @@
     "tags": [
       "diem_bao",
       "mat_the",
-      "kinh_di"
+      "kinh_di",
+      "huyet_nguyet"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tan-the",
@@ -1811,10 +1812,11 @@
     "tags": [
       "he_thong",
       "litrpg",
-      "mat_the"
+      "mat_the",
+      "giang_lam"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "thuc-tinh",
