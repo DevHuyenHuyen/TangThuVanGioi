@@ -2362,10 +2362,12 @@
     "ma_ho_so": "№117NL4",
     "tags": [
       "ngoai_cam",
-      "tam_linh"
+      "psychic",
+      "esp",
+      "tam_tri"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dieu-khien-tam-tri",
@@ -2375,11 +2377,13 @@
     "so_trong_nhom": 5,
     "ma_ho_so": "№118NL5",
     "tags": [
+      "mind_control",
       "tam_tri",
+      "thoi_mien",
       "thao_tung"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hoi-phuc",
@@ -2390,10 +2394,12 @@
     "ma_ho_so": "№119NL6",
     "tags": [
       "hoi_phuc",
+      "healing",
+      "regen",
       "chua_lanh"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bat-tu",
@@ -2421,10 +2427,12 @@
     "ma_ho_so": "№121NL8",
     "tags": [
       "bien_hinh",
-      "hoa_than"
+      "shapeshift",
+      "hoa_than",
+      "gia_dang"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tang-hinh",
@@ -2452,10 +2460,12 @@
     "ma_ho_so": "№123NL10",
     "tags": [
       "thoi_gian",
-      "ngung_dong"
+      "time_stop",
+      "dong_bang",
+      "nang_luc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tien-kien",

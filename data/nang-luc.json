@@ -263,45 +263,80 @@
       "kinh_di",
       "sieu_nhien"
     ],
+    "pham_vi": "Năng lực tâm linh/ngoại giác như đọc suy nghĩ, cảm nhận từ xa, nhìn thấy dấu vết vô hình hoặc tác động vật thể bằng ý chí. Không bao gồm trực giác thông thường hay phép thuật có nghi thức độc lập hoàn toàn với năng lực tâm trí.",
     "mo_ta": "Năng lực tâm linh như đọc suy nghĩ, tiên đoán hoặc dịch chuyển đồ vật bằng ý nghĩ. Thường gắn với não bộ hoặc linh hồn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngoại cảm là nhóm năng lực cho phép con người vượt qua giới hạn giác quan bình thường. Người có ngoại cảm có thể nghe được suy nghĩ, nhìn thấy hình ảnh từ quá khứ, cảm nhận nguy hiểm sắp tới hoặc di chuyển vật thể mà không chạm vào. Thay vì tác động bằng cơ bắp, họ tác động bằng ý chí, tri giác và kết nối tâm linh.\n\nMô-típ này đứng giữa khoa học viễn tưởng và kinh dị. Ở hướng khoa học, ngoại cảm được giải thích như đột biến não bộ, thí nghiệm hoặc tiến hóa. Ở hướng siêu nhiên, nó là món quà linh hồn hoặc dấu hiệu bị thế lực khác chạm tới. Dù theo hướng nào, ngoại cảm luôn tạo cảm giác ranh giới riêng tư bị xuyên thủng: điều người khác giấu trong đầu có thể không còn an toàn."
+      },
+      {
+        "tieu_de": "Dạng biểu hiện",
+        "noi_dung": "Ngoại cảm thường chia thành nhiều nhánh. Telepathy là đọc hoặc truyền suy nghĩ. Clairvoyance là nhìn thấy thứ ở xa, bị che khuất hoặc thuộc quá khứ. Precognition là cảm nhận trước tương lai. Psychokinesis là tác động vật chất bằng ý nghĩ. Một nhân vật có thể chỉ có một nhánh, cũng có thể mang nhiều nhánh nhưng trả giá lớn hơn.\n\nSự đa dạng này giúp ngoại cảm linh hoạt trong truyện. Trong điều tra, nhân vật dùng ngoại cảm để tìm manh mối. Trong kinh dị, họ nghe thấy ký ức của căn nhà hoặc tiếng vọng của người chết. Trong chiến đấu, họ đẩy vật thể, dựng lá chắn tinh thần hoặc làm đối thủ mất tập trung. Mỗi nhánh tạo một kiểu căng thẳng khác nhau."
+      },
+      {
+        "tieu_de": "Cái giá & giới hạn",
+        "noi_dung": "Ngoại cảm mạnh hiếm khi đi kèm sự thoải mái. Đọc suy nghĩ quá nhiều có thể khiến nhân vật không phân biệt được tiếng của mình và tiếng của người khác. Nhìn thấy tương lai có thể gây ám ảnh. Dịch chuyển vật bằng ý nghĩ có thể gây chảy máu, đau đầu hoặc kiệt sức. Giới hạn này giúp năng lực không trở thành lời giải cho mọi vấn đề.\n\nMôi trường cũng ảnh hưởng tới ngoại cảm. Đám đông ồn ào có thể làm telepath quá tải. Nơi có ký ức bạo lực có thể làm nhà ngoại cảm mất kiểm soát. Một số thế giới cho phép kim loại, từ trường hoặc nghi thức đặc biệt chặn tín hiệu tâm linh. Nhờ các giới hạn đó, ngoại cảm vừa mạnh vừa mong manh."
+      },
+      {
+        "tieu_de": "Ranh giới & ý nghĩa",
+        "noi_dung": "Ngoại cảm khác tiên tri thuần túy ở phạm vi rộng hơn: tiên tri nhắm vào tương lai, còn ngoại cảm có thể bao gồm đọc tâm, cảm nhận ký ức hoặc tác động vật chất. Nó cũng khác điều khiển tâm trí. Một nhà ngoại cảm có thể nghe thấy suy nghĩ nhưng chưa chắc ra lệnh được cho người khác làm theo.\n\nVề ý nghĩa, ngoại cảm thường dùng để nói về sự cô đơn. Người biết quá nhiều điều người khác không nói ra sẽ khó tin ai. Họ có thể cứu người nhờ năng lực, nhưng cũng bị sợ vì năng lực đó. Vì vậy ngoại cảm không chỉ là sức mạnh, mà còn là gánh nặng xã hội và đạo đức."
+      }
+    ],
     "dac_diem": [
-      "Đọc suy nghĩ",
-      "Tiên đoán hoặc cảm nhận từ xa",
-      "Dịch chuyển đồ vật bằng ý nghĩ"
+      "Vượt qua giác quan thường bằng tri giác hoặc ý chí",
+      "Có nhiều nhánh như đọc tâm, tiên cảm, nhìn xa, psychokinesis",
+      "Dễ gây quá tải giác quan, đau đầu hoặc mất kiểm soát",
+      "Thường gắn với thí nghiệm, đột biến hoặc yếu tố linh hồn",
+      "Tạo xung đột về quyền riêng tư và niềm tin xã hội",
+      "Rộng hơn tiên tri nhưng chưa đồng nhất với điều khiển tâm trí"
     ],
     "vi_du": [
       {
         "tac_pham": "Stranger Things",
-        "chi_tiet": "Eleven dùng ngoại cảm để tấn công và dò tìm."
+        "chi_tiet": "Eleven dùng năng lực tâm linh để tìm người, giao tiếp từ xa và tác động vật thể bằng ý chí."
       },
       {
-        "tac_pham": "Akira",
-        "chi_tiet": "Năng lực tâm linh hủy diệt thành phố."
+        "tac_pham": "Akira (Katsuhiro Otomo)",
+        "chi_tiet": "Các esper sở hữu sức mạnh ngoại cảm cực lớn, vừa là đối tượng thí nghiệm vừa là mối nguy hủy diệt."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Người đột biến có khả năng ngoại cảm."
+        "tac_pham": "Mob Psycho 100 (ONE)",
+        "chi_tiet": "Năng lực ngoại cảm mạnh được đặt cạnh câu hỏi về trưởng thành và tự kiểm soát cảm xúc."
+      },
+      {
+        "tac_pham": "Carrie (Stephen King)",
+        "chi_tiet": "Khả năng psychokinesis bùng nổ dưới áp lực xã hội, biến ngoại cảm thành bi kịch kinh dị."
       }
     ],
-    "bien_the": "Có thể là năng khiếu hiếm hoặc kết quả của thí nghiệm.",
+    "bien_the": "Có thể là đọc tâm, tiên cảm, di vật cảm ứng, nhìn xa hoặc psychokinesis. Một số tác phẩm coi đây là khoa học giả tưởng, số khác coi là năng lực linh hồn.",
+    "lien_quan": [
+      "tien-tri",
+      "dieu-khien-tam-tri",
+      "thoi-mien",
+      "ky-uc",
+      "di-nang"
+    ],
     "tags": [
       "ngoai_cam",
-      "tam_linh"
+      "psychic",
+      "esp",
+      "tam_tri"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Extrasensory perception)",
+      "TV Tropes (Psychic Powers)",
+      "Akira",
+      "Stranger Things"
+    ]
   },
   {
     "id": "dieu-khien-tam-tri",
     "ten": "Điều Khiển Tâm Trí",
     "ten_khac": [
       "Mind Control",
-      "Thôi Miên"
+      "Thôi Miên Chi Phối",
+      "Brainwashing"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 118,
@@ -311,38 +346,72 @@
       "kinh_di",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực hoặc kỹ thuật ép buộc suy nghĩ, cảm xúc, ký ức hoặc hành vi của người khác. Trọng tâm là đánh cắp quyền tự quyết; không gồm thuyết phục thông thường hay ảnh hưởng xã hội bình thường.",
     "mo_ta": "Năng lực thao túng suy nghĩ, cảm xúc hoặc hành vi của người khác, thường bị xem là đáng sợ và phi đạo đức.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Điều khiển tâm trí là năng lực can thiệp trực tiếp vào phần riêng tư nhất của một người: ý chí. Nạn nhân có thể bị ép nói ra bí mật, quay lại chống đồng đội, quên một ký ức hoặc tin rằng một mệnh lệnh là mong muốn của chính họ. Sự đáng sợ không nằm ở sát thương thể chất, mà ở việc người bị điều khiển vẫn còn nguyên cơ thể nhưng không còn làm chủ nó.\n\nMô-típ này xuất hiện nhiều trong fantasy, kinh dị và khoa học viễn tưởng vì nó tạo xung đột đạo đức ngay lập tức. Một cú đấm có thể đỡ, nhưng một mệnh lệnh cấy vào đầu thì khó nhận ra. Khi nhân vật không biết suy nghĩ nào là của mình, cả câu chuyện chuyển sang vùng bất an sâu hơn."
+      },
+      {
+        "tieu_de": "Cơ chế thao túng",
+        "noi_dung": "Có nhiều cách điều khiển tâm trí. Thôi miên dùng giọng nói, ánh mắt hoặc nhịp điệu để đưa nạn nhân vào trạng thái dễ nghe lệnh. Ký sinh tâm trí dùng sinh vật hoặc công nghệ bám vào não. Ma thuật có thể cấy bùa chú, ký ức giả hoặc liên kết chủ tớ. Dù hình thức nào, cơ chế thường gồm ba bước: tiếp cận, cài lệnh và duy trì.\n\nMức độ kiểm soát cũng khác nhau. Có loại chỉ gây gợi ý nhẹ, khiến nạn nhân nghiêng về một lựa chọn. Có loại chiếm hoàn toàn hành vi như điều khiển rối. Có loại tinh vi hơn: để nạn nhân vẫn nghĩ mình tự do, chỉ chạm vào vài quyết định then chốt. Kiểu cuối thường đáng sợ nhất vì khó bị phát hiện."
+      },
+      {
+        "tieu_de": "Dấu hiệu & cách chống lại",
+        "noi_dung": "Dấu hiệu của điều khiển tâm trí có thể là ánh mắt trống, phản ứng chậm, nói lặp câu chữ, mất khoảng ký ức hoặc hành vi trái tính cách rõ rệt. Tuy nhiên truyện hay thường làm dấu hiệu mờ đi để tạo nghi ngờ. Người bạn đứng cạnh có thể đã bị cài lệnh từ lúc nào.\n\nCách chống lại phụ thuộc vào luật thế giới. Ý chí mạnh, đau đớn bất ngờ, bùa bảo hộ, thiết bị chặn sóng hoặc phá vỡ liên kết với kẻ điều khiển đều có thể dùng được. Quan trọng là chống điều khiển phải có giá: nếu phá quá dễ, mối đe dọa biến mất; nếu không thể phá, nhân vật mất quyền lựa chọn. Cân bằng này quyết định sức căng của mô-típ."
+      },
+      {
+        "tieu_de": "Ranh giới & hệ quả",
+        "noi_dung": "Điều khiển tâm trí khác ngoại cảm ở điểm tác động. Ngoại cảm có thể đọc hoặc cảm nhận; điều khiển tâm trí can thiệp và ra lệnh. Nó cũng khác thuyết phục hay thao túng cảm xúc thông thường, vì nạn nhân bị tước quyền phản kháng thực sự. Khi sự đồng ý không còn tự do, đó là điều khiển.\n\nHệ quả sau khi thoát điều khiển thường rất nặng. Nạn nhân phải sống với ký ức về việc mình đã làm dưới lệnh người khác. Đồng đội có thể tha thứ nhưng khó quên. Vì vậy mô-típ này không chỉ phục vụ phản diện, mà còn mở ra câu chuyện về tội lỗi, niềm tin và ranh giới của bản ngã."
+      }
+    ],
     "dac_diem": [
-      "Thao túng suy nghĩ và hành vi",
-      "Có thể xóa hoặc cài ký ức",
-      "Khó phát hiện"
+      "Đánh cắp quyền tự quyết bằng mệnh lệnh, thôi miên hoặc cấy ký ức",
+      "Có thể kiểm soát hoàn toàn hoặc chỉ gợi ý hành vi",
+      "Khó phát hiện khi dấu hiệu bị che bằng ký ức giả",
+      "Thường bị khắc chế bởi ý chí, bảo hộ tinh thần hoặc cắt liên kết",
+      "Tạo xung đột đạo đức mạnh vì nạn nhân có thể làm hại người thân",
+      "Khác ngoại cảm và thuyết phục thường ở mức độ tước đoạt ý chí"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Bùa Imperius điều khiển nạn nhân."
+        "tac_pham": "Jessica Jones (Marvel)",
+        "chi_tiet": "Kilgrave ra lệnh bằng lời nói khiến người khác buộc phải làm theo, làm nổi bật sự kinh hoàng của mất tự do ý chí."
       },
       {
-        "tac_pham": "Jessica Jones",
-        "chi_tiet": "Kilgrave điều khiển lời nói của người khác."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời nguyền Imperius điều khiển hành động nạn nhân và được xem là một trong các phép thuật đen bị cấm."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Công nghệ hoặc sinh vật thao túng tâm trí."
+        "tac_pham": "Inception (Christopher Nolan)",
+        "chi_tiet": "Ý tưởng được cấy vào giấc mơ để nạn nhân tin đó là quyết định của chính mình, dạng tinh vi của thao túng tâm trí."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Thủ thuật Jedi mind trick cho thấy phiên bản nhẹ hơn của gợi ý tâm trí, hiệu quả tùy vào ý chí mục tiêu."
       }
     ],
-    "bien_the": "Có thể bị phá vỡ bởi ý chí mạnh hoặc vật phẩm đặc biệt.",
+    "bien_the": "Có thể là thôi miên, bùa chú, ký sinh, sóng não, công nghệ hoặc pheromone. Mức độ từ gợi ý nhẹ đến chiếm hữu hoàn toàn.",
+    "lien_quan": [
+      "ngoai-cam",
+      "thoi-mien",
+      "ky-uc",
+      "loi-nguyen",
+      "linh-hon"
+    ],
     "tags": [
+      "mind_control",
       "tam_tri",
+      "thoi_mien",
       "thao_tung"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Mind Control)",
+      "Harry Potter",
+      "Jessica Jones",
+      "Inception"
+    ]
   },
   {
     "id": "hoi-phuc",
@@ -350,7 +419,7 @@
     "ten_khac": [
       "Healing",
       "Chữa Lành",
-      "Tái Sinh"
+      "Regeneration"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 119,
@@ -360,37 +429,72 @@
       "litrpg",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực chữa thương, giải độc, khôi phục thể lực hoặc tái tạo cơ thể. Trọng tâm là khôi phục trạng thái sống; bất tử hoàn toàn là biến thể cực đoan, không phải mặc định.",
     "mo_ta": "Năng lực chữa lành vết thương, giải độc hoặc tái sinh. Có thể là phép thuật, công nghệ hoặc khả năng bẩm sinh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồi phục là năng lực kéo một cơ thể quay lại khỏi ngưỡng hư hại. Nó có thể vá vết cắt, nối xương, giải độc, khôi phục thể lực hoặc tái tạo mô mất đi. Trong fantasy, hồi phục thường xuất hiện như phép chữa lành của linh mục. Trong siêu anh hùng và kinh dị, nó có thể là khả năng tái sinh bẩm sinh khiến nhân vật chịu đòn kinh khủng vẫn đứng dậy.\n\nSức mạnh của hồi phục không ồn ào như tấn công, nhưng nó quyết định nhịp sống còn. Một đội có người hồi phục có thể kéo dài trận chiến, sửa sai cho lỗi lầm và giữ hy vọng. Vì vậy hồi phục thường là trung tâm của vai trò hỗ trợ, dù nhiều truyện cũng khai thác mặt tối của nó."
+      },
+      {
+        "tieu_de": "Cơ chế & mức độ",
+        "noi_dung": "Mức độ hồi phục rất khác nhau. Cấp thấp chỉ cầm máu hoặc giảm đau. Cấp giữa chữa gãy xương, bệnh tật và độc. Cấp cao tái tạo chi hoặc phục hồi cơ quan. Mỗi cấp đi kèm chi phí khác nhau: mana, vật liệu, thời gian, sự tập trung hoặc tuổi thọ của người chữa. Càng hồi phục lớn, cái giá càng rõ.\n\nCơ chế cũng chia theo hướng. Có hồi phục ngoại tác động lên người khác, có tự hồi phục chỉ dành cho bản thân, có hồi phục theo thời gian, có hồi phục tức thì. Một số hệ phân biệt hồi máu và giải trạng thái, vì chữa vết thương chưa chắc xóa được nguyền, độc hay mệt mỏi tinh thần."
+      },
+      {
+        "tieu_de": "Vai trò trong chiến thuật",
+        "noi_dung": "Trong chiến đấu, hồi phục đổi cách đánh giá rủi ro. Đồng đội dám xông lên hơn khi biết có người kéo lại. Kẻ địch muốn thắng phải cắt được nguồn hồi phục trước. Vì vậy nhân vật chữa lành thường bị nhắm tới đầu tiên, dù không phải người gây sát thương lớn nhất.\n\nNgoài chiến đấu, hồi phục tạo ra các câu hỏi xã hội. Ai được chữa trước? Có chữa cho kẻ thù không? Người có khả năng chữa có nghĩa vụ cứu tất cả mọi người không? Những câu hỏi này khiến hồi phục trở thành năng lực đạo đức, không chỉ là kỹ năng hỗ trợ. Nó đặt người sở hữu vào vị trí vừa được cần vừa bị ép buộc."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của hồi phục giúp câu chuyện còn căng thẳng. Có thể nó không tạo lại chi đã mất, không chữa được bệnh tâm linh, không hồi sinh người chết, hoặc gây kiệt sức cho người chữa. Tự tái sinh quá mạnh cũng có mặt tối: nhân vật có thể sống sót qua đau đớn mà người khác không chịu nổi, dẫn đến sự chai lì hoặc biến dạng nhân tính.\n\nRanh giới với Bất Tử nằm ở khả năng chết. Hồi phục giúp tránh chết hoặc quay lại sau tổn thương; bất tử là trạng thái không chết theo nghĩa rộng hơn. Ranh giới với hồi sinh cũng cần rõ: hồi phục sửa cơ thể còn sống, còn hồi sinh kéo một người đã chết trở lại. Giữ ranh giới này giúp hệ thống sức mạnh nhất quán."
+      }
+    ],
     "dac_diem": [
-      "Chữa lành vết thương",
-      "Giải độc hoặc bệnh",
-      "Có thể tái sinh bộ phận"
+      "Khôi phục vết thương, thể lực, độc hoặc mô cơ thể",
+      "Có nhiều mức từ cầm máu đến tái tạo chi",
+      "Tốn mana, thời gian, vật liệu hoặc sức của người chữa",
+      "Thay đổi chiến thuật đội hình và cách đánh đổi rủi ro",
+      "Tạo câu hỏi đạo đức về ai được cứu và cứu đến đâu",
+      "Khác bất tử và hồi sinh ở chỗ tập trung vào sửa chữa tổn thương"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư và linh mục chữa lành đồng đội."
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Phép hồi phục và hồi máu là trụ cột của đội hình, quyết định khả năng cầm cự trong hầm ngục."
       },
       {
-        "tac_pham": "X-Men",
-        "chi_tiet": "Wolverine có khả năng hồi phục nhanh."
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Khả năng tự hồi phục của Wolverine cho phép sống sót sau thương tích chí mạng và kéo dài tuổi thọ."
       },
       {
-        "tac_pham": "LitRPG",
-        "chi_tiet": "Kỹ năng hồi máu trong chiến đấu."
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Nhẫn thuật y thuật chữa thương và giải độc, đồng thời có giới hạn về chakra và chuyên môn."
+      },
+      {
+        "tac_pham": "Nhiều LitRPG",
+        "chi_tiet": "Kỹ năng heal, potion và regeneration tạo nhịp hồi phục tài nguyên giữa các trận chiến."
       }
     ],
-    "bien_the": "Có thể chỉ chữa lành hoặc tiến tới bất tử thực sự.",
+    "bien_the": "Có thể là phép chữa, tự tái sinh, hồi máu game, thuốc tiên hoặc công nghệ nano. Một số bản chữa cả tâm trí/lời nguyền, số khác chỉ chữa thương thể chất.",
+    "lien_quan": [
+      "bat-tu",
+      "linh-hon",
+      "loi-nguyen",
+      "ma-thuat",
+      "ky-nang"
+    ],
     "tags": [
       "hoi_phuc",
+      "healing",
+      "regen",
       "chua_lanh"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Healing Hands)",
+      "Dungeons & Dragons",
+      "X-Men",
+      "Naruto"
+    ]
   },
   {
     "id": "bat-tu",
@@ -480,7 +584,8 @@
     "ten": "Biến Hình",
     "ten_khac": [
       "Shapeshifting",
-      "Hóa Thân"
+      "Hóa Thân",
+      "Transformation"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 121,
@@ -490,38 +595,72 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Năng lực thay đổi hình dạng, cấu trúc cơ thể hoặc lớp vỏ nhận dạng của bản thân. Bao gồm hóa thú, giả dạng và biến đổi bộ phận; không đồng nhất với cải trang thủ công thông thường.",
     "mo_ta": "Năng lực thay đổi hình dạng, kích thước hoặc bản chất cơ thể. Thường dùng để ngụy trang, chiến đấu hoặc trốn tránh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Biến hình là năng lực thay đổi lớp vỏ của sự sống. Một nhân vật có thể thành người khác, thành thú, thành quái vật, hoặc chỉ biến một phần cơ thể thành vũ khí. Mô-típ này đánh vào nỗi bất an căn bản: mắt thấy chưa chắc là thật. Thứ đang đứng trước mặt có thể là đồng minh, kẻ thù, hay chính người đó ở một dạng khác.\n\nTrong thần thoại, biến hình gắn với thần linh và yêu quái. Trong fantasy và kinh dị, nó phục vụ ngụy trang, xâm nhập, săn mồi và sinh tồn. Sức mạnh của biến hình không chỉ là đổi hình, mà là đổi quyền tiếp cận. Khi có thể mang gương mặt khác, nhân vật có thể đi vào những nơi cơ thể cũ không bao giờ vào được."
+      },
+      {
+        "tieu_de": "Cơ chế & các dạng",
+        "noi_dung": "Biến hình có thể hoàn toàn hoặc một phần. Hoàn toàn là đổi toàn bộ cơ thể sang dạng khác. Một phần là biến tay thành vuốt, kéo dài chi, đổi giọng, đổi khuôn mặt. Có dạng bắt chước chính xác người khác, có dạng chỉ đổi sang một số hình mẫu cố định như sói, dơi, rồng. Mỗi dạng đặt ra yêu cầu khác nhau về trí nhớ, năng lượng và kiểm soát.\n\nCơ chế cũng thay đổi theo nguồn gốc. Ma thuật có thể dùng câu thần chú. Lời nguyền có thể cưỡng ép biến hình theo trăng hoặc cảm xúc. Sinh học hư cấu có thể dùng tế bào mềm dẻo, như slime hoặc sinh vật giả dạng. Dù cơ chế nào, biến hình đều phải trả lời câu hỏi: ký ức và ý thức có giữ nguyên không?"
+      },
+      {
+        "tieu_de": "Lợi ích & nguy cơ",
+        "noi_dung": "Lợi ích rõ nhất là ngụy trang và thích nghi. Biến hình giúp trốn truy nã, trà trộn, dò hỏi, hoặc chiến đấu bằng đặc tính của dạng mới. Một cơ thể chim cho khả năng bay, một cơ thể thú cho khứu giác và sức mạnh, một gương mặt quen thuộc cho quyền tiếp cận xã hội. Đây là năng lực của sự linh hoạt.\n\nNguy cơ nằm ở mất kiểm soát và mất bản sắc. Nếu biến hình quá lâu, nhân vật có thể quên hình dạng gốc. Nếu biến hình bị ép bởi lời nguyền, nó trở thành nỗi sợ. Nếu dùng để giả dạng, nó bào mòn niềm tin giữa các nhân vật. Biến hình vì thế thường đi cùng chủ đề danh tính: tôi là ai khi cơ thể tôi có thể là bất cứ ai?"
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến gồm thời gian duy trì, khối lượng cơ thể, mức độ đau đớn, và số hình dạng có thể nhớ. Một số tác phẩm yêu cầu phải từng nhìn thấy hoặc chạm vào mục tiêu mới giả dạng được. Một số khác giữ lại điểm yếu như mắt, bóng, mùi hoặc vết thương cũ, tạo cơ hội bị phát hiện.\n\nRanh giới với Ảo ảnh nằm ở vật chất. Biến hình thật làm cơ thể đổi thật; ảo ảnh chỉ đánh lừa giác quan. Ranh giới với tiến hóa cũng khác: tiến hóa là thay đổi dài hạn theo hướng thích nghi, còn biến hình thường là khả năng chuyển đổi có chủ đích hoặc bị kích hoạt. Khi trọng tâm là đổi hình dạng để hành động, đó là biến hình."
+      }
+    ],
     "dac_diem": [
-      "Thay đổi hình dạng",
-      "Có thể bắt chước người khác",
-      "Đôi khi mất kiểm soát"
+      "Thay đổi hình dạng toàn phần hoặc một phần",
+      "Có thể dùng để giả dạng, chiến đấu, trốn tránh hoặc thích nghi",
+      "Đặt ra câu hỏi về danh tính và độ tin cậy của nhận dạng",
+      "Thường có giới hạn về thời gian, khối lượng hoặc mẫu hình dạng",
+      "Có thể tự nguyện hoặc bị cưỡng ép bởi lời nguyền/cảm xúc",
+      "Khác ảo ảnh ở chỗ cơ thể thật sự thay đổi"
     ],
     "vi_du": [
       {
-        "tac_pham": "Thần thoại",
-        "chi_tiet": "Thần linh biến hình để tiếp cận người phàm."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Proteus và nhiều vị thần đổi hình để lẩn tránh, thử thách hoặc tiếp cận con người."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Animagus và Polyjuice cho phép biến hình."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Animagus và thuốc Đa dịch cho phép biến hình hoặc giả dạng, với luật và rủi ro riêng."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Người sói và quỷ biến hình."
+        "tac_pham": "Mystique (X-Men)",
+        "chi_tiet": "Khả năng giả dạng hoàn hảo biến ngoại hình thành công cụ do thám và xâm nhập."
+      },
+      {
+        "tac_pham": "The Thing (John Carpenter)",
+        "chi_tiet": "Sinh vật biến hình tạo nỗi sợ tột độ vì không ai biết ai còn là con người."
       }
     ],
-    "bien_the": "Có thể tự nguyện hoặc bị ép buộc bởi lời nguyền.",
+    "bien_the": "Có thể là hóa thú, giả dạng người khác, biến đổi bộ phận chiến đấu hoặc biến dạng vô định như slime. Một số bản do ma thuật, số khác do sinh học hoặc lời nguyền.",
+    "lien_quan": [
+      "nguoi-soi",
+      "ma-ca-rong",
+      "slime",
+      "loi-nguyen",
+      "thoi-mien"
+    ],
     "tags": [
       "bien_hinh",
-      "hoa_than"
+      "shapeshift",
+      "hoa_than",
+      "gia_dang"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Shapeshifting)",
+      "TV Tropes (Shapeshifting)",
+      "X-Men",
+      "The Thing"
+    ]
   },
   {
     "id": "tang-hinh",
@@ -621,37 +760,72 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực tạm dừng dòng thời gian trong một phạm vi hoặc với mọi đối tượng ngoại trừ người dùng. Trọng tâm là khoảng thời gian bị đóng băng; khác du hành thời gian ở chỗ không chuyển sang quá khứ/tương lai.",
     "mo_ta": "Năng lực tạm dừng dòng thời gian trong một phạm vi, cho phép người dùng hành động tự do.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngưng đọng thời gian là khả năng khiến mọi thứ đứng yên trong khi người dùng vẫn tiếp tục di chuyển. Mưa treo giữa không trung, viên đạn dừng trước mặt, đối thủ đứng bất động như tượng. Chỉ một khoảnh khắc như vậy cũng đủ đảo chiều cục diện. Đây là một trong những năng lực mạnh nhất vì nó không chỉ tăng tốc người dùng, mà tạm thời tước quyền hành động của cả thế giới.\n\nSức hấp dẫn của mô-típ nằm ở cảm giác im lặng tuyệt đối. Thế giới quen thuộc vẫn ở đó nhưng bị khóa lại. Nhân vật có thể đi giữa một trận chiến đang nổ và chạm vào từng mảnh vụn đứng im. Nhưng chính sự mạnh mẽ đó khiến nó cần giới hạn nghiêm, nếu không mọi xung đột sẽ kết thúc quá sớm."
+      },
+      {
+        "tieu_de": "Cơ chế & phạm vi",
+        "noi_dung": "Cơ chế ngưng đọng thời gian có thể là phép thuật, năng lực bẩm sinh, công nghệ hoặc quy luật đặc biệt. Phạm vi ảnh hưởng rất quan trọng: chỉ một căn phòng, một khu phố, hay toàn bộ thế giới. Một số bản cho phép người dùng chọn ai được miễn nhiễm, số khác chỉ miễn nhiễm cho chính họ và vật họ chạm vào.\n\nThời lượng cũng là thông số then chốt. Có nhân vật dừng được vài giây, đủ để tránh đòn chí mạng. Có nhân vật dừng lâu hơn nhưng phải trả giá rất lớn. Ngoài ra cần quy tắc về vật lý: người dùng có thể thở không, có thể nghe không, có thể di chuyển vật nặng hay chỉ sắp đặt lại vị trí. Càng rõ quy tắc, năng lực càng thú vị."
+      },
+      {
+        "tieu_de": "Ứng dụng & chiến thuật",
+        "noi_dung": "Trong chiến đấu, time stop dùng để né đòn, đặt bẫy, giải cứu đồng đội hoặc tấn công vào điểm yếu. Nhưng cách dùng hay nhất thường không phải đấm nhiều hơn, mà dùng khoảng thời gian đóng băng để lấy thông tin và đổi vị trí. Một nhân vật thông minh có thể thắng bằng cách di chuyển ba món đồ trong năm giây ngưng đọng.\n\nNgoài chiến đấu, năng lực này mở ra câu chuyện đạo đức. Người dùng có thể cứu người trong tai nạn, nhưng cũng có thể trộm, theo dõi hoặc thao túng mà không ai biết. Vì chỉ mình họ còn chuyển động, họ mang một loại quyền lực cô độc. Không ai chứng kiến họ làm gì trong khoảng thời gian bị đóng băng."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến là thời lượng ngắn, hồi chiêu dài, tiêu hao tinh thần hoặc gây tổn thương cơ thể. Một số hệ không cho gây sát thương trực tiếp trong lúc thời gian dừng, buộc người dùng chỉ có thể sắp đặt bẫy. Những giới hạn này tạo chiến thuật và giữ công bằng cho đối thủ.\n\nRanh giới với làm chậm thời gian nằm ở mức độ: làm chậm vẫn cho thế giới chuyển động, còn ngưng đọng là dừng gần như hoàn toàn. Ranh giới với du hành thời gian cũng rõ: ngưng đọng không đưa nhân vật tới ngày hôm qua hay tương lai, nó chỉ kéo dài một khoảnh khắc hiện tại. Khi thế giới bị đóng băng để một người hành động, đó là ngưng đọng thời gian."
+      }
+    ],
     "dac_diem": [
-      "Tạm dừng thời gian",
-      "Người dùng vẫn hành động",
-      "Thường có giới hạn thời lượng"
+      "Tạm dừng dòng chảy thời gian trong phạm vi nhất định",
+      "Người dùng hoặc nhóm được chọn vẫn có thể hành động",
+      "Thường bị giới hạn bởi thời lượng, hồi chiêu và tiêu hao",
+      "Tạo lợi thế lớn trong né đòn, cứu hộ, đặt bẫy và trinh sát",
+      "Dễ phát sinh vấn đề đạo đức vì hành động không bị chứng kiến",
+      "Khác du hành thời gian vì không rời khỏi mốc hiện tại"
     ],
     "vi_du": [
       {
-        "tac_pham": "JoJo's Bizarre Adventure",
-        "chi_tiet": "Dio dừng thời gian để tấn công."
+        "tac_pham": "JoJo's Bizarre Adventure (Hirohiko Araki)",
+        "chi_tiet": "The World của Dio có thể dừng thời gian trong vài giây, tạo các khoảnh khắc áp đảo cực mạnh."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư cấp cao ngưng đọng thời gian."
+        "tac_pham": "Dio Brando / Jotaro Kujo (JoJo)",
+        "chi_tiet": "Các trận đấu xoay quanh time stop cho thấy ngay vài giây đóng băng cũng đủ thay đổi kết cục."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Công nghệ làm chậm hoặc dừng thời gian cục bộ."
+        "tac_pham": "The Girl Who Leapt Through Time / các tác phẩm thời gian",
+        "chi_tiet": "Các biến thể thao túng thời gian thường đặt giới hạn nghiêm để tránh nhân vật trở nên toàn năng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy và game",
+        "chi_tiet": "Phép Time Stop cho phép người chơi sắp xếp thế trận, uống thuốc hoặc đổi vị trí trước khi thời gian chạy lại."
       }
     ],
-    "bien_the": "Có thể chỉ ảnh hưởng một vùng hoặc toàn bộ thế giới.",
+    "bien_the": "Có thể dừng toàn thế giới, chỉ dừng một vùng, hoặc chỉ làm chậm cực mạnh. Một số bản cho phép mang theo người khác, số khác chỉ có người dùng được cử động.",
+    "lien_quan": [
+      "thoi-gian",
+      "dich-chuyen",
+      "tien-tri",
+      "he-thong-cap-do",
+      "ky-nang"
+    ],
     "tags": [
       "thoi_gian",
-      "ngung_dong"
+      "time_stop",
+      "dong_bang",
+      "nang_luc"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Time Stands Still)",
+      "JoJo's Bizarre Adventure",
+      "Dungeons & Dragons (Time Stop)",
+      "Clockstoppers"
+    ]
   },
   {
     "id": "tien-kien",
