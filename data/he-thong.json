@@ -582,7 +582,8 @@
     "ten": "Tử Linh Thuật",
     "ten_khac": [
       "Necromancy",
-      "Chiêu Hồn Thuật"
+      "Chiêu Hồn Thuật",
+      "Thuật Gọi Xác"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 126,
@@ -592,44 +593,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Hệ ma thuật hoặc kỹ thuật tác động lên cái chết, thi thể, linh hồn và xác sống. Trọng tâm là điều khiển/khai thác lực lượng tử vong; không bao gồm chữa trị y khoa hay tang lễ thông thường.",
     "mo_ta": "Ma thuật điều khiển cái chết, triệu hồi người chết và tạo ra undead. Thường bị xem là tà thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tử linh thuật là hệ ma thuật đặt tay vào ranh giới bị cấm: cái chết. Người dùng nó có thể gọi xác sống, sai khiến linh hồn, hút sinh lực, nói chuyện với người chết hoặc biến nghĩa địa thành quân đội. Trong nhiều thế giới, đây không chỉ là một trường phái phép thuật mà còn là dấu hiệu đạo đức nguy hiểm.\n\nSức hút của tử linh thuật nằm ở sự nghịch đảo. Nơi người khác thấy kết thúc, tử linh sư thấy nguyên liệu, ký ức và sức mạnh. Nhưng càng làm chủ cái chết, họ càng dễ đánh mất ranh giới với sự sống. Mô-típ này vì vậy luôn đi cùng câu hỏi: điều gì còn là tôn trọng khi cái chết bị biến thành công cụ?"
+      },
+      {
+        "tieu_de": "Cơ chế & phương thức",
+        "noi_dung": "Tử linh thuật có thể vận hành bằng linh hồn, máu, khế ước, xác chết, hoặc năng lượng tử khí. Có người dùng chú ngữ để kéo linh hồn về trả lời. Có người dựng hài cốt thành chiến binh. Có người khâu thi thể và cấy lõi điều khiển. Dù phương thức khác nhau, điểm chung là cái chết bị mở ra như một hệ thống có thể khai thác.\n\nChi phí của tử linh thuật thường rất nặng. Nó có thể đòi tế phẩm, làm ô nhiễm linh hồn người dùng, hoặc khiến xác sống phản phệ. Một số thế giới phân biệt necromancy trắng và đen: nói chuyện với người chết để tìm sự thật khác với bắt họ phục vụ. Sự phân biệt này giúp mô-típ không chỉ còn là tà ác một màu."
+      },
+      {
+        "tieu_de": "Ứng dụng & vai trò",
+        "noi_dung": "Trong chiến đấu, tử linh sư có lợi thế số lượng. Họ biến kẻ ngã xuống thành quân tiếp viện, khiến chiến trường càng kéo dài càng có lợi cho mình. Ngoài chiến đấu, tử linh thuật còn dùng để truy hỏi người chết, giữ ký ức, bảo vệ mộ phần hoặc nghiên cứu ranh giới linh hồn. Vì vậy không phải mọi tử linh sư đều là phản diện; một số được viết như người gác ranh giới.\n\nTuy nhiên xã hội trong truyện thường không dung nạp. Xác người thân bị gọi dậy là nỗi xúc phạm lớn. Lính chết không biết mệt là nỗi sợ chiến tranh. Sự tiện lợi của tử linh thuật khiến người thường lo rằng hôm nay kẻ chết là công cụ, ngày mai người sống cũng sẽ thành nguyên liệu."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của tử linh thuật nằm ở chất lượng vật chứa, sức mạnh linh hồn và khả năng khống chế. Xác càng hư hại càng khó dùng, linh hồn càng mạnh càng dễ phản kháng. Nhiều hệ cũng đặt giới hạn đạo đức hoặc pháp luật: dùng tử linh thuật có thể bị truy nã, bị thần phạt hoặc làm linh hồn người dùng mục nát.\n\nRanh giới với Hồi Phục và Hồi Sinh cần rõ. Tử linh thuật có thể làm xác đứng dậy, nhưng đó chưa chắc là sống lại như người ban đầu. Nó cũng khác triệu hồi thông thường vì đối tượng thường gắn với chết chóc, hài cốt hoặc linh hồn. Khi cái chết là nguyên liệu và hệ thống vận hành, đó là tử linh thuật."
+      }
+    ],
     "dac_diem": [
-      "Triệu hồi người chết",
-      "Điều khiển undead",
-      "Thường bị xem là tà thuật"
+      "Khai thác cái chết, thi thể, linh hồn hoặc năng lượng tử vong",
+      "Có thể tạo undead, gọi linh, hút sinh lực hoặc truy hỏi người chết",
+      "Thường bị xã hội xem là tà thuật hoặc lĩnh vực cấm kỵ",
+      "Có cái giá về đạo đức, linh hồn người dùng và nguy cơ phản phệ",
+      "Mạnh về chiến tranh tiêu hao vì biến cái chết thành quân số",
+      "Khác hồi sinh ở chỗ thường tạo phục vụ/điều khiển, không trả lại sự sống nguyên vẹn"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Necromancer điều khiển xác chết."
+        "chi_tiet": "Trường phái Necromancy điều khiển undead, nói chuyện với người chết và thao túng năng lượng sự sống/cái chết."
       },
       {
         "tac_pham": "Diablo",
-        "chi_tiet": "Necromancer triệu hồi quân đoàn xương."
+        "chi_tiet": "Necromancer triệu hồi bộ xương, xác sống và dùng phép thuật tử vong trong chiến đấu."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Tu sĩ tà đạo luyện thi thể."
+        "tac_pham": "Overlord (Kugane Maruyama)",
+        "chi_tiet": "Ainz Ooal Gown dùng phép tử linh quy mô lớn, biến tử linh thuật thành sức mạnh quân sự áp đảo."
+      },
+      {
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Necromancy là nhánh ma thuật gây tranh cãi, gắn với xác sống, linh hồn và cấm thuật ở nhiều vùng."
       }
     ],
-    "bien_the": "Có thể là công cụ trung lập hoặc con đường dẫn tới tha hóa.",
+    "bien_the": "Có thể là chiêu hồn hỏi chuyện, tạo quân đoàn undead, luyện thi, hút sinh lực hoặc necromancy chữa trị hiếm gặp. Một số thế giới chia thành tử linh trắng và đen.",
+    "lien_quan": [
+      "nguoi-chet-troi-day",
+      "quy",
+      "linh-hon",
+      "loi-nguyen",
+      "phep-cam"
+    ],
     "tags": [
       "tu_linh",
-      "necromancy"
+      "necromancy",
+      "undead",
+      "cai_chet"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Necromancy)",
+      "TV Tropes (Necromancer)",
+      "Dungeons & Dragons",
+      "Diablo"
+    ]
   },
   {
     "id": "phep-cam",
     "ten": "Phép Thuật Cấm",
     "ten_khac": [
       "Forbidden Magic",
-      "Cấm Thuật"
+      "Cấm Thuật",
+      "Dark Arts"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 127,
@@ -639,37 +676,72 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Nhóm ma thuật hoặc kỹ thuật bị cấm bởi đạo đức, luật pháp, tôn giáo hoặc nguy cơ mất kiểm soát. Trọng tâm là tính bị cấm và cái giá; không phải mọi phép mạnh đều là cấm thuật.",
     "mo_ta": "Loại ma thuật bị cấm vì nguy hiểm hoặc phi đạo đức, thường đòi cái giá lớn như sinh mạng hoặc nhân tính.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phép thuật cấm là những phép mạnh tới mức xã hội quyết định không được dùng chúng. Lý do có thể là đạo đức, hậu quả dây chuyền, hoặc cái giá vượt quá thứ người dùng có quyền trả. Cấm thuật không chỉ nguy hiểm cho nạn nhân; nó còn nguy hiểm cho người thi triển, cho cộng đồng và cho cấu trúc thực tại. Vì vậy nó thường bị giấu trong sách cấm, di tích bị niêm phong hoặc truyền miệng trong bóng tối.\n\nMô-típ này tạo sức hút mạnh vì nó gắn với điều bị cấm đoán. Nhân vật càng tuyệt vọng, cấm thuật càng sáng lên như một lối tắt. Nhưng truyện dùng cấm thuật để nhắc rằng có những lối tắt làm biến dạng chính người chọn chúng."
+      },
+      {
+        "tieu_de": "Lý do bị cấm",
+        "noi_dung": "Một phép thuật bị cấm thường vì một trong ba lý do. Thứ nhất là đạo đức: nó cần hiến tế người, xâm phạm linh hồn, cưỡng ép ý chí hoặc phá hủy nhân tính. Thứ hai là an toàn: nó quá khó kiểm soát, có thể gây ô nhiễm ma lực, mở phong ấn hoặc giết chính người dùng. Thứ ba là chính trị: nó đe dọa trật tự hiện có, nên bị người cầm quyền cấm.\n\nCác lý do này có thể chồng lên nhau. Một cấm thuật có thể vừa tàn nhẫn vừa mạnh, vừa hữu ích vừa bị che giấu vì lý do quyền lực. Vì vậy câu hỏi hay của mô-típ không chỉ là có nên dùng không, mà còn là ai có quyền định nghĩa nó là cấm."
+      },
+      {
+        "tieu_de": "Cái giá & dấu vết",
+        "noi_dung": "Cấm thuật hiếm khi cho sức mạnh miễn phí. Cái giá có thể là tuổi thọ, ký ức, cơ thể bị ăn mòn, linh hồn chai sạn hoặc một khoản nợ với thực thể khác. Có loại đòi hiến tế rõ ràng ngay lúc thi triển. Có loại để lại hậu quả chậm, khiến người dùng tưởng mình đã thoát giá rồi mới trả dần.\n\nDấu vết của cấm thuật cũng là chất liệu kể chuyện tốt. Người dùng có thể mang mắt đổi màu, cơ thể biến dị, mùi tử khí, hoặc bị pháp luật truy lùng. Xã hội sẽ nhìn họ bằng sợ hãi, dù họ dùng cấm thuật để cứu người. Điều đó tạo bi kịch: hành động cứu rỗi và hành động cấm kỵ có thể là cùng một phép."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Không phải phép nào mạnh cũng là cấm thuật. Một phép tấn công lớn nhưng có thể kiểm soát và không đòi hiến tế cấm kỵ thì chỉ là phép mạnh. Phép cấm phải có ranh giới xã hội hoặc siêu nhiên rõ ràng: bị cấm, bị phong ấn, bị trừng phạt hoặc gây ô uế. Ranh giới này giúp mô-típ có trọng lượng.\n\nBiến thể gồm cấm thuật chết, cấm thuật gọi hồn, cấm thuật thao túng tâm trí, cấm thuật thời gian hoặc luyện thành người. Có truyện đặt cấm thuật là điều ác tuyệt đối, có truyện cho thấy nó bị cấm vì người có quyền sợ nó. Dù cách xử lý nào, cấm thuật luôn đại diện cho sức mạnh đi kèm điều không nên đánh đổi."
+      }
+    ],
     "dac_diem": [
-      "Bị cấm sử dụng",
-      "Đòi cái giá lớn",
-      "Có thể phá vỡ quy luật"
+      "Bị cấm bởi đạo đức, luật pháp, tôn giáo hoặc nguy cơ mất kiểm soát",
+      "Đòi cái giá lớn như hiến tế, ăn mòn linh hồn hoặc phản phệ",
+      "Thường bị giấu trong cấm thư, di tích niêm phong hoặc truyền thừa bí mật",
+      "Có thể cứu nguy cấp bách nhưng để lại hậu quả dài hạn",
+      "Dễ tạo tranh cãi về ai có quyền cấm và ai được phép dùng",
+      "Khác phép mạnh thông thường ở ranh giới cấm đoán và cái giá cấm kỵ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Ba lời nguyền không thể tha thứ bị cấm."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Ba Lời Nguyền Không Tha Thứ bị cấm vì tước đoạt ý chí, tra tấn và giết người."
       },
       {
-        "tac_pham": "Fullmetal Alchemist",
-        "chi_tiet": "Thuật luyện kim người là tội ác."
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "Luyện thành người bị cấm và đòi cái giá khủng khiếp, cho thấy ranh giới đạo đức của giả kim."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Cấm thuật đòi hiến tế sinh mạng."
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Nhiều thuật thức nguy hiểm và ràng buộc cấm kỵ đổi sức mạnh bằng cái giá cực lớn."
+      },
+      {
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Tà công pháp, huyết tế và thuật đoạt mệnh bị liệt vào cấm thuật vì ăn mòn nhân tính lẫn thiên đạo."
       }
     ],
-    "bien_the": "Có thể bị cấm vì đạo đức hoặc vì quá nguy hiểm với chính người dùng.",
+    "bien_the": "Có thể là cấm thuật huyết tế, cấm thuật linh hồn, cấm thuật thời gian, cấm thuật hồi sinh hoặc cấm thuật hủy diệt hàng loạt. Mức độ cấm có thể tuyệt đối hoặc chỉ cấm với người thường.",
+    "lien_quan": [
+      "tu-linh-thuat",
+      "ma-thuat",
+      "loi-nguyen",
+      "pha-phong-an",
+      "linh-hon"
+    ],
     "tags": [
-      "phep_cam",
-      "cam_thuat"
+      "cam_thuat",
+      "forbidden_magic",
+      "dark_arts",
+      "ma_thuat"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Forbidden Chekhov's Gun)",
+      "TV Tropes (Dangerous Forbidden Technique)",
+      "Harry Potter",
+      "Fullmetal Alchemist"
+    ]
   },
   {
     "id": "ban-tay-vang",

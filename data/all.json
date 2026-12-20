@@ -13561,9 +13561,9 @@
     "id": "tao-cong",
     "ten": "Tạo Cổng",
     "ten_khac": [
-      "Portal creation",
+      "Portal Creation",
       "Gate",
-      "Mở cổng không gian"
+      "Mở Cổng Không Gian"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 185,
@@ -13572,46 +13572,72 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực tạo lối nối không gian tạm thời hoặc ổn định giữa hai điểm. Trọng tâm là hành động mở cổng có chủ đích; khác Cổng Không Gian như hiện tượng tự nhiên và khác Dịch Chuyển Tức Thời ở chỗ cổng cho nhiều đối tượng đi qua.",
     "mo_ta": "Năng lực mở ra lối nối tức thời giữa hai vị trí hoặc hai không gian. Cổng có thể dùng để di chuyển, tấn công, trốn thoát hoặc kết nối thế giới khác, nhưng thường bị giới hạn bởi tọa độ, năng lượng và độ ổn định.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tạo cổng là năng lực bẻ cong khoảng cách bằng một lối đi do người dùng mở ra. Thay vì tự nhảy qua không gian, người tạo cổng dựng hai miệng nối với nhau: bước vào một bên, xuất hiện ở bên kia. Điểm khác biệt quan trọng là cổng có thể được người khác sử dụng. Một cá nhân có năng lực này có thể trở thành đường rút lui, tuyến hậu cần hoặc mũi đột kích cho cả nhóm.\n\nMô-típ này biến không gian thành vật liệu có thể cắt và khâu. Trong fantasy, cổng có thể là vòng rune phát sáng; trong khoa học viễn tưởng, nó là vết rách được giữ ổn định bằng công nghệ. Dù hình thức nào, tạo cổng luôn mang cảm giác tiện lợi đi kèm rủi ro: mở sai chỗ một chút là thảm họa."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Để mở cổng, người dùng thường cần biết tọa độ đích, có hình ảnh rõ ràng, từng đến nơi đó hoặc có mỏ neo liên kết. Một số hệ chỉ cho mở cổng trong tầm nhìn; hệ khác cho mở xuyên hành tinh nhưng tiêu hao cực lớn. Kích thước cổng cũng là giới hạn quan trọng: cổng nhỏ cho dao, tin nhắn; cổng lớn cho xe, quân đội hoặc quái vật.\n\nĐộ ổn định quyết định mức an toàn. Cổng rung có thể làm lệch hướng, cắt vật thể đang đi qua hoặc đóng sập bất ngờ. Vì vậy người tạo cổng giỏi không chỉ mở được, mà phải giữ được mép cổng sạch, đúng vị trí và đúng thời điểm. Trong chiến đấu, vài giây ổn định là khác biệt giữa giải cứu và tai nạn."
+      },
+      {
+        "tieu_de": "Ứng dụng chiến thuật",
+        "noi_dung": "Tạo cổng cực mạnh về chiến thuật. Người dùng có thể thả đồng đội ra sau lưng địch, mở lối thoát khi bị bao vây, chuyển hàng hóa nặng ngay lập tức hoặc đổi hướng đòn tấn công bằng cách cho nó đi vào một cổng và ra ở chỗ khác. Khi được dùng sáng tạo, cổng biến mọi bề mặt thành cửa.\n\nNhưng chính sự linh hoạt đó khiến nó bị giới hạn bởi luật truyện. Nhiều thế giới đặt ra vùng cấm dịch chuyển, chi phí năng lượng theo khối lượng, hoặc quy tắc không mở cổng vào nơi chưa biết. Ngoài ra, mở cổng đồng nghĩa lộ tuyến: kẻ địch có thể lần theo, xông ngược hoặc chờ sẵn ở đầu bên kia."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Dịch Chuyển Tức Thời là cổng tạo ra lối đi có thể quan sát và dùng chung, còn dịch chuyển là đưa mục tiêu đi thẳng. Ranh giới với Cổng Không Gian là tạo cổng là năng lực chủ động của nhân vật; cổng không gian có thể là hiện tượng tự phát. Ranh giới với Khe Nứt Không Gian nằm ở độ kiểm soát: khe nứt là vết rách nguy hiểm, còn cổng là cấu trúc được mở có chủ đích.\n\nBiến thể gồm cổng hai chiều, cổng một chiều, cổng tĩnh giữ lâu và cổng chớp nhoáng trong chiến đấu. Có bản chỉ nối hai điểm trong cùng thế giới, có bản nối chiều không gian khác. Dù mở rộng tới đâu, bản chất vẫn là quyền tạo ra một cửa đi nơi lẽ ra không có cửa."
+      }
+    ],
     "dac_diem": [
-      "Nối hai điểm không gian bằng một lối đi tức thời",
-      "Có thể dùng cho di chuyển, né đòn, chuyển vật thể",
-      "Rủi ro gồm mất ổn định, cắt vật thể, mở nhầm nơi",
-      "Có thể giới hạn theo khoảng cách, kích thước hoặc số cổng",
-      "Khác dịch chuyển tức thời vì tạo lối đi cho cả người khác"
+      "Mở lối nối tức thời giữa hai vị trí hoặc hai không gian",
+      "Có thể dùng chung cho người, vật và đội hình",
+      "Đòi hỏi tọa độ, mỏ neo, năng lượng hoặc hình ảnh điểm đến",
+      "Rủi ro gồm đóng sập, lệch điểm đến và mở nhầm vị trí",
+      "Mạnh về cơ động, hậu cần, phục kích và cứu hộ",
+      "Khác dịch chuyển ở chỗ tạo lối đi; khác khe nứt ở tính chủ đích"
     ],
     "vi_du": [
       {
         "tac_pham": "Portal (Valve)",
-        "chi_tiet": "Portal gun tạo hai cổng liên kết không gian, biến cơ học cổng thành nền tảng giải đố."
+        "chi_tiet": "Súng tạo cổng nối hai bề mặt thành một lối đi tức thời, biến cơ học portal thành công cụ giải đố và di chuyển."
       },
       {
-        "tac_pham": "Doctor Strange (Marvel Comics)",
-        "chi_tiet": "Sling Ring mở cổng không gian (sparkling portal) để di chuyển giữa địa điểm."
-      },
-      {
-        "tac_pham": "Jump Force / Portal fantasy (ví dụ: Howl's Moving Castle)",
-        "chi_tiet": "Cánh cửa ma thuật của Howl nối tới nhiều địa điểm khác nhau, là dạng cổng không gian trong fantasy."
+        "tac_pham": "Doctor Strange (Marvel)",
+        "chi_tiet": "Sling Ring mở cổng lửa xoáy để di chuyển tức thời giữa các địa điểm đã biết."
       },
       {
         "tac_pham": "Rick and Morty",
-        "chi_tiet": "Portal gun của Rick mở cổng tới các địa điểm và chiều không gian khác nhau."
+        "chi_tiet": "Portal Gun tạo cổng sang nhiều địa điểm và chiều không gian, nhấn mạnh cả tiện lợi lẫn hỗn loạn."
+      },
+      {
+        "tac_pham": "Howl's Moving Castle",
+        "chi_tiet": "Cánh cửa ma thuật nối lâu đài tới nhiều nơi khác nhau, là biến thể fantasy của mạng lưới cổng."
       }
     ],
-    "bien_the": "Cổng hai chiều cố định, cổng một chiều, cổng tạm thời, hoặc cổng nối chiều không gian khác. Một số tác phẩm yêu cầu biết tọa độ/đã từng đến nơi đó.",
+    "bien_the": "Có cổng tạm thời trong chiến đấu, cổng cố định theo mỏ neo, cổng một chiều và cổng liên chiều không gian. Một số hệ cần đã từng đến nơi đích, số khác cần vật dẫn hoặc phép thuật.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "dich-chuyen",
+      "khe-nut-khong-gian",
+      "thoi-gian",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
+      "tao_cong",
       "portal",
-      "cong_khong_gian",
-      "dich_chuyen",
-      "gate"
+      "gate",
+      "khong_gian"
     ],
     "nguon": [
       "TV Tropes (Thinking Up Portals)",
-      "TV Tropes (Portal Network)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực tạo cổng/lối nối không gian. Không bao gồm dịch chuyển tức thời thuần bản thân, tàu vũ trụ hay đường hầm vật lý."
+      "Portal (Valve)",
+      "Doctor Strange",
+      "Rick and Morty"
+    ]
   },
   {
     "id": "xuyen-vat-chat",
@@ -13619,7 +13645,7 @@
     "ten_khac": [
       "Phasing",
       "Intangibility",
-      "Xuyên tường"
+      "Xuyên Tường"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 193,
@@ -13629,54 +13655,80 @@
       "khoa_huyen",
       "sieu_nhien"
     ],
+    "pham_vi": "Năng lực cho phép cơ thể hoặc vật thể xuyên qua vật rắn bằng cách đổi pha, đổi trạng thái tương tác hoặc làm vô hình thể tạm thời. Không gồm dịch chuyển tức thời, tàng hình quang học hay đi qua cửa/cổng không gian.",
     "mo_ta": "Năng lực cho phép cơ thể hoặc vật thể đi xuyên qua vật rắn mà không bị cản trở. Cơ chế thường được giải thích bằng thay đổi trạng thái vật chất, lệch pha không gian hoặc tách rời tương tác phân tử.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Xuyên vật chất là năng lực khiến vật cứng mất quyền cản đường. Tường, sàn, cửa giam hay bẫy vật lý vẫn còn đó, nhưng cơ thể người dùng không còn tương tác với chúng như bình thường. Chỉ một bước là có thể đi qua điều mà người khác phải phá đổ. Đây là năng lực mang lại cảm giác tự do tức thì, đặc biệt trong truyện trốn thoát, do thám và đột nhập.\n\nĐiểm gây tò mò của mô-típ là nó đụng vào trực giác vật lý. Mọi người lớn lên với việc tường là tường. Xuyên vật chất bẻ quy tắc đó ngay trước mắt. Vì vậy nó vừa hữu ích vừa rùng rợn: nếu ai đó có thể bước qua tường nhà bạn, ranh giới riêng tư còn nghĩa là gì?"
+      },
+      {
+        "tieu_de": "Cơ chế & biến thể",
+        "noi_dung": "Truyện thường giải thích xuyên vật chất bằng nhiều cách. Kiểu khoa học giả tưởng cho rằng cơ thể rung hoặc lệch pha để các khoảng trống giữa phân tử không va chạm. Kiểu fantasy cho rằng người dùng hóa bán linh thể. Kiểu siêu nhiên xem đó là trạng thái giữa vật chất và vô hình. Dù lời giải thích khác nhau, cơ chế chơi game của nó thường giống: bật trạng thái xuyên, đi qua vật cản, rồi phải tắt đúng lúc.\n\nBiến thể gồm xuyên toàn thân, xuyên một phần cơ thể, hoặc làm người/vật chạm vào cùng xuyên theo. Có nhân vật chỉ xuyên được vật vô cơ, không xuyên được năng lượng. Có nhân vật có thể cho tay xuyên vào vật rồi bật lại để gây sát thương. Mỗi biến thể đổi mức nguy hiểm rất nhanh."
+      },
+      {
+        "tieu_de": "Ứng dụng & rủi ro",
+        "noi_dung": "Ứng dụng rõ nhất là xâm nhập và thoát hiểm. Nhân vật có thể đi qua nhà tù, tránh bẫy, lọt vào phòng kín hoặc né đòn vật lý bằng cách cho cú đánh xuyên qua người mình. Trong chiến đấu, đây là năng lực gây ức chế: đánh không trúng, nhốt không được. Kẻ dùng nó có thể chọn khi nào mình là vật thể rắn.\n\nRủi ro cũng rất lớn. Nếu năng lực tắt khi đang ở trong tường, kết cục có thể chết ngay. Nếu chỉ xuyên được cơ thể mà không xuyên được quần áo hay không khí, luật thế giới sẽ tạo những tình huống nguy hiểm. Ngoài ra việc đứng trong vật rắn có thể gây mất phương hướng, ngạt hoặc bị tấn công năng lượng. Xuyên vật chất không phải vé miễn phí, mà là canh bạc với thời điểm."
+      },
+      {
+        "tieu_de": "Ranh giới & giới hạn",
+        "noi_dung": "Giới hạn thường là thời gian giữ pha, mức tiêu hao, loại vật chất có thể xuyên và khả năng mang theo đồ. Có hệ cho phép xuyên đất đá nhưng không xuyên được trường lực. Có hệ cho phép rơi xuyên sàn nhưng không thể ngừng giữa vật rắn. Những giới hạn này buộc người dùng phải tính toán nhịp thở của môi trường.\n\nRanh giới với Dịch Chuyển Tức Thời nằm ở đường đi. Xuyên vật chất vẫn đi qua không gian, chỉ không bị cản; dịch chuyển bỏ qua quãng đường. Ranh giới với Tàng hình cũng rõ: tàng hình chỉ giấu hình ảnh, còn xuyên vật chất thay đổi tương tác vật lý. Khi nhân vật thật sự bước qua vật rắn, đó là xuyên vật chất."
+      }
+    ],
     "dac_diem": [
-      "Đi xuyên tường, đất, vật cản hoặc bẫy vật lý",
-      "Có thể chỉ xuyên được bản thân hoặc cả vật mang theo",
-      "Giới hạn thường ở thời gian, độ dày vật chất hoặc mức tiêu hao",
-      "Dễ gặp rủi ro nếu bị kẹt khi hiệu ứng kết thúc",
-      "Một số dị bản cho phép làm đối thủ/vật thể khác xuyên qua"
+      "Cho phép đi qua vật rắn hoặc bỏ qua va chạm vật lý",
+      "Thường dựa trên lệch pha, trạng thái linh thể hoặc biến đổi tương tác vật chất",
+      "Có rủi ro bị kẹt, ngạt hoặc tổn thương khi hiệu ứng kết thúc",
+      "Mạnh trong đột nhập, trốn thoát và né đòn vật lý",
+      "Bị giới hạn bởi thời gian, năng lượng, loại vật chất hoặc vật mang theo",
+      "Khác dịch chuyển và tàng hình ở cơ chế xuyên qua chứ không nhảy/ẩn"
     ],
     "vi_du": [
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Shadowcat (Kitty Pryde) có thể làm bản thân và người chạm vào đi xuyên vật rắn bằng cách lệch pha."
-      },
-      {
-        "tac_pham": "Danny Phantom (Butch Hartman)",
-        "chi_tiet": "Danny dùng khả năng 'intangibility' để xuyên tường và né đòn vật lý."
-      },
-      {
-        "tac_pham": "Harry Potter (J.K. Rowling)",
-        "chi_tiet": "Ma và một số hiệu ứng ma thuật cho phép xuyên vật thể, nhưng là trạng thái tồn tại khác với năng lực chủ động của người sống."
+        "chi_tiet": "Kitty Pryde có thể đi xuyên vật rắn và đưa người khác xuyên theo bằng khả năng lệch pha."
       },
       {
         "tac_pham": "The Flash (DC Comics)",
-        "chi_tiet": "Flash rung phân tử để xuyên vật rắn, liên hệ siêu tốc độ với phasing."
+        "chi_tiet": "Flash rung phân tử để phasing qua vật thể rắn, kết nối xuyên vật chất với kiểm soát dao động."
+      },
+      {
+        "tac_pham": "Danny Phantom",
+        "chi_tiet": "Nhân vật dùng trạng thái nửa ma để xuyên tường và né tấn công vật lý."
+      },
+      {
+        "tac_pham": "JoJo's Bizarre Adventure (Hirohiko Araki)",
+        "chi_tiet": "Một số năng lực Stand cho phép tương tác bất thường với vật thể và bề mặt, khai thác ý niệm đi qua vật cản."
       }
     ],
-    "bien_the": "Có dạng xuyên hoàn toàn, dạng chỉ xuyên một phần cơ thể, và dạng làm vật khác xuyên. Một số hệ thống cấm xuyên vật có ma thuật/điện trường hoặc giới hạn thời gian giữ pha.",
+    "bien_the": "Có dạng xuyên toàn thân, xuyên một phần, cho người khác xuyên theo, hoặc làm vật thể trở nên vô thể chạm. Một số hệ cấm xuyên trường lực, ma thuật hoặc vật sống.",
+    "lien_quan": [
+      "dich-chuyen",
+      "tao-cong",
+      "bien-hinh",
+      "ngoai-cam",
+      "di-nang"
+    ],
     "tags": [
-      "xuyen_tuong",
+      "xuyen_vat_chat",
       "phasing",
       "intangibility",
-      "nang_luc"
+      "xuyen_tuong"
     ],
     "nguon": [
       "TV Tropes (Intangibility)",
-      "Marvel Database (Phasing)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực xuyên vật chất của chủ thể. Không bao gồm dịch chuyển tức thời, tàng hình hay đi qua cửa/cổng không gian."
+      "Marvel Database (Phasing)",
+      "The Flash",
+      "X-Men"
+    ]
   },
   {
     "id": "dieu-khien-bong-toi",
     "ten": "Điều Khiển Bóng Tối",
     "ten_khac": [
-      "Shadow manipulation",
+      "Shadow Manipulation",
       "Umbrakinesis",
-      "Điều khiển bóng"
+      "Điều Khiển Bóng"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 194,
@@ -13686,53 +13738,80 @@
       "kinh_di",
       "sieu_nhien"
     ],
+    "pham_vi": "Năng lực tạo, định hình hoặc điều khiển bóng tối như lực/vật chất có thể tác động vật lý. Không bao gồm chỉ tắt đèn, ẩn trong bóng tối thông thường hay ma thuật hắc ám nói chung nếu không thao túng bóng.",
     "mo_ta": "Năng lực tạo, định hình và điều khiển bóng tối như một vật chất hoặc lực có thể chạm. Bóng tối có thể dùng để ẩn nấp, trói buộc, tấn công, di chuyển hoặc bao phủ không gian.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Điều khiển bóng tối là năng lực biến thứ vốn chỉ là sự thiếu sáng thành công cụ có hình. Bóng dưới chân, bóng của cột trụ hay bóng của chính nhân vật có thể vươn ra, dày lên và nắm lấy vật thể. Trong khoảnh khắc đó, bóng tối không còn là nền cho ánh sáng mà trở thành một vật chất thứ hai của thế giới.\n\nMô-típ này mang vẻ đẹp vừa lặng vừa nguy hiểm. Bóng tối không ồn như lửa, không chói như sét, nhưng nó ở khắp nơi có vật cản ánh sáng. Người dùng nó có thể ẩn mình, bao vây, hoặc tấn công từ góc mà đối thủ không nghĩ tới. Đó là sức mạnh của những thứ bị nhìn lướt qua."
+      },
+      {
+        "tieu_de": "Cách sử dụng",
+        "noi_dung": "Bóng tối có thể được dùng theo nhiều cách. Dạng đơn giản là phủ màn đen để che tầm nhìn và rút lui. Dạng chiến đấu tạo gai, lưỡi dao, xúc tu hoặc bàn tay bóng để trói và đánh. Dạng cơ động cho phép nhân vật chui vào bóng và xuất hiện ở bóng khác. Mỗi cách dùng đòi hỏi mức kiểm soát khác nhau.\n\nSức mạnh thường phụ thuộc vào nguồn bóng. Nơi có nhiều góc tối, đèn yếu hoặc vật cản lớn sẽ có lợi. Ngược lại, ánh sáng mạnh, lửa lớn hoặc môi trường trống trải có thể làm năng lực yếu đi. Vì vậy người điều khiển bóng tối thường phải đọc địa hình như một sát thủ đọc bóng đèn và góc khuất."
+      },
+      {
+        "tieu_de": "Biến thể & cảm giác truyện",
+        "noi_dung": "Có biến thể xem bóng tối như vật chất đen đặc. Có biến thể xem nó là sinh vật, như bóng sống có ý chí riêng. Có biến thể gần với cổng di chuyển, nơi bóng trở thành hành lang. Sự khác nhau này quyết định tông truyện: vật chất đen nghiêng về hành động, sinh vật bóng tối nghiêng về kinh dị, hành lang bóng nghiêng về lén lút.\n\nTrong kinh dị, bóng tối thường mang ý niệm nuốt chửng. Trong siêu anh hùng, nó là công cụ khống chế chiến trường. Trong fantasy, nó có thể gắn với thần chết, nguyền rủa hoặc vương quốc đêm. Dù thế nào, bóng tối luôn tạo cảm giác đối thủ không biết đòn tới từ đâu."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến là ánh sáng mạnh, phạm vi bóng có sẵn, và sự tập trung của người dùng. Bóng tối cũng có thể khó khống chế khi quá lớn, đặc biệt nếu nó mang ý chí riêng. Một số hệ còn quy định bóng tối không gây sát thương trực tiếp mà chỉ trói hoặc che mắt.\n\nRanh giới với Bóng Tối như nguyên tố/khái niệm tự nhiên nằm ở chủ thể điều khiển. Điều khiển bóng tối là năng lực; bóng tối là môi trường hoặc nguyên tố. Ranh giới với ẩn nấp thông thường cũng rõ: đứng trong bóng tối không phải là điều khiển bóng tối. Khi bóng được nắm, kéo, cắt và ra lệnh như công cụ, đó mới là umbrakinesis."
+      }
+    ],
     "dac_diem": [
-      "Tạo xúc tu, vũ khí, màn che hoặc cổng từ bóng tối",
-      "Mạnh hơn ở nơi thiếu sáng, yếu hơn trước ánh sáng mạnh",
-      "Có thể gắn với bóng của chính người dùng hoặc vật thể",
-      "Dùng cho do thám, ám sát, khống chế chiến trường",
-      "Đôi khi liên hệ với ranh giới giữa vật chất và vô hình"
+      "Biến bóng tối thành vật chất hoặc lực có thể điều khiển",
+      "Dùng được để ẩn nấp, trói, tấn công và di chuyển",
+      "Mạnh ở nơi thiếu sáng, yếu hơn khi bị ánh sáng áp đảo",
+      "Có thể gắn với bóng của vật thể, người hoặc sinh vật bóng tối",
+      "Tạo lợi thế bất ngờ nhờ góc khuất và tầm nhìn bị che",
+      "Khác bóng tối tự nhiên ở chỗ có chủ thể ra lệnh và định hình"
     ],
     "vi_du": [
       {
         "tac_pham": "My Hero Academia (Kohei Horikoshi)",
-        "chi_tiet": "Fumikage Tokoyami dùng Dark Shadow, thực thể bóng tối mạnh lên trong bóng tối và khó kiểm soát khi mất kiểm soát."
-      },
-      {
-        "tac_pham": "The Legend of Korra / Avatar universe",
-        "chi_tiet": "Một số linh và kỹ thuật gắn với bóng tối/tinh thần thể hiện bóng tối như môi trường chiến đấu."
-      },
-      {
-        "tac_pham": "Kingdom Hearts (Square Enix)",
-        "chi_tiet": "Heartless và các kỹ năng bóng tối dùng bóng như môi trường di chuyển và tấn công."
+        "chi_tiet": "Dark Shadow của Tokoyami mạnh lên trong bóng tối nhưng khó kiểm soát khi mất cân bằng."
       },
       {
         "tac_pham": "Castlevania",
-        "chi_tiet": "Các nhân vật ma cà rồng/quái vật thường thao túng bóng tối như vũ khí và phương tiện dịch chuyển."
+        "chi_tiet": "Các nhân vật bóng đêm dùng bóng tối để hóa hình, tấn công và áp đảo không gian."
+      },
+      {
+        "tac_pham": "Kingdom Hearts (Square Enix)",
+        "chi_tiet": "Bóng tối được dùng như môi trường di chuyển và là bản chất của nhiều thực thể địch."
+      },
+      {
+        "tac_pham": "Naruto (Nara clan)",
+        "chi_tiet": "Kỹ thuật bóng của tộc Nara bắt và khống chế mục tiêu bằng cách nối bóng, biến bóng thành công cụ chiến thuật."
       }
     ],
-    "bien_the": "Có dạng điều khiển bóng vật lý, dạng triệu hồi sinh vật bóng tối, và dạng hòa mình vào bóng để di chuyển. Điểm yếu phổ biến là ánh sáng mạnh, lửa hoặc phép thánh.",
+    "bien_the": "Có dạng xúc tu/vũ khí bóng, dạng hòa vào bóng để dịch chuyển, dạng triệu hồi sinh vật bóng và dạng nuốt ánh sáng trong một khu vực. Điểm yếu phổ biến là ánh sáng mạnh hoặc năng lượng thánh.",
+    "lien_quan": [
+      "bong-toi",
+      "anh-sang",
+      "ma-ca-rong",
+      "quy",
+      "linh-hon"
+    ],
     "tags": [
       "bong_toi",
-      "umbrakinesis",
       "shadow",
+      "umbrakinesis",
       "nang_luc"
     ],
     "nguon": [
       "TV Tropes (Casting a Shadow)",
-      "TV Tropes (Dark Is Not Evil)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực điều khiển bóng tối như lực/vật chất. Không bao gồm tắt đèn thông thường, tàng hình bằng ánh sáng hay ma thuật hắc ám nói chung nếu không thao túng bóng."
+      "My Hero Academia",
+      "Castlevania",
+      "Naruto"
+    ]
   },
   {
     "id": "tu-linh-thuat",
     "ten": "Tử Linh Thuật",
     "ten_khac": [
       "Necromancy",
-      "Chiêu Hồn Thuật"
+      "Chiêu Hồn Thuật",
+      "Thuật Gọi Xác"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 126,
@@ -13742,44 +13821,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Hệ ma thuật hoặc kỹ thuật tác động lên cái chết, thi thể, linh hồn và xác sống. Trọng tâm là điều khiển/khai thác lực lượng tử vong; không bao gồm chữa trị y khoa hay tang lễ thông thường.",
     "mo_ta": "Ma thuật điều khiển cái chết, triệu hồi người chết và tạo ra undead. Thường bị xem là tà thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tử linh thuật là hệ ma thuật đặt tay vào ranh giới bị cấm: cái chết. Người dùng nó có thể gọi xác sống, sai khiến linh hồn, hút sinh lực, nói chuyện với người chết hoặc biến nghĩa địa thành quân đội. Trong nhiều thế giới, đây không chỉ là một trường phái phép thuật mà còn là dấu hiệu đạo đức nguy hiểm.\n\nSức hút của tử linh thuật nằm ở sự nghịch đảo. Nơi người khác thấy kết thúc, tử linh sư thấy nguyên liệu, ký ức và sức mạnh. Nhưng càng làm chủ cái chết, họ càng dễ đánh mất ranh giới với sự sống. Mô-típ này vì vậy luôn đi cùng câu hỏi: điều gì còn là tôn trọng khi cái chết bị biến thành công cụ?"
+      },
+      {
+        "tieu_de": "Cơ chế & phương thức",
+        "noi_dung": "Tử linh thuật có thể vận hành bằng linh hồn, máu, khế ước, xác chết, hoặc năng lượng tử khí. Có người dùng chú ngữ để kéo linh hồn về trả lời. Có người dựng hài cốt thành chiến binh. Có người khâu thi thể và cấy lõi điều khiển. Dù phương thức khác nhau, điểm chung là cái chết bị mở ra như một hệ thống có thể khai thác.\n\nChi phí của tử linh thuật thường rất nặng. Nó có thể đòi tế phẩm, làm ô nhiễm linh hồn người dùng, hoặc khiến xác sống phản phệ. Một số thế giới phân biệt necromancy trắng và đen: nói chuyện với người chết để tìm sự thật khác với bắt họ phục vụ. Sự phân biệt này giúp mô-típ không chỉ còn là tà ác một màu."
+      },
+      {
+        "tieu_de": "Ứng dụng & vai trò",
+        "noi_dung": "Trong chiến đấu, tử linh sư có lợi thế số lượng. Họ biến kẻ ngã xuống thành quân tiếp viện, khiến chiến trường càng kéo dài càng có lợi cho mình. Ngoài chiến đấu, tử linh thuật còn dùng để truy hỏi người chết, giữ ký ức, bảo vệ mộ phần hoặc nghiên cứu ranh giới linh hồn. Vì vậy không phải mọi tử linh sư đều là phản diện; một số được viết như người gác ranh giới.\n\nTuy nhiên xã hội trong truyện thường không dung nạp. Xác người thân bị gọi dậy là nỗi xúc phạm lớn. Lính chết không biết mệt là nỗi sợ chiến tranh. Sự tiện lợi của tử linh thuật khiến người thường lo rằng hôm nay kẻ chết là công cụ, ngày mai người sống cũng sẽ thành nguyên liệu."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của tử linh thuật nằm ở chất lượng vật chứa, sức mạnh linh hồn và khả năng khống chế. Xác càng hư hại càng khó dùng, linh hồn càng mạnh càng dễ phản kháng. Nhiều hệ cũng đặt giới hạn đạo đức hoặc pháp luật: dùng tử linh thuật có thể bị truy nã, bị thần phạt hoặc làm linh hồn người dùng mục nát.\n\nRanh giới với Hồi Phục và Hồi Sinh cần rõ. Tử linh thuật có thể làm xác đứng dậy, nhưng đó chưa chắc là sống lại như người ban đầu. Nó cũng khác triệu hồi thông thường vì đối tượng thường gắn với chết chóc, hài cốt hoặc linh hồn. Khi cái chết là nguyên liệu và hệ thống vận hành, đó là tử linh thuật."
+      }
+    ],
     "dac_diem": [
-      "Triệu hồi người chết",
-      "Điều khiển undead",
-      "Thường bị xem là tà thuật"
+      "Khai thác cái chết, thi thể, linh hồn hoặc năng lượng tử vong",
+      "Có thể tạo undead, gọi linh, hút sinh lực hoặc truy hỏi người chết",
+      "Thường bị xã hội xem là tà thuật hoặc lĩnh vực cấm kỵ",
+      "Có cái giá về đạo đức, linh hồn người dùng và nguy cơ phản phệ",
+      "Mạnh về chiến tranh tiêu hao vì biến cái chết thành quân số",
+      "Khác hồi sinh ở chỗ thường tạo phục vụ/điều khiển, không trả lại sự sống nguyên vẹn"
     ],
     "vi_du": [
       {
         "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Necromancer điều khiển xác chết."
+        "chi_tiet": "Trường phái Necromancy điều khiển undead, nói chuyện với người chết và thao túng năng lượng sự sống/cái chết."
       },
       {
         "tac_pham": "Diablo",
-        "chi_tiet": "Necromancer triệu hồi quân đoàn xương."
+        "chi_tiet": "Necromancer triệu hồi bộ xương, xác sống và dùng phép thuật tử vong trong chiến đấu."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Tu sĩ tà đạo luyện thi thể."
+        "tac_pham": "Overlord (Kugane Maruyama)",
+        "chi_tiet": "Ainz Ooal Gown dùng phép tử linh quy mô lớn, biến tử linh thuật thành sức mạnh quân sự áp đảo."
+      },
+      {
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Necromancy là nhánh ma thuật gây tranh cãi, gắn với xác sống, linh hồn và cấm thuật ở nhiều vùng."
       }
     ],
-    "bien_the": "Có thể là công cụ trung lập hoặc con đường dẫn tới tha hóa.",
+    "bien_the": "Có thể là chiêu hồn hỏi chuyện, tạo quân đoàn undead, luyện thi, hút sinh lực hoặc necromancy chữa trị hiếm gặp. Một số thế giới chia thành tử linh trắng và đen.",
+    "lien_quan": [
+      "nguoi-chet-troi-day",
+      "quy",
+      "linh-hon",
+      "loi-nguyen",
+      "phep-cam"
+    ],
     "tags": [
       "tu_linh",
-      "necromancy"
+      "necromancy",
+      "undead",
+      "cai_chet"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Necromancy)",
+      "TV Tropes (Necromancer)",
+      "Dungeons & Dragons",
+      "Diablo"
+    ]
   },
   {
     "id": "phep-cam",
     "ten": "Phép Thuật Cấm",
     "ten_khac": [
       "Forbidden Magic",
-      "Cấm Thuật"
+      "Cấm Thuật",
+      "Dark Arts"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 127,
@@ -13789,37 +13904,72 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Nhóm ma thuật hoặc kỹ thuật bị cấm bởi đạo đức, luật pháp, tôn giáo hoặc nguy cơ mất kiểm soát. Trọng tâm là tính bị cấm và cái giá; không phải mọi phép mạnh đều là cấm thuật.",
     "mo_ta": "Loại ma thuật bị cấm vì nguy hiểm hoặc phi đạo đức, thường đòi cái giá lớn như sinh mạng hoặc nhân tính.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phép thuật cấm là những phép mạnh tới mức xã hội quyết định không được dùng chúng. Lý do có thể là đạo đức, hậu quả dây chuyền, hoặc cái giá vượt quá thứ người dùng có quyền trả. Cấm thuật không chỉ nguy hiểm cho nạn nhân; nó còn nguy hiểm cho người thi triển, cho cộng đồng và cho cấu trúc thực tại. Vì vậy nó thường bị giấu trong sách cấm, di tích bị niêm phong hoặc truyền miệng trong bóng tối.\n\nMô-típ này tạo sức hút mạnh vì nó gắn với điều bị cấm đoán. Nhân vật càng tuyệt vọng, cấm thuật càng sáng lên như một lối tắt. Nhưng truyện dùng cấm thuật để nhắc rằng có những lối tắt làm biến dạng chính người chọn chúng."
+      },
+      {
+        "tieu_de": "Lý do bị cấm",
+        "noi_dung": "Một phép thuật bị cấm thường vì một trong ba lý do. Thứ nhất là đạo đức: nó cần hiến tế người, xâm phạm linh hồn, cưỡng ép ý chí hoặc phá hủy nhân tính. Thứ hai là an toàn: nó quá khó kiểm soát, có thể gây ô nhiễm ma lực, mở phong ấn hoặc giết chính người dùng. Thứ ba là chính trị: nó đe dọa trật tự hiện có, nên bị người cầm quyền cấm.\n\nCác lý do này có thể chồng lên nhau. Một cấm thuật có thể vừa tàn nhẫn vừa mạnh, vừa hữu ích vừa bị che giấu vì lý do quyền lực. Vì vậy câu hỏi hay của mô-típ không chỉ là có nên dùng không, mà còn là ai có quyền định nghĩa nó là cấm."
+      },
+      {
+        "tieu_de": "Cái giá & dấu vết",
+        "noi_dung": "Cấm thuật hiếm khi cho sức mạnh miễn phí. Cái giá có thể là tuổi thọ, ký ức, cơ thể bị ăn mòn, linh hồn chai sạn hoặc một khoản nợ với thực thể khác. Có loại đòi hiến tế rõ ràng ngay lúc thi triển. Có loại để lại hậu quả chậm, khiến người dùng tưởng mình đã thoát giá rồi mới trả dần.\n\nDấu vết của cấm thuật cũng là chất liệu kể chuyện tốt. Người dùng có thể mang mắt đổi màu, cơ thể biến dị, mùi tử khí, hoặc bị pháp luật truy lùng. Xã hội sẽ nhìn họ bằng sợ hãi, dù họ dùng cấm thuật để cứu người. Điều đó tạo bi kịch: hành động cứu rỗi và hành động cấm kỵ có thể là cùng một phép."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Không phải phép nào mạnh cũng là cấm thuật. Một phép tấn công lớn nhưng có thể kiểm soát và không đòi hiến tế cấm kỵ thì chỉ là phép mạnh. Phép cấm phải có ranh giới xã hội hoặc siêu nhiên rõ ràng: bị cấm, bị phong ấn, bị trừng phạt hoặc gây ô uế. Ranh giới này giúp mô-típ có trọng lượng.\n\nBiến thể gồm cấm thuật chết, cấm thuật gọi hồn, cấm thuật thao túng tâm trí, cấm thuật thời gian hoặc luyện thành người. Có truyện đặt cấm thuật là điều ác tuyệt đối, có truyện cho thấy nó bị cấm vì người có quyền sợ nó. Dù cách xử lý nào, cấm thuật luôn đại diện cho sức mạnh đi kèm điều không nên đánh đổi."
+      }
+    ],
     "dac_diem": [
-      "Bị cấm sử dụng",
-      "Đòi cái giá lớn",
-      "Có thể phá vỡ quy luật"
+      "Bị cấm bởi đạo đức, luật pháp, tôn giáo hoặc nguy cơ mất kiểm soát",
+      "Đòi cái giá lớn như hiến tế, ăn mòn linh hồn hoặc phản phệ",
+      "Thường bị giấu trong cấm thư, di tích niêm phong hoặc truyền thừa bí mật",
+      "Có thể cứu nguy cấp bách nhưng để lại hậu quả dài hạn",
+      "Dễ tạo tranh cãi về ai có quyền cấm và ai được phép dùng",
+      "Khác phép mạnh thông thường ở ranh giới cấm đoán và cái giá cấm kỵ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Ba lời nguyền không thể tha thứ bị cấm."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Ba Lời Nguyền Không Tha Thứ bị cấm vì tước đoạt ý chí, tra tấn và giết người."
       },
       {
-        "tac_pham": "Fullmetal Alchemist",
-        "chi_tiet": "Thuật luyện kim người là tội ác."
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "Luyện thành người bị cấm và đòi cái giá khủng khiếp, cho thấy ranh giới đạo đức của giả kim."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Cấm thuật đòi hiến tế sinh mạng."
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Nhiều thuật thức nguy hiểm và ràng buộc cấm kỵ đổi sức mạnh bằng cái giá cực lớn."
+      },
+      {
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Tà công pháp, huyết tế và thuật đoạt mệnh bị liệt vào cấm thuật vì ăn mòn nhân tính lẫn thiên đạo."
       }
     ],
-    "bien_the": "Có thể bị cấm vì đạo đức hoặc vì quá nguy hiểm với chính người dùng.",
+    "bien_the": "Có thể là cấm thuật huyết tế, cấm thuật linh hồn, cấm thuật thời gian, cấm thuật hồi sinh hoặc cấm thuật hủy diệt hàng loạt. Mức độ cấm có thể tuyệt đối hoặc chỉ cấm với người thường.",
+    "lien_quan": [
+      "tu-linh-thuat",
+      "ma-thuat",
+      "loi-nguyen",
+      "pha-phong-an",
+      "linh-hon"
+    ],
     "tags": [
-      "phep_cam",
-      "cam_thuat"
+      "cam_thuat",
+      "forbidden_magic",
+      "dark_arts",
+      "ma_thuat"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Forbidden Chekhov's Gun)",
+      "TV Tropes (Dangerous Forbidden Technique)",
+      "Harry Potter",
+      "Fullmetal Alchemist"
+    ]
   },
   {
     "id": "ban-tay-vang",

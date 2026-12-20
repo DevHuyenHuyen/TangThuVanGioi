@@ -2703,13 +2703,13 @@
     "so_trong_nhom": 25,
     "ma_ho_so": "№185NL25",
     "tags": [
+      "tao_cong",
       "portal",
-      "cong_khong_gian",
-      "dich_chuyen",
-      "gate"
+      "gate",
+      "khong_gian"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "xuyen-vat-chat",
@@ -2719,13 +2719,13 @@
     "so_trong_nhom": 26,
     "ma_ho_so": "№193NL26",
     "tags": [
-      "xuyen_tuong",
+      "xuyen_vat_chat",
       "phasing",
       "intangibility",
-      "nang_luc"
+      "xuyen_tuong"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dieu-khien-bong-toi",
@@ -2736,12 +2736,12 @@
     "ma_ho_so": "№194NL27",
     "tags": [
       "bong_toi",
-      "umbrakinesis",
       "shadow",
+      "umbrakinesis",
       "nang_luc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "tu-linh-thuat",
@@ -2752,10 +2752,12 @@
     "ma_ho_so": "№126HE8",
     "tags": [
       "tu_linh",
-      "necromancy"
+      "necromancy",
+      "undead",
+      "cai_chet"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "phep-cam",
@@ -2765,11 +2767,13 @@
     "so_trong_nhom": 9,
     "ma_ho_so": "№127HE9",
     "tags": [
-      "phep_cam",
-      "cam_thuat"
+      "cam_thuat",
+      "forbidden_magic",
+      "dark_arts",
+      "ma_thuat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ban-tay-vang",
