@@ -15,45 +15,80 @@
       "khoa_huyen",
       "sieu_nhien"
     ],
+    "pham_vi": "Năng lực siêu nhiên của cá nhân hoặc nhóm nhỏ, có thể bẩm sinh, thức tỉnh hoặc do biến đổi gây ra. Khác hệ thống phép thuật học thuật chung và khác kỹ năng game chỉ tồn tại như cơ chế giao diện.",
     "mo_ta": "Năng lực siêu nhiên bẩm sinh hoặc thức tỉnh, thường xuất hiện sau tận thế hoặc trong thế giới siêu anh hùng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dị năng là năng lực siêu nhiên gắn trực tiếp với một cá nhân. Người có dị năng có thể bắn lửa, đọc suy nghĩ, dịch chuyển, chữa lành hay bẻ cong kim loại mà không cần nghi lễ phức tạp như ma thuật cổ điển. Điểm quan trọng là năng lực này thường được xem như một phần của con người đó: bẩm sinh, thức tỉnh hoặc xuất hiện sau một biến cố.\n\nMô-típ dị năng phổ biến trong truyện siêu anh hùng, khoa học viễn tưởng và mạt thế. Nó tạo ra câu hỏi xã hội rất nhanh: người có dị năng là tài sản, anh hùng, mối nguy hay công dân bình thường? Chỉ cần một tỷ lệ nhỏ người thức tỉnh dị năng, trật tự cũ đã phải viết lại luật."
+      },
+      {
+        "tieu_de": "Nguồn gốc & cách thức tỉnh",
+        "noi_dung": "Dị năng có thể đến từ đột biến gen, thí nghiệm, phơi nhiễm năng lượng lạ, tai nạn hoặc thức tỉnh trong khủng hoảng. Nguồn gốc quyết định giọng của câu chuyện. Dị năng bẩm sinh tạo câu chuyện về khác biệt và kỳ thị; dị năng do thí nghiệm tạo câu chuyện về trách nhiệm khoa học; dị năng thức tỉnh sau tận thế tạo câu chuyện về phân tầng sinh tồn.\n\nCơ chế kích hoạt cũng khác nhau. Có người dùng dị năng như bản năng, có người cần tập trung, có người phải trả giá bằng thể lực hoặc cảm xúc. Nhiều tác phẩm đặt giới hạn rõ để tránh sức mạnh vô hạn: dùng quá mức sẽ chảy máu mũi, kiệt sức, mất kiểm soát hoặc rút ngắn tuổi thọ."
+      },
+      {
+        "tieu_de": "Phân loại & xã hội",
+        "noi_dung": "Dị năng có thể chia theo tác dụng: tấn công, phòng thủ, hỗ trợ, cảm giác, điều khiển, biến đổi cơ thể. Nhưng điều thú vị hơn là cách xã hội phân loại người sở hữu chúng. Một dị năng chữa bệnh có thể được tôn trọng; một dị năng đọc ký ức có thể bị xa lánh. Cùng là siêu năng, nhưng giá trị xã hội hoàn toàn khác.\n\nKhi số lượng người có dị năng tăng lên, tổ chức quản lý sẽ xuất hiện: học viện, cơ quan đăng ký, quân đội dị năng, hoặc thị trường mua bán năng lực. Từ đây dị năng không còn là câu chuyện cá nhân. Nó trở thành hạ tầng quyền lực, với luật, chứng chỉ, tội phạm và phong trào phản kháng."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Dị năng cần giới hạn để giữ kịch tính. Giới hạn có thể là phạm vi, thời gian, điều kiện kích hoạt, tài nguyên cơ thể hoặc điểm mù tâm lý. Một nhân vật mạnh nhưng không thể dùng năng lực khi hoảng loạn sẽ thú vị hơn một nhân vật không có điểm yếu. Giới hạn cũng giúp các dị năng khác nhau tương tác chiến thuật với nhau.\n\nRanh giới với Kỹ Năng nằm ở nguồn gốc và cách thể hiện. Kỹ năng thường thuộc hệ thống có tên và quy tắc rõ; dị năng thường là năng lực cá nhân gắn với cơ thể hoặc bản chất nhân vật. Ranh giới với Phép Thuật Nguyên Tố cũng tương tự: dị năng có thể giống phép, nhưng không nhất thiết dựa trên hệ ma thuật học thuật chung."
+      }
+    ],
     "dac_diem": [
-      "Bẩm sinh hoặc thức tỉnh",
-      "Đa dạng loại",
-      "Có thể mạnh lên theo cấp"
+      "Gắn trực tiếp với cá nhân, mang tính bẩm sinh hoặc thức tỉnh",
+      "Đa dạng từ chiến đấu, hỗ trợ đến cảm giác và biến đổi",
+      "Thường có điều kiện kích hoạt và cái giá cơ thể/tâm lý",
+      "Dễ tạo phân tầng xã hội, đăng ký và quản lý nhà nước",
+      "Có thể đến từ đột biến, thí nghiệm, tai nạn hoặc biến cố thế giới",
+      "Khác kỹ năng hệ thống và phép thuật học thuật ở nguồn gốc cá nhân"
     ],
     "vi_du": [
       {
-        "tac_pham": "X-Men",
-        "chi_tiet": "Dị nhân sinh ra với năng lực đột biến."
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Dị nhân mang năng lực đột biến bẩm sinh, làm nổ ra câu hỏi về kỳ thị và chung sống."
       },
       {
-        "tac_pham": "My Hero Academia",
-        "chi_tiet": "Hầu hết con người sở hữu dị năng."
+        "tac_pham": "My Hero Academia (Kohei Horikoshi)",
+        "chi_tiet": "Quirk trở thành hiện tượng xã hội phổ biến, có trường đào tạo, luật và hệ anh hùng chuyên nghiệp."
+      },
+      {
+        "tac_pham": "Akira (Katsuhiro Otomo)",
+        "chi_tiet": "Dị năng gắn với thí nghiệm và sức mạnh tâm linh vượt kiểm soát, đe dọa cả thành phố."
       },
       {
         "tac_pham": "Nhiều web novel mạt thế",
-        "chi_tiet": "Người sống sót thức tỉnh dị năng."
+        "chi_tiet": "Người sống sót thức tỉnh dị năng sau thảm họa và bị phân hạng để tổ chức đội săn quái."
       }
     ],
-    "bien_the": "Có thể là món quà, lời nguyền hoặc kết quả của thí nghiệm.",
+    "bien_the": "Có thể là dị năng bẩm sinh, thức tỉnh sau thảm họa, do thí nghiệm hoặc do vật phẩm kích hoạt. Một số thế giới coi dị năng là bệnh, số khác coi là tiến hóa.",
+    "lien_quan": [
+      "thuc-tinh",
+      "thuc-tinh-toan-cau",
+      "sieu-suc-manh",
+      "dot-bien-gen",
+      "ngoai-cam"
+    ],
     "tags": [
       "di_nang",
+      "superpower",
+      "esper",
       "sieu_nhien"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Superpower)",
+      "TV Tropes (Differently Powered Individual)",
+      "X-Men",
+      "My Hero Academia"
+    ]
   },
   {
     "id": "trieu-hoi",
     "ten": "Triệu Hồi",
     "ten_khac": [
       "Summoning",
-      "Gọi Hồn"
+      "Gọi Hồn",
+      "Triệu Hồi Thú"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 115,
@@ -62,45 +97,80 @@
       "fantasy",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực hoặc nghi thức gọi sinh vật, linh hồn, vũ khí hay thực thể từ nơi khác đến phục vụ mục đích nhất định. Trọng tâm là quan hệ gọi - đáp và điều kiện khế ước/điều khiển.",
     "mo_ta": "Năng lực gọi sinh vật, linh hồn hoặc thực thể từ nơi khác đến chiến đấu hoặc phục vụ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Triệu hồi là hành động gọi một thực thể từ nơi khác đến hiện trường. Thực thể đó có thể là linh thú, anh linh, ác quỷ, tinh linh hay một món vũ khí có ý chí. Điểm khiến mô-típ này hấp dẫn là sức mạnh không đến từ chính cơ thể người triệu hồi, mà từ mối quan hệ giữa người gọi và kẻ được gọi.\n\nTrong fantasy, triệu hồi tạo cảm giác thế giới rộng hơn một bản đồ. Nếu có thể gọi thứ gì đó đến, vậy nó đang ở đâu trước đó? Nó có tự nguyện không? Nó đòi lại gì? Chỉ một phép triệu hồi cũng đủ mở ra địa ngục, linh giới, chiều không gian khác hoặc ký ức lịch sử."
+      },
+      {
+        "tieu_de": "Khế ước & điều kiện",
+        "noi_dung": "Triệu hồi hiếm khi miễn phí. Người dùng cần vòng tròn, chân danh, vật dẫn, tế phẩm, mana hoặc một khế ước. Khế ước càng rõ thì quan hệ càng ổn định: ai ra lệnh, giới hạn thời gian, phần thưởng, hình phạt khi phản bội. Nhiều câu chuyện đặt vòng triệu hồi như hợp đồng pháp lý, chỉ khác là bên vi phạm có thể chết ngay.\n\nCũng có loại triệu hồi cưỡng ép. Khi đó thực thể bị kéo đến trái ý muốn và sẽ tìm cách phản kháng. Đây là nguồn xung đột rất tốt: triệu hồi thành công chưa chắc là kiểm soát thành công. Một sinh vật mạnh bị gọi sai cách có thể biến người triệu hồi thành nạn nhân đầu tiên."
+      },
+      {
+        "tieu_de": "Vai trò trong chiến đấu & câu chuyện",
+        "noi_dung": "Trong chiến đấu, triệu hồi cho phép một nhân vật thay đổi vai trò rất nhanh. Họ có thể gọi thú cận chiến, tinh linh trinh sát, tường xương phòng thủ hoặc một anh linh cầm vũ khí đặc biệt. Sức mạnh của triệu hồi sư nằm ở lựa chọn và phối hợp, không chỉ ở sức đánh trực tiếp.\n\nNgoài chiến đấu, triệu hồi còn dùng để tìm kiến thức, giao dịch với thế lực khác hoặc mở tuyến liên lạc giữa các cõi. Có tác phẩm biến triệu hồi sư thành nhà ngoại giao của những thế giới không chạm nhau. Vì vậy mô-típ này có thể đi từ hành động đến thần bí, chính trị hoặc kinh dị."
+      },
+      {
+        "tieu_de": "Rủi ro & ranh giới",
+        "noi_dung": "Rủi ro lớn nhất của triệu hồi là gọi nhầm thứ. Một ký hiệu sai, một cái tên sai, một mức giá không trả nổi đều có thể mở đường cho thực thể nguy hiểm. Ngoài ra còn có rủi ro lệ thuộc: nếu chiến thuật của nhân vật phụ thuộc hoàn toàn vào sinh vật được gọi, họ sẽ sụp đổ khi khế ước bị phá.\n\nRanh giới với Cổng Không Gian nằm ở tính chủ đích và đối tượng. Triệu hồi thường nhắm tới một thực thể hoặc nhóm thực thể cụ thể theo nghi thức; cổng không gian là lối đi giữa các nơi. Ranh giới với hồi sinh cũng cần rõ: gọi một linh hồn đến hiện diện không đồng nghĩa đưa người chết trở lại sống hoàn toàn."
+      }
+    ],
     "dac_diem": [
-      "Gọi sinh vật hoặc thực thể",
-      "Cần vật dẫn hoặc khế ước",
-      "Có thể mất kiểm soát"
+      "Gọi thực thể từ nơi khác đến bằng nghi thức, kỹ năng hoặc khế ước",
+      "Cần điều kiện như chân danh, vật dẫn, mana hoặc tế phẩm",
+      "Quan hệ giữa người gọi và thực thể có thể hợp tác hoặc cưỡng ép",
+      "Cho phép đa dạng vai trò: chiến đấu, trinh sát, phòng thủ, giao tiếp",
+      "Rủi ro gồm gọi nhầm, mất kiểm soát và bị khế ước phản phệ",
+      "Khác Cổng Không Gian ở chỗ nhắm tới thực thể cụ thể, có chủ đích"
     ],
     "vi_du": [
       {
-        "tac_pham": "Fate",
-        "chi_tiet": "Pháp sư triệu hồi anh linh để chiến đấu."
+        "tac_pham": "Fate/stay night (Type-Moon)",
+        "chi_tiet": "Pháp sư triệu hồi Anh Linh thông qua Chén Thánh và quan hệ Master-Servant."
       },
       {
-        "tac_pham": "Naruto",
-        "chi_tiet": "Triệu hồi linh thú và người chết."
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Thuật triệu hồi gọi linh thú bằng khế ước máu, đổi lấy sự hỗ trợ trong chiến đấu."
+      },
+      {
+        "tac_pham": "Pokémon",
+        "chi_tiet": "Cơ chế gọi sinh vật ra chiến đấu là dạng đại chúng hóa của mô-típ triệu hồi/hợp tác với thực thể khác."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Triệu hồi quỷ hoặc linh thú theo khế ước."
+        "chi_tiet": "Triệu hồi sư ký khế ước với tinh linh hoặc quỷ, đánh đổi tài nguyên để mượn sức mạnh."
       }
     ],
-    "bien_the": "Có thể an toàn nếu có khế ước hoặc cực kỳ nguy hiểm nếu triệu hồi thứ không kiểm soát được.",
+    "bien_the": "Có thể là triệu hồi linh thú, anh linh, ác quỷ, vũ khí hay quân đoàn. Một số hệ dựa vào khế ước bình đẳng, số khác dựa vào cưỡng ép và ràng buộc.",
+    "lien_quan": [
+      "khe-uoc",
+      "golem",
+      "ma-thuat",
+      "cong-khong-gian",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
       "trieu_hoi",
-      "khe_uoc"
+      "summon",
+      "khe_uoc",
+      "linh_thu"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Summon Magic)",
+      "Fate/stay night",
+      "Naruto",
+      "Pokémon"
+    ]
   },
   {
     "id": "dich-chuyen",
     "ten": "Dịch Chuyển Tức Thời",
     "ten_khac": [
       "Teleportation",
-      "Không Gian Di Chuyển"
+      "Không Gian Di Chuyển",
+      "Độn Thổ"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 116,
@@ -110,38 +180,72 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực hoặc kỹ thuật đưa mục tiêu từ vị trí này sang vị trí khác gần như tức thời mà không đi qua quãng đường giữa. Khác Cổng Không Gian ở chỗ đây là hành động di chuyển, không nhất thiết tạo lối đi cố định cho nhiều bên.",
     "mo_ta": "Năng lực di chuyển tức thời giữa hai vị trí mà không đi qua khoảng cách trung gian.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dịch chuyển tức thời là khả năng cắt bỏ quãng đường. Nhân vật đang ở đây, khoảnh khắc sau đã ở nơi khác, không cần băng qua cầu, đường hay bầu trời. Trong fantasy đó có thể là phép thuật; trong khoa học viễn tưởng có thể là công nghệ dịch chuyển vật chất. Dù cơ chế nào, hiệu quả cốt lõi là làm khoảng cách mất quyền lực.\n\nMô-típ này rất mạnh vì nó chạm vào mọi mặt của truyện: chiến đấu, trốn chạy, ám sát, hậu cần, thương mại. Một thế giới có dịch chuyển tức thời sẽ thiết kế thành phố, chiến tranh và tội phạm khác hoàn toàn. Bức tường chỉ hữu ích khi kẻ địch còn phải đi vòng qua nó."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Dịch chuyển có thể hoạt động theo tọa độ, điểm mốc, vật dẫn, tầm nhìn hoặc ký ức vị trí. Có bản yêu cầu người dùng đã từng đến nơi đó; có bản cho phép nhảy tới nơi nhìn thấy; có bản cần cổng hoặc mỏ neo cố định. Những điều kiện này rất quan trọng vì chúng quyết định độ mạnh. Dịch chuyển tự do tuyệt đối gần như không có điểm chặn.\n\nChi phí sử dụng cũng là phần tạo cân bằng. Người dùng có thể tốn mana lớn, cần thời gian hồi, chỉ mang được trọng lượng giới hạn, hoặc bị chóng mặt sau khi tới nơi. Một số hệ còn có rủi ro lệch tọa độ: dịch chuyển hụt vài mét có thể cứu mạng, nhưng hụt vào vật rắn thì thảm họa."
+      },
+      {
+        "tieu_de": "Ứng dụng chiến thuật",
+        "noi_dung": "Trong chiến đấu, dịch chuyển tạo ra nhịp bất ngờ. Nhân vật có thể né đòn vào đúng khoảnh khắc, xuất hiện sau lưng đối thủ, cứu đồng đội khỏi vùng nguy hiểm hoặc đưa mục tiêu quan trọng ra khỏi trận địa. Người có dịch chuyển không cần mạnh nhất về sức đấm; họ mạnh vì luôn chọn được vị trí.\n\nNgoài chiến đấu, dịch chuyển thay đổi hậu cần. Tin tức, thuốc men, đội phản ứng nhanh hay vật phẩm quý có thể đến ngay lập tức. Nhưng điều đó cũng làm an ninh khó hơn. Ám sát, trộm cắp và vượt ngục trở thành bài toán khác khi không còn phải đi qua cửa. Vì vậy xã hội có dịch chuyển thường phải phát minh phép cấm dịch chuyển, khóa không gian hoặc mỏ neo bảo vệ."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn hay gặp là khoảng cách, khối lượng, số người đi cùng, thời gian hồi và vùng cấm. Những giới hạn này giữ cho địa lý vẫn còn ý nghĩa. Nếu ai cũng dịch chuyển mọi lúc, thế giới sẽ mất cảm giác hành trình. Truyện hay thường dùng giới hạn để buộc nhân vật chọn lúc nào đáng phải nhảy.\n\nRanh giới với Cổng Không Gian là ở hình thức. Dịch chuyển là năng lực/kỹ thuật đưa mục tiêu đi; cổng là cấu trúc hoặc vết nối mà người khác có thể đi qua. Một người có thể dịch chuyển mà không tạo cổng cho ai. Còn cổng dù đứng yên vẫn là địa điểm chiến lược nhiều bên tranh giành."
+      }
+    ],
     "dac_diem": [
-      "Di chuyển tức thời",
-      "Cần tọa độ hoặc vật dẫn",
-      "Có thể nguy hiểm nếu sai sót"
+      "Di chuyển tức thời giữa hai vị trí, bỏ qua quãng đường trung gian",
+      "Thường cần tọa độ, mỏ neo, tầm nhìn hoặc vật dẫn",
+      "Có chi phí như mana, tải trọng, hồi chiêu hoặc rủi ro sai lệch",
+      "Mạnh trong né đòn, tập kích, cứu hộ và hậu cần",
+      "Thường bị khống chế bởi vùng cấm hoặc khóa không gian",
+      "Khác Cổng Không Gian vì là hành động di chuyển, không phải lối đi cố định"
     ],
     "vi_du": [
       {
+        "tac_pham": "Nightcrawler (X-Men)",
+        "chi_tiet": "Khả năng dịch chuyển tức thời cho phép xuất hiện và biến mất trong chiến đấu cận chiến."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Độn thổ và khóa cảng là các dạng dịch chuyển có quy tắc, vật dẫn và rủi ro riêng."
+      },
+      {
+        "tac_pham": "Jumper (Steven Gould)",
+        "chi_tiet": "Nhân vật có thể nhảy tức thời giữa các địa điểm, tạo lợi thế lớn lẫn vấn đề đạo đức và an ninh."
+      },
+      {
         "tac_pham": "Star Trek",
-        "chi_tiet": "Máy dịch chuyển vận chuyển người và vật."
-      },
-      {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Độn thổ và khóa cảng dịch chuyển tức thời."
-      },
-      {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư dịch chuyển qua cổng hoặc phép thuật."
+        "chi_tiet": "Máy dịch chuyển đưa nhân vật qua khoảng cách bằng công nghệ, biến việc vận chuyển thành thao tác kỹ thuật."
       }
     ],
-    "bien_the": "Có thể bị chặn, sai lệch hoặc gây tổn thương khi dùng.",
+    "bien_the": "Có thể là dịch chuyển tự thân, dịch chuyển nhóm, dịch chuyển theo mỏ neo, hoặc hoán đổi vị trí. Một số bản yêu cầu nhìn thấy đích, số khác cần dấu ấn đã đặt trước.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "khe-nut-khong-gian",
+      "thoi-gian",
+      "he-thong-cap-do",
+      "ky-nang"
+    ],
     "tags": [
       "dich_chuyen",
-      "khong_gian"
+      "teleport",
+      "khong_gian",
+      "di_chuyen"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Teleportation)",
+      "TV Tropes (Teleportation)",
+      "Harry Potter",
+      "X-Men"
+    ]
   },
   {
     "id": "ngoai-cam",

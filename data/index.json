@@ -2282,10 +2282,12 @@
     "ma_ho_so": "№112HE6",
     "tags": [
       "khi",
-      "noi_luc"
+      "noi_luc",
+      "chakra",
+      "nang_luong"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "di-nang",
@@ -2296,10 +2298,12 @@
     "ma_ho_so": "№113NL1",
     "tags": [
       "di_nang",
+      "superpower",
+      "esper",
       "sieu_nhien"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "phep-nguyen-to",
@@ -2310,10 +2314,12 @@
     "ma_ho_so": "№114HE7",
     "tags": [
       "nguyen_to",
-      "ma_thuat"
+      "elemental_magic",
+      "phep_thuat",
+      "khac_che"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "trieu-hoi",
@@ -2324,10 +2330,12 @@
     "ma_ho_so": "№115NL2",
     "tags": [
       "trieu_hoi",
-      "khe_uoc"
+      "summon",
+      "khe_uoc",
+      "linh_thu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dich-chuyen",
@@ -2338,10 +2346,12 @@
     "ma_ho_so": "№116NL3",
     "tags": [
       "dich_chuyen",
-      "khong_gian"
+      "teleport",
+      "khong_gian",
+      "di_chuyen"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ngoai-cam",

@@ -419,7 +419,8 @@
     "ten_khac": [
       "Qi",
       "Nội Lực",
-      "Chakra"
+      "Chakra",
+      "Ki"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 112,
@@ -428,43 +429,79 @@
       "huyen_huyen",
       "fantasy"
     ],
+    "pham_vi": "Năng lượng sống nội tại được tu luyện, lưu chuyển hoặc bộc phát để cường hóa thân thể và thi triển kỹ thuật. Không đồng nhất với mana thuần phép thuật hay năng lượng máy móc.",
     "mo_ta": "Năng lượng sống bên trong cơ thể, dùng để cường hóa thân thể hoặc thi triển kỹ thuật. Phổ biến trong võ hiệp và tu tiên.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Khí là năng lượng sống chảy bên trong cơ thể và có thể được rèn luyện thành sức mạnh. Trong võ hiệp, tiên hiệp và nhiều tác phẩm fantasy Á Đông, khí không chỉ là nhiên liệu cho chiêu thức; nó là cầu nối giữa thân thể, ý chí và thế giới. Người biết vận khí có thể đánh mạnh hơn, chạy nhanh hơn, chịu đau tốt hơn hoặc phóng năng lượng ra ngoài.\n\nMô-típ này hấp dẫn vì nó gắn sức mạnh với kỷ luật. Khí không tự dưng đầy lên mãi mãi. Muốn có nó, nhân vật phải hít thở, luyện thế, tĩnh tâm, mở kinh mạch hoặc tích lũy qua năm tháng. Vì vậy khí thường đại diện cho con đường tự rèn mình, khác với việc nhận sức mạnh từ một món quà ngẫu nhiên."
+      },
+      {
+        "tieu_de": "Vận hành & kỹ thuật",
+        "noi_dung": "Khí thường được mô tả như dòng chảy đi qua kinh mạch, đan điền hoặc các huyệt đạo. Khi vận hành đúng, nó tăng lực cơ bắp, làm sắc giác quan và giúp cơ thể chịu được va đập. Khi vận hành sai, nó có thể gây tẩu hỏa, nội thương hoặc bùng nổ ngược. Cơ chế này tạo ra giới hạn rõ: sức mạnh đến từ kiểm soát, không chỉ từ số lượng.\n\nKỹ thuật dùng khí rất đa dạng. Có người dùng khí để cường hóa nắm đấm, có người truyền khí vào kiếm, có người bắn luồng khí từ xa, có người dùng để chữa thương hoặc trấn áp độc. Những tên gọi như nội lực, chân khí, chakra hay ki có khác biệt văn hóa, nhưng đều giữ ý niệm cốt lõi là năng lượng sống có thể dẫn truyền."
+      },
+      {
+        "tieu_de": "Rèn luyện & giới hạn",
+        "noi_dung": "Để tăng khí, nhân vật thường phải luyện công pháp, ngồi thiền, ăn uống điều độ, dùng dược liệu hoặc giao đấu thực chiến. Quá trình này chậm và đòi hỏi thân thể thích nghi. Một người hấp thụ quá nhiều khí có thể nứt kinh mạch; một người ép đột phá khi chưa vững có thể mất căn bản. Vì vậy khí luôn đi kèm nguy cơ tự hại.\n\nGiới hạn của khí còn nằm ở thể trạng và tâm tính. Người nóng nảy dễ vận khí lệch, người bị thương khó dẫn khí, người kiệt sức sẽ cạn nguồn. Trong chiến đấu, cao thủ phải tính từng luồng khí: dùng quá nhiều cho một đòn có thể thắng ngay, nhưng cũng có thể hết sức trước khi trận đấu kết thúc. Sự tiết chế là một phần của sức mạnh."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Khí gần với mana nhưng không giống hẳn. Mana thường được trình bày như tài nguyên phép thuật, có thể đo bằng thanh năng lượng và dùng cho kỹ năng hệ thống. Khí thường gắn với cơ thể, hơi thở, kinh mạch và võ học. Một số thế giới trộn hai thứ này, nhưng khi câu chuyện nhấn vào nội công và rèn thân, khí là cách gọi phù hợp hơn.\n\nBiến thể gồm nội lực võ hiệp, chân khí tu tiên, chakra trong ninja fantasy, ki trong chiến đấu cường độ cao. Cũng có dị bản khí thiên nhiên, sát khí hoặc khí y thuật. Dù tên khác nhau, mô-típ khí luôn đặt câu hỏi: cơ thể con người có thể đi xa tới đâu nếu biết điều khiển nguồn sống bên trong?"
+      }
+    ],
     "dac_diem": [
-      "Năng lượng sống nội tại",
-      "Cường hóa thân thể",
-      "Có thể dẫn truyền hoặc phóng ra"
+      "Năng lượng sống nội tại gắn với thân thể và ý chí",
+      "Có thể cường hóa cơ thể, vũ khí hoặc phóng ra ngoài",
+      "Đòi hỏi luyện tập, công pháp và kiểm soát nhịp thở/tâm trí",
+      "Dùng sai có thể gây nội thương, tẩu hỏa hoặc kiệt sức",
+      "Tạo phong cách chiến đấu tiết chế và tính toán tài nguyên",
+      "Khác mana ở chỗ thường gắn võ học, kinh mạch và thân thể"
     ],
     "vi_du": [
       {
-        "tac_pham": "Võ hiệp",
-        "chi_tiet": "Cao thủ dùng nội lực để đánh xa."
+        "tac_pham": "Truyện Kim Dung",
+        "chi_tiet": "Nội lực là nền tảng của võ học, quyết định khả năng vận kình, khinh công và nội thương."
       },
       {
-        "tac_pham": "Naruto",
-        "chi_tiet": "Chakra là năng lượng dùng cho nhẫn thuật."
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Ki là năng lượng chiến đấu có thể cảm nhận, bộc phát và phóng thành đòn năng lượng."
       },
       {
-        "tac_pham": "Dragon Ball",
-        "chi_tiet": "Ki là năng lượng chiến đấu."
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Chakra kết hợp năng lượng thể chất và tinh thần để thi triển nhẫn thuật, thể thuật và ảo thuật."
+      },
+      {
+        "tac_pham": "Nhiều truyện tu tiên",
+        "chi_tiet": "Chân khí lưu chuyển trong kinh mạch, là bước nền cho tu luyện và đột phá cảnh giới."
       }
     ],
-    "bien_the": "Có thể gọi là khí, chakra, ki hoặc nội lực tùy tác phẩm.",
+    "bien_the": "Có thể gọi là nội lực, chân khí, chakra, ki hoặc linh khí tùy truyền thống. Một số bản thiên võ học thực chiến, số khác thiên tu tiên hoặc chữa trị.",
+    "lien_quan": [
+      "tu-luyen",
+      "mana",
+      "can-bang",
+      "linh-hon",
+      "thien-kiep"
+    ],
     "tags": [
       "khi",
-      "noi_luc"
+      "noi_luc",
+      "chakra",
+      "nang_luong"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Qi)",
+      "TV Tropes (Ki Manipulation)",
+      "Dragon Ball",
+      "Naruto"
+    ]
   },
   {
     "id": "phep-nguyen-to",
     "ten": "Phép Thuật Nguyên Tố",
     "ten_khac": [
-      "Elemental Magic"
+      "Elemental Magic",
+      "Ma Pháp Nguyên Tố"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 114,
@@ -473,38 +510,72 @@
       "fantasy",
       "huyen_huyen"
     ],
+    "pham_vi": "Hệ ma thuật phân loại và vận hành sức mạnh theo các nguyên tố như lửa, nước, gió, đất, sét, băng, ánh sáng, bóng tối. Trọng tâm là cơ chế nguyên tố và quan hệ khắc chế/cộng hưởng.",
     "mo_ta": "Ma thuật điều khiển các nguyên tố như lửa, nước, gió, đất, ánh sáng và bóng tối. Thường có hệ thống khắc chế lẫn nhau.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phép thuật nguyên tố là cách thế giới fantasy biến thiên nhiên thành ngữ pháp của ma thuật. Thay vì coi phép thuật là một khối mơ hồ, hệ thống này chia sức mạnh theo lửa, nước, gió, đất và các nguyên tố mở rộng. Người dùng phép không chỉ học câu thần chú, mà học cách tương tác với một chất của thế giới.\n\nSức hấp dẫn của mô-típ nằm ở sự dễ hiểu nhưng giàu biến thể. Người đọc nhanh chóng nắm được lửa nóng, nước chảy, đất bền, gió nhanh. Từ nền tảng đó, tác phẩm có thể xây ra chiến thuật, văn hóa, nghề nghiệp và cả chính trị. Một vương quốc ven biển sẽ coi trọng thủy thuật khác với một sa mạc coi trọng hỏa và phong."
+      },
+      {
+        "tieu_de": "Khắc chế & cộng hưởng",
+        "noi_dung": "Hệ nguyên tố thường đi kèm quan hệ khắc chế. Nước dập lửa, đất chặn gió, sét nguy hiểm trong môi trường ẩm. Những quy tắc này tạo cảm giác logic và giúp trận chiến có nhịp tính toán. Nhưng hệ hay không chỉ dừng ở kéo búa bao. Nguyên tố còn có thể cộng hưởng: lửa và gió tạo bão lửa, nước và lạnh tạo băng, đất và kim loại tạo phòng thủ.\n\nKhắc chế cũng không nên tuyệt đối. Một pháp sư lửa giỏi có thể thắng thủy sư nếu biết kiểm soát hơi nước, tầm nhìn và nhiệt độ. Nhờ vậy nguyên tố là khung chiến thuật, không phải công thức cứng. Môi trường, trình độ và sáng tạo của người dùng luôn có chỗ can thiệp."
+      },
+      {
+        "tieu_de": "Học tập & thiên phú",
+        "noi_dung": "Nhiều thế giới cho mỗi người có tương thích nguyên tố khác nhau. Có người sinh ra hợp lửa, có người chỉ cảm được đất, có người hiếm hoi dùng được nhiều hệ. Thiên phú này quyết định con đường học tập, nhưng không phải lúc nào cũng khóa chết tương lai. Một số truyện cho phép luyện nguyên tố yếu bằng công cụ, ma trận hoặc khế ước.\n\nViệc học phép nguyên tố thường đòi hỏi cảm nhận, hình dung và điều tiết mana. Pháp sư phải hiểu tính chất của nguyên tố: lửa cần kiểm soát bốc cháy, nước cần dòng chảy, đất cần độ ổn định. Khi vượt giới hạn, phản phệ có thể xảy ra: bỏng, đuối, tê liệt hay mất thăng bằng. Ma thuật vì thế vẫn bám vào quy luật vật chất của chính nguyên tố."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Phép thuật nguyên tố là một hệ thống ma thuật, không phải mọi dị năng có hình ảnh lửa nước đều thuộc về nó. Nếu sức mạnh đến từ hệ học thuật, mana và quy tắc nguyên tố rõ ràng, đó là phép nguyên tố. Nếu nó chỉ là năng lực cá nhân bẩm sinh không dựa trên lý thuyết nguyên tố chung, có thể gần dị năng hơn.\n\nBiến thể rất rộng: bốn nguyên tố cổ điển, ngũ hành, hoặc mở rộng tới sét, băng, kim loại, ánh sáng, bóng tối, thực vật. Một số thế giới thêm nguyên tố hiếm như không gian hay thời gian, nhưng cần luật rõ để không phá cân bằng. Dù mở rộng thế nào, cốt lõi vẫn là dùng tính chất của nguyên tố để tạo sức mạnh."
+      }
+    ],
     "dac_diem": [
-      "Điều khiển nguyên tố",
-      "Có hệ khắc chế",
-      "Có thể kết hợp thành dạng mạnh hơn"
+      "Phân loại ma thuật theo nguyên tố tự nhiên hoặc siêu nhiên",
+      "Có quan hệ khắc chế, cộng hưởng và ảnh hưởng bởi môi trường",
+      "Thiên phú nguyên tố định hình lối xây dựng nhân vật",
+      "Đòi hỏi mana, cảm nhận và kiểm soát tính chất của nguyên tố",
+      "Dễ mở rộng từ bốn nguyên tố lên nhiều hệ hiếm",
+      "Khác dị năng đơn lẻ ở chỗ có hệ thống và quy tắc chung"
     ],
     "vi_du": [
       {
         "tac_pham": "Avatar: The Last Airbender",
-        "chi_tiet": "Bốn hệ nguyên tố và khả năng điều khiển."
+        "chi_tiet": "Bốn hệ ngự thuật nước, đất, lửa, khí tạo thành một hệ nguyên tố rõ ràng về phong cách và triết lý."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư chuyên một hoặc nhiều nguyên tố."
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Ngũ hành chakra và các kết hợp nguyên tố tạo ra chiến thuật khắc chế và kỹ năng biến thể."
       },
       {
-        "tac_pham": "Game nhập vai",
-        "chi_tiet": "Nguyên tố khắc chế lẫn nhau trong chiến đấu."
+        "tac_pham": "Fairy Tail (Hiro Mashima)",
+        "chi_tiet": "Nhiều pháp sư dùng ma thuật nguyên tố đặc thù, từ lửa và băng đến sét và ánh sáng."
+      },
+      {
+        "tac_pham": "Genshin Impact / fantasy RPG",
+        "chi_tiet": "Các phản ứng nguyên tố cho thấy cách cộng hưởng tạo chiều sâu chiến đấu hơn khắc chế đơn giản."
       }
     ],
-    "bien_the": "Có thể chỉ có bốn nguyên tố cổ điển hoặc mở rộng nhiều hệ.",
+    "bien_the": "Có thể theo bốn nguyên tố cổ điển, ngũ hành hoặc bảng nguyên tố mở rộng. Một số hệ cho phép lai nguyên tố, số khác giới hạn nghiêm ngặt theo thiên phú.",
+    "lien_quan": [
+      "mana",
+      "ma-thuat",
+      "lua",
+      "bong-toi",
+      "anh-sang"
+    ],
     "tags": [
       "nguyen_to",
-      "ma_thuat"
+      "elemental_magic",
+      "phep_thuat",
+      "khac_che"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Classical element)",
+      "TV Tropes (Elemental Powers)",
+      "Avatar: The Last Airbender",
+      "Naruto"
+    ]
   },
   {
     "id": "tu-linh-thuat",
