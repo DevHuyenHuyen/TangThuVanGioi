@@ -3109,10 +3109,12 @@
     "ma_ho_so": "№143VP11",
     "tags": [
       "linh_hon",
-      "vat_chua"
+      "horcrux",
+      "vat_chua",
+      "bat_tu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "cong-dich-chuyen",
@@ -3122,11 +3124,13 @@
     "so_trong_nhom": 12,
     "ma_ho_so": "№144VP12",
     "tags": [
-      "cong",
-      "dich_chuyen"
+      "cong_dich_chuyen",
+      "portal",
+      "gate",
+      "di_chuyen"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "thuoc-truong-sinh",
@@ -3137,10 +3141,12 @@
     "ma_ho_so": "№145VP13",
     "tags": [
       "thuoc",
-      "truong_sinh"
+      "truong_sinh",
+      "elixir",
+      "bat_tu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "di-vat-co-dai",
@@ -3151,10 +3157,12 @@
     "ma_ho_so": "№146VP14",
     "tags": [
       "di_vat",
-      "co_dai"
+      "co_dai",
+      "relic",
+      "khao_co"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "vu-khi-huy-diet",
@@ -3165,10 +3173,12 @@
     "ma_ho_so": "№147VP15",
     "tags": [
       "vu_khi",
+      "doomsday",
+      "superweapon",
       "huy_diet"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "an-phong-an",

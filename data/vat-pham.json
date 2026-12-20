@@ -833,45 +833,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Vật chứa dùng để giam giữ linh hồn, mảnh linh hồn hoặc sinh mạng của một thực thể. Không dùng cho quan tài/thùng chứa thông thường không có yếu tố linh hồn hay phép thuật.",
     "mo_ta": "Vật chứa mảnh linh hồn, giúp chủ nhân tránh chết hoặc lưu giữ sinh mạng. Thường phải phá hủy tất cả mới giết được chủ nhân.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bình chứa linh hồn là vật phẩm biến sự sống thành thứ có thể tách ra và giấu đi. Thay vì giữ linh hồn trong cơ thể, một phần bản thể bị nhốt vào bình, hộp, trang sức, búp bê hay di vật. Chừng nào vật chứa còn nguyên, chủ nhân có thể thoát chết, hồi sinh, hoặc tồn tại dưới dạng tàn linh. Món đồ nhỏ bé bỗng trở thành mỏ neo của một mạng sống.\n\nMô-típ này đáng sợ vì nó đảo lộn trực giác về cái chết. Giết cơ thể không còn đủ. Muốn kết thúc mối nguy, nhân vật phải tìm đúng vật chứa, hiểu luật ràng buộc và phá hủy nó đúng cách. Sự sợ hãi chuyển từ đối thủ trước mặt sang một bí mật được giấu ở nơi khác."
+      },
+      {
+        "tieu_de": "Cơ chế & cái giá",
+        "noi_dung": "Có hai hướng phổ biến. Hướng tà ác chia linh hồn ra để trốn chết, thường đòi nghi lễ bẩn, giết chóc hoặc tổn hại nhân tính. Hướng trung tính hơn dùng vật chứa để tạm giữ linh hồn bị thương, phong ấn quỷ, hoặc bảo vệ sự sống trước khi có thân xác mới. Dù mục đích khác nhau, cơ chế đều dựa trên một ý tưởng: linh hồn có thể được neo vào vật chất.\n\nCái giá của việc tách linh hồn thường rất lớn. Chủ nhân có thể mất cảm xúc, trở nên bất ổn, hoặc phụ thuộc vào vật chứa. Nếu vật chứa bị đánh cắp, họ rơi vào thế bị khống chế. Nếu vật chứa bị hỏng, mảnh linh hồn có thể tan biến. Vì vậy thứ hứa hẹn trường sinh cũng là điểm yếu chí mạng."
+      },
+      {
+        "tieu_de": "Kịch tính truyện",
+        "noi_dung": "Bình chứa linh hồn tạo cấu trúc truyện rất mạnh. Nhân vật chính không chỉ cần đánh bại phản diện mà phải đi săn các mỏ neo sự sống. Mỗi vật chứa là một nhiệm vụ, một bí ẩn và một mảnh ghép về quá khứ kẻ địch. Người xem được thấy phản diện mạnh tới đâu qua thứ hắn chọn để giấu linh hồn mình.\n\nVật phẩm này cũng đặt câu hỏi đạo đức. Nếu một người xấu chia linh hồn thành nhiều mảnh, hắn còn là một người hay là tập hợp những mảnh vụn? Nếu một người tốt tạm gửi linh hồn vào vật chứa để sống tiếp, ranh giới với tà thuật nằm ở đâu? Chính vùng xám đó khiến mô-típ không chỉ là mẹo bất tử."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Vật Phẩm Hệ Thống hay trang bị phép thường nằm ở thứ được chứa bên trong: linh hồn/sinh mệnh, không chỉ năng lượng. Ranh giới với Phong Ấn là phong ấn nhốt đối tượng nguy hiểm lại, còn bình chứa linh hồn thường phục vụ việc duy trì tồn tại của chính chủ thể hoặc lưu giữ linh hồn.\n\nBiến thể gồm horcrux, phách khí, đèn linh hồn, bình giam quỷ, quan tài huyết tộc hay trứng tái sinh. Có loại phải phá hủy vật chứa để giết chủ nhân, có loại chỉ cần giải phóng linh hồn. Dù thế nào, món đồ này luôn biến vật chất thành nơi trú ẩn của bản thể."
+      }
+    ],
     "dac_diem": [
-      "Chứa mảnh linh hồn",
-      "Giúp tránh chết",
-      "Phải phá hủy tất cả để diệt chủ nhân"
+      "Chứa linh hồn, mảnh linh hồn hoặc mỏ neo sinh mệnh của một thực thể",
+      "Có thể giúp chủ nhân tránh chết, tái sinh hoặc tồn tại tạm thời",
+      "Tạo điểm yếu bí mật: phá vật chứa có thể phá chủ thể",
+      "Thường gắn với tà thuật, hiến tế hoặc cái giá nhân tính",
+      "Dễ trở thành mục tiêu truy tìm trong cốt truyện",
+      "Khác phong ấn thuần túy ở mục đích neo giữ sự tồn tại"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Trường sinh linh giá giữ mảnh linh hồn Voldemort."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Trường Sinh Linh Giá chứa mảnh linh hồn Voldemort, buộc phe chính diện phải tìm và phá hủy từng món."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư giấu mạng sống trong vật phẩm."
+        "tac_pham": "The Picture of Dorian Gray (Oscar Wilde)",
+        "chi_tiet": "Bức chân dung giữ dấu vết mục rữa và tội lỗi của Dorian, như một vật chứa sinh mệnh biến dạng."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Linh hồn bị giam trong bình và trở nên độc ác."
+        "tac_pham": "Văn hóa dân gian về phách/linh khí",
+        "chi_tiet": "Linh hồn hoặc phách được gắn vào vật giữ, bùa hộ mệnh hay nơi trú, tạo nền cho mô-típ vật chứa."
+      },
+      {
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Ma tu giấu mệnh hồn trong pháp bảo để phòng thân, biến bảo vật thành bí mật sống còn."
       }
     ],
-    "bien_the": "Có thể là nghi lễ tà ác hoặc công cụ trung lập.",
+    "bien_the": "Có thể là bình, hộp, nhẫn, bùa, đèn, bức tranh hay quái trứng. Một số chứa toàn bộ linh hồn, số khác chỉ chứa một mảnh để trốn chết.",
+    "lien_quan": [
+      "linh-hon",
+      "loi-nguyen",
+      "bat-tu",
+      "quy",
+      "phong-an"
+    ],
     "tags": [
       "linh_hon",
-      "vat_chua"
+      "horcrux",
+      "vat_chua",
+      "bat_tu"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Soul Jar)",
+      "Wikipedia (Horcrux)",
+      "Harry Potter",
+      "The Picture of Dorian Gray"
+    ]
   },
   {
     "id": "cong-dich-chuyen",
     "ten": "Cổng Dịch Chuyển",
     "ten_khac": [
       "Portal Device",
-      "Cổng Thần"
+      "Cổng Thần",
+      "Gate Device"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 144,
@@ -880,44 +915,80 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Thiết bị, kiến trúc hoặc cánh cổng cố định/di động tạo ra lối dịch chuyển giữa hai địa điểm hay thế giới. Trọng tâm là vật thể/công trình tạo cổng; khác năng lực Tạo Cổng thuần chủ thể.",
     "mo_ta": "Thiết bị hoặc cánh cổng cố định cho phép di chuyển tức thời giữa hai địa điểm hoặc hai thế giới.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cổng dịch chuyển là hạ tầng của sự vượt khoảng cách. Thay vì mỗi người tự có năng lực không gian, thế giới xây ra một cánh cổng: bước vào là tới nơi khác. Nó có thể là vòng đá cổ, cánh cửa máy móc, trạm dịch chuyển quân sự hay cổng phép nối hai vương quốc. Khi cổng tồn tại, địa lý bị viết lại.\n\nMô-típ này quan trọng vì nó biến dịch chuyển thành tài nguyên xã hội. Ai kiểm soát cổng sẽ kiểm soát thương mại, quân đội, di cư và cả chiến tranh. Một cánh cửa có thể đáng giá hơn cả một pháo đài."
+      },
+      {
+        "tieu_de": "Cơ chế vận hành",
+        "noi_dung": "Cổng dịch chuyển thường cần địa chỉ đích, năng lượng, chìa khóa hoặc điều kiện kích hoạt. Cổng công nghệ có thể dùng tọa độ và nguồn điện khổng lồ. Cổng phép thuật có thể cần rune, máu, pha lê hoặc lời mở. Dù theo hệ nào, cổng đều phải trả lời câu hỏi: nó nối tới đâu, mở khi nào, và ai được đi qua.\n\nKiểu thiết kế cũng rất đa dạng. Có cổng cố định nối hai điểm lâu dài, có cổng mạng lưới nhiều trạm, có cổng di động nhưng dễ hỏng. Mỗi lựa chọn tạo luật khác nhau. Cổng cố định tạo tuyến chiến lược; cổng di động tạo nhiệm vụ đánh cắp hoặc bảo vệ thiết bị."
+      },
+      {
+        "tieu_de": "Tác động thế giới",
+        "noi_dung": "Một mạng cổng dịch chuyển có thể làm đế chế bành trướng nhanh, khiến thành phố xa xôi thành hàng xóm, hoặc biến biên giới thành trò đùa. Nhưng nó cũng tạo điểm yếu tập trung. Phá một trạm là cắt một tuyến. Chiếm một cổng là mở đường cho cả quân đoàn. Vì vậy cổng dịch chuyển thường là mục tiêu quân sự số một.\n\nỞ mức cá nhân, cổng dịch chuyển mang cảm giác kỳ diệu rất rõ. Nhân vật bước qua khung cửa bình thường và thấy bầu trời khác. Cảnh tượng đó gói gọn sức hấp dẫn của fantasy và sci-fi: khoảng cách lớn nhất bị rút gọn còn một bước chân."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Tạo Cổng nằm ở chủ thể. Tạo Cổng là năng lực mở lối; Cổng Dịch Chuyển là vật phẩm/công trình có thể được vận hành, chiếm giữ hoặc phá hủy. Ranh giới với Cổng Không Gian nằm ở tính nhân tạo/cố định: hồ sơ này nhấn vào thiết bị hoặc cổng được dựng lên.\n\nBiến thể gồm stargate, cổng đá rune, vòng teleport, cửa thần, trạm nhảy điểm. Một số cổng nối hai nơi cố định, số khác quay số nhiều điểm đến. Khi lối đi giữa các nơi được đặt trong một vật thể/cấu trúc cụ thể, đó là cổng dịch chuyển."
+      }
+    ],
     "dac_diem": [
-      "Di chuyển tức thời",
-      "Cố định hoặc di động",
-      "Có thể cần năng lượng để hoạt động"
+      "Là vật thể hoặc công trình tạo lối dịch chuyển có thể vận hành",
+      "Biến dịch chuyển thành hạ tầng, tài nguyên và mục tiêu chiến lược",
+      "Có thể cố định, mạng lưới hoặc di động tùy thiết kế",
+      "Thường cần năng lượng, địa chỉ, chìa khóa hoặc điều kiện kích hoạt",
+      "Tạo rủi ro tập trung khi bị chiếm, phá hoặc mở nhầm điểm đến",
+      "Khác Tạo Cổng ở chỗ là công cụ/cấu trúc, không phải năng lực cá nhân"
     ],
     "vi_du": [
       {
-        "tac_pham": "Stargate",
-        "chi_tiet": "Cổng không gian nối các hành tinh."
+        "tac_pham": "Stargate (1994 / franchise)",
+        "chi_tiet": "Stargate là cánh cổng cổ kết nối các hành tinh bằng hệ địa chỉ, trở thành biểu tượng cổng dịch chuyển sci-fi."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+        "tac_pham": "Minecraft (Mojang)",
+        "chi_tiet": "Nether Portal là cổng do người chơi dựng để nối hai khu vực/thế giới theo quy tắc cố định."
       },
       {
-        "tac_pham": "Game",
-        "chi_tiet": "Cổng dịch chuyển giữa các khu vực."
+        "tac_pham": "Howl's Moving Castle",
+        "chi_tiet": "Cánh cửa ma thuật dẫn tới nhiều địa điểm khác nhau, là dạng cổng dịch chuyển trong fantasy."
+      },
+      {
+        "tac_pham": "Nhiều game RPG",
+        "chi_tiet": "Cổng teleport giữa thị trấn và hầm ngục giúp thiết kế thế giới rộng nhưng vẫn dễ đi lại."
       }
     ],
-    "bien_the": "Có thể là công nghệ hoặc phép thuật.",
+    "bien_the": "Có thể là cổng đá cổ, trạm nhảy công nghệ, vòng tròn dịch chuyển, cửa thần hoặc cặp gương liên kết. Mạng cổng có thể công cộng, quân sự hoặc bị cấm.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "dich-chuyen",
+      "tao-cong",
+      "khe-nut-khong-gian",
+      "thoi-gian"
+    ],
     "tags": [
-      "cong",
-      "dich_chuyen"
+      "cong_dich_chuyen",
+      "portal",
+      "gate",
+      "di_chuyen"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Cool Gate)",
+      "Stargate",
+      "Minecraft",
+      "Howl's Moving Castle"
+    ]
   },
   {
     "id": "thuoc-truong-sinh",
     "ten": "Thuốc Trường Sinh",
     "ten_khac": [
       "Elixir of Life",
-      "Thuốc Bất Tử"
+      "Thuốc Bất Tử",
+      "Trường Sinh Dược"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 145,
@@ -926,44 +997,80 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Thuốc, tiên dược hoặc chất lỏng huyền thoại hứa hẹn kéo dài sự sống, trẻ hóa hoặc bất tử. Không dùng cho thuốc chữa bệnh thông thường hay công nghệ y tế khoa học hiện thực.",
     "mo_ta": "Chất lỏng huyền thoại ban sự sống vĩnh cửu hoặc chữa lành mọi bệnh. Thường là mục tiêu của kẻ khao khát bất tử.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thuốc trường sinh là lời hứa đóng chai. Chỉ một ngụm, nhân vật có thể thoát khỏi bệnh tật, già nua hoặc cái chết. Vì nó gói giấc mơ lớn nhất của con người vào một vật phẩm nhỏ, trường sinh dược gần như luôn trở thành mục tiêu tranh đoạt. Ai giữ nó sẽ nắm thứ mà vua chúa, tướng quân và pháp sư đều thèm muốn.\n\nMô-típ này tồn tại lâu trong thần thoại và giả kim vì nó nói thẳng vào nỗi sợ mất đi. Nhưng hầu như mọi câu chuyện hay đều không cho thứ thuốc này miễn phí. Trường sinh không chỉ là thêm năm tháng; nó là kéo dài mọi hệ quả của việc tiếp tục sống."
+      },
+      {
+        "tieu_de": "Cách hoạt động",
+        "noi_dung": "Thuốc trường sinh có thể hoạt động theo nhiều kiểu. Có loại chữa lành mọi bệnh rồi dừng lão hóa. Có loại phải uống định kỳ để duy trì sự sống. Có loại chỉ ngăn chết già nhưng không ngăn bị giết. Có loại tái tạo cơ thể nhưng giữ nguyên ký ức đau đớn. Sự khác nhau này quyết định nó là phước hay nguyền.\n\nNguồn gốc thuốc cũng quan trọng. Nó có thể đến từ Đá Hiền Triết, tiên quả, thần dược, máu hiếm hoặc công thức cấm. Khi nguồn gốc bẩn, câu chuyện đặt câu hỏi: uống nó là cứu mình hay là chấp nhận một chuỗi cái giá giấu sau sự sống kéo dài?"
+      },
+      {
+        "tieu_de": "Hệ quả xã hội & cá nhân",
+        "noi_dung": "Một người có thuốc trường sinh sẽ lập tức trở thành dị thường chính trị. Triều đình muốn chiếm, kẻ thù muốn phá, người thân muốn chia. Trường sinh dược vì vậy hiếm khi tạo hòa bình; nó tạo ra cuộc săn. Ở quy mô lớn, nếu thuốc bị phổ biến, xã hội phải đối mặt với dân số không chết, tài nguyên cạn và quyền lực đóng băng.\n\nỞ cấp cá nhân, sống mãi có thể là hình phạt. Nhân vật chứng kiến người mình yêu già đi, thấy triều đại đổi thay và mất ý nghĩa thời gian. Thuốc trường sinh biến câu hỏi từ \"làm sao để không chết?\" thành \"sống lâu như vậy để làm gì?\". Đây là nơi mô-típ vượt khỏi phần thưởng đơn giản."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Đá Hiền Triết là đá có thể là nguồn tạo ra trường sinh dược, còn thuốc trường sinh là sản phẩm/tiên dược được dùng trực tiếp. Ranh giới với Bất Tử nằm ở cơ chế: bất tử là trạng thái; thuốc trường sinh là phương tiện đạt hoặc duy trì trạng thái đó.\n\nBiến thể gồm tiên đan, elixir, nước sống, thuốc trẻ hóa và liều bất tử duy nhất. Có bản phải uống định kỳ, có bản chỉ cần một lần. Dù là phước hay nguyền, trường sinh dược luôn đại diện cho giao kèo giữa sự sống và cái giá của nó."
+      }
+    ],
     "dac_diem": [
-      "Ban sự sống vĩnh cửu",
-      "Chữa lành mọi bệnh",
-      "Có thể có tác dụng phụ"
+      "Dược phẩm huyền thoại hứa hẹn trường sinh, trẻ hóa hoặc chữa lành tuyệt đối",
+      "Thường khan hiếm và trở thành mục tiêu tranh đoạt",
+      "Có thể cần uống định kỳ hoặc chỉ có một liều duy nhất",
+      "Kéo theo hệ quả xã hội như bất ổn quyền lực và chiến tranh",
+      "Thường đi kèm tác dụng phụ, điều kiện hoặc cái giá đạo đức",
+      "Khác Bất Tử (trạng thái) và Đá Hiền Triết (nguồn/di vật)"
     ],
     "vi_du": [
       {
-        "tac_pham": "Giả kim thuật",
-        "chi_tiet": "Thuốc trường sinh từ Đá Hiền Triết."
+        "tac_pham": "Truyền thuyết giả kim",
+        "chi_tiet": "Elixir of Life gắn với Đá Hiền Triết, hứa hẹn sự sống kéo dài và chữa lành mọi bệnh."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thuốc bất tử là mục tiêu tranh đoạt."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Thuốc trường sinh do Đá Hiền Triết tạo ra giúp Nicolas Flamel sống nhiều thế kỷ nhưng phải dùng liên tục."
       },
       {
-        "tac_pham": "Thần thoại",
-        "chi_tiet": "Tiên dược ban sự sống vĩnh cửu."
+        "tac_pham": "Thần thoại Trung Hoa",
+        "chi_tiet": "Tiên dược trường sinh là mục tiêu của các bậc vua chúa và đạo sĩ, thường gắn với cả hi vọng lẫn tai họa."
+      },
+      {
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Trường sinh đan trở thành bảo vật khiến tông môn và cường giả khai chiến."
       }
     ],
-    "bien_the": "Có thể là phước lành hoặc lời nguyền kéo dài đau khổ.",
+    "bien_the": "Có thể là elixir, tiên đan, nước suối bất tử, quả thần dược hoặc thuốc trẻ hóa. Một số bản cho bất tử thật, số khác chỉ kéo dài tuổi thọ có giới hạn.",
+    "lien_quan": [
+      "bat-tu",
+      "da-hien-triet",
+      "tu-luyen",
+      "thien-dao",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
       "thuoc",
-      "truong_sinh"
+      "truong_sinh",
+      "elixir",
+      "bat_tu"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Elixir of life)",
+      "TV Tropes (Immortality Inducer)",
+      "Harry Potter",
+      "Chinese mythology"
+    ]
   },
   {
     "id": "di-vat-co-dai",
     "ten": "Di Vật Cổ Đại",
     "ten_khac": [
       "Ancient Relic",
-      "Cổ Vật"
+      "Cổ Vật",
+      "Relic"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 146,
@@ -973,44 +1080,80 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Vật phẩm còn sót lại từ nền văn minh, thời đại hoặc thế lực cổ đại đã biến mất, mang công nghệ/phép thuật hoặc bí mật vượt bối cảnh hiện tại. Không dùng cho đồ cổ thông thường không có năng lực hay vai trò cốt truyện.",
     "mo_ta": "Vật phẩm từ nền văn minh đã biến mất, mang công nghệ hoặc phép thuật vượt thời đại. Thường là chìa khóa của bí mật lớn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Di vật cổ đại là bằng chứng rằng thế giới từng có một thứ gì đó lớn hơn hiện tại. Nó có thể là mảnh máy móc ngoài hiểu biết, bức tượng biết cử động, chìa khóa mở thành phố chôn vùi hoặc vũ khí của một nền văn minh đã biến mất. Khi nhân vật chạm vào nó, họ không chỉ nhặt được đồ; họ chạm vào lịch sử bị quên.\n\nMô-típ này mạnh ở cảm giác vượt thời đại. Di vật khiến người hiện tại nhận ra mình không phải đỉnh cao duy nhất. Trước họ từng có những người khác, thông minh hơn, tàn bạo hơn hoặc bí ẩn hơn. Cổ vật là mảnh vỡ còn sót lại của câu chuyện đó."
+      },
+      {
+        "tieu_de": "Chức năng trong cốt truyện",
+        "noi_dung": "Di vật cổ đại thường là chìa khóa. Nó mở phong ấn, kích hoạt cổng, giải mã bản đồ, gọi thức tỉnh công nghệ ngủ quên hoặc dẫn tới kho tàng. Vì vậy nó vừa là vật phẩm vừa là câu hỏi. Nhân vật phải biết nó thuộc về ai, dùng để làm gì, và vì sao nền văn minh cũ lại để nó lại.\n\nNó cũng là nguồn xung đột tự nhiên. Nhà khảo cổ, đế chế, giáo phái, tập đoàn và kẻ săn kho báu đều muốn nó vì lý do khác nhau. Chỉ một di vật đủ kéo nhiều phe vào cùng một đường đua. Đồ cổ ở đây không yên tĩnh; nó gây chuyển động."
+      },
+      {
+        "tieu_de": "Nguy hiểm & bí mật",
+        "noi_dung": "Di vật càng mạnh càng nguy hiểm vì bị tách khỏi ngữ cảnh ban đầu. Người xưa biết cách dùng, người nay chỉ đoán. Một nút bấm có thể là đèn, cũng có thể là vũ khí. Một nghi lễ có thể là lời cầu phúc, cũng có thể là khóa giam quái vật. Sự thiếu hiểu biết biến di vật thành bẫy.\n\nMột số di vật còn mang ý chí của nền văn minh đã mất: lời cảnh báo, chương trình phòng thủ, hay lời nguyền chống trộm. Nhân vật tưởng mình đang khai quật kho báu nhưng thực ra đang đánh thức hệ thống an ninh của quá khứ. Mô-típ này vì vậy hợp cả phiêu lưu lẫn kinh dị."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với di vật bị nguyền rủa là di vật cổ đại nhấn vào nguồn gốc văn minh/thời đại và bí mật lịch sử; nguyền rủa là một biến thể có thể có. Ranh giới với vũ khí hủy diệt là một di vật có thể là vũ khí hủy diệt, nhưng không phải mọi di vật đều nhằm hủy diệt.\n\nBiến thể gồm công nghệ tiền nhân, thánh tích bị chôn, máy ngoài hành tinh, chìa khóa lăng mộ và mảnh bản đồ. Giá trị của nó nằm ở câu chuyện nó mang theo: nó chứng minh quá khứ từng tồn tại và quá khứ đó chưa chịu nằm yên."
+      }
+    ],
     "dac_diem": [
-      "Công nghệ hoặc phép thuật cổ xưa",
-      "Chứa bí mật bị lãng quên",
-      "Có thể nguy hiểm khi kích hoạt"
+      "Sót lại từ nền văn minh hoặc thời đại đã biến mất",
+      "Mang công nghệ/phép thuật vượt bối cảnh hiện tại hoặc bí mật lịch sử",
+      "Thường là chìa khóa mở phong ấn, di tích, cổng hoặc sự thật bị quên",
+      "Dễ gây tranh đoạt giữa nhiều phe vì giá trị và quyền lực",
+      "Nguy hiểm khi dùng sai do thiếu ngữ cảnh gốc",
+      "Có thể trùng với di vật nguyền rủa hoặc vũ khí cổ nhưng phạm vi rộng hơn"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Cổ vật mở ra lăng mộ hoặc phong ấn."
+        "tac_pham": "Indiana Jones (franchise)",
+        "chi_tiet": "Các cổ vật khảo cổ trở thành trung tâm truy tìm và xung đột, thường gắn với sức mạnh vượt thời."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Di vật ngoài hành tinh chứa công nghệ tiên tiến."
+        "tac_pham": "Stargate (franchise)",
+        "chi_tiet": "Công nghệ của chủng tộc cổ đại vượt xa hiểu biết hiện tại, tạo nền cho cả chuỗi khám phá."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Cổ vật bị nguyền rủa gieo tai họa."
+        "tac_pham": "The Legend of Zelda: Breath of the Wild",
+        "chi_tiet": "Di tích Sheikah là công nghệ cổ đại vừa hỗ trợ vừa đe dọa thế giới hiện tại."
+      },
+      {
+        "tac_pham": "Nhiều truyện kinh dị khảo cổ",
+        "chi_tiet": "Cổ vật khai quật từ lăng mộ mang theo bí mật hoặc tai họa của nền văn minh đã mất."
       }
     ],
-    "bien_the": "Có thể là món quà của nền văn minh tiên tiến hoặc cái bẫy của thế lực cổ đại.",
+    "bien_the": "Có thể là công nghệ cổ đại, thánh tích, mảnh cơ khí, chìa khóa phong ấn hoặc bản ghi bị lãng quên. Có bản vô hại, có bản kích hoạt thảm họa.",
+    "lien_quan": [
+      "an-phong-an",
+      "loi-nguyen",
+      "cong-dich-chuyen",
+      "ma-thuat",
+      "pha-phong-an"
+    ],
     "tags": [
       "di_vat",
-      "co_dai"
+      "co_dai",
+      "relic",
+      "khao_co"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Advanced Ancient Acropolis)",
+      "TV Tropes (MacGuffin)",
+      "Indiana Jones",
+      "Stargate"
+    ]
   },
   {
     "id": "vu-khi-huy-diet",
     "ten": "Vũ Khí Hủy Diệt",
     "ten_khac": [
       "Doomsday Weapon",
-      "Vũ Khí Tận Thế"
+      "Vũ Khí Tận Thế",
+      "Superweapon"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 147,
@@ -1020,37 +1163,72 @@
       "mat_the",
       "fantasy"
     ],
+    "pham_vi": "Vũ khí có quy mô phá hủy cấp thành phố, hành tinh, nền văn minh hoặc thế giới. Trọng tâm là mối đe dọa hủy diệt diện rộng; không dùng cho vũ khí mạnh thông thường chỉ quyết định một trận đánh.",
     "mo_ta": "Vũ khí có khả năng hủy diệt toàn bộ thế giới hoặc nền văn minh, thường là mối đe dọa trung tâm của cốt truyện.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vũ khí hủy diệt là thứ khiến mọi xung đột nhỏ phải lùi lại. Nó không dùng để thắng một trận, mà để xóa bàn cờ. Khi một vũ khí có thể san phẳng thành phố, bẻ gãy hành tinh hoặc xóa nền văn minh, câu chuyện lập tức chuyển từ ai mạnh hơn sang ai dám dùng và ai có thể ngăn nó.\n\nMô-típ này phổ biến vì nó tạo mức cược tối đa. Một thanh kiếm quyết định số phận nhân vật; một vũ khí hủy diệt quyết định số phận của hàng triệu người. Chỉ cần nó xuất hiện, mọi phe đều phải tính toán lại."
+      },
+      {
+        "tieu_de": "Quy mô & cơ chế",
+        "noi_dung": "Quy mô là ranh giới định nghĩa. Vũ khí hủy diệt phải vượt xa vũ khí chiến trường thông thường: bom hạt nhân quy mô tận thế, pháo hành tinh, cổ pháp xóa thành, vệ tinh quỹ đạo hay thực thể vũ khí hóa. Nó có thể là công nghệ, ma thuật, hoặc di vật cổ đại được kích hoạt lại.\n\nCơ chế vận hành thường bị làm khó để tránh bị lạm dụng. Nó cần chìa khóa, thời gian sạc, nguồn năng lượng khổng lồ, hoặc sự hi sinh. Những rào cản này tạo không gian cho nhiệm vụ ngăn chặn. Cuộc đua không chỉ là đánh nhau, mà là chạy đua với đồng hồ kích hoạt."
+      },
+      {
+        "tieu_de": "Vai trò trong cốt truyện",
+        "noi_dung": "Vũ khí hủy diệt thường là trung tâm của truyện chính trị và chiến tranh. Nó tạo thế cân bằng đáng sợ: bên sở hữu có thể đe dọa, nhưng cũng có thể tự hủy. Vì vậy nó sinh ra các câu chuyện về răn đe, phản bội, chạy đua vũ trang và quyết định không bấm nút. Đôi khi mối đe dọa chỉ cần tồn tại là đủ làm thay đổi hành vi của cả thế giới.\n\nVới nhân vật, nó là phép thử đạo đức cực lớn. Kẻ tuyệt vọng có thể muốn dùng nó để kết thúc tất cả. Người lãnh đạo có thể muốn giữ nó để không ai dám tấn công. Anh hùng phải quyết định phá hủy, phong ấn hay giấu đi. Không có lựa chọn nào thật sự sạch."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với vũ khí mạnh thông thường nằm ở quy mô hậu quả và vị trí trong câu chuyện. Nếu mất nó thì trận đánh khó hơn, đó là vũ khí mạnh. Nếu mất nó thì thế giới hoặc nền văn minh có thể chấm dứt, đó là vũ khí hủy diệt. Ranh giới với Di Vật Cổ Đại là nhiều siêu vũ khí có nguồn gốc cổ đại, nhưng bản chất mô-típ là năng lực hủy diệt.\n\nBiến thể gồm vũ khí hạt nhân, pháo diệt hành tinh, khí hậu vũ khí hóa, thần khí phong ấn và ma pháp tận thế. Dù là máy móc hay cổ vật, nó luôn đại diện cho ngưỡng mà ở đó chiến thắng không còn khác bại trận bao nhiêu."
+      }
+    ],
     "dac_diem": [
-      "Hủy diệt diện rộng",
-      "Khó kích hoạt hoặc kiểm soát",
-      "Là mục tiêu tranh đoạt"
+      "Có sức phá hủy vượt quy mô chiến trường, lên mức khu vực hoặc thế giới",
+      "Thường là mối đe dọa trung tâm, không chỉ là công cụ chiến đấu",
+      "Khó chế tạo, khó kích hoạt hoặc khó kiểm soát để giữ căng thẳng truyện",
+      "Tạo ra chính trị răn đe, chạy đua tranh đoạt và khủng hoảng đạo đức",
+      "Có thể thuộc về công nghệ, ma thuật hoặc di vật cổ đại",
+      "Khác vũ khí mạnh thông thường ở quy mô hậu quả và mức cược"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dr. Strangelove",
-        "chi_tiet": "Bom hạt nhân đe dọa hủy diệt thế giới."
+        "tac_pham": "Dr. Strangelove (1964)",
+        "chi_tiet": "Doomsday device biến xung đột chính trị thành nguy cơ hủy diệt toàn cầu không thể đảo ngược."
       },
       {
-        "tac_pham": "Nhiều sci-fi",
-        "chi_tiet": "Vũ khí năng lượng hủy diệt hành tinh."
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Death Star là siêu vũ khí có khả năng phá hủy hành tinh, biểu tượng của sức mạnh đe dọa tuyệt đối."
       },
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Cổ vật giải phóng thế lực tận thế."
+        "tac_pham": "Nhiều truyện fantasy",
+        "chi_tiet": "Cổ pháp hoặc thần khí bị phong ấn có thể xóa sổ một vùng đất nếu bị giải phóng."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "One Ring không phải bom, nhưng ở quy mô quyền lực và nguy cơ thống trị nó vận hành như mối đe dọa hủy diệt trật tự thế giới."
       }
     ],
-    "bien_the": "Có thể là vũ khí công nghệ hoặc phép thuật cổ đại.",
+    "bien_the": "Có thể là bom tận thế, siêu pháo, khí hậu vũ khí, cổ thần khí hoặc hệ thống tự động hủy diệt. Một số dùng một lần, số khác tạo răn đe liên tục.",
+    "lien_quan": [
+      "tham-hoa-hat-nhan",
+      "chien-tranh",
+      "di-vat-co-dai",
+      "an-phong-an",
+      "pha-phong-an"
+    ],
     "tags": [
       "vu_khi",
+      "doomsday",
+      "superweapon",
       "huy_diet"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Doomsday Device)",
+      "TV Tropes (Weapon of Mass Destruction)",
+      "Dr. Strangelove",
+      "Star Wars"
+    ]
   },
   {
     "id": "an-phong-an",
