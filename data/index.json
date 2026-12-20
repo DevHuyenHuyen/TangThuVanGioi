@@ -2037,10 +2037,12 @@
     "ma_ho_so": "№101HT17",
     "tags": [
       "khe_nut",
-      "khong_gian"
+      "khong_gian",
+      "rift",
+      "di_chieu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "than-sup-do",
@@ -2050,11 +2052,13 @@
     "so_trong_nhom": 18,
     "ma_ho_so": "№102HT18",
     "tags": [
+      "than_sup_do",
+      "godfall",
       "than_linh",
-      "sup_do"
+      "mat_trat_tu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tham-hoa-hat-nhan",
@@ -2065,10 +2069,12 @@
     "ma_ho_so": "№103HT19",
     "tags": [
       "hat_nhan",
-      "mat_the"
+      "phong_xa",
+      "mat_the",
+      "hau_tan_the"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bien-doi-khi-hau",
@@ -2079,10 +2085,12 @@
     "ma_ho_so": "№104HT20",
     "tags": [
       "khi_hau",
-      "mat_the"
+      "climate_collapse",
+      "mat_the",
+      "sinh_ton"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "su-kien-thanh-tay",
@@ -2093,10 +2101,12 @@
     "ma_ho_so": "№105HT21",
     "tags": [
       "thanh_tay",
-      "dystopia"
+      "purge",
+      "dystopia",
+      "bao_luc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tien-tri-ung-nghiem",

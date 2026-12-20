@@ -10175,7 +10175,8 @@
     "ten": "Khe Nứt Không Gian",
     "ten_khac": [
       "Rift",
-      "Dimensional Tear"
+      "Dimensional Tear",
+      "Vết Rách Không Gian"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 101,
@@ -10185,44 +10186,80 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Vết rách trong kết cấu không gian làm lộ ra hoặc nối sang chiều khác, khoảng không khác hay vùng hư vô. Trọng tâm là sự rách vỡ và mất ổn định; khác Cổng Không Gian ở chỗ khe nứt thường nguy hiểm, khó kiểm soát và có thể lan rộng.",
     "mo_ta": "Vết rách trong kết cấu không gian, nối các chiều hoặc thế giới khác nhau và để thế lực lạ xâm nhập.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Khe nứt không gian là dấu hiệu cho thấy kết cấu của thế giới đã bị tổn thương. Ở nơi đó, khoảng cách, hướng và ranh giới giữa các lớp thực tại không còn khớp với nhau. Một bức tường có thể nhìn thấu sang bầu trời khác, một vết nứt giữa không trung có thể rò ra gió lạ, tiếng vọng hoặc sinh vật không thuộc thế giới này. Khác với một cánh cổng được dựng có chủ đích, khe nứt thường mang cảm giác tai nạn và mất kiểm soát.\n\nMô-típ này tạo ra nỗi sợ rất trực quan: thế giới không chỉ bị tấn công từ bên ngoài, mà bản thân nó đang rách ra. Nhân vật có thể đứng trên đất quen thuộc và vẫn thấy thực tại bong lớp. Vì vậy khe nứt không gian thường xuất hiện trong kinh dị, khoa học viễn tưởng và fantasy như dấu hiệu của một thảm họa lớn hơn."
+      },
+      {
+        "tieu_de": "Nguồn gốc & cơ chế",
+        "noi_dung": "Khe nứt có thể hình thành do phép thuật quá tải, thí nghiệm thất bại, va chạm năng lượng, sự sụp đổ của phong ấn hoặc vết thương để lại sau chiến tranh thần linh. Cơ chế chung là một điểm chịu lực vượt ngưỡng và không còn tự hàn lại. Ban đầu nó có thể chỉ là méo ánh sáng, tiếng ù hoặc vật thể biến mất. Khi mở rộng, nó trở thành lối thông sang nơi khác.\n\nNhiều truyện cho khe nứt có quy luật riêng. Có loại chỉ mở vào giờ nhất định, có loại hút vật chất quanh nó, có loại phun ra sinh vật rồi khép lại. Người nghiên cứu có thể đo được nhiệt, bức xạ hoặc dao động mana, nhưng hiểu biết đó không đồng nghĩa kiểm soát. Càng can thiệp sai, khe nứt càng có thể lan theo mạng lưới không gian như vết nứt trên kính."
+      },
+      {
+        "tieu_de": "Hệ quả & nguy hiểm",
+        "noi_dung": "Hệ quả trực tiếp là xâm nhập. Sinh vật lạ, khí hậu lạ, luật vật lý lạ hoặc mảnh vỡ từ chiều khác lọt sang. Một khu phố có thể bị đảo trọng lực cục bộ, một khu rừng có thể mọc thêm thực vật không có trong sinh thái bản địa. Nếu khe nứt nối với hư vô, nó còn có thể nuốt vật chất và xóa dấu vết. Nguy hiểm không nằm ở việc nó tồn tại, mà ở việc nó làm ranh giới thật giả trở nên mỏng.\n\nVề xã hội, khe nứt biến khu vực xung quanh thành vùng cách ly. Quân đội dựng vành đai, nhà nghiên cứu dựng trạm quan sát, dân thường sơ tán. Đồng thời nó cũng hấp dẫn những kẻ săn tài nguyên và phe phái muốn vũ khí hóa thứ bên kia. Như mọi thảm họa có lợi nhuận, khe nứt vừa là hiểm họa vừa là miếng mồi."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Khe nứt không gian gần với Cổng Không Gian nhưng khác ở tính ổn định. Cổng thường được hình dung như lối đi có thể dùng; khe nứt là vết thương còn đang rách. Một khe nứt có thể được gia cố thành cổng, nhưng trạng thái tự nhiên của nó là nguy hiểm và khó đoán. Nó cũng khác lỗ hổng cốt truyện thông thường vì phải là hiện tượng có quy tắc trong thế giới.\n\nBiến thể gồm vết rách nhỏ rò rỉ năng lượng, vết rách lớn nuốt cả khu vực, và mạng lưới khe nứt lan theo thành phố. Có bản chỉ nối hai thế giới, có bản mở ra chuỗi chiều không gian. Dù quy mô nào, mô-típ vẫn hỏi cùng một điều: điều gì xảy ra khi lớp vỏ của thực tại không còn kín."
+      }
+    ],
     "dac_diem": [
-      "Nối các chiều không gian",
-      "Cho phép xâm nhập",
-      "Có thể lan rộng"
+      "Là vết rách bất ổn trong kết cấu không gian",
+      "Có thể nối sang chiều khác, thế giới khác hoặc hư vô",
+      "Thường rò rỉ sinh vật, năng lượng hoặc luật vật lý lạ",
+      "Có xu hướng lan rộng hoặc mất kiểm soát khi bị can thiệp",
+      "Biến khu vực xung quanh thành vùng cách ly và tranh chấp",
+      "Khác Cổng Không Gian ở mức độ nguy hiểm và tính tự phát"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Khe nứt cho quỷ tràn vào thế giới."
-      },
-      {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Vết rách không gian đe dọa nuốt chửng tàu vũ trụ."
-      },
-      {
         "tac_pham": "Stranger Things",
-        "chi_tiet": "Khe nứt nối với chiều không gian khác."
+        "chi_tiet": "Các vết rách nối Hawkins với chiều không gian Upside Down, cho phép thế lực lạ xâm nhập và làm biến dạng môi trường."
+      },
+      {
+        "tac_pham": "Doctor Strange (Marvel)",
+        "chi_tiet": "Các vết rách và va chạm chiều không gian cho thấy thực tại có thể bị xé mở khi phép thuật vượt ngưỡng an toàn."
+      },
+      {
+        "tac_pham": "Control (Remedy Entertainment)",
+        "chi_tiet": "Hiện tượng dị thường và điểm nối không gian làm rối loạn tòa nhà, tạo cảm giác thực tại bị gãy cấu trúc."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Khe nứt không gian xuất hiện khắp thành phố, từ đó quái vật tràn ra và mở đầu thời kỳ săn rift."
       }
     ],
-    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn vũ trụ.",
+    "bien_the": "Có thể là vết rách nhỏ rò rỉ mana, khe nứt lớn thành hố nuốt, hoặc mạng lưới rift lan theo địa mạch. Một số bản có thể hàn lại, số khác chỉ có thể phong tỏa hoặc chuyển hướng.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "hu-vo",
+      "pha-phong-an",
+      "thoi-gian",
+      "ham-nguc-xuat-hien"
+    ],
     "tags": [
       "khe_nut",
-      "khong_gian"
+      "khong_gian",
+      "rift",
+      "di_chieu"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Interdimensional Rift)",
+      "Stranger Things",
+      "Control (Remedy)",
+      "Marvel (multiverse rift motifs)"
+    ]
   },
   {
     "id": "than-sup-do",
     "ten": "Thần Sụp Đổ",
     "ten_khac": [
       "Fall of the Gods",
-      "Chư Thần Vẫn Lạc"
+      "Chư Thần Vẫn Lạc",
+      "Godfall"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 102,
@@ -10232,44 +10269,80 @@
       "huyen_huyen",
       "mat_the"
     ],
+    "pham_vi": "Sự kiện các thần linh chết, biến mất hoặc mất quyền năng trên quy mô đủ lớn để làm đổi trật tự thế giới. Không dùng cho việc một vị thần đơn lẻ bị đánh bại mà hệ thần quyền còn nguyên.",
     "mo_ta": "Sự kiện các thần linh chết hoặc mất quyền năng, để lại thế giới hỗn loạn cho người phàm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thần sụp đổ là khoảnh khắc các thực thể từng được xem là bất biến bắt đầu gục xuống. Có thể họ chết trong chiến tranh, bị cạn tín ngưỡng, bị phong ấn, hoặc bị chính quy luật thế giới đào thải. Khi điều đó xảy ra, hậu quả không chỉ là mất đi một nhân vật mạnh. Đó là sự sụp của các lời hứa lớn: cầu nguyện có còn được đáp, luật thiêng còn hiệu lực, và trật tự cũ còn ai giữ.\n\nMô-típ này thường mở ra kỷ nguyên mới cho người phàm. Thần biến mất để lại khoảng trống quyền lực, di sản, tàn tích và câu hỏi. Ai sẽ nhặt lấy vương miện của trời? Có nên nhặt không? Thần sụp đổ vì thế vừa là bi kịch của thần hệ vừa là lời mời nguy hiểm dành cho con người."
+      },
+      {
+        "tieu_de": "Nguyên nhân",
+        "noi_dung": "Nguyên nhân thần sụp đổ rất đa dạng. Trong thần thoại, thần có thể chết vì định mệnh hoặc đại chiến. Trong fantasy, họ có thể bị sát thần khí, bị phản bội, hoặc tự hủy do mâu thuẫn nội bộ. Trong huyền huyễn, thần linh phụ thuộc vào tín ngưỡng, linh khí hay thiên đạo; khi các nguồn này đổi, quyền năng của họ cũng sụp. Một số truyện còn cho thần chết vì quá xa con người.\n\nĐiều quan trọng là quy mô. Một vị thần ngã xuống có thể chỉ là biến cố chính trị thiên giới. Nhưng khi nhiều thần cùng suy yếu, đền đài im lặng và phép màu biến mất, đó mới thành hiện tượng thần sụp đổ. Lúc này thế giới phải học cách vận hành không có người bảo hộ."
+      },
+      {
+        "tieu_de": "Hệ quả với thế giới",
+        "noi_dung": "Hệ quả đầu tiên là khoảng trống quyền lực. Giáo hội, vương quốc, chủng tộc và anh hùng đều phải chọn phe trong lúc không còn thẩm quyền tối cao. Di vật của thần rơi xuống có thể tạo ra chiến tranh mới. Những vùng từng được thần bảo hộ có thể mất mùa, mất kết giới hoặc bị quái vật tràn vào. Người phàm được tự do hơn, nhưng cũng cô đơn hơn trước tai họa.\n\nMặt khác, thần sụp đổ có thể giải phóng. Một thế giới bị thần cai quá chặt có thể lần đầu được tự quyết. Các anh hùng phàm nhân bước lên, nhưng họ cũng mang theo sai lầm của người thường. Vì vậy mô-típ này không chỉ nói về mất mát, mà còn nói về trưởng thành của thế giới khi cha mẹ thần linh biến mất."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Thần sụp đổ khác Ragnarök ở phạm vi và sắc thái. Ragnarök là một kịch bản tận thế cụ thể của Bắc Âu; thần sụp đổ là hiện tượng rộng hơn, có thể xảy ra ở nhiều thần hệ hoặc nhiều loại thế giới. Nó cũng khác việc một tà thần bị phong ấn, vì trọng tâm là sự sụp của chính trật tự thần quyền.\n\nBiến thể gồm thần chết hàng loạt sau đại chiến, thần mất tín ngưỡng nên tan biến, hoặc thần bị người phàm lật đổ bằng vũ khí và ý chí. Có bản bi kịch, có bản giải phóng, có bản để lại hỗn mang lâu dài. Dù hướng nào, dấu ấn của mô-típ là bầu trời không còn đáng tin như trước."
+      }
+    ],
     "dac_diem": [
-      "Thần linh chết hoặc biến mất",
-      "Mất trật tự vũ trụ",
-      "Người phàm phải tự đứng lên"
+      "Nhiều thần linh chết, biến mất hoặc mất quyền năng",
+      "Làm sụp đổ trật tự tín ngưỡng và cơ chế bảo hộ cũ",
+      "Để lại khoảng trống quyền lực, di vật và chiến tranh kế thừa",
+      "Đẩy người phàm vào vị trí tự quyết và tự chịu trách nhiệm",
+      "Có thể mang sắc thái bi kịch hoặc giải phóng",
+      "Rộng hơn Ragnarök và không chỉ là thất bại của một vị thần"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Cái chết của các thần mở ra kỷ nguyên anh hùng phàm trần."
+        "tac_pham": "God of War (loạt game)",
+        "chi_tiet": "Cuộc săn thần của Kratos làm sụp các thần hệ, kéo theo hỗn loạn tự nhiên và thay đổi trật tự thế giới."
       },
       {
-        "tac_pham": "God of War",
-        "chi_tiet": "Kratos tiêu diệt các thần Hy Lạp."
+        "tac_pham": "American Gods (Neil Gaiman)",
+        "chi_tiet": "Các thần cũ suy yếu khi tín ngưỡng phai nhạt, cho thấy thần có thể sụp đổ không phải bằng kiếm mà bằng sự lãng quên."
       },
       {
-        "tac_pham": "Huyền huyễn",
-        "chi_tiet": "Thần giới sụp đổ và di sản rơi xuống nhân gian."
+        "tac_pham": "Warhammer 40,000 (các mảnh thần thoại Aeldari)",
+        "chi_tiet": "Sự sụp đổ của các vị thần cổ gắn với bi kịch chủng tộc và để lại di sản nguy hiểm."
+      },
+      {
+        "tac_pham": "Nhiều huyền huyễn",
+        "chi_tiet": "Thần giới chiến bại, di tích và huyết mạch thần rơi xuống nhân gian, mở ra kỷ nguyên tranh đoạt mới."
       }
     ],
-    "bien_the": "Có thể là bi kịch hoặc cơ hội giải phóng.",
+    "bien_the": "Có thể là thần chiến tận diệt, thần chết vì mất tín ngưỡng, hoặc thần bị phong ấn vĩnh viễn. Một số truyện để thế giới tốt lên sau khi thần biến mất, số khác rơi vào hỗn loạn kéo dài.",
+    "lien_quan": [
+      "ragnarok",
+      "cai-chet",
+      "chien-tranh",
+      "ngay-phan-xet",
+      "tan-the"
+    ],
     "tags": [
+      "than_sup_do",
+      "godfall",
       "than_linh",
-      "sup_do"
+      "mat_trat_tu"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Death of the Old Gods)",
+      "American Gods",
+      "God of War",
+      "Warhammer 40,000 lore"
+    ]
   },
   {
     "id": "tham-hoa-hat-nhan",
     "ten": "Thảm Họa Hạt Nhân",
     "ten_khac": [
       "Nuclear Catastrophe",
-      "Chiến Tranh Hạt Nhân"
+      "Chiến Tranh Hạt Nhân",
+      "Nuclear Fallout"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 103,
@@ -10279,44 +10352,80 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Sự kiện hạt nhân gây phá hủy quy mô lớn do chiến tranh, tai nạn lò phản ứng hoặc thất bại kiểm soát phóng xạ. Trọng tâm là hậu quả xã hội, sinh thái và sinh học kéo dài, không chỉ là một vụ nổ đơn lẻ.",
     "mo_ta": "Chiến tranh hạt nhân hoặc tai nạn phóng xạ tàn phá thế giới, tạo ra hoang mạc và sinh vật đột biến.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thảm họa hạt nhân là khoảnh khắc công nghệ mạnh nhất của con người quay lại tàn phá chính nền văn minh tạo ra nó. Nó có thể là chiến tranh hạt nhân, tai nạn lò phản ứng, rò rỉ kho chất thải hoặc chuỗi thất bại quân sự. Dù bắt đầu bằng một vụ nổ hay một sự cố im lặng, hậu quả đều vượt khỏi hiện trường: phóng xạ, bụi, sụp đổ chuỗi cung ứng và nỗi sợ không nhìn thấy.\n\nTrong hư cấu hậu tận thế, thảm họa hạt nhân thường để lại thế giới hoang mạc, nơi luật cũ mất hiệu lực. Nhưng điều ám ảnh nhất không chỉ là đống đổ nát. Đó là thứ còn nằm trong không khí, nước và đất. Nhân vật có thể sống sót sau vụ nổ rồi vẫn thua bởi phóng xạ chậm."
+      },
+      {
+        "tieu_de": "Diễn biến & hậu quả tức thời",
+        "noi_dung": "Giai đoạn đầu là ánh chớp, sóng xung kích, nhiệt cực lớn và sập hạ tầng. Thành phố mất điện, bệnh viện quá tải, thông tin đứt đoạn. Với chiến tranh hạt nhân, nhiều mục tiêu bị đánh cùng lúc khiến không thể cứu trợ theo cách thông thường. Với tai nạn, sự nguy hiểm lại đến từ tính âm thầm: rò rỉ không mùi, không màu, nhưng buộc sơ tán cả vùng.\n\nSau đó là bụi phóng xạ và nhiễm bẩn. Nước uống, sữa, rau, đất và không khí trở thành nguồn nguy hiểm. Người sống sót phải học các quy tắc mới: nơi nào an toàn, bao lâu có thể ở ngoài, khi nào phải bỏ nhà. Thảm họa hạt nhân vì thế chuyển rất nhanh từ sự kiện quân sự sang khủng hoảng sinh tồn kéo dài."
+      },
+      {
+        "tieu_de": "Di sản lâu dài",
+        "noi_dung": "Di sản của hạt nhân là thời gian. Phóng xạ còn lại làm đất đai khó dùng, gây bệnh, để lại vùng cấm và thay đổi sinh thái. Trong hư cấu, điều này thường được đẩy thành đột biến, quái vật hoặc thế hệ người mang di chứng. Những hình ảnh ấy có thể phóng đại khoa học, nhưng phản ánh đúng nỗi lo về hậu quả không thể dọn sạch trong một đời người.\n\nXã hội sau thảm họa cũng biến dạng. Nhà nước có thể sụp đổ thành nhóm trú ẩn, thị tộc hoặc băng cướp. Công nghệ cũ trở thành di vật mạnh. Ký ức về thế giới trước chiến tranh thành một dạng thần thoại. Các tác phẩm như Fallout hay Metro dùng bối cảnh này để hỏi: khi văn minh tự đốt mình, phần gì của con người còn lại."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm chiến tranh hạt nhân toàn diện, chiến tranh hạn chế, tai nạn lò phản ứng và rò rỉ kho phóng xạ. Mỗi loại tạo nhịp truyện khác nhau: một bên là tận thế ập xuống, một bên là thảm họa chậm rãi bị che giấu. Cả hai đều có chung yếu tố niềm tin vào hệ thống an toàn bị vỡ.\n\nRanh giới với các thảm họa khác nằm ở phóng xạ và dấu ấn công nghệ hạt nhân. Một vụ nổ lớn chưa chắc là thảm họa hạt nhân; phải có hậu quả phóng xạ hoặc bối cảnh hạt nhân rõ ràng. Mô-típ này cũng thường dẫn sang dị biến, nhưng dị biến chỉ là hệ quả, không phải định nghĩa cốt lõi."
+      }
+    ],
     "dac_diem": [
-      "Phóng xạ lan rộng",
-      "Tàn phá môi trường",
-      "Tạo sinh vật đột biến"
+      "Bắt nguồn từ chiến tranh hạt nhân, tai nạn lò phản ứng hoặc rò rỉ phóng xạ",
+      "Gây tàn phá tức thời và để lại ô nhiễm kéo dài nhiều năm",
+      "Biến không khí, nước, đất thành mối nguy vô hình",
+      "Tạo vùng cấm, hầm trú ẩn, hoang mạc và xã hội hậu sụp đổ",
+      "Thường kéo theo bệnh tật, đột biến và tranh giành di sản công nghệ",
+      "Khác vụ nổ thông thường ở yếu tố phóng xạ và hậu quả lâu dài"
     ],
     "vi_du": [
       {
-        "tac_pham": "Fallout",
-        "chi_tiet": "Chiến tranh hạt nhân tạo ra hoang mạc phóng xạ."
+        "tac_pham": "Fallout (loạt game)",
+        "chi_tiet": "Chiến tranh hạt nhân tạo ra hoang mạc phóng xạ, nơi các hầm trú ẩn, dị biến và phe phái mới hình thành."
+      },
+      {
+        "tac_pham": "Metro 2033 (Dmitry Glukhovsky)",
+        "chi_tiet": "Sau thảm họa hạt nhân, con người sống trong hệ thống tàu điện ngầm và đối mặt sinh vật biến dị cùng xã hội khép kín."
+      },
+      {
+        "tac_pham": "Chernobyl (HBO)",
+        "chi_tiet": "Tai nạn lò phản ứng cho thấy mặt âm thầm của thảm họa hạt nhân: rò rỉ, che giấu và cái giá sinh học kéo dài."
       },
       {
         "tac_pham": "Mad Max",
-        "chi_tiet": "Thế giới hậu hạt nhân khô cằn và bạo lực."
-      },
-      {
-        "tac_pham": "Metro 2033",
-        "chi_tiet": "Con người sống trong hầm trú ẩn sau thảm họa hạt nhân."
+        "chi_tiet": "Bối cảnh hậu sụp đổ gợi hậu quả của chiến tranh và phóng xạ, nơi tài nguyên khan hiếm và bạo lực lên ngôi."
       }
     ],
-    "bien_the": "Có thể là tai nạn hoặc hành động cố ý.",
+    "bien_the": "Có thể là chiến tranh hạt nhân toàn diện, tấn công hạn chế, tai nạn dân sự hoặc thất bại kho lưu trữ chất thải. Một số tác phẩm tập trung vào khoảnh khắc nổ, số khác tập trung vào đời sống sau phóng xạ.",
+    "lien_quan": [
+      "bien-doi-khi-hau",
+      "sinh-vat-dot-bien",
+      "nguoi-chet-troi-day",
+      "ai-phan-loan",
+      "tan-the"
+    ],
     "tags": [
       "hat_nhan",
-      "mat_the"
+      "phong_xa",
+      "mat_the",
+      "hau_tan_the"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Nuclear fallout)",
+      "TV Tropes (World War III / Nuclear Mutant)",
+      "Fallout",
+      "Metro 2033"
+    ]
   },
   {
     "id": "bien-doi-khi-hau",
     "ten": "Biến Đổi Khí Hậu Cực Đoan",
     "ten_khac": [
       "Climate Collapse",
-      "Thảm Họa Khí Hậu"
+      "Thảm Họa Khí Hậu",
+      "Khí Hậu Sụp Đổ"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 104,
@@ -10325,44 +10434,80 @@
       "mat_the",
       "khoa_huyen"
     ],
+    "pham_vi": "Sự sụp đổ khí hậu ở mức cực đoan làm thay đổi điều kiện sống toàn cầu hoặc khu vực rộng lớn. Khác thời tiết cực đoan đơn lẻ vì đây là biến cố hệ thống kéo dài và tạo khủng hoảng dây chuyền.",
     "mo_ta": "Sự sụp đổ khí hậu toàn cầu do con người gây ra, dẫn tới thiên tai, khan hiếm và xung đột.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Biến đổi khí hậu cực đoan trong hư cấu là lúc hệ thống thời tiết không còn dao động quanh mức quen thuộc mà trượt sang trạng thái mới nguy hiểm. Nắng nóng kéo dài, bão lớn hơn, nước biển dâng, hạn hán và lũ lụt có thể xảy ra cùng lúc ở những nơi khác nhau. Đây không phải một cơn bão xấu trời, mà là sự hỏng của nền khí hậu mà xã hội đã xây dựng trên đó.\n\nMô-típ này thường mang sắc thái mạt thế chậm. Không có một quái vật duy nhất để đánh bại. Thay vào đó là hàng loạt đứt gãy: mất mùa, di cư, cháy rừng, bệnh tật, xung đột tài nguyên. Nó đáng sợ vì quen thuộc, vì người đọc có thể nhận ra bóng dáng của thế giới hiện tại trong phiên bản cực đoan hơn."
+      },
+      {
+        "tieu_de": "Cơ chế & diễn biến",
+        "noi_dung": "Diễn biến thường bắt đầu bằng xu hướng tích lũy: nhiệt độ tăng, băng tan, hải lưu đổi, đất chết. Sau đó tới các điểm gãy khiến thay đổi tăng tốc. Một vùng trở nên không thể ở, một vùng khác thành chiến trường vì nước. Cơ sở hạ tầng được thiết kế cho khí hậu cũ bắt đầu lỗi thời: đê không đủ cao, thành phố không chịu được nóng, cây trồng không còn hợp mùa.\n\nTrong khoa học viễn tưởng, nguyên nhân có thể là khí thải, địa kỹ thuật thất bại, khai thác tài nguyên hoặc chiến tranh. Một số truyện đẩy tới mức hành tinh gần như từ chối sự sống của con người. Dù mức độ nào, cơ chế quan trọng là phản hồi dây chuyền: một hệ hỏng kéo hệ khác hỏng theo."
+      },
+      {
+        "tieu_de": "Hệ quả xã hội",
+        "noi_dung": "Hệ quả rõ nhất là khan hiếm. Nước sạch, lương thực, đất ở và không khí mát trở thành đặc quyền. Người giàu có thể mua bóng râm, máy lọc và vùng an toàn; người nghèo phải di chuyển hoặc chịu đựng. Biến đổi khí hậu vì thế tạo ra bất bình đẳng rất sắc. Thảm họa không rơi đều, và câu chuyện thường nằm ở khoảng cách đó.\n\nChính trị cũng biến đổi. Biên giới bị thử bởi dòng người tị nạn khí hậu. Nhà nước ban bố tình trạng khẩn cấp, kiểm soát tài nguyên, hoặc sụp đổ vì không đáp ứng nổi. Những lựa chọn công nghệ như địa kỹ thuật, thành phố mái vòm hay di cư lên cao tạo ra hy vọng nhưng cũng tạo tranh cãi. Mô-típ này vì vậy hợp với cả sinh tồn lẫn chính trị."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Biến đổi khí hậu cực đoan khác Kỷ Băng Hà hay Đại Hồng Thủy ở chỗ nó là hệ thống nhiều mặt. Nó có thể chứa hạn hán, lũ, siêu bão và băng tan trong cùng một thế giới. Kỷ băng hà là một kiểu kết quả lạnh; khí hậu sụp đổ là bức tranh lớn hơn về sự mất ổn định.\n\nBiến thể gồm nóng chết, ngập toàn cầu, khô hạn hóa, hoặc chuỗi thiên tai hỗn hợp. Có truyện chậm và u ám, có truyện bùng nổ như phim thảm họa. Dù nhịp nào, trọng tâm vẫn là câu hỏi xã hội: con người gây ra thay đổi bằng cách nào, và ai phải trả giá trước."
+      }
+    ],
     "dac_diem": [
-      "Thiên tai cực đoan",
-      "Nước biển dâng",
-      "Khan hiếm lương thực và nước"
+      "Khí hậu trượt khỏi trạng thái ổn định và gây khủng hoảng dây chuyền",
+      "Tạo thiên tai cực đoan, mất mùa, thiếu nước và di cư",
+      "Làm lộ rõ bất bình đẳng trong khả năng thích nghi và sinh tồn",
+      "Thúc đẩy xung đột chính trị, kiểm soát tài nguyên và di cư",
+      "Có thể diễn ra chậm tích lũy hoặc bùng thành sụp đổ đột ngột",
+      "Rộng hơn một kiểu thảm họa đơn lẻ như băng hà hay lũ lụt"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Day After Tomorrow",
-        "chi_tiet": "Biến đổi khí hậu gây thảm họa toàn cầu."
+        "tac_pham": "The Day After Tomorrow (2004)",
+        "chi_tiet": "Biến đổi khí hậu đẩy hệ thống thời tiết tới điểm gãy, gây ra siêu bão và đóng băng đột ngột."
       },
       {
-        "tac_pham": "Interstellar",
-        "chi_tiet": "Trái Đất dần không còn phù hợp sự sống."
+        "tac_pham": "Interstellar (2014)",
+        "chi_tiet": "Trái Đất dần trở nên không thể canh tác, buộc nhân loại tìm lối thoát khỏi khủng hoảng sinh thái."
       },
       {
-        "tac_pham": "Nhiều sci-fi",
-        "chi_tiet": "Thế giới hậu khí hậu với thành phố ngầm."
+        "tac_pham": "Snowpiercer (Bong Joon-ho)",
+        "chi_tiet": "Nỗ lực sửa khí hậu thất bại dẫn tới đóng băng toàn cầu, cho thấy địa kỹ thuật có thể tạo thảm họa mới."
+      },
+      {
+        "tac_pham": "Nhiều tiểu thuyết cli-fi",
+        "chi_tiet": "Các thành phố đối mặt nước biển dâng, sóng nhiệt và xung đột tài nguyên trong thế giới hậu khí hậu sụp đổ."
       }
     ],
-    "bien_the": "Có thể là quá trình từ từ hoặc sụp đổ đột ngột.",
+    "bien_the": "Có thể là nóng cực đoan, ngập lụt toàn cầu, sa mạc hóa, hoặc hỗn hợp nhiều kiểu khí hậu lỗi. Một số bản nhấn vào khoa học và chính sách, số khác nhấn vào sinh tồn sau khi hệ thống đã sập.",
+    "lien_quan": [
+      "ky-bang-ha",
+      "dai-hong-thuy",
+      "tham-hoa-hat-nhan",
+      "tan-the",
+      "mua-mang"
+    ],
     "tags": [
       "khi_hau",
-      "mat_the"
+      "climate_collapse",
+      "mat_the",
+      "sinh_ton"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Climate fiction)",
+      "TV Tropes (Global Warming)",
+      "Interstellar",
+      "The Day After Tomorrow"
+    ]
   },
   {
     "id": "su-kien-thanh-tay",
     "ten": "Sự Kiện Thanh Tẩy",
     "ten_khac": [
       "The Purge",
-      "Đại Thanh Trừng"
+      "Đại Thanh Trừng",
+      "Purge Event"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 105,
@@ -10372,38 +10517,72 @@
       "kinh_di",
       "khoa_huyen"
     ],
+    "pham_vi": "Sự kiện hoặc khoảng thời gian bạo lực được hợp thức hóa nhằm loại bỏ, trừng phạt hoặc sàng lọc một nhóm người. Trọng tâm là tính có tổ chức và được cho phép bởi một quyền lực, không phải bạo loạn ngẫu nhiên.",
     "mo_ta": "Khoảng thời gian hoặc sự kiện được phép thanh trừng, tàn sát có tổ chức nhằm mục đích chính trị hoặc tôn giáo.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Sự kiện thanh tẩy là khi bạo lực không còn bị xem là tội mà được biến thành chính sách. Một nhà nước, giáo phái, hệ thống AI hoặc thế lực cai trị tuyên bố rằng trong một khoảng thời gian nhất định, việc săn đuổi và loại bỏ một nhóm người là được phép. Sự rùng rợn của mô-típ nằm ở chỗ nó có luật, có thông báo, có lý do chính thức. Tội ác được mặc áo choàng trật tự.\n\nKhác với hỗn loạn tự phát, thanh tẩy mang tính thiết kế. Có danh sách mục tiêu, có khẩu hiệu, có thời điểm bắt đầu và kết thúc. Vì vậy nó vừa là thảm họa bạo lực vừa là công cụ chính trị. Nó cho thấy quyền lực nguy hiểm nhất không phải khi nó phá luật, mà khi nó viết lại luật để hợp thức hóa việc hủy diệt."
+      },
+      {
+        "tieu_de": "Cơ chế & mục tiêu",
+        "noi_dung": "Mục tiêu của thanh tẩy có thể là đối thủ chính trị, người bất đồng, người nghèo, dị nhân, tôn giáo khác hoặc bất kỳ nhóm nào bị gắn nhãn nguy cơ. Cơ chế thường đi kèm tuyên truyền: xã hội sẽ sạch hơn, an toàn hơn, tinh khiết hơn sau khi loại bỏ phần xấu. Ngôn ngữ này làm bạo lực nghe như vệ sinh xã hội. Người tham gia có thể tin mình đang sửa chữa thế giới.\n\nHình thức thanh tẩy rất đa dạng. Có thể là một đêm bạo lực hợp pháp, một chiến dịch bắt giữ hàng loạt, một nghi lễ hiến tế định kỳ, hoặc thuật toán chọn người cần loại bỏ. Dù hình thức nào, nạn nhân thường không được xét xử công bằng. Quy trình tồn tại để tạo cảm giác hợp lệ, không phải để bảo vệ vô tội."
+      },
+      {
+        "tieu_de": "Hệ quả xã hội",
+        "noi_dung": "Hệ quả trước mắt là chết chóc và sợ hãi, nhưng hệ quả lâu dài là sự sụp đổ niềm tin. Hàng xóm có thể trở thành kẻ chỉ điểm, gia đình bị chia rẽ, và cộng đồng học cách im lặng để sống sót. Khi bạo lực được nhà nước hoặc thần quyền cho phép, nạn nhân mất cả nơi kêu cứu. Cảm giác không còn luật bảo vệ còn độc hơn chính bạo lực.\n\nThanh tẩy cũng để lại di sản văn hóa. Người sống sót mang ký ức về sự phản bội của hệ thống. Thủ phạm có thể được tuyên dương như người giữ trật tự. Vì vậy sau thanh tẩy, xã hội không dễ quay về như cũ. Mô-típ này thường được dùng để khám phá tội lỗi tập thể, sự đồng lõa và cơ chế biến con người thành mục tiêu."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Thanh tẩy khác chiến tranh ở chỗ mục tiêu thường là nhóm người trong cùng hệ thống, bị định danh là cần loại bỏ. Nó cũng khác nổi loạn hay bạo loạn vì có sự cho phép hoặc tổ chức từ trên xuống. Dù có đám đông tham gia, trung tâm của mô-típ vẫn là quyết định hợp thức hóa bạo lực.\n\nBiến thể gồm thanh tẩy chính trị kiểu dystopia, thanh tẩy tôn giáo, thanh tẩy sinh học trong khoa học viễn tưởng, hoặc thanh tẩy nghi lễ trong fantasy. Có bản diễn ra một đêm, có bản kéo dài nhiều năm. Điểm nhận diện là cùng một câu: có ai đó được quyền giết mà không bị coi là phạm tội."
+      }
+    ],
     "dac_diem": [
-      "Bạo lực được hợp thức hóa",
-      "Sàng lọc hoặc tiêu diệt nhóm người",
-      "Sụp đổ đạo đức"
+      "Bạo lực được hợp thức hóa bởi nhà nước, giáo phái hoặc hệ thống",
+      "Có mục tiêu bị định danh rõ ràng để loại bỏ hoặc sàng lọc",
+      "Dựa trên tuyên truyền, nghi lễ hoặc quy trình hành chính",
+      "Phá vỡ niềm tin xã hội và tạo sự đồng lõa tập thể",
+      "Để lại di sản sợ hãi, chia rẽ và ký ức bị phản bội",
+      "Khác bạo loạn tự phát ở tính tổ chức và tính được cho phép"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Purge",
-        "chi_tiet": "Một đêm mỗi năm mọi tội ác được hợp pháp."
+        "tac_pham": "The Purge (2013)",
+        "chi_tiet": "Một đêm mỗi năm tội ác được hợp pháp hóa, biến bạo lực thành công cụ kiểm soát xã hội."
       },
       {
         "tac_pham": "Nhiều dystopia",
-        "chi_tiet": "Chính quyền thanh trừng người bất đồng."
+        "chi_tiet": "Chính quyền tiến hành chiến dịch thanh trừng người bất đồng dưới danh nghĩa ổn định và an ninh."
       },
       {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "AI quyết định loại bỏ nhóm người không phù hợp."
+        "tac_pham": "Star Wars: Order 66",
+        "chi_tiet": "Mệnh lệnh hợp pháp hóa việc tiêu diệt Jedi trong một khoảnh khắc, cho thấy thanh tẩy bằng cơ chế quyền lực."
+      },
+      {
+        "tac_pham": "X-Men / truyện dị nhân",
+        "chi_tiet": "Các chiến dịch săn dị nhân minh họa biến thể thanh tẩy nhắm vào nhóm bị xem là mối đe dọa sinh học."
       }
     ],
-    "bien_the": "Có thể là chính sách nhà nước hoặc nghi lễ tôn giáo.",
+    "bien_the": "Có thể là thanh tẩy một đêm, chiến dịch dài hạn, nghi lễ tôn giáo, hoặc sàng lọc bằng thuật toán. Mục tiêu có thể là chính trị, giai cấp, chủng loài hoặc năng lực siêu nhiên.",
+    "lien_quan": [
+      "ai-phan-loan",
+      "ngay-phan-xet",
+      "chien-tranh",
+      "dich-benh-toan-cau",
+      "tan-the"
+    ],
     "tags": [
       "thanh_tay",
-      "dystopia"
+      "purge",
+      "dystopia",
+      "bao_luc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (The Purge)",
+      "The Purge (2013)",
+      "Star Wars (Order 66)",
+      "Dystopian fiction motifs"
+    ]
   },
   {
     "id": "tien-tri-ung-nghiem",
