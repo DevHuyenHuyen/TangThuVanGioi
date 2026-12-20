@@ -2624,12 +2624,12 @@
     "ma_ho_so": "№180NL20",
     "tags": [
       "thoi_tiet",
+      "atmokinesis",
       "bao",
-      "set",
-      "atmokinesis"
+      "set"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thoi-mien",
@@ -2640,12 +2640,12 @@
     "ma_ho_so": "№181NL21",
     "tags": [
       "thoi_mien",
-      "am_thi",
       "hypnosis",
+      "am_thi",
       "tam_tri"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "nhan-ban",
@@ -2656,12 +2656,12 @@
     "ma_ho_so": "№182NL22",
     "tags": [
       "nhan_ban",
-      "phan_than",
       "clone",
+      "phan_than",
       "duplication"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "phong-an",
@@ -2677,7 +2677,7 @@
       "giam_giu"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "doc-ky-uc",
@@ -2693,7 +2693,7 @@
       "qua_khu"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "tao-cong",

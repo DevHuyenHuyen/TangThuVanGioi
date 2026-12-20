@@ -13148,9 +13148,9 @@
     "id": "dieu-khien-thoi-tiet",
     "ten": "Điều Khiển Thời Tiết",
     "ten_khac": [
-      "Weather control",
+      "Weather Control",
       "Atmokinesis",
-      "Gọi mưa gọi gió"
+      "Gọi Mưa Gọi Gió"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 180,
@@ -13159,54 +13159,80 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Năng lực tác động hoặc điều khiển hiện tượng thời tiết và khí quyển như mưa, gió, sét, bão, sương, tuyết. Không bao gồm thiết bị tạo mưa công nghệ thuần túy hay phép nguyên tố cục bộ không làm thay đổi thời tiết.",
     "mo_ta": "Năng lực tác động và thay đổi thời tiết như mưa, gió, sấm sét, bão tuyết hoặc sương mù. Quy mô có thể từ cục bộ đến cả vùng trời rộng lớn, và thường đi kèm cái giá về năng lượng hoặc mất cân bằng môi trường.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Điều khiển thời tiết là năng lực kéo bầu trời vào cuộc chơi. Người sở hữu có thể gọi gió, dồn mây, giáng sét, làm dày sương hoặc xé tan một cơn mưa. Khác với phép lửa hay băng đánh vào một mục tiêu, năng lực này tác động lên cả không gian xung quanh. Chỉ một quyết định cũng có thể đổi cục diện của một trận chiến, một chuyến hải hành hay cả một vụ mùa.\n\nMô-típ này thường mang cảm giác thần quyền vì thời tiết vốn là thứ con người chịu đựng, không phải thứ con người ra lệnh. Khi một nhân vật có thể khiến trời quang hay đổ bão, họ đứng ở ranh giới giữa người thường và thần linh. Vì vậy năng lực này vừa đẹp vừa đáng sợ: nó cứu được nhiều người, nhưng cũng có thể làm hại cả một vùng."
+      },
+      {
+        "tieu_de": "Cơ chế & quy mô",
+        "noi_dung": "Quy mô là yếu tố quyết định bản chất của năng lực. Ở mức nhỏ, nhân vật chỉ tạo gió cục bộ, sương che mắt hoặc một tia sét chính xác. Ở mức lớn, họ gọi bão, hạn hán, mưa đá hoặc bầu trời đen kéo dài. Quy mô càng lớn thì càng khó kiểm soát chi tiết, và cái giá năng lượng càng cao. Gọi một tia sét đúng mục tiêu khác hoàn toàn với giữ một cơn bão trong nhiều giờ.\n\nCơ chế có thể là bẩm sinh, thần thánh, ma thuật hoặc liên kết với khí quyển. Một số nhân vật cần cảm xúc mạnh để kích hoạt, khiến thời tiết phản ánh tâm trạng. Số khác cần nghi lễ, vật dẫn hoặc hiểu biết về khí tượng. Dù cơ chế nào, thời tiết vẫn là hệ nhiều biến: đổi gió có thể kéo theo mưa, đổi nhiệt có thể tạo bão."
+      },
+      {
+        "tieu_de": "Ứng dụng & hệ quả",
+        "noi_dung": "Trong chiến đấu, điều khiển thời tiết tạo lợi thế sân nhà khổng lồ. Sét đánh vào giáp kim loại, gió làm lệch tên, sương che bước rút, mưa bùn làm chậm quân đội. Trên biển, năng lực này còn đáng sợ hơn vì sóng và gió quyết định sống chết. Người dùng không cần chạm vào đối thủ; họ khiến môi trường trở thành vũ khí.\n\nNhưng hệ quả dây chuyền rất khó lường. Một cơn mưa cứu mùa màng có thể gây lũ nơi khác. Bão được gọi để chặn quân địch có thể quét cả dân thường. Vì vậy mô-típ này thường gắn với trách nhiệm sinh thái và chính trị. Nhân vật mạnh nhất không phải lúc nào cũng nên dùng hết sức."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến gồm phạm vi, thời gian duy trì, điều kiện địa lý và sức chịu đựng của người dùng. Gọi sét giữa trời quang có thể tốn hơn nhiều so với khi bão đã có sẵn. Một số nhân vật chỉ khuếch đại thời tiết hiện có chứ không tạo từ hư không. Cũng có giới hạn đạo đức: càng can thiệp sâu, càng dễ gây mất cân bằng.\n\nRanh giới với Phép Thuật Nguyên Tố nằm ở mục tiêu. Phép nguyên tố có thể tạo một quả cầu lửa hay luồng gió cục bộ; điều khiển thời tiết nhắm vào hệ khí tượng và hiện tượng quy mô lớn. Khi câu chuyện nói về mưa bão, hạn hán, sấm sét trên bầu trời như một hành động có chủ đích, đó là điều khiển thời tiết."
+      }
+    ],
     "dac_diem": [
-      "Gọi hoặc dẹp mưa, gió, sét, bão, sương",
-      "Tác động diện rộng, ảnh hưởng nhiều người cùng lúc",
-      "Có thể cần nghi lễ, cảm xúc hoặc liên kết thiên nhiên",
-      "Khó kiểm soát chi tiết nhỏ khi quy mô lớn",
-      "Dễ gây hậu quả dây chuyền lên môi trường"
+      "Tác động trực tiếp lên mưa, gió, sét, bão, sương hoặc tuyết",
+      "Có quy mô từ cục bộ đến diện rộng theo vùng",
+      "Dễ tạo lợi thế chiến trường và ảnh hưởng sinh kế dân cư",
+      "Có thể gây hậu quả dây chuyền lên môi trường xung quanh",
+      "Thường bị giới hạn bởi năng lượng, địa hình hoặc thời tiết sẵn có",
+      "Khác phép nguyên tố cục bộ ở quy mô khí tượng"
     ],
     "vi_du": [
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Storm điều khiển khí quyển để tạo sét, gió bão và thay đổi thời tiết chiến trường."
+        "chi_tiet": "Storm điều khiển khí quyển để tạo sét, gió và bão, dùng thời tiết như vũ khí và công cụ cứu hộ."
       },
       {
-        "tac_pham": "Greek mythology",
-        "chi_tiet": "Zeus và Poseidon gắn với sấm sét và bão biển, là hình mẫu thần thoại của quyền năng thời tiết."
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Zeus gắn với sấm sét và bầu trời bão tố, biểu tượng cổ điển của quyền năng thời tiết."
+      },
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Thor gọi sấm sét và bão khi giao chiến, gắn thời tiết với sức mạnh thần linh."
       },
       {
         "tac_pham": "Avatar: The Last Airbender",
-        "chi_tiet": "Waterbender và Avatar có thể ảnh hưởng mưa bão; một số kỹ năng cần điều kiện môi trường."
-      },
-      {
-        "tac_pham": "Norse mythology",
-        "chi_tiet": "Thor điều khiển sấm sét và bão tố bằng Mjolnir khi giao chiến với cự nhân."
+        "chi_tiet": "Các bậc thầy ngự thuật có thể tác động mây mưa và bão trong những điều kiện nhất định."
       }
     ],
-    "bien_the": "Có dạng điều khiển toàn phổ thời tiết và dạng chuyên biệt (chỉ sét, chỉ mưa). Một số nhân vật gọi thời tiết có sẵn, số khác tạo ra từ năng lượng bản thân.",
+    "bien_the": "Có dạng chuyên biệt chỉ điều khiển sét, mưa hoặc gió, và dạng toàn năng điều khiển cả hệ thời tiết. Một số nhân vật chỉ khuếch đại hiện tượng sẵn có, số khác tạo thời tiết từ năng lượng riêng.",
+    "lien_quan": [
+      "gio",
+      "sam-set",
+      "mua-mang",
+      "dai-hong-thuy",
+      "ky-bang-ha"
+    ],
     "tags": [
       "thoi_tiet",
+      "atmokinesis",
       "bao",
-      "set",
-      "atmokinesis"
+      "set"
     ],
     "nguon": [
-      "Wikipedia (Weather modification in fiction)",
-      "TV Tropes (Weather Manipulation)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực tác động thời tiết/khí quyển. Không bao gồm máy tạo mưa công nghệ đơn thuần hay phép lửa/nước cục bộ không ảnh hưởng thời tiết."
+      "Wikipedia (Weather manipulation)",
+      "TV Tropes (Weather Manipulation)",
+      "X-Men",
+      "Norse mythology"
+    ]
   },
   {
     "id": "thoi-mien",
     "ten": "Thôi Miên",
     "ten_khac": [
       "Hypnosis",
-      "Mind suggestion",
-      "Ám thị"
+      "Mind Suggestion",
+      "Ám Thị"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 181,
@@ -13216,54 +13242,80 @@
       "kinh_di",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực đưa mục tiêu vào trạng thái bị ám thị, giảm phản kháng và làm theo mệnh lệnh hoặc niềm tin cài vào. Không bao gồm thuyết phục thông thường, lừa đảo xã hội hay điều khiển cơ thể bằng thiết bị vật lý.",
     "mo_ta": "Năng lực đưa người khác vào trạng thái dễ bị ám thị hoặc thao túng nhận thức. Thôi miên có thể dựa vào ánh mắt, giọng nói, ký hiệu, mùi hương hoặc năng lực tâm linh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thôi miên là năng lực làm mềm ranh giới ý chí của người khác. Nạn nhân vẫn có thể mở mắt, nói chuyện, thậm chí tin rằng mình đang tự quyết, nhưng một phần lựa chọn đã bị cài vào từ bên ngoài. Người thôi miên có thể ra lệnh trực tiếp, gây ngủ, xóa một phản ứng sợ hãi, hoặc khiến mục tiêu quên điều vừa thấy.\n\nTrong hư cấu, thôi miên đáng sợ vì nó thường đi rất êm. Không cần gông xiềng, không cần vết thương, chỉ cần một ánh mắt giữ quá lâu, một giọng nói đều đều, một ký hiệu lặp lại. Khi nhận ra mình bị thôi miên, nạn nhân thường không biết ranh giới nào trong ký ức là thật."
+      },
+      {
+        "tieu_de": "Phương thức & điều kiện",
+        "noi_dung": "Thôi miên có thể đi qua mắt, giọng nói, nhịp vỗ tay, con lắc, mùi hương, sóng âm hoặc năng lực tâm linh. Mỗi phương thức tạo điểm yếu khác nhau: bịt tai, tránh giao tiếp mắt, phá nhịp hoặc có vật bảo hộ tinh thần có thể giúp chống lại. Vì vậy thôi miên không phải lúc nào cũng là năng lực tuyệt đối.\n\nĐiều kiện thành công thường phụ thuộc vào khoảng cách, sự tập trung của mục tiêu và độ chênh ý chí. Người đang mệt, sợ hoặc cô lập dễ bị ám thị hơn. Người có ý chí mạnh, đang cảnh giác hoặc đã biết bị nhắm tới sẽ khó hơn. Nhiều truyện dùng các điều kiện này để giữ công bằng cho trận đấu."
+      },
+      {
+        "tieu_de": "Mức độ ảnh hưởng",
+        "noi_dung": "Có thôi miên nhẹ chỉ tạo gợi ý: nhìn sang đây, bình tĩnh lại, quên một chi tiết nhỏ. Có thôi miên sâu khiến nạn nhân làm hành động phức tạp, tiết lộ bí mật hoặc tấn công đồng đội. Cũng có dạng thôi miên hồi tưởng, dùng để kéo ký ức ra khỏi lớp phòng vệ. Mức độ càng sâu thì càng khó duy trì và càng dễ để lại dấu vết.\n\nThú vị ở chỗ thôi miên không nhất thiết cần bạo lực. Một nhân vật phản diện có thể dùng nó để đi qua cửa, lấy mật mã hoặc tạo bằng chứng giả. Trong trinh thám và kinh dị, đây là năng lực khiến mọi lời khai trở nên đáng ngờ. Nạn nhân có thể thành thật, nhưng sự thật của họ đã bị viết lại."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của thôi miên thường là thời gian hiệu lực, số người bị ảnh hưởng và mức độ mâu thuẫn với giá trị cốt lõi của nạn nhân. Nhiều tác phẩm quy định thôi miên khó ép người ta làm điều họ hoàn toàn chống lại. Cũng có trường hợp thôi miên vỡ khi nạn nhân gặp cú sốc mạnh.\n\nRanh giới với Điều Khiển Tâm Trí rất gần. Có thể xem thôi miên là một nhánh hoặc mức độ của điều khiển tâm trí, thiên về ám thị và trạng thái nhập. Khi mô-típ nhấn vào ánh mắt, giọng nói, nghi thức gây nhập và gợi ý, dùng tên thôi miên sẽ chính xác hơn. Khi nhấn vào chiếm quyền hoàn toàn như con rối, điều khiển tâm trí là khung rộng hơn."
+      }
+    ],
     "dac_diem": [
-      "Làm suy yếu ý chí phản kháng của mục tiêu",
-      "Có thể cấy mệnh lệnh, xóa nhận thức tạm thời hoặc gây ngủ",
-      "Thường cần điều kiện như ánh mắt, giọng nói, khoảng cách",
-      "Mục tiêu có ý chí mạnh có thể kháng lại",
-      "Hậu quả đạo đức lớn vì xâm phạm tự do cá nhân"
+      "Đưa mục tiêu vào trạng thái dễ bị ám thị hoặc làm theo gợi ý",
+      "Thường dùng ánh mắt, giọng nói, ký hiệu hoặc nhịp lặp",
+      "Hiệu quả phụ thuộc ý chí, sự cảnh giác và khoảng cách",
+      "Có thể dùng để moi bí mật, gây ngủ, cấy lệnh hoặc làm lệch nhận thức",
+      "Để lại vấn đề đạo đức vì xâm phạm tự do cá nhân",
+      "Gần Điều Khiển Tâm Trí nhưng nhấn mạnh trạng thái ám thị/nhập"
     ],
     "vi_du": [
       {
-        "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Một số dị nhân telepath có thể áp ám thị tâm trí; các câu chuyện thường nhấn mạnh ranh giới đạo đức."
+        "tac_pham": "The Jungle Book (Rudyard Kipling)",
+        "chi_tiet": "Kaa dùng ánh mắt và giọng nói để mê hoặc con mồi, tạo hình ảnh thôi miên kinh điển."
+      },
+      {
+        "tac_pham": "Dracula (Bram Stoker)",
+        "chi_tiet": "Dracula có khả năng mê hoặc nạn nhân, làm suy yếu ý chí và khiến họ mở cửa cho nguy hiểm."
       },
       {
         "tac_pham": "Naruto (Masashi Kishimoto)",
-        "chi_tiet": "Genjutsu và kỹ thuật Sharingan đặt mục tiêu vào ảo giác/ám thị, làm lệch nhận thức và hành động."
+        "chi_tiet": "Nhiều ảo thuật và kỹ thuật Sharingan tạo hiệu ứng ám thị, đánh lừa giác quan và hành vi."
       },
       {
-        "tac_pham": "The Jungle Book (Rudyard Kipling)",
-        "chi_tiet": "Kaa dùng ánh mắt và giọng nói để thôi miên con mồi, hình ảnh kinh điển trong văn hóa đại chúng."
-      },
-      {
-        "tac_pham": "Trilogy of the Dead (George A. Romero) / vampire lore",
-        "chi_tiet": "Ma cà rồng trong Dracula và nhiều tác phẩm có năng lực mê hoặc bằng mắt hoặc giọng nói."
+        "tac_pham": "Hypnosis Mic",
+        "chi_tiet": "Mô-típ thôi miên được biến thành vũ khí âm thanh, cho thấy giọng nói có thể trở thành công cụ chi phối."
       }
     ],
-    "bien_the": "Có thôi miên nhẹ (gợi ý), thôi miên sâu (điều khiển hành động), và thôi miên xóa ký ức. Một số hệ thống xem đây là nhánh của telepathy, số khác là kỹ thuật riêng.",
+    "bien_the": "Có thôi miên gợi ý nhẹ, thôi miên sâu kiểu con rối, thôi miên chữa trị hoặc hồi tưởng ký ức. Phương thức có thể là mắt, giọng, nhạc, mùi hoặc sóng tâm linh.",
+    "lien_quan": [
+      "dieu-khien-tam-tri",
+      "ngoai-cam",
+      "ky-uc",
+      "doc-ky-uc",
+      "loi-nguyen"
+    ],
     "tags": [
       "thoi_mien",
-      "am_thi",
       "hypnosis",
+      "am_thi",
       "tam_tri"
     ],
     "nguon": [
-      "Wikipedia (Hypnosis in popular culture)",
-      "TV Tropes (Hypnotic Eyes)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ ám thị/thôi miên làm thay đổi nhận thức hoặc hành vi thông qua tác động tâm trí. Không bao gồm thuyết phục thông thường, dụ dỗ hay điều khiển cơ thể bằng dây vật lý."
+      "Wikipedia (Hypnosis)",
+      "TV Tropes (Hypnotic Eyes)",
+      "Dracula",
+      "The Jungle Book"
+    ]
   },
   {
     "id": "nhan-ban",
     "ten": "Nhân Bản",
     "ten_khac": [
       "Duplication",
-      "Self-clone",
-      "Phân thân"
+      "Self-Clone",
+      "Phân Thân"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 182,
@@ -13272,46 +13324,72 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực tạo ra bản sao của bản thân, vật thể hoặc sinh thể khác với sự hiện diện thực hoặc bán thực. Không gồm song sinh tự nhiên hay nhân bản phòng thí nghiệm thuần khoa học không phải năng lực của nhân vật.",
     "mo_ta": "Năng lực tạo ra bản sao của bản thân, người khác hoặc vật thể. Bản sao có thể là phân thân thật, ảnh tạm thời hay bản sao độc lập, đặt ra câu hỏi về bản sắc, ký ức và quyền của bản sao.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhân bản là năng lực biến một thành nhiều. Người dùng có thể tạo ra thêm bản sao của chính mình, của vật thể hoặc của người khác tùy luật thế giới. Bản sao có thể giúp chiến đấu, làm việc, đánh lạc hướng hoặc sống thay một phần cuộc đời. Chỉ cần một cơ thể có thể xuất hiện ở nhiều nơi, mọi giới hạn thông thường về thời gian và hiện diện đều bị lung lay.\n\nMô-típ này thú vị vì nó nhân đôi cả ưu điểm lẫn vấn đề. Có thêm bản sao nghĩa là có thêm tay, thêm mắt, thêm lựa chọn. Nhưng cũng có thêm rủi ro: bản nào là thật, bản nào chịu trách nhiệm, và điều gì xảy ra nếu bản sao không muốn biến mất?"
+      },
+      {
+        "tieu_de": "Các kiểu bản sao",
+        "noi_dung": "Không phải bản sao nào cũng giống nhau. Phân thân ảo ảnh có hình nhưng không có khối lượng, thích hợp đánh lừa. Phân thân thật có thể chạm, đánh và bị thương. Bản sao độc lập có ký ức từ bản gốc nhưng phát triển ý chí riêng. Cũng có bản sao giới hạn thời gian, tan biến sau một cú đánh hoặc sau vài phút.\n\nSự khác biệt này quyết định cách dùng. Bản sao yếu dùng để nghi binh, bản sao thật dùng để tăng lực chiến đấu, bản sao độc lập tạo ra bi kịch và hài kịch về danh tính. Truyện hay thường chọn một loại và giữ luật nhất quán, vì chỉ một sai lệch nhỏ cũng làm khái niệm bản sao trở nên rối."
+      },
+      {
+        "tieu_de": "Cái giá & rủi ro",
+        "noi_dung": "Nhân bản hiếm khi miễn phí. Tạo bản sao có thể chia nhỏ sức mạnh bản gốc, tiêu hao năng lượng, rút ngắn tuổi thọ hoặc gây rối loạn ký ức. Nếu quá nhiều bản sao cùng tồn tại, người dùng có thể không kiểm soát được hết. Câu hỏi kinh điển là: khi bản gốc bị chia ra, phần nào còn là gốc?\n\nRủi ro lớn nhất nằm ở bản sao độc lập. Một bản sao có thể bất mãn vì bị xem là vật dùng một lần. Họ có thể phản bội, bỏ chạy hoặc đòi quyền sống. Khi đó năng lực nhân bản chuyển từ công cụ chiến thuật thành vấn đề đạo đức: tạo ra một người có ký ức như mình thì có quyền xóa họ không?"
+      },
+      {
+        "tieu_de": "Ranh giới & ý nghĩa",
+        "noi_dung": "Nhân bản khác Biến Hình. Biến hình đổi một cơ thể thành dạng khác; nhân bản tạo thêm thực thể. Nó cũng khác ảo ảnh thuần túy nếu bản sao có khối lượng và tác động vật lý. Vì vậy khi đánh giá mô-típ, cần nhìn vào câu hỏi: có thêm thân thể/bản thể mới xuất hiện không?\n\nVề ý nghĩa, nhân bản thường nói về lao động, bản sắc và sự cô đơn. Một người muốn làm tất cả nên tạo thêm chính mình. Một người muốn sống sót nên tạo bản thay chết. Một người muốn được yêu thương nên tạo bản sao biết mình. Mô-típ này vì vậy vừa hài vừa rùng, tùy mức độ nhân tính của bản sao."
+      }
+    ],
     "dac_diem": [
-      "Tạo thêm một hoặc nhiều bản sao cùng lúc",
-      "Bản sao có thể chia sẻ ý thức hoặc hoạt động độc lập",
-      "Thời gian tồn tại và độ bền khác nhau",
-      "Chi phí thường là năng lượng, sự phân tán sức mạnh hoặc rủi ro mất kiểm soát",
-      "Tiêu diệt bản sao có thể gây phản hồi lên bản gốc"
+      "Tạo thêm bản sao của bản thân hoặc đối tượng khác",
+      "Bản sao có thể là ảo ảnh, phân thân thật hoặc bản sao độc lập",
+      "Cho phép nghi binh, tăng lực lao động/chiến đấu và hiện diện nhiều nơi",
+      "Thường có cái giá về năng lượng, sức mạnh bị chia hoặc mất kiểm soát",
+      "Gợi câu hỏi về danh tính, ký ức và quyền của bản sao",
+      "Khác biến hình vì tạo thêm thực thể chứ không chỉ đổi hình"
     ],
     "vi_du": [
       {
         "tac_pham": "Naruto (Masashi Kishimoto)",
-        "chi_tiet": "Kage Bunshin tạo phân thân thật có thể chiến đấu và truyền kinh nghiệm về bản gốc."
+        "chi_tiet": "Kage Bunshin tạo phân thân thật có thể chiến đấu và truyền kinh nghiệm về bản gốc sau khi tan."
       },
       {
         "tac_pham": "X-Men (Marvel Comics)",
-        "chi_tiet": "Multiple Man tạo bản sao khi bị va chạm, mỗi bản sao có thể phát triển khác biệt."
+        "chi_tiet": "Multiple Man tạo bản sao khi bị va chạm, mỗi bản sao có thể phát triển tính cách riêng."
+      },
+      {
+        "tac_pham": "The Prestige (Christopher Nolan)",
+        "chi_tiet": "Câu chuyện đẩy mô-típ nhân bản tới bi kịch đạo đức về cái tôi và cái giá của thành công."
       },
       {
         "tac_pham": "Calvin and Hobbes (Bill Watterson)",
-        "chi_tiet": "Máy nhân bản Calvin tạo ra các bản sao gây hỗn loạn, khai thác mặt hài hước của mô-típ."
-      },
-      {
-        "tac_pham": "The Prestige (Christopher Priest / film)",
-        "chi_tiet": "Nhân bản trong ảo thuật đặt câu hỏi cực đoan về danh tính và cái giá của bản sao."
+        "chi_tiet": "Các bản sao của Calvin gây hỗn loạn, khai thác mặt hài hước và mất kiểm soát của nhân bản."
       }
     ],
-    "bien_the": "Phân thân ảo ảnh không có khối lượng; phân thân thật có thể chạm và chiến đấu; bản sao độc lập có thể phản bội bản gốc. Một số hệ thống giới hạn số lượng hoặc chia nhỏ sức mạnh.",
+    "bien_the": "Có phân thân ảo ảnh, phân thân thật chiến đấu, bản sao độc lập có ý chí riêng, và nhân bản vật thể. Một số hệ giới hạn số lượng hoặc cho bản sao yếu hơn bản gốc.",
+    "lien_quan": [
+      "bien-hinh",
+      "slime",
+      "ky-nang",
+      "di-nang",
+      "ky-uc"
+    ],
     "tags": [
       "nhan_ban",
-      "phan_than",
       "clone",
+      "phan_than",
       "duplication"
     ],
     "nguon": [
       "TV Tropes (Self-Duplication)",
-      "TV Tropes (MesACrowd)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực tạo bản sao có hiện diện thực hoặc bán thực. Không bao gồm song trùng tự nhiên, nhân bản sinh học trong phòng thí nghiệm thuần khoa học không phải năng lực."
+      "Naruto",
+      "X-Men",
+      "The Prestige"
+    ]
   },
   {
     "id": "phong-an",
@@ -13319,7 +13397,7 @@
     "ten_khac": [
       "Seal",
       "Sealing",
-      "Trấn áp"
+      "Trấn Áp"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 183,
@@ -13329,33 +13407,60 @@
       "huyen_huyen",
       "than_thoai"
     ],
+    "pham_vi": "Kỹ thuật hoặc năng lực khóa, giam giữ, trấn áp một thực thể, năng lực, ký ức hay vật thể nguy hiểm. Trọng tâm là cơ chế giam giữ có chủ đích; khác Phá Phong Ấn ở chỗ đây là hành động/cơ chế thiết lập hoặc duy trì phong ấn.",
     "mo_ta": "Năng lực hoặc kỹ thuật khóa, giam giữ, trấn áp một thực thể, năng lực hay vật thể nguy hiểm. Phong ấn thường đòi hỏi vật dẫn, nghi lễ, ký tự hoặc cái giá, và luôn hàm ý nguy cơ bị phá giải.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phong ấn là nghệ thuật nói không với một mối nguy quá lớn để tiêu diệt. Thay vì giết, người phong ấn chọn khóa lại: nhốt quái vật dưới núi, cất sức mạnh vào bùa, giam ký ức trong đồ vật, hay trấn áp ma vương trong cơ thể. Phong ấn không xóa vấn đề, nó mua thêm thời gian. Chính khoảng thời gian đó tạo ra lịch sử, truyền thuyết và cả bi kịch.\n\nTrong fantasy và huyền huyễn, phong ấn xuất hiện ở mọi quy mô. Một lá bùa dán cửa là phong ấn nhỏ. Một trận pháp giữ cả vùng đất là phong ấn lớn. Một cơ thể người làm lồng giam là phong ấn nguy hiểm nhất, vì nó biến người giữ khóa thành một phần của nhà tù."
+      },
+      {
+        "tieu_de": "Cơ chế & vật dẫn",
+        "noi_dung": "Phong ấn thường cần vật dẫn hoặc điều kiện. Đó có thể là bùa, kiếm, ấn, vòng tròn, quan tài, tên thật, máu hoặc một lời thề. Vật dẫn giúp định vị và giữ mục tiêu trong giới hạn. Có phong ấn dựa trên sức mạnh áp chế, có phong ấn dựa trên quy tắc: miễn là điều kiện còn đúng, mục tiêu không thể thoát.\n\nNgười thiết lập phong ấn cũng phải trả giá. Họ có thể hao tổn tuổi thọ, bị trói vào địa điểm, hoặc phải duy trì nghi thức định kỳ. Vì vậy phong ấn mạnh thường đi kèm sự hy sinh. Điều này giải thích vì sao các phong ấn cổ xưa có thể suy yếu: người giữ khóa chết, vật dẫn nứt, hoặc nghi thức bị quên."
+      },
+      {
+        "tieu_de": "Mục tiêu phong ấn",
+        "noi_dung": "Không chỉ quái vật mới bị phong ấn. Năng lực của chính nhân vật có thể bị phong ấn để tránh mất kiểm soát. Ký ức đau buồn có thể bị khóa để sống tiếp. Một món vũ khí quá nguy hiểm có thể bị niêm phong cùng lời nguyền. Nhờ đó phong ấn trở thành mô-típ rất linh hoạt, đi từ kinh dị đến bi kịch cá nhân.\n\nKhi phong ấn nhắm vào nội tâm, câu chuyện thường hỏi: quên đi có phải là chữa lành không? Khóa sức mạnh có phải là bảo vệ hay là phủ nhận bản thân? Phong ấn bên ngoài tạo ra nhà tù; phong ấn bên trong tạo ra nhân vật bị chia cắt."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Phong ấn tốt phải có luật phá. Nó có thể yếu dần theo thời gian, bị phá bởi vật dẫn tương ứng, cần năng lượng duy trì hoặc có lỗ hổng logic. Nếu phong ấn không thể phá bằng cách nào, nó sẽ đóng đường kể chuyện. Nếu phá quá dễ, nó không còn trọng lượng. Sự cân bằng này làm phong ấn trở thành mồi lửa tuyệt vời cho cốt truyện.\n\nRanh giới với Phá Phong Ấn rất rõ: Phong Ấn là việc tạo/duy trì khóa; Phá Phong Ấn là sự kiện khóa bị mở. Ranh giới với Tạo Khiên cũng khác: khiên chặn đòn tức thời, phong ấn nhằm giam giữ lâu dài. Khi mục tiêu là khóa lại để không còn gây nguy hiểm, đó là phong ấn."
+      }
+    ],
     "dac_diem": [
-      "Giam giữ mục tiêu trong vật chứa, không gian hoặc trạng thái ngủ",
-      "Có thể nhắm vào sức mạnh, ký ức hoặc toàn bộ sinh thể",
-      "Thường cần điều kiện, môi giới hoặc hiến tế",
-      "Phong ấn có thể yếu dần theo thời gian",
-      "Phá giải phong ấn là mô-típ khởi đầu biến cố lớn"
+      "Khóa hoặc trấn áp thực thể, năng lực, ký ức hay vật thể nguy hiểm",
+      "Thường cần vật dẫn, nghi lễ, ký tự hoặc cái giá duy trì",
+      "Mua thời gian thay vì giải quyết triệt để mối nguy",
+      "Có thể suy yếu theo thời gian hoặc bị phá nếu lộ điều kiện",
+      "Dùng được cho cả phong ấn bên ngoài lẫn phong ấn nội tâm",
+      "Khác Tạo Khiên ở tính lâu dài và khác Phá Phong Ấn ở hướng hành động"
     ],
     "vi_du": [
       {
         "tac_pham": "Naruto (Masashi Kishimoto)",
-        "chi_tiet": "Fūinjutsu dùng để niêm phong vĩ thú vào jinchūriki hoặc khóa chakra."
-      },
-      {
-        "tac_pham": "Cardcaptor Sakura (CLAMP)",
-        "chi_tiet": "Sakura phong ấn Clow Cards sau khi thu phục, biến phong ấn thành cơ chế thu thập."
+        "chi_tiet": "Fūinjutsu dùng để phong ấn vĩ thú, chakra và cả linh hồn, là hệ thống phong ấn trung tâm của thế giới."
       },
       {
         "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
-        "chi_tiet": "Prison Realm và các kỹ thuật phong ấn dùng để giam giữ thực thể nguy hiểm như Gojo/Sukuna."
+        "chi_tiet": "Prison Realm và các thuật phong ấn được dùng để giam giữ những tồn tại quá nguy hiểm để đánh bại trực tiếp."
       },
       {
-        "tac_pham": "Chinese mythology (Journey to the West)",
-        "chi_tiet": "Tôn Ngộ Không bị Phật Tổ trấn áp dưới núi Ngũ Hành Sơn bằng phong ấn."
+        "tac_pham": "Tây Du Ký (Ngô Thừa Ân)",
+        "chi_tiet": "Tôn Ngộ Không bị trấn áp dưới Ngũ Hành Sơn, hình ảnh phong ấn kinh điển trong văn hóa Á Đông."
+      },
+      {
+        "tac_pham": "Cardcaptor Sakura (CLAMP)",
+        "chi_tiet": "Việc thu phục và phong ấn Clow Cards biến phong ấn thành cơ chế vừa kiểm soát vừa chịu trách nhiệm."
       }
     ],
-    "bien_the": "Phong ấn tạm thời để khống chế, phong ấn vĩnh cửu cần hy sinh, và phong ấn tự phong của nhân vật. Vật dẫn phổ biến là bùa, kiếm, hộp, quan tài, hoặc chính cơ thể.",
+    "bien_the": "Có phong ấn vật chứa, phong ấn không gian, phong ấn cơ thể, phong ấn ký ức và phong ấn tự phong. Độ bền có thể tạm thời, có điều kiện hoặc vĩnh cửu kèm hiến tế.",
+    "lien_quan": [
+      "pha-phong-an",
+      "di-vat-nguyen-rua",
+      "loi-nguyen",
+      "linh-hon",
+      "ma-thuat"
+    ],
     "tags": [
       "phong_an",
       "seal",
@@ -13364,19 +13469,18 @@
     ],
     "nguon": [
       "TV Tropes (Sealed Evil in a Can)",
-      "TV Tropes (Power Limiter)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ hành vi/kỹ năng phong ấn có chủ đích trong hư cấu. Không bao gồm khóa cửa vật lý thông thường hay luật pháp giam giữ người thường."
+      "TV Tropes (Tailor-Made Prison)",
+      "Naruto",
+      "Jujutsu Kaisen"
+    ]
   },
   {
     "id": "doc-ky-uc",
     "ten": "Đọc Ký Ức",
     "ten_khac": [
-      "Memory reading",
-      "Psychometry (gần)",
-      "Truy ký ức"
+      "Memory Reading",
+      "Psychometry",
+      "Truy Ký Ức"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 184,
@@ -13386,33 +13490,60 @@
       "khoa_huyen",
       "kinh_di"
     ],
+    "pham_vi": "Năng lực truy cập, xem hoặc cảm nhận ký ức của người khác hay dấu ấn ký ức còn sót trên vật thể/địa điểm. Không bao gồm đọc suy nghĩ hiện tại, tiên tri tương lai, hay xóa/cấy ký ức nếu không có yếu tố đọc.",
     "mo_ta": "Năng lực truy cập ký ức của người khác hoặc dấu vết ký ức còn sót trên vật thể, địa điểm. Khác với đọc suy nghĩ (hiện tại), đọc ký ức khai thác quá khứ đã xảy ra và thường dùng cho điều tra, thẩm vấn hoặc khám phá bí mật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đọc ký ức là năng lực lật lại những gì đã xảy ra bằng cách chạm vào nơi quá khứ còn đọng lại. Đối tượng có thể là một người đang sống, một xác chết, một món đồ cũ hay căn phòng từng chứng kiến bi kịch. Người sở hữu năng lực không nghe lời kể; họ nhìn thấy mảnh ký ức như thể đang đứng gần sự kiện.\n\nMô-típ này đặc biệt mạnh trong trinh thám và kinh dị. Nó hứa hẹn sự thật, nhưng sự thật đến dưới dạng cảm xúc, hình ảnh vỡ vụn và góc nhìn chủ quan. Vì vậy đọc ký ức không phải nút tua lại hoàn hảo. Nó là cuộc gặp với quá khứ qua một người kể không hoàn toàn đáng tin, kể cả khi người đó không nói dối."
+      },
+      {
+        "tieu_de": "Cơ chế & nguồn đọc",
+        "noi_dung": "Có hai hướng phổ biến. Hướng telepathic đọc thẳng từ tâm trí người khác, thường cần tiếp xúc, sự đồng ý hoặc áp chế ý chí. Hướng psychometry đọc dấu vết từ vật thể hay địa điểm: một con dao, chiếc nhẫn, bức ảnh có thể lưu lại khoảnh khắc mạnh nhất từng đi qua nó. Mỗi hướng có ưu nhược khác nhau.\n\nKý ức thu được hiếm khi nguyên vẹn. Nó có thể bị cắt đoạn, méo bởi cảm xúc, hoặc bị lẫn với điều mục tiêu tin là đúng. Người đọc phải phân biệt ký ức thật, ký ức bị chấn thương bóp méo và ký ức bị cấy vào. Vì thế năng lực này đòi hỏi kỹ năng diễn giải, không chỉ khả năng nhìn thấy."
+      },
+      {
+        "tieu_de": "Ứng dụng",
+        "noi_dung": "Ứng dụng rõ nhất là điều tra. Nhân vật có thể tái hiện vụ án, tìm hung thủ, xác định vật chứng quan trọng hoặc biết lời nói dối nằm ở đâu. Trong chiến tranh và chính trị, đọc ký ức trở thành vũ khí thẩm vấn đáng sợ. Trong câu chuyện cá nhân, nó cho phép nhân vật chạm vào quá khứ gia đình, bí mật bị chôn hoặc ký ức của người đã mất.\n\nNhưng càng hữu ích, năng lực càng nguy hiểm về đạo đức. Đọc ký ức là xâm nhập tầng riêng tư sâu hơn cả đọc suy nghĩ hiện tại. Một người có thể che giấu suy nghĩ lúc này, nhưng ký ức là toàn bộ lịch sử của họ. Ai có quyền xem, xem đến đâu, và dùng điều thấy được để làm gì?"
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn thường gặp là quá tải cảm xúc, mất ranh giới bản ngã, hoặc bị mắc kẹt trong ký ức của người khác. Ký ức đau thương có thể gây chấn thương cho chính người đọc. Một số hệ chỉ cho đọc khi chạm vật, chỉ đọc khoảnh khắc cảm xúc mạnh, hoặc không đọc được ký ức đã bị phong ấn.\n\nRanh giới với Ngoại Cảm rộng hơn: đọc ký ức là một nhánh. Ranh giới với đọc suy nghĩ nằm ở thời gian: đọc suy nghĩ nhắm vào hiện tại, đọc ký ức nhắm vào quá khứ. Ranh giới với thao túng ký ức cũng cần rõ: đọc là quan sát, còn sửa/xóa là can thiệp. Hồ sơ này chỉ lấy phần truy cập và đọc."
+      }
+    ],
     "dac_diem": [
-      "Truy xuất hình ảnh, cảm xúc hoặc sự kiện trong quá khứ",
-      "Có thể đọc từ người sống, người chết hoặc vật thể",
-      "Ký ức có thể bị méo, sai lệch hoặc bị chặn",
-      "Người đọc có thể bị nhiễm cảm xúc/ký ức của mục tiêu",
-      "Thường cần tiếp xúc trực tiếp hoặc nghi thức"
+      "Truy xuất ký ức từ người, vật thể hoặc địa điểm",
+      "Cho thấy quá khứ qua hình ảnh, cảm xúc và mảnh vụn chủ quan",
+      "Hữu ích cho điều tra, thẩm vấn và khám phá bí mật",
+      "Có nguy cơ nhiễm cảm xúc hoặc mất ranh giới bản ngã",
+      "Ký ức có thể sai lệch, bị chấn thương bóp méo hoặc bị chặn",
+      "Khác đọc suy nghĩ ở chỗ nhắm vào quá khứ, không phải hiện tại"
     ],
     "vi_du": [
       {
         "tac_pham": "Harry Potter (J.K. Rowling)",
-        "chi_tiet": "Pensieve cho phép xem ký ức đã được tách ra; Legilimency cũng chạm tới ký ức sâu."
+        "chi_tiet": "Pensieve cho phép xem ký ức được tách ra, mở ra cách kể chuyện bằng chứng quá khứ nhưng vẫn mang góc nhìn cá nhân."
       },
       {
         "tac_pham": "Psychometrer Eiji (Shin Kibayashi)",
-        "chi_tiet": "Eiji chạm vào vật thể hoặc người để thấy ký ức và sự kiện liên quan, dùng cho phá án."
+        "chi_tiet": "Eiji đọc dấu vết ký ức từ người hoặc vật để phá án, thể hiện rõ dạng psychometry."
       },
       {
-        "tac_pham": "Vulcan mind meld (Star Trek)",
-        "chi_tiet": "Mind meld cho phép chia sẻ suy nghĩ và ký ức giữa hai tâm trí, thường dùng để truy tìm manh mối."
+        "tac_pham": "Star Trek",
+        "chi_tiet": "Vulcan mind meld cho phép chia sẻ suy nghĩ và ký ức, thường dùng để cứu người hoặc truy tìm thông tin."
       },
       {
         "tac_pham": "The Giver (Lois Lowry)",
-        "chi_tiet": "Người Nhận giữ và truyền lại ký ức tập thể của xã hội, thể hiện ký ức như dữ liệu có thể chuyển giao."
+        "chi_tiet": "Ký ức tập thể được lưu và truyền lại, biến quá khứ thành dữ liệu có thể tiếp nhận."
       }
     ],
-    "bien_the": "Đọc ký ức người (telepathic), đọc ký ức vật thể (psychometry), hoặc đọc dấu vết không gian. Một số hệ thống cho phép sửa/xóa ký ức, nhưng đó là nhánh năng lực khác.",
+    "bien_the": "Có đọc ký ức trực tiếp từ tâm trí, đọc dấu ấn trên vật thể (psychometry), hoặc đọc tàn dư ký ức tại địa điểm. Một số bản chỉ xem được, số khác có thể bước vào ký ức như một cảnh mô phỏng.",
+    "lien_quan": [
+      "ky-uc",
+      "ngoai-cam",
+      "dieu-khien-tam-tri",
+      "thoi-mien",
+      "linh-hon"
+    ],
     "tags": [
       "doc_ky_uc",
       "memory",
@@ -13421,11 +13552,10 @@
     ],
     "nguon": [
       "TV Tropes (Psychometry)",
-      "TV Tropes (Memory Jar)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ truy cập/đọc ký ức. Không bao gồm đọc suy nghĩ hiện tại, tiên tri tương lai, hay xóa/cấy ký ức nếu không có yếu tố đọc."
+      "TV Tropes (I See Dead People)",
+      "Harry Potter",
+      "Star Trek"
+    ]
   },
   {
     "id": "tao-cong",
