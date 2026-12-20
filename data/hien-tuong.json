@@ -265,37 +265,71 @@
       "huyen_huyen",
       "fantasy"
     ],
+    "pham_vi": "Sự kiện một cá nhân bộc phát hoặc nhận ra năng lực tiềm ẩn, thường là bước ngoặt thay đổi vị thế của nhân vật. Khác với Thức Tỉnh Toàn Cầu ở quy mô: thức tỉnh có thể chỉ xảy ra với một người hoặc một nhóm nhỏ.",
     "mo_ta": "Sự kiện một người bộc phát năng lực tiềm ẩn hoặc nhận được sức mạnh mới. Thường là bước ngoặt của nhân vật chính.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thức tỉnh là khoảnh khắc một cá nhân chạm tới năng lực vốn chưa từng hiện ra. Nó có thể đến như một cú bùng nổ giữa nguy hiểm, một giấc mơ kéo dài, hoặc một cảm giác cơ thể đổi nhịp sau khi vượt qua giới hạn. Trước đó nhân vật có thể bình thường; sau đó họ nhìn thế giới bằng một bộ quy tắc mới. Vì vậy thức tỉnh thường là bước ngoặt của truyện, nơi tuyến nhân vật đổi hướng.\n\nMô-típ này phổ biến ở fantasy, huyền huyễn và mạt thế vì nó gắn sức mạnh với trải nghiệm cá nhân. Người đọc chứng kiến không chỉ một kỹ năng mới, mà còn sự thay đổi của bản sắc: nhân vật phải học sống với thứ mình vừa trở thành. Thức tỉnh vì thế không chỉ là phần thưởng sức mạnh, mà còn là câu hỏi về trách nhiệm và cái giá."
+      },
+      {
+        "tieu_de": "Điều kiện & cơ chế",
+        "noi_dung": "Điều kiện thức tỉnh rất đa dạng. Có truyện gắn nó với nguy kịch sinh tử, khi bản năng sinh tồn kéo năng lực ra ngoài. Có truyện gắn với huyết mạch, di vật, lời thề hoặc một hệ thống chọn người phù hợp. Cũng có trường hợp thức tỉnh đến từ tích lũy lâu dài: tu luyện, đau khổ, ký ức bị khóa hoặc một hiểu biết mới về bản thân. Cơ chế càng rõ, cái giá và giới hạn càng dễ tin.\n\nThức tỉnh có thể diễn ra êm hoặc bạo lực. Dạng êm là nhận ra mình nghe được suy nghĩ, thấy được luồng mana, hoặc điều khiển được vật nhỏ. Dạng bạo lực làm nứt đất, bốc cháy cơ thể, hoặc gây tổn thương cho người xung quanh. Sự khác biệt này tạo sắc thái đạo đức: nhân vật vừa mừng vì có sức mạnh, vừa sợ chính mình."
+      },
+      {
+        "tieu_de": "Hệ quả & biến đổi",
+        "noi_dung": "Sau thức tỉnh, nhân vật thường bước vào giai đoạn mất cân bằng. Cơ thể chưa quen năng lực, cảm xúc dễ kích động, còn xã hội xung quanh bắt đầu nhìn họ bằng ánh mắt khác. Bạn bè có thể sợ hãi, tổ chức có thể chiêu mộ, kẻ thù có thể nhắm tới sớm hơn. Sức mạnh mới tạo cơ hội nhưng cũng phá vỡ cuộc sống cũ.\n\nNhiều tác phẩm dùng thức tỉnh để mở hệ thống phân cấp: người đã thức tỉnh và người chưa thức tỉnh, người thức tỉnh sớm và muộn, người có năng lực hiếm và phổ thông. Từ đây nảy sinh đào tạo, đăng ký, săn lùng hoặc kỳ thị. Dù câu chuyện đi theo hướng anh hùng hay mạt thế, thức tỉnh luôn kéo theo hệ quả xã hội, không chỉ là nâng chỉ số cá nhân."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Thức tỉnh khác với việc nhận đồ hay học kỹ năng thông thường vì nó thay đổi nền tảng của nhân vật. Một thanh kiếm mới không làm ai đó thành người khác; một năng lực thức tỉnh có thể làm họ phải học lại cách đi, cách nói, cách kiểm soát cảm xúc. Nó cũng khác với đột biến thuần tai họa ở chỗ thường đi kèm khả năng sử dụng, dù chưa hoàn hảo.\n\nRanh giới với Thức Tỉnh Toàn Cầu nằm ở quy mô. Thức tỉnh là hiện tượng có thể xảy ra riêng lẻ, mang tính cá nhân. Khi cả xã hội cùng bước vào một đợt thức tỉnh hàng loạt, mô-típ chuyển sang Thức Tỉnh Toàn Cầu. Giữ ranh giới này giúp phân biệt câu chuyện trưởng thành cá nhân với câu chuyện tái cấu trúc xã hội."
+      }
+    ],
     "dac_diem": [
-      "Bộc phát năng lực",
-      "Thay đổi bản chất hoặc hình dạng",
-      "Thường gắn với nguy hiểm"
+      "Bộc phát năng lực tiềm ẩn ở thời điểm bước ngoặt",
+      "Thường gắn với nguy hiểm, áp lực hoặc điều kiện đặc biệt",
+      "Làm thay đổi vị thế, bản sắc và quan hệ xã hội của nhân vật",
+      "Có thể đi kèm mất kiểm soát ở giai đoạn đầu",
+      "Mở ra phân cấp giữa người có năng lực và người thường",
+      "Khác Thức Tỉnh Toàn Cầu ở quy mô cá nhân hoặc nhóm nhỏ"
     ],
     "vi_du": [
       {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Nhân vật chính bước qua ngưỡng chết và nhận được khả năng tăng trưởng đặc biệt, tạo bước ngoặt toàn bộ câu chuyện."
+      },
+      {
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Nhiều dị nhân thức tỉnh năng lực ở tuổi dậy thì hoặc lúc căng thẳng, làm thay đổi hoàn toàn đời sống cá nhân."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Các khoảnh khắc mở mắt sức mạnh mới thường xuất hiện khi nhân vật bị đẩy đến giới hạn cảm xúc và thể chất."
+      },
+      {
         "tac_pham": "Nhiều web novel mạt thế",
-        "chi_tiet": "Con người thức tỉnh dị năng sau tận thế."
-      },
-      {
-        "tac_pham": "Anime fantasy",
-        "chi_tiet": "Nhân vật thức tỉnh sức mạnh bị phong ấn."
-      },
-      {
-        "tac_pham": "Bloodborne",
-        "chi_tiet": "Người chơi dần thức tỉnh bản chất huyết thống."
+        "chi_tiet": "Nhân vật thức tỉnh dị năng sau tai họa, từ người bình thường trở thành người có khả năng chiến đấu."
       }
     ],
-    "bien_the": "Có thể là món quà hoặc lời nguyền.",
+    "bien_the": "Có thể là thức tỉnh huyết mạch, thức tỉnh năng lực hệ thống, hoặc thức tỉnh ký ức kiếp trước. Một số bản là món quà cứu mạng, số khác là lời nguyền khiến nhân vật bị truy lùng.",
+    "lien_quan": [
+      "thuc-tinh-toan-cau",
+      "sieu-suc-manh",
+      "he-thong-giang-lam",
+      "sinh-vat-dot-bien",
+      "dot-bien-gen"
+    ],
     "tags": [
       "thuc_tinh",
-      "nang_luc"
+      "nang_luc",
+      "buoc_ngoat"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Traumatic Superpower Awakening)",
+      "Solo Leveling",
+      "X-Men",
+      "Naruto"
+    ]
   },
   {
     "id": "dai-hong-thuy",
@@ -395,38 +429,72 @@
       "fantasy",
       "mat_the"
     ],
+    "pham_vi": "Sự kiện tận thế trong thần thoại Bắc Âu và các biến thể hư cấu lấy cảm hứng trực tiếp từ nó. Không dùng cho mọi ngày tận thế chung chung nếu không có cấu trúc hủy diệt rồi tái sinh gắn với thần hệ Bắc Âu.",
     "mo_ta": "Ngày tận thế trong thần thoại Bắc Âu: trận chiến giữa thần và quái, thế giới chìm trong lửa và nước rồi tái sinh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ragnarök là ngày chạng vạng của các vị thần trong thần thoại Bắc Âu. Đây không chỉ là một trận chiến lớn, mà là chuỗi sự kiện dẫn tới sụp đổ của trật tự cũ: lời tiên tri được ứng nghiệm, dây trói bị đứt, quái vật trỗi dậy, thần linh ra trận và thế giới bị lửa cùng nước nuốt chửng. Sau tận diệt, một thế giới mới nhô lên từ biển, cho thấy chu kỳ hủy diệt và tái sinh.\n\nSức nặng của Ragnarök nằm ở tính tất yếu. Dù biết trước, các vị thần vẫn bước vào trận chiến. Điều đó biến tận thế thành câu chuyện về chọn cách đứng trước cái kết, không phải cách né tránh nó. Trong hư cấu hiện đại, mô-típ này thường được mượn để nói về sự sụp đổ của một thần hệ, một đế chế hoặc một trật tự tưởng như bất biến."
+      },
+      {
+        "tieu_de": "Dấu hiệu & diễn biến",
+        "noi_dung": "Các dấu hiệu của Ragnarök đến theo từng lớp. Mùa đông dài Fimbulwinter kéo lê nỗi đói và chiến tranh giữa con người. Những trói buộc cổ xưa bật ra: Fenrir thoát khỏi xiềng, Loki trở lại, Jörmungandr quẫy mình làm biển dậy. Bifröst rung chuyển, quân của lửa và băng tiến về Asgard. Mỗi dấu hiệu là một mảnh của lời tiên tri ghép lại.\n\nĐỉnh điểm là trận chiến cuối. Odin đối đầu Fenrir, Thor đối đầu Jörmungandr, Freyr đối đầu Surtr. Nhiều vị thần ngã xuống, và ngọn lửa của Surtr thiêu rụi thế giới. Diễn biến này tạo cảm giác vừa hùng tráng vừa bi thảm: chiến thắng không đồng nghĩa sống sót. Ragnarök vì thế khác những trận chiến anh hùng thông thường, nơi phe chính có thể thắng mà không mất gì."
+      },
+      {
+        "tieu_de": "Hủy diệt & tái sinh",
+        "noi_dung": "Điểm đặc biệt của Ragnarök là phần sau hủy diệt. Thế giới không chỉ kết thúc; nó được làm sạch để nhường chỗ cho đời sống mới. Đất trồi lên xanh tươi, một vài thần sống sót, và những con người được che chở bước ra khỏi nơi ẩn náu. Chu kỳ này làm Ragnarök vừa là tận thế vừa là khởi đầu, khác với kiểu hủy diệt tuyệt đối không còn gì.\n\nTrong các tác phẩm hiện đại, chi tiết tái sinh có thể được giữ nguyên, bỏ đi hoặc biến đổi. Có bản nhấn vào bi kịch không tránh được, có bản cho nhân vật tìm cách đổi lời tiên tri. Sự thay đổi này tạo căng thẳng giữa số phận và lựa chọn. Nhưng dù kết thúc mở hay đóng, dấu ấn của Ragnarök vẫn là một cuộc thanh trừng quy mô thần thoại."
+      },
+      {
+        "tieu_de": "Ảnh hưởng & ranh giới",
+        "noi_dung": "Ragnarök ảnh hưởng mạnh tới fantasy và game vì nó cung cấp khuôn mẫu tận thế có cấu trúc rõ: điềm báo, giải phóng thế lực cũ, đại chiến, sụp đổ, tái sinh. Khi một tác phẩm dùng mô-típ này, người xem gần như mong đợi sự hy sinh của cả những nhân vật lớn. Nó cũng tạo cảm giác rằng ngay cả thần linh cũng có hạn.\n\nRanh giới cần giữ: không phải mọi apocalypse đều là Ragnarök. Nếu thiếu bối cảnh Bắc Âu hoặc thiếu cấu trúc thần chiến rồi tái sinh gắn với truyền thống đó, nên dùng Ngày Phán Xét, Tận Thế hoặc Đại Hồng Thủy. Ragnarök là một tên gọi có nguồn gốc cụ thể, vì vậy nên dành cho các phiên bản trung thành hoặc lấy cảm hứng trực tiếp."
+      }
+    ],
     "dac_diem": [
-      "Trận chiến giữa thần và quái",
-      "Hủy diệt rồi tái sinh",
-      "Cái chết của nhiều thần"
+      "Tận thế theo chu kỳ của thần thoại Bắc Âu",
+      "Có điềm báo, giải phóng quái vật và đại chiến thần linh",
+      "Nhiều vị thần và quái vật lớn bị tiêu diệt cùng thế giới cũ",
+      "Kết thúc bằng hủy diệt nhưng mở ra khả năng tái sinh",
+      "Nhấn mạnh số phận, sự hy sinh và giới hạn của thần quyền",
+      "Không đồng nhất với mọi mô-típ tận thế chung chung"
     ],
     "vi_du": [
       {
-        "tac_pham": "Thần thoại Bắc Âu",
-        "chi_tiet": "Odin, Thor tử trận; thế giới chìm trong lửa của Surtr."
+        "tac_pham": "Thần thoại Bắc Âu (Edda)",
+        "chi_tiet": "Odin, Thor, Loki và các thế lực khổng lồ bước vào trận cuối khiến thế giới bị lửa và nước nhấn chìm."
       },
       {
-        "tac_pham": "God of War",
-        "chi_tiet": "Ragnarök là sự kiện hủy diệt thần giới."
+        "tac_pham": "God of War Ragnarök (Santa Monica Studio)",
+        "chi_tiet": "Ragnarök được tái diễn như xung đột giữa lựa chọn cá nhân và lời tiên tri về sự sụp đổ của Asgard."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Ngày tận thế mở ra chu kỳ mới."
+        "tac_pham": "Thor: Ragnarok (Marvel Studios)",
+        "chi_tiet": "Mô-típ tận thế Asgard được dùng lại theo hướng siêu anh hùng, giữ ý niệm hủy diệt để tái sinh."
+      },
+      {
+        "tac_pham": "Assassin's Creed Valhalla: Dawn of Ragnarök",
+        "chi_tiet": "Biến cố Ragnarök trở thành khung cho cuộc xâm lược của lửa và băng trong thần thoại Bắc Âu."
       }
     ],
-    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự kiện có thể thay đổi.",
+    "bien_the": "Có bản giữ sát Edda với chu kỳ tái sinh; có bản kết thúc ở hủy diệt; có bản cho nhân vật chống lại tiên tri. Mức độ trung thành với thần thoại Bắc Âu thay đổi, nhưng lõi vẫn là thần chiến và sụp đổ trật tự cũ.",
+    "lien_quan": [
+      "ngay-phan-xet",
+      "than-sup-do",
+      "chien-tranh",
+      "huy-diet",
+      "sang-tao"
+    ],
     "tags": [
       "ragnarok",
       "tan_the",
-      "bac_au"
+      "bac_au",
+      "than_thoai"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Ragnarök)",
+      "Poetic Edda",
+      "Prose Edda",
+      "God of War Ragnarök"
+    ]
   },
   {
     "id": "nhat-thuc",
@@ -443,37 +511,72 @@
       "kinh_di",
       "than_thoai"
     ],
+    "pham_vi": "Hiện tượng che khuất mặt trời hoặc mặt trăng được dùng trong hư cấu như điềm báo, nghi lễ hoặc mốc kích hoạt siêu nhiên. Không chỉ là mô tả thiên văn thuần túy nếu không tạo ý nghĩa cốt truyện.",
     "mo_ta": "Hiện tượng mặt trời hoặc mặt trăng bị che khuất, thường mang ý nghĩa điềm báo hoặc thời điểm ma thuật mạnh lên.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nhật thực và nguyệt thực là những khoảnh khắc bầu trời bị che khuất ngay giữa ban ngày hoặc ban đêm. Trong đời sống thường, đó là hiện tượng thiên văn có thể dự đoán. Trong hư cấu, nó thường mang nghĩa khác: một dấu hiệu cho thấy trật tự tự nhiên đang bị can thiệp. Ánh sáng biến mất đúng lúc khiến con người cảm thấy mong manh, và các thế lực ẩn nấp có cơ hội lộ mặt.\n\nMô-típ này xuất hiện ở thần thoại, fantasy và kinh dị vì nó tạo ra một cột mốc rõ ràng. Ai cũng có thể ngẩng lên và thấy bầu trời đổi màu. Vì thế nhật thực rất tiện để đánh dấu nghi lễ, lời nguyền, cuộc xâm lược hoặc sự trở lại của một thế lực cổ. Chỉ cần vài phút tối đi, cả thế giới truyện có thể đổi nhịp."
+      },
+      {
+        "tieu_de": "Cơ chế & biểu tượng",
+        "noi_dung": "Về cơ chế tự nhiên, nhật thực xảy ra khi mặt trăng che mặt trời, còn nguyệt thực khi trái đất che ánh sáng lên mặt trăng. Hư cấu thường giữ lớp cơ chế này nhưng thêm lớp ý nghĩa. Có nơi nhật thực là khóa lịch của nghi lễ cổ, có nơi là lúc phép thuật mặt trời yếu đi, có nơi là thời điểm ranh giới giữa các cõi mỏng nhất. Sự tối xuống không chỉ là thiếu sáng, mà là thiếu bảo hộ.\n\nBiểu tượng của nhật thực là sự che khuất và đảo trật tự. Thứ vốn luôn ở đó bỗng biến mất. Điều này khiến nó hợp với các câu chuyện về phản bội, bí mật bị phơi ra, hoặc thần linh quay mặt. Trong kinh dị, bóng tối giữa ban ngày tạo cảm giác sai lệch rất mạnh: mọi người đang thức nhưng thế giới lại hành xử như đêm."
+      },
+      {
+        "tieu_de": "Hệ quả trong truyện",
+        "noi_dung": "Hệ quả thường đến theo hai hướng. Hướng đầu là xã hội hoảng loạn hoặc tổ chức nghi lễ, vì nhật thực được xem là điềm báo. Hướng thứ hai là các thế lực bóng tối được lợi: ma cà rồng, quái vật, giáo phái hoặc sinh vật sợ ánh sáng có cửa sổ hành động. Chỉ một khoảng tối ngắn cũng đủ để một phong ấn bị chạm vào hoặc một cuộc ám sát hoàn tất.\n\nNhật thực cũng có thể là cơ hội cho phe chính. Nếu kẻ địch dựa vào mặt trời, khoảnh khắc bị che khuất sẽ là điểm yếu. Nếu một cánh cổng chỉ mở khi bóng trăng rơi đúng vị trí, nhân vật phải tính từng phút. Nhờ vậy mô-típ này tạo nhịp hồi hộp tự nhiên: mọi người đều biết khi nào nó bắt đầu và kết thúc, nhưng không ai chắc điều gì xảy ra ở giữa."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Nhật thực trong hư cấu có thể là sự kiện thiên văn đơn thuần, nhưng để là mô-típ hiện tượng cần có hệ quả rõ ràng. Một cảnh nhật thực chỉ làm nền thì chưa đủ; khi nó kích hoạt nghi lễ, lời nguyền, cổng hoặc biến cố xã hội, nó mới trở thành hiện tượng cốt truyện. Tên gọi trong hồ sơ gom cả nhật thực và nguyệt thực vì nhiều tác phẩm dùng chung như biến thể của eclipse.\n\nRanh giới với Huyết Nguyệt nằm ở sắc thái. Huyết nguyệt thường nhấn vào màu đỏ, máu và sự bùng nổ bạo lực; nhật thực nhấn vào sự che khuất ánh sáng và khoảng trống quyền lực của mặt trời hay mặt trăng. Hai mô-típ có thể xuất hiện gần nhau, nhưng tác dụng truyện không giống nhau."
+      }
+    ],
     "dac_diem": [
-      "Che khuất ánh sáng",
-      "Điềm báo hoặc thời điểm nghi lễ",
-      "Có thể đánh thức thế lực bóng tối"
+      "Mặt trời hoặc mặt trăng bị che khuất trong một khoảng thời gian rõ ràng",
+      "Thường là mốc cho nghi lễ, lời nguyền, phong ấn hoặc cuộc tấn công",
+      "Tạo cảm giác đảo trật tự vì ánh sáng quen thuộc biến mất",
+      "Có thể gây hoảng loạn xã hội hoặc tạo lợi thế cho thế lực bóng tối",
+      "Dễ dùng làm đồng hồ đếm ngược trong cốt truyện",
+      "Khác Huyết Nguyệt ở sắc thái che khuất hơn là kích hoạt bạo lực"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Nhật thực là thời điểm nghi lễ cổ được thực hiện."
+        "tac_pham": "Berserk (Kentaro Miura)",
+        "chi_tiet": "Nhật thực gắn với Eclipse, thời điểm nghi lễ kinh hoàng diễn ra và số phận nhân vật bị đảo lộn."
       },
       {
-        "tac_pham": "Berserk",
-        "chi_tiet": "Nhật thực đánh dấu sự kiện kinh hoàng."
+        "tac_pham": "Castlevania / nhiều tác phẩm gothic",
+        "chi_tiet": "Nhật thực tạo khoảng tối giữa ban ngày để thế lực bóng tối hoặc ma cà rồng hành động."
       },
       {
-        "tac_pham": "Văn hóa dân gian",
-        "chi_tiet": "Nhật thực là điềm báo tai họa."
+        "tac_pham": "Avatar: The Last Airbender",
+        "chi_tiet": "Nhật thực làm suy yếu hỏa thuật, trở thành mốc chiến lược trong cuộc chiến."
+      },
+      {
+        "tac_pham": "Thần thoại và dân gian nhiều nơi",
+        "chi_tiet": "Nhật thực thường bị xem là điềm báo tai họa, lúc quái vật hoặc lực lượng hỗn loạn nuốt ánh sáng."
       }
     ],
-    "bien_the": "Có thể là hiện tượng thiên văn bình thường hoặc cổng mở sang cõi khác.",
+    "bien_the": "Có thể là nhật thực, nguyệt thực hoặc nhật thực toàn phần hiếm gặp. Dị bản thiên văn dùng nó như mốc thời gian; dị bản huyền bí biến nó thành khóa nghi lễ; dị bản kinh dị dùng nó để mở cửa cho thế lực bóng tối.",
+    "lien_quan": [
+      "huyet-nguyet",
+      "mat-troi",
+      "mat-trang",
+      "bong-toi",
+      "pha-phong-an"
+    ],
     "tags": [
       "nhat_thuc",
-      "diem_bao"
+      "eclipse",
+      "diem_bao",
+      "bong_toi"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Eclipse)",
+      "TV Tropes (Total Eclipse of the Plot)",
+      "Berserk",
+      "Avatar: The Last Airbender"
+    ]
   },
   {
     "id": "pha-phong-an",
@@ -490,37 +593,72 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Sự kiện một phong ấn bị phá vỡ và giải phóng thứ bị giam giữ. Trọng tâm là khoảnh khắc phá vỡ và hậu quả dây chuyền, không phải cơ chế phong ấn đứng yên.",
     "mo_ta": "Sự kiện phong ấn cổ xưa bị phá vỡ, giải phóng thế lực bị giam giữ. Là mở đầu quen thuộc của nhiều câu chuyện.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Phá phong ấn là khoảnh khắc lớp khóa cổ xưa bị mở ra. Thứ phía sau có thể là ma vương, quái vật, vị thần bị lật đổ, một vùng dịch bệnh hoặc ký ức bị chôn. Phong ấn từng cho thế giới cảm giác an toàn giả tạo; khi nó vỡ, nhân vật buộc phải đối mặt với thứ mà thế hệ trước chỉ dám nhắc tên. Vì vậy đây là mở đầu rất mạnh cho fantasy, kinh dị và huyền huyễn.\n\nSức hấp dẫn của mô-típ nằm ở sự tương phản. Phong ấn càng kỹ, càng có nhiều người canh giữ, thì khoảnh khắc phá vỡ càng gây sốc. Chỉ một vết nứt nhỏ cũng đủ làm cả hệ thống đền đài, lời tiên tri và luật lệ liên quan đến nó lung lay. Phá phong ấn không chỉ thả một con quái vật, nó còn tuyên bố rằng trật tự cũ đã hết hạn."
+      },
+      {
+        "tieu_de": "Nguyên nhân & cơ chế",
+        "noi_dung": "Phong ấn có thể bị phá vì nhiều lý do. Kẻ phản diện chủ động tìm đủ mảnh khóa, hiến tế hoặc nghi lễ. Nhân vật ngây thơ chạm vào di vật mà không hiểu hậu quả. Cũng có trường hợp phong ấn tự yếu đi theo thời gian, bị chiến tranh làm hỏng, hoặc bị một hiện tượng khác như huyết nguyệt, nhật thực kích hoạt. Mỗi nguyên nhân tạo một sắc thái trách nhiệm khác nhau.\n\nCơ chế phá phong ấn thường có dấu hiệu nhận biết: rune mờ đi, đất rung, xiềng đứt, nước hồ cạn, giọng nói vọng lên từ lòng đất. Những dấu hiệu này giúp câu chuyện kéo căng sự chờ đợi. Người biết chuyện cố vá, người muốn lợi dụng cố đẩy nhanh. Khi phong ấn cuối cùng vỡ, điều được giải phóng có thể yếu hơn truyền thuyết hoặc mạnh hơn mọi dự đoán, tạo cú lệch cần thiết."
+      },
+      {
+        "tieu_de": "Hệ quả",
+        "noi_dung": "Hệ quả trực tiếp là thứ bị giam thoát ra. Nhưng hệ quả lớn hơn là phản ứng dây chuyền: vùng đất quanh phong ấn biến dạng, phe phái tranh giành quyền kiểm soát, và những phong ấn khác bị đặt câu hỏi. Một thế giới dựa trên việc chôn giấu nguy hiểm sẽ hoảng loạn khi thấy chôn giấu không còn hiệu quả. Từ đây xuất hiện hành trình truy đuổi, vá phong ấn, hoặc thương lượng với thứ vừa được thả.\n\nPhá phong ấn cũng lật lại lịch sử. Nhân vật có thể phát hiện thứ bị giam không hoàn toàn ác, hoặc người lập phong ấn không hoàn toàn đúng. Khi đó câu chuyện đi từ tai họa đơn giản sang tranh luận về công lý và quyền lực. Ai có quyền khóa ai? Điều bị khóa có đáng bị khóa mãi mãi? Những câu hỏi này làm mô-típ giàu chiều sâu hơn một vụ thả quái vật."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Phá phong ấn khác với Phong Ấn ở hướng chuyển động. Phong ấn mô tả cơ chế giam giữ; phá phong ấn mô tả sự thất bại của cơ chế đó. Một cảnh phong ấn được lập ra có thể là hồi kết; một cảnh phá phong ấn gần như luôn là khởi đầu của rắc rối. Vì vậy hai hồ sơ bổ sung nhau nhưng không trùng vai trò.\n\nBiến thể phổ biến gồm phá phong ấn vô tình, phá phong ấn có chủ đích để lấy sức mạnh, và phá phong ấn như hành động giải phóng một thực thể bị oan. Cũng có biến thể phong ấn chỉ vỡ một phần, khiến ảnh hưởng rò rỉ dần. Dù kiểu nào, trọng tâm vẫn phải là ranh giới bị bẻ gãy và thứ bị giữ lại bắt đầu bước ra."
+      }
+    ],
     "dac_diem": [
-      "Giải phóng thế lực bị giam",
-      "Thường do sai lầm hoặc âm mưu",
-      "Mở ra mối đe dọa lớn"
+      "Đánh dấu thất bại của một phong ấn cổ xưa hoặc bí mật",
+      "Giải phóng thế lực, tai họa hoặc sự thật bị giam giữ",
+      "Có thể do âm mưu, tai nạn, thời gian hoặc hiện tượng khác kích hoạt",
+      "Tạo hiệu ứng dây chuyền lên xã hội, lịch sử và các phong ấn khác",
+      "Thường mở đầu cho hành trình truy đuổi, vá phong ấn hoặc đối đầu",
+      "Khác Phong Ấn ở chỗ tập trung vào sự vỡ và hậu quả"
     ],
     "vi_du": [
       {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Việc phong ấn và giải phóng các thực thể nguy hiểm luôn tạo bước ngoặt, đẩy cán cân sức mạnh lệch hẳn."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Các phong ấn lên vĩ thú và việc phá giải chúng quyết định quy mô chiến tranh và nguy cơ hủy diệt."
+      },
+      {
+        "tac_pham": "The Mummy (1999)",
+        "chi_tiet": "Lời nguyền và phong ấn cổ bị phá khiến xác ướp Imhotep trở lại, mở đầu thảm họa siêu nhiên."
+      },
+      {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Kẻ xấu phá phong ấn để giải phóng chúa tể bóng tối."
-      },
-      {
-        "tac_pham": "Warcraft",
-        "chi_tiet": "Old Gods bị phong ấn và luôn tìm cách thoát ra."
-      },
-      {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Nghi lễ sai lầm đánh thức thực thể cổ đại."
+        "chi_tiet": "Nhân vật phản diện thu thập chìa khóa để giải phóng chúa tể bóng tối bị giam từ thời cổ đại."
       }
     ],
-    "bien_the": "Có thể là tai nạn hoặc âm mưu có chủ đích.",
+    "bien_the": "Có thể là phá phong ấn vô tình, phá phong ấn có kế hoạch, hoặc phá phong ấn từng phần khiến tai họa rò rỉ dần. Một số truyện biến sự kiện này thành hành động giải phóng nạn nhân bị khóa oan.",
+    "lien_quan": [
+      "phong-an",
+      "co-than",
+      "eldritch",
+      "huyet-nguyet",
+      "nhat-thuc"
+    ],
     "tags": [
       "phong_an",
-      "giai_phong"
+      "giai_phong",
+      "seal",
+      "tai_hoa"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Sealed Evil in a Can)",
+      "Naruto",
+      "Jujutsu Kaisen",
+      "The Mummy (1999)"
+    ]
   },
   {
     "id": "cong-khong-gian",
@@ -538,37 +676,72 @@
       "khoa_huyen",
       "mat_the"
     ],
+    "pham_vi": "Hiện tượng khe hở nối hai không gian, hai địa điểm hoặc hai thế giới cho phép đi qua. Khác với dịch chuyển tức thời cá nhân ở chỗ cổng tạo điểm nối có thể quan sát hoặc xâm nhập.",
     "mo_ta": "Khe hở nối hai không gian hoặc hai thế giới, cho phép sinh vật và năng lượng đi qua.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cổng không gian là một vết rách có thể đi qua. Nó nối hai nơi vốn không chạm nhau: hai thành phố, hai hành tinh, hai chiều không gian hoặc hai thế giới khác luật. Khi cổng mở ra, khoảng cách địa lý mất ý nghĩa, nhưng rủi ro lại tăng lên. Thứ đi qua cổng không chỉ là người, mà còn có quái vật, khí hậu, bệnh tật, công nghệ hoặc phép thuật.\n\nMô-típ này xuất hiện ở fantasy, khoa học viễn tưởng và mạt thế vì nó tạo ra va chạm ngay lập tức. Không cần hành trình dài, hai thế giới đã đối đầu ở ngay mép cổng. Cổng không gian vì thế thường là nguồn gốc của cuộc xâm lược, chuyến phiêu lưu hoặc thảm họa dây chuyền."
+      },
+      {
+        "tieu_de": "Cơ chế & hình thái",
+        "noi_dung": "Hình thái cổng có thể là vòng tròn phát sáng, vết nứt đen, tấm gương, cánh cửa đá hoặc xoáy năng lượng dưới biển. Cơ chế phía sau có thể là phép thuật, công nghệ, tai nạn thí nghiệm hay hiện tượng tự nhiên. Có cổng ổn định như cây cầu cố định, có cổng chỉ mở vài giây, có cổng di chuyển và nuốt bất cứ gì đi qua.\n\nĐiều quan trọng của một cổng là quy tắc qua lại. Ai đi được, mang theo gì được, đi một chiều hay hai chiều, và mở từ đâu. Truyện thường dùng những quy tắc này để tạo căng thẳng. Một cổng nhỏ chỉ cho drone qua có thể vô hại, nhưng cổng lớn cho cả đội quân hoặc quái vật khổng lồ đi qua sẽ đổi toàn bộ cán cân quyền lực."
+      },
+      {
+        "tieu_de": "Hệ quả & xung đột",
+        "noi_dung": "Cổng không gian tạo ra ba loại hệ quả quen thuộc. Thứ nhất là xâm lược: sinh vật từ bên kia tràn sang. Thứ hai là trao đổi: thương mại, tri thức, di cư hoặc liên minh giữa hai thế giới. Thứ ba là ô nhiễm: năng lượng lạ, sinh thái lạ hay luật vật lý lạ làm biến dạng khu vực quanh cổng. Dù là lợi hay hại, khu vực có cổng luôn trở thành điểm chiến lược.\n\nXung đột thường xoay quanh quyền kiểm soát. Nhà nước muốn phong tỏa, tập đoàn muốn khai thác, quân đội muốn dùng làm vũ khí, còn người dân chỉ muốn sống sót. Khi cổng xuất hiện giữa thành phố, nó cũng đặt câu hỏi về biên giới và chủ quyền. Một lối đi không xin phép có thể nguy hiểm hơn một đội quân có thể nhìn thấy."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Cổng không gian khác dịch chuyển tức thời vì nó là địa điểm hoặc hiện tượng có thể tiếp cận, canh giữ và xâm nhập. Dịch chuyển tức thời là năng lực hoặc kỹ thuật đưa một mục tiêu đi ngay; cổng là lối đi đứng yên hoặc trôi nổi mà nhiều bên có thể tranh giành. Nó cũng khác hầm ngục chỉ xuất hiện như không gian thử thách, dù đôi khi hầm ngục có thể mở ra qua cổng.\n\nBiến thể gồm cổng một chiều, cổng hai chiều, cổng ổn định và cổng tự sụp. Có truyện dùng cổng để nối hành tinh, có truyện nối địa ngục hoặc dị giới. Dù bối cảnh nào, mô-típ vẫn giữ một câu hỏi trung tâm: khi có một lối đi sang thế giới khác, ai sẽ bước qua trước và ai phải trả giá sau."
+      }
+    ],
     "dac_diem": [
-      "Nối hai không gian",
-      "Cho phép di chuyển tức thời",
-      "Có thể không ổn định hoặc nguy hiểm"
+      "Tạo điểm nối quan sát được giữa hai không gian hoặc hai thế giới",
+      "Cho phép người, sinh vật, năng lượng hoặc vật thể đi qua",
+      "Có thể ổn định, tạm thời, một chiều hoặc hai chiều",
+      "Thường trở thành tâm điểm xâm lược, giao thương hoặc phong tỏa",
+      "Mang nguy cơ ô nhiễm sinh thái và xung đột chủ quyền",
+      "Khác dịch chuyển tức thời ở chỗ là lối đi có thể tranh giành"
     ],
     "vi_du": [
       {
         "tac_pham": "Stranger Things",
-        "chi_tiet": "Cổng mở sang Upside Down."
+        "chi_tiet": "Cổng mở sang Upside Down cho phép sinh vật và ảnh hưởng của chiều không gian khác xâm nhập thị trấn."
       },
       {
-        "tac_pham": "Pacific Rim",
-        "chi_tiet": "Cổng dưới biển cho Kaiju xâm lược."
+        "tac_pham": "Pacific Rim (Guillermo del Toro)",
+        "chi_tiet": "Breach dưới đáy Thái Bình Dương là cổng cho Kaiju xâm lược Trái Đất."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Cổng dịch chuyển nối các vương quốc."
+        "tac_pham": "Portal (Valve)",
+        "chi_tiet": "Cơ chế tạo hai cổng liên kết không gian biến portal thành công cụ giải đố và di chuyển."
+      },
+      {
+        "tac_pham": "Stargate",
+        "chi_tiet": "Cổng cổ đại nối các hành tinh, biến du hành liên sao thành mạng lưới địa điểm có thể kiểm soát."
       }
     ],
-    "bien_the": "Có thể do phép thuật, công nghệ hoặc tai nạn tạo ra.",
+    "bien_the": "Có thể do phép thuật, công nghệ, tai nạn hoặc thiên tai không gian tạo ra. Dị bản ổn định dùng như hạ tầng; dị bản rift mất kiểm soát dùng như nguồn thảm họa và xâm lược.",
+    "lien_quan": [
+      "isekai",
+      "dai-hong-thuy",
+      "ham-nguc-xuat-hien",
+      "di-vat-nguyen-rua",
+      "nguoi-chet-troi-day"
+    ],
     "tags": [
       "cong_khong_gian",
-      "dich_chuyen"
+      "portal",
+      "dich_chuyen",
+      "di_gioi"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Our Portals Are Different)",
+      "Stranger Things",
+      "Pacific Rim",
+      "Portal (Valve)"
+    ]
   },
   {
     "id": "dich-benh-toan-cau",

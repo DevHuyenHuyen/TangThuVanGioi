@@ -1827,10 +1827,11 @@
     "ma_ho_so": "№88HT4",
     "tags": [
       "thuc_tinh",
-      "nang_luc"
+      "nang_luc",
+      "buoc_ngoat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dai-hong-thuy",
@@ -1859,10 +1860,11 @@
     "tags": [
       "ragnarok",
       "tan_the",
-      "bac_au"
+      "bac_au",
+      "than_thoai"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "nhat-thuc",
@@ -1873,10 +1875,12 @@
     "ma_ho_so": "№91HT7",
     "tags": [
       "nhat_thuc",
-      "diem_bao"
+      "eclipse",
+      "diem_bao",
+      "bong_toi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "pha-phong-an",
@@ -1887,10 +1891,12 @@
     "ma_ho_so": "№92HT8",
     "tags": [
       "phong_an",
-      "giai_phong"
+      "giai_phong",
+      "seal",
+      "tai_hoa"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "cong-khong-gian",
@@ -1901,10 +1907,12 @@
     "ma_ho_so": "№93HT9",
     "tags": [
       "cong_khong_gian",
-      "dich_chuyen"
+      "portal",
+      "dich_chuyen",
+      "di_gioi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dich-benh-toan-cau",
