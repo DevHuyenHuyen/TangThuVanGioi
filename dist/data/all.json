@@ -16036,7 +16036,8 @@
     "ten": "Ấn Phong Ấn",
     "ten_khac": [
       "Seal",
-      "Phong Ấn"
+      "Phong Ấn",
+      "Ấn Trấn"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 148,
@@ -16046,44 +16047,80 @@
       "kinh_di",
       "huyen_huyen"
     ],
+    "pham_vi": "Vật thể, dấu ấn hoặc pháp khí dùng để giam giữ, trấn áp một thực thể hay sức mạnh nguy hiểm. Trọng tâm là vật mang phong ấn; khác năng lực Phong Ấn (hành động/kỹ thuật) ở chỗ đây là món đồ/cấu trúc cụ thể.",
     "mo_ta": "Vật hoặc dấu ấn dùng để giam giữ thế lực mạnh. Phá vỡ ấn sẽ giải phóng mối đe dọa bị giam cầm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ấn phong ấn là vật đứng canh giữa thế giới và thứ bị khóa lại. Nó có thể là con dấu, lá bùa, viên đá, thanh kiếm cắm xuống đất, hoặc chiếc lồng khắc trận pháp. Bên ngoài nó có thể trông tĩnh lặng, nhưng bên trong lại đang giữ một con quỷ, một vị thần giận dữ, một ký ức cấm hoặc một nguồn sức mạnh quá nguy hiểm. Sự bình yên của cả vùng đất đôi khi chỉ nằm trên một vật nhỏ.\n\nMô-típ này biến nguy hiểm thành thứ có thể nhìn thấy. Thay vì nói \"quái vật đã bị đánh bại\", câu chuyện nói \"quái vật vẫn ở đây, chỉ là bị khóa\". Điều đó giữ lại nỗi lo: khóa có thể rỉ, chìa có thể bị tìm thấy, và người giữ khóa có thể chết."
+      },
+      {
+        "tieu_de": "Cơ chế giam giữ",
+        "noi_dung": "Ấn phong ấn hoạt động bằng cách neo mục tiêu vào vật chất, ký tự hoặc nghi lễ. Có loại dùng để đè sức mạnh, có loại hút mục tiêu vào bên trong, có loại chỉ khóa một phần như ký ức hay cánh tay. Nhiều thế giới yêu cầu máu của người phong ấn, chuỗi nghi thức duy trì, hoặc vị trí địa lý đặc biệt. Nếu điều kiện bị phá, ấn yếu đi.\n\nVật phong ấn cũng có thể phân tầng. Một lớp ngoài ngăn mục tiêu thoát, một lớp trong ngăn nó lên tiếng, một lớp nữa ngăn người khác chạm vào. Thiết kế nhiều lớp tạo cảm giác an toàn giả tạo: nhân vật phá được một lớp rồi tưởng đã hết, nhưng thực ra chỉ mới chạm vỏ ngoài."
+      },
+      {
+        "tieu_de": "Drama của việc phá ấn",
+        "noi_dung": "Ấn phong ấn là bom hẹn giờ tuyệt vời. Kẻ phản diện muốn phá nó, người canh giữ muốn che nó, và người tò mò có thể vô tình làm nứt nó. Chỉ một vết nứt cũng đủ tạo hồi hộp: ánh sáng rò ra, tiếng thì thầm lọt qua, đất rung nhẹ. Người đọc biết thứ bên trong chưa ra, nhưng cũng biết nó không còn yên.\n\nViệc phá ấn còn đặt ra lựa chọn đạo đức. Đôi khi thứ bị phong ấn không hoàn toàn xấu; nó bị khóa vì sợ hãi, hiểu lầm hoặc lợi ích của người phong ấn. Mở ấn có thể giải phóng thảm họa, nhưng cũng có thể giải phóng sự thật. Vì vậy ấn phong ấn không chỉ là ổ khóa, mà là một phán quyết bị đóng băng."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Phong Ấn nằm ở hình thức: Phong Ấn là kỹ thuật/hành động; Ấn Phong Ấn là vật mang kỹ thuật đó. Ranh giới với Phá Phong Ấn nằm ở hướng câu chuyện: ấn là trạng thái giam giữ, phá ấn là sự kiện giải phóng. Nhiều vật phẩm như bình chứa linh hồn hay di vật cổ đại có thể kiêm vai trò phong ấn, nhưng hồ sơ này nhấn vào chức năng khóa/trấn.\n\nBiến thể gồm con dấu giấy, trấn thạch, kiếm phong ma, vòng tròn phong ấn và nhân ấn đặt trên cơ thể. Có ấn cần hiến tế duy trì, có ấn tự vận hành bằng trận pháp. Dù hình dạng nào, ấn phong ấn luôn biến vật phẩm thành nút chặn của thảm họa."
+      }
+    ],
     "dac_diem": [
-      "Giam giữ thế lực mạnh",
-      "Có thể bị phá vỡ",
-      "Thường cần nghi lễ đặc biệt"
+      "Là vật thể hoặc dấu ấn mang chức năng giam giữ/trấn áp",
+      "Giữ mối nguy ở trạng thái bị khóa thay vì bị tiêu diệt",
+      "Thường cần nghi lễ, vật dẫn, vị trí hoặc người duy trì",
+      "Tạo kịch tính qua vết nứt, rò rỉ sức mạnh và nguy cơ bị phá",
+      "Có thể phong ấn quái vật, thần linh, ký ức hoặc vũ khí nguy hiểm",
+      "Khác năng lực Phong Ấn ở chỗ là vật phẩm/cấu trúc cụ thể"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Phong ấn giữ chúa tể bóng tối trong ngục tối."
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Các ấn phong ấn dùng để giam vĩ thú hoặc khóa sức mạnh, biến vật/nghi thức phong ấn thành trọng tâm xung đột."
       },
       {
-        "tac_pham": "Naruto",
-        "chi_tiet": "Phong ấn giữ Cửu Vĩ trong người Naruto."
+        "tac_pham": "Nhiều truyện huyền huyễn",
+        "chi_tiet": "Trấn ma tháp, phong ấn thạch hoặc phù ấn giữ yêu ma dưới núi suốt hàng trăm năm."
       },
       {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Ấn cổ bị phá và giải phóng thực thể."
+        "tac_pham": "The Mummy (1999)",
+        "chi_tiet": "Phong ấn cổ bị phá mở đầu cho việc giải phóng thế lực bị chôn vùi."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Prison Realm là vật phong ấn cấp đặc biệt dùng để giam giữ tồn tại nguy hiểm."
       }
     ],
-    "bien_the": "Có thể là vật lý (ấn, xích) hoặc biểu tượng (lời nguyền, nghi lễ).",
+    "bien_the": "Có thể là con dấu, bùa, kiếm trấn, quan tài, cột đá hoặc ấn khắc trên cơ thể. Mức độ phong ấn có thể tạm thời, cần bảo trì, hoặc gần như vĩnh cửu.",
+    "lien_quan": [
+      "phong-an",
+      "pha-phong-an",
+      "loi-nguyen",
+      "linh-hon",
+      "binh-chua-linh-hon"
+    ],
     "tags": [
       "phong_an",
-      "giam_giu"
+      "seal",
+      "giam_giu",
+      "vat_pham"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Sealed Evil in a Can)",
+      "TV Tropes (Tailor-Made Prison)",
+      "Naruto",
+      "Jujutsu Kaisen"
+    ]
   },
   {
     "id": "ban-do-than",
     "ten": "Bản Đồ Thần",
     "ten_khac": [
       "Mystic Map",
-      "Bản Đồ Kho Báu"
+      "Bản Đồ Kho Báu",
+      "Treasure Map"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 149,
@@ -16092,37 +16129,72 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Bản đồ mang thông tin bí mật về địa điểm, kho báu, di vật hoặc con đường vượt không gian/lời nguyền. Không dùng cho bản đồ địa lý thông thường không có yếu tố cốt truyện hay phép thuật.",
     "mo_ta": "Tấm bản đồ dẫn tới kho báu, di vật hoặc vùng đất bí mật. Thường có phép thuật bảo vệ hoặc chỉ hiện ra dưới điều kiện đặc biệt.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bản đồ thần là lời hứa rằng có một nơi bí mật đang chờ được tìm ra. Nó có thể là tấm giấy da cũ, mảnh kim loại khắc ký tự, tấm bản đồ sống tự vẽ lại, hoặc bản đồ sao hiển thị khi trăng lên. Thứ nó chỉ không chỉ là địa điểm, mà là khả năng bước vào một phần thế giới mà người thường không thấy.\n\nMô-típ này xuất hiện nhiều trong truyện phiêu lưu vì nó tạo ra hành trình ngay lập tức. Một bản đồ trong tay đồng nghĩa câu chuyện có đích đến. Nhưng đích đến càng hấp dẫn, bản đồ càng dễ trở thành thứ khiến người ta phản bội nhau."
+      },
+      {
+        "tieu_de": "Cách bản đồ ẩn thông tin",
+        "noi_dung": "Bản đồ thần hiếm khi đọc được ngay. Nó có thể bị mã hóa bằng ngôn ngữ cổ, chỉ hiện dưới ánh lửa, cần ghép nhiều mảnh, hoặc thay đổi theo thời gian. Có bản đồ dẫn đường bằng câu đố thay vì khoảng cách. Có bản đồ chỉ người xứng đáng mới thấy. Những lớp bảo vệ này biến việc đọc bản đồ thành thử thách trí tuệ.\n\nBản đồ cũng có thể không trung thực. Nó dẫn người đi tới kho báu nhưng bỏ qua bẫy, hoặc dẫn tới đúng nơi nhưng sai mục đích. Một số bản đồ được tạo ra để dụ kẻ tham lam. Vì vậy sở hữu bản đồ chưa phải là lợi thế tuyệt đối; nó chỉ là một nửa câu trả lời."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Bản đồ thần là động cơ di chuyển. Nó gom nhóm nhân vật, tạo tuyến hành trình và đặt nhịp khám phá. Mỗi địa danh trên bản đồ có thể là một chương: rừng cấm, hải cảng, đền đổ, hang dưới cát. Người đọc đi cùng nhân vật qua từng dấu mực.\n\nNó cũng tạo xung đột phe phái. Bản đồ gốc, bản sao, mảnh bị thiếu và người giải mã được đều trở thành tài nguyên chiến lược. Khi nhiều phe cùng giữ một phần bản đồ, câu chuyện chuyển sang dạng đua ghép hình. Ai ghép đúng trước sẽ chạm tới bí mật trước."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với bản đồ thường nằm ở tính bí mật và cơ chế mở khóa. Bản đồ thần phải dẫn tới thứ khó tiếp cận hoặc chỉ lộ thông tin dưới điều kiện đặc biệt. Ranh giới với Tiên Tri nằm ở hình thức: tiên tri là lời báo; bản đồ là hệ chỉ đường không gian.\n\nBiến thể gồm bản đồ kho báu, bản đồ di tích, bản đồ thiên văn, bản đồ sống, và bản đồ đa thế giới. Có bản chỉ đường đi, có bản cảnh báo hiểm nguy, có bản thay đổi để thử người cầm. Điểm chung là nó biến tri thức địa lý thành chìa khóa của phiêu lưu."
+      }
+    ],
     "dac_diem": [
-      "Dẫn tới nơi bí mật",
-      "Có thể bị mã hóa hoặc phong ấn",
-      "Là mục tiêu tranh đoạt"
+      "Dẫn tới kho báu, di vật, di tích hoặc vùng đất bí mật",
+      "Thường bị mã hóa, chia mảnh hoặc chỉ hiện dưới điều kiện đặc biệt",
+      "Tạo động lực phiêu lưu và cấu trúc hành trình rõ ràng",
+      "Dễ trở thành mục tiêu tranh đoạt, đánh cắp hoặc làm giả",
+      "Có thể chứa bẫy thông tin, dẫn sai hoặc thử thách người đọc bản đồ",
+      "Khác bản đồ thường ở tính bí mật, phép thuật hoặc vai trò cốt truyện"
     ],
     "vi_du": [
       {
-        "tac_pham": "Treasure Island",
-        "chi_tiet": "Bản đồ dẫn tới kho báu của cướp biển."
+        "tac_pham": "Treasure Island (Robert Louis Stevenson)",
+        "chi_tiet": "Bản đồ kho báu của cướp biển khởi động toàn bộ hành trình và cuộc đua đoạt vàng."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Bản đồ cổ dẫn tới di vật thần."
+        "tac_pham": "Indiana Jones (franchise)",
+        "chi_tiet": "Các bản đồ, ký hiệu và manh mối dẫn đường tới cổ vật, thường cần giải mã qua lịch sử và bẫy."
       },
       {
-        "tac_pham": "Indiana Jones",
-        "chi_tiet": "Bản đồ dẫn tới cổ vật huyền thoại."
+        "tac_pham": "Harry Potter and the Prisoner of Azkaban (J.K. Rowling)",
+        "chi_tiet": "Marauder's Map là biến thể bản đồ thần sống, hiện ra lối đi bí mật và vị trí người trong lâu đài."
+      },
+      {
+        "tac_pham": "One Piece (Eiichiro Oda)",
+        "chi_tiet": "Poneglyph và bản đồ dẫn tới đảo cuối cùng biến thông tin bản đồ thành mục tiêu tối thượng của hành trình."
       }
     ],
-    "bien_the": "Có thể là bản đồ giấy thường hoặc vật phẩm ma thuật sống.",
+    "bien_the": "Có thể là bản đồ giấy, bản đồ sao, bản đồ khắc trên đá, bản đồ sống hoặc bản đồ chỉ hiện bằng phép. Một số bản đồ chỉ đường an toàn, số khác cố tình dẫn vào bẫy.",
+    "lien_quan": [
+      "di-vat-co-dai",
+      "cong-dich-chuyen",
+      "tien-tri",
+      "tien-tri-ung-nghiem",
+      "dinh-menh"
+    ],
     "tags": [
       "ban_do",
-      "kho_bau"
+      "kho_bau",
+      "map",
+      "phieu_luu"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Treasure Map)",
+      "Treasure Island",
+      "Harry Potter",
+      "Indiana Jones"
+    ]
   },
   {
     "id": "hop-pandora",
@@ -16211,9 +16283,9 @@
     "id": "vat-pham-he-thong",
     "ten": "Vật Phẩm Hệ Thống",
     "ten_khac": [
-      "System item",
-      "Item hệ thống",
-      "Vật phẩm giao diện"
+      "System Item",
+      "Item Hệ Thống",
+      "Vật Phẩm Giao Diện"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 198,
@@ -16223,54 +16295,80 @@
       "fantasy",
       "huyen_huyen"
     ],
+    "pham_vi": "Vật phẩm được hệ thống tạo, quản lý hoặc hiển thị với thuộc tính rõ như tên, cấp, độ hiếm, mô tả, điều kiện dùng. Không bao gồm mọi vật phẩm phép thuật thông thường nếu thiếu lớp cơ chế/giao diện hệ thống.",
     "mo_ta": "Vật phẩm được hệ thống tạo ra hoặc quản lý, có thuộc tính, độ hiếm, mô tả và điều kiện dùng rõ ràng. Nó là dạng vật phẩm game hóa, nơi sức mạnh được đóng gói thành thông số có thể đọc và so sánh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vật phẩm hệ thống là khi sức mạnh được đóng gói như một món hàng có nhãn. Thay vì chỉ biết \"thanh kiếm này rất mạnh\", nhân vật nhìn thấy cấp độ, độ hiếm, chỉ số, mô tả và điều kiện dùng. Mọi thứ vốn mơ hồ của fantasy được chuyển sang ngôn ngữ giao diện. Người cầm vật phẩm biết mình đang có gì, thiếu gì, và nên dùng nó lúc nào.\n\nMô-típ này đặc trưng của LitRPG và web novel game hóa. Nó tạo cảm giác tiến triển rất rõ: nhặt đồ, so sánh đồ, nâng đồ, bán đồ. Vật phẩm không chỉ là đạo cụ mà là đơn vị phần thưởng mà người đọc có thể đo được."
+      },
+      {
+        "tieu_de": "Cơ chế vận hành",
+        "noi_dung": "Vật phẩm hệ thống thường đến từ rơi đồ, thưởng nhiệm vụ, hộp quà, cửa hàng hệ thống hoặc chế tạo theo công thức. Nó có thể tồn tại vật lý trong thế giới, nằm trong kho đồ giao diện, hoặc cả hai. Một số vật phẩm ràng buộc linh hồn, một số có thời hạn, một số chỉ dùng được khi đạt cấp hoặc nghề.\n\nBảng thông số là phần quan trọng. Nó cho biết sát thương, hiệu ứng, độ bền, độ hiếm, giá bán và ghi chú ẩn. Nhờ đó, một món đồ kể được câu chuyện của chính nó chỉ bằng mô tả hệ thống. Đôi khi dòng mô tả nhỏ lại là manh mối cốt truyện hoặc cách dùng đúng duy nhất."
+      },
+      {
+        "tieu_de": "Tác dụng với nhịp truyện",
+        "noi_dung": "Vật phẩm hệ thống giúp câu chuyện có nhịp thưởng rõ ràng. Sau trận đánh nguy hiểm là rơi đồ. Sau nhiệm vụ là rương thưởng. Người đọc hiểu ngay mức tăng trưởng của nhân vật. Nó cũng tạo lựa chọn chiến thuật: dùng bình máu bây giờ hay để sau, bán món hiếm để lấy tiền, hay giữ lại chờ build phù hợp.\n\nNhưng vì quá rõ ràng, mô-típ này cũng cần được dùng khéo. Nếu mọi vấn đề đều có item giải quyết, thế giới sẽ thành cửa hàng. Các tác phẩm hay thường thêm hạn chế: vật phẩm hiếm có tác dụng phụ, chỉ số đẹp nhưng không hợp phong cách, hoặc món đồ mạnh lại kéo tới kẻ săn lùng."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với vật phẩm phép thuật thông thường nằm ở lớp hệ thống. Một thanh kiếm phép có thể mạnh nhưng không phải vật phẩm hệ thống nếu không có cơ chế nhận/xem/so sánh theo hệ thống. Ngược lại, một bình máu nhỏ vẫn là vật phẩm hệ thống nếu nó thuộc logic giao diện, độ hiếm, nhiệm vụ hoặc cửa hàng.\n\nBiến thể gồm vật phẩm tiêu hao, trang bị, vật phẩm nhiệm vụ, vé dịch chuyển, rương ngẫu nhiên và item tăng trưởng. Có thế giới cho item hiện ra như hologram, có thế giới cho item vật lý nhưng vẫn có bảng thuộc tính. Điểm chung là nó biến sức mạnh thành đối tượng có thể quản lý."
+      }
+    ],
     "dac_diem": [
-      "Có mô tả, chỉ số, cấp độ hoặc độ hiếm",
-      "Nhận từ rơi đồ, thưởng nhiệm vụ, cửa hàng hệ thống",
-      "Có thể ràng buộc người dùng, thời hạn hoặc điều kiện trang bị",
-      "Dễ so sánh và nâng cấp theo cấp bậc",
-      "Đôi khi tồn tại trong kho đồ giao diện"
+      "Có thông số rõ như cấp, độ hiếm, mô tả, điều kiện dùng hoặc giá trị",
+      "Được nhận qua rơi đồ, nhiệm vụ, cửa hàng hoặc cơ chế hệ thống",
+      "Giúp người đọc/nhân vật đo được tăng trưởng và so sánh lợi thế",
+      "Có thể ràng buộc người dùng, có thời hạn hoặc nằm trong kho giao diện",
+      "Tạo nhịp thưởng và lựa chọn tài nguyên trong cốt truyện game hóa",
+      "Khác vật phẩm phép thông thường ở lớp cơ chế/giao diện hệ thống"
     ],
     "vi_du": [
       {
         "tac_pham": "Solo Leveling (Chugong)",
-        "chi_tiet": "Vật phẩm như dao, bình máu, key có bảng thông số và độ hiếm do hệ thống hiển thị."
+        "chi_tiet": "Vũ khí, chìa khóa và vật tiêu hao hiện bảng thông số và độ hiếm ngay trong giao diện hệ thống."
       },
       {
         "tac_pham": "Sword Art Online (Reki Kawahara)",
-        "chi_tiet": "Vũ khí và item có chỉ số, độ bền và điều kiện dùng trong giao diện game."
+        "chi_tiet": "Item có chỉ số, độ bền và menu quản lý, đúng chất vật phẩm trong logic game."
       },
       {
         "tac_pham": "Omniscient Reader's Viewpoint (Sing Shong)",
-        "chi_tiet": "Vật phẩm kịch bản có giá xu và thuộc tính, mua từ Dokkaebi Bag."
+        "chi_tiet": "Vật phẩm kịch bản được mua và định giá bằng xu trong Dokkaebi Bag."
       },
       {
         "tac_pham": "Diablo (Blizzard)",
-        "chi_tiet": "Loot có màu độ hiếm, chỉ số ngẫu nhiên và bộ thuộc tính, ảnh hưởng mạnh mô-típ item hệ thống."
+        "chi_tiet": "Loot theo độ hiếm và chỉ số ngẫu nhiên là khuôn mẫu ảnh hưởng mạnh tới mô-típ item hệ thống."
       }
     ],
-    "bien_the": "Vật phẩm tiêu hao, trang bị, vật phẩm nhiệm vụ, vật phẩm tăng trưởng. Một số thế giới cho phép vật phẩm hệ thống tồn tại vật lý, số khác chỉ trong kho giao diện.",
+    "bien_the": "Có thể là trang bị, tiêu hao, vật phẩm nhiệm vụ, rương, vé kỹ năng hoặc item tăng trưởng. Một số chỉ tồn tại trong kho giao diện, số khác có hình thể vật lý.",
+    "lien_quan": [
+      "he-thong-giang-lam",
+      "he-thong-cap-do",
+      "cua-hang-he-thong",
+      "bang-trang-thai",
+      "nhiem-vu"
+    ],
     "tags": [
       "item",
-      "vat_pham",
       "he_thong",
-      "litrpg"
+      "litrpg",
+      "loot"
     ],
     "nguon": [
+      "TV Tropes (Randomly Generated Loot)",
       "TV Tropes (Rare Candy)",
-      "TV Tropes (Randomly Generated Loot)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ vật phẩm gắn với cơ chế hệ thống/game hóa có thông số rõ. Không bao gồm mọi vật phẩm phép thuật nói chung nếu không có thuộc tính/cơ chế hệ thống."
+      "Solo Leveling",
+      "Diablo"
+    ]
   },
   {
     "id": "di-vat-nguyen-rua",
     "ten": "Di Vật Nguyền Rủa",
     "ten_khac": [
-      "Cursed artifact",
-      "Cổ vật bị nguyền",
-      "Relic nguyền rủa"
+      "Cursed Artifact",
+      "Cổ Vật Bị Nguyền",
+      "Relic Nguyền Rủa"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 199,
@@ -16280,45 +16378,71 @@
       "fantasy",
       "sieu_nhien"
     ],
+    "pham_vi": "Vật phẩm mang lời nguyền, tai họa hoặc cái giá siêu nhiên rõ ràng, thường đánh đổi lợi ích với hậu quả. Không dùng cho đồ vật hỏng thông thường hay món đồ chỉ mang giá trị lịch sử/đáng sợ theo cảm tính.",
     "mo_ta": "Vật phẩm cổ mang sức mạnh hấp dẫn nhưng gắn với lời nguyền, tai họa hoặc cái giá tinh thần. Di vật nguyền rủa thường thử thách lòng tham và khả năng buông bỏ của người sở hữu.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Di vật nguyền rủa là món hời có độc. Nó trao cho người sở hữu thứ họ muốn — sức mạnh, tiền bạc, vẻ đẹp, một điều ước, một cơ hội thắng — nhưng luôn đính kèm hậu quả. Ban đầu cái giá có vẻ nhỏ, hoặc bị che khuất bởi lợi ích. Đến khi người dùng nhận ra, món đồ đã bám vào cuộc đời họ.\n\nMô-típ này kinh điển vì nó kể chuyện bằng giao kèo. Không cần quái vật đuổi theo; chính lòng tham và sự do dự của con người sẽ giữ vật phẩm ở lại. Di vật nguyền rủa không chỉ nguy hiểm vì nó mạnh, mà vì nó biết đưa ra đúng thứ khiến người ta khó buông."
+      },
+      {
+        "tieu_de": "Cơ chế lời nguyền",
+        "noi_dung": "Lời nguyền có thể kích hoạt khi chạm vào, khi sử dụng, khi nói điều ước, hoặc khi sở hữu quá lâu. Có vật nguyền chủ động săn vật chủ mới, có vật chỉ phản ứng khi bị dùng sai. Hậu quả có thể là vận rủi, bệnh tật, mất nhân tính, bị ám, hoặc kéo người xung quanh vào tai họa.\n\nĐiều làm di vật nguyền rủa đáng sợ là tính dính. Vứt đi nó quay lại. Bán đi nó tìm đường về. Đốt đi nó còn tro mang lời nguyền. Luật này khiến nhân vật không thể giải quyết bằng cách tránh né đơn giản. Họ phải hiểu nguồn gốc nguyền, trả món nợ hoặc phá đúng nghi lễ."
+      },
+      {
+        "tieu_de": "Hấp lực & bi kịch",
+        "noi_dung": "Một di vật nguyền rủa hay phải đủ hấp dẫn. Nếu nó vô dụng và ai cũng biết nguy hiểm, không ai giữ. Vì vậy nó thường cho lợi ích thật: kéo dài tuổi thọ, thắng trận, cứu người thân, cho thấy tương lai. Lợi ích thật tạo bi kịch, vì nhân vật có lý do để tự biện minh. Họ không xấu ngay từ đầu; họ chỉ nói \"thêm một lần nữa\".\n\nMô-típ này vì thế thường là câu chuyện về nghiện và đánh đổi. Vật phẩm soi ra phần thiếu hụt trong người sở hữu. Câu hỏi không còn là \"món đồ có nguyền không?\" mà là \"mình sẵn sàng mất gì để giữ nó?\"."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Ranh giới với Di Vật Cổ Đại nằm ở lời nguyền/cái giá. Một di vật cổ đại có thể quý và nguy hiểm vì không ai hiểu nó; di vật nguyền rủa nguy hiểm vì nó mang cơ chế gây hại gắn với sở hữu/sử dụng. Ranh giới với Nhẫn Quyền Năng là nhẫn quyền năng là một dạng cụ thể; di vật nguyền rủa là nhóm rộng hơn.\n\nBiến thể gồm vật ban điều ước méo mó, vật ám chủ, vật chứa thực thể tà, và vật phong ấn bị nguyền. Cách phá giải thường đòi trả lại, chuộc lỗi, phá nghi lễ hoặc hiểu lịch sử của vật. Di vật nguyền rủa nhắc rằng không phải sức mạnh nào cũng nên được nhặt lên."
+      }
+    ],
     "dac_diem": [
-      "Ban lợi ích, sức mạnh hoặc điều ước nhưng kèm hậu quả",
-      "Gắn với lịch sử đen tối, cái chết hoặc nghi lễ",
-      "Khó vứt bỏ, có thể tự quay lại hoặc ám người sở hữu",
-      "Nguyền rủa có thể lan sang người xung quanh",
-      "Phá giải thường cần hiểu nguồn gốc lời nguyền"
+      "Ban lợi ích thật nhưng gắn với lời nguyền hoặc cái giá siêu nhiên",
+      "Khó vứt bỏ, có thể bám theo, quay lại hoặc lan tai họa",
+      "Thường có lịch sử đen tối: chết chóc, phản bội, nghi lễ hoặc oán hận",
+      "Thử thách lòng tham, sự phụ thuộc và khả năng buông bỏ của người sở hữu",
+      "Phá giải cần hiểu nguồn gốc nguyền, không chỉ phá hủy bề mặt",
+      "Khác di vật cổ đại ở chỗ trọng tâm là lời nguyền/cái giá"
     ],
     "vi_du": [
       {
         "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "One Ring ban quyền lực nhưng ăn mòn ý chí và kéo người đeo về phía Sauron."
+        "chi_tiet": "One Ring ban quyền lực và tàng hình nhưng ăn mòn ý chí, kéo người đeo về phía Sauron."
       },
       {
         "tac_pham": "The Monkey's Paw (W.W. Jacobs)",
-        "chi_tiet": "Bàn tay khỉ thực hiện điều ước nhưng biến chúng thành bi kịch."
+        "chi_tiet": "Bàn tay khỉ thực hiện điều ước theo cách méo mó, biến mong muốn thành tai họa."
       },
       {
         "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
-        "chi_tiet": "Ngón tay Sukuna là vật thể bị nguyền cực mạnh, ai nuốt vào phải trả giá nguy hiểm."
+        "chi_tiet": "Ngón tay Sukuna là vật bị nguyền cực mạnh, ai sở hữu hay nuốt phải đối mặt cái giá chết người."
       },
       {
         "tac_pham": "Hellraiser (Clive Barker)",
-        "chi_tiet": "Lament Configuration mở cổng sang đau đớn và thực thể Cenobite."
+        "chi_tiet": "Lament Configuration hứa hẹn khoái lạc vượt giới hạn nhưng mở ra cực hình và thực thể Cenobite."
       }
     ],
-    "bien_the": "Vật phẩm nguyền chủ động săn vật chủ, vật phẩm bị động chỉ nguyền khi dùng sai, hoặc vật phẩm phong ấn chứa thực thể ác. Cái giá có thể là tuổi thọ, linh hồn, vận rủi hoặc mất nhân tính.",
+    "bien_the": "Có thể là vật chủ động săn chủ, vật bị động chỉ nguyền khi kích hoạt, hoặc vật phong ấn chứa thực thể ác. Cái giá có thể là tuổi thọ, linh hồn, vận rủi hoặc nhân tính.",
+    "lien_quan": [
+      "loi-nguyen",
+      "nhan-quyen-nang",
+      "di-vat-co-dai",
+      "linh-hon",
+      "pha-phong-an"
+    ],
     "tags": [
       "cursed",
       "di_vat",
       "nguyen_rua",
-      "gia_phai_tra"
+      "artifact"
     ],
     "nguon": [
       "TV Tropes (Artifact of Doom)",
-      "TV Tropes (Cursed Item)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ vật phẩm mang lời nguyền/cái giá siêu nhiên rõ ràng. Không bao gồm vật hỏng thông thường hay món đồ chỉ có giá trị lịch sử."
+      "TV Tropes (Cursed Item)",
+      "The Monkey's Paw",
+      "Jujutsu Kaisen"
+    ]
   }
 ]

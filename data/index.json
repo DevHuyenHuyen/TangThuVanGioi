@@ -3189,10 +3189,12 @@
     "ma_ho_so": "№148VP16",
     "tags": [
       "phong_an",
-      "giam_giu"
+      "seal",
+      "giam_giu",
+      "vat_pham"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ban-do-than",
@@ -3203,10 +3205,12 @@
     "ma_ho_so": "№149VP17",
     "tags": [
       "ban_do",
-      "kho_bau"
+      "kho_bau",
+      "map",
+      "phieu_luu"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hop-pandora",
@@ -3234,12 +3238,12 @@
     "ma_ho_so": "№198VP19",
     "tags": [
       "item",
-      "vat_pham",
       "he_thong",
-      "litrpg"
+      "litrpg",
+      "loot"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "di-vat-nguyen-rua",
@@ -3252,9 +3256,9 @@
       "cursed",
       "di_vat",
       "nguyen_rua",
-      "gia_phai_tra"
+      "artifact"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   }
 ]
