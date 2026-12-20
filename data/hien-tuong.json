@@ -831,7 +831,8 @@
     "ten": "Thiên Thạch",
     "ten_khac": [
       "Meteor",
-      "Mưa Sao Băng"
+      "Mưa Sao Băng",
+      "Meteorite Impact"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 95,
@@ -840,44 +841,80 @@
       "mat_the",
       "khoa_huyen"
     ],
+    "pham_vi": "Sự kiện thiên thạch/mảnh vũ trụ va chạm hoặc rơi xuống thế giới trong truyện, tạo thảm họa, mang vật chất lạ hoặc mở đầu biến cố. Không bao gồm mảnh vỡ vũ trụ nhỏ vô hại không tạo hệ quả cốt truyện.",
     "mo_ta": "Thiên thạch hoặc mưa sao băng va chạm Trái Đất, gây thảm họa hoặc mang theo sinh vật và năng lượng lạ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thiên thạch là mảnh vật chất từ không gian rơi xuống mặt đất với tốc độ và năng lượng vượt ngoài tầm kiểm soát của con người. Trong hư cấu, nó hiếm khi chỉ là một tảng đá. Một vụ va chạm có thể xóa sổ thành phố, đổi khí hậu, đào ra hố va chạm chứa khoáng chất lạ, hoặc mang theo sinh vật chưa từng tồn tại trên Trái Đất. Chỉ một điểm sáng trên bầu trời cũng đủ biến thành mốc chia lịch sử làm trước và sau.\n\nMô-típ này mạnh vì nó kết hợp hai nỗi sợ: thảm họa tự nhiên và thứ đến từ bên ngoài. Con người có thể nhìn thấy nó từ sớm, tính quỹ đạo, tranh luận và hoảng loạn, nhưng vẫn bé nhỏ trước lực va chạm. Vì vậy thiên thạch thường mở đầu cho tận thế, khoa học viễn tưởng xâm lược hoặc truyện mạt thế nơi vật chất lạ làm thay đổi sinh học thế giới."
+      },
+      {
+        "tieu_de": "Va chạm & hậu quả",
+        "noi_dung": "Hậu quả của thiên thạch chia thành nhiều lớp. Lớp tức thời là sóng xung kích, động đất, sóng thần, lửa và mảnh vỡ. Lớp sau đó là bụi che bầu trời, mùa đông va chạm, mất mùa và sụp đổ hạ tầng. Một thiên thạch đủ lớn không cần đánh trúng mọi thành phố; nó chỉ cần làm khí hậu trượt khỏi ngưỡng sống. Đây là kiểu thảm họa khiến chiến thắng quân sự trở nên vô nghĩa.\n\nTruyện thường dùng hố va chạm như một địa điểm mới. Ở đó có kim loại hiếm, phóng xạ, năng lượng ngoại lai hoặc dấu vết sinh học. Nhân vật đến khảo sát để tìm tài nguyên nhưng cũng có thể mang nguy hiểm về nhà. Nhờ vậy thiên thạch không chỉ là cú nổ mở đầu, mà còn là nguồn của các biến cố dài hạn."
+      },
+      {
+        "tieu_de": "Vật chất lạ & biến dị",
+        "noi_dung": "Ở nhánh khoa học viễn tưởng, thiên thạch có thể là phương tiện vận chuyển. Nó mang vi khuẩn, bào tử, trứng, ký sinh hoặc khoáng chất phản ứng với sự sống Trái Đất. Khi chạm đất, thứ đáng sợ không phải tảng đá mà là thứ bên trong. Người dân tưởng mình sống sót sau va chạm, rồi mới nhận ra biến đổi bắt đầu từ nước, đất và cơ thể.\n\nNhánh này nối thiên thạch với dị biến và mạt thế. Một kim loại lạ có thể tạo công nghệ mới, nhưng cũng có thể gây nghiện, đột biến hoặc xung đột chiến tranh. Vì vậy vật thể rơi xuống thường trở thành trung tâm tranh giành. Phe muốn nghiên cứu, phe muốn vũ khí hóa, phe muốn phong tỏa, còn sinh vật bên trong chỉ cần đủ thời gian để thích nghi."
+      },
+      {
+        "tieu_de": "Ứng phó & ranh giới",
+        "noi_dung": "Cách ứng phó với thiên thạch thường là phát hiện sớm, sơ tán và đánh chệch quỹ đạo. Các câu chuyện khoa học viễn tưởng dùng nhiệm vụ không gian, tên lửa hoặc khoan nổ để tạo cảm giác chạy đua với thời gian. Dù giải pháp thành công hay thất bại, trọng tâm vẫn là lựa chọn tập thể trước nguy cơ có thể tính toán nhưng khó ngăn.\n\nRanh giới với các mô-típ khác nằm ở nguồn gốc ngoài không gian và cú va chạm. Thiên thạch có thể dẫn đến Kỷ Băng Hà hoặc Đại Hồng Thủy, nhưng nó là nguyên nhân/sự kiện khởi phát. Nó cũng khác dị vật chỉ đơn thuần rơi xuống nếu không có lực va chạm hoặc mối đe dọa quy mô. Khi tảng đá từ bầu trời thay đổi vận mệnh thế giới, đó là mô-típ thiên thạch."
+      }
+    ],
     "dac_diem": [
-      "Va chạm hủy diệt",
-      "Mang vật chất hoặc sinh vật lạ",
-      "Thay đổi khí hậu"
+      "Vật thể từ không gian rơi xuống với năng lượng va chạm cực lớn",
+      "Gây thảm họa tức thời như sóng xung kích, cháy rừng, sóng thần",
+      "Có thể kéo theo bụi che trời, lạnh toàn cầu và mất mùa",
+      "Thường mang vật chất lạ, sinh vật lạ hoặc nguồn năng lượng mới",
+      "Biến hố va chạm thành địa điểm tranh giành và nghiên cứu",
+      "Khác các thảm họa khác ở nguồn gốc ngoài bầu trời và cú rơi"
     ],
     "vi_du": [
       {
-        "tac_pham": "Armageddon",
-        "chi_tiet": "Thiên thạch đe dọa xóa sổ Trái Đất."
+        "tac_pham": "Armageddon (1998)",
+        "chi_tiet": "Thiên thạch khổng lồ đe dọa xóa sổ Trái Đất, buộc nhiệm vụ khoan nổ đánh chệch quỹ đạo trong thời gian ngắn."
+      },
+      {
+        "tac_pham": "Deep Impact (1998)",
+        "chi_tiet": "Va chạm sao chổi đặt nhân loại trước lựa chọn sơ tán, hy sinh và sống sót sau thảm họa toàn cầu."
+      },
+      {
+        "tac_pham": "The Color Out of Space (H.P. Lovecraft)",
+        "chi_tiet": "Thiên thạch mang thực thể/màu sắc lạ làm biến dạng đất đai, sinh vật và tâm trí con người."
       },
       {
         "tac_pham": "Nhiều web novel mạt thế",
-        "chi_tiet": "Thiên thạch mang virus hoặc năng lượng biến đổi."
-      },
-      {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Thiên thạch là tàu hoặc trứng của sinh vật ngoài hành tinh."
+        "chi_tiet": "Thiên thạch rơi xuống mang virus, mana hoặc mảnh hệ thống, mở đầu thời kỳ biến dị và tranh đoạt tài nguyên."
       }
     ],
-    "bien_the": "Có thể là thảm họa tự nhiên hoặc phương tiện xâm lược.",
+    "bien_the": "Có thể là thiên thạch tự nhiên, mưa sao băng, sao chổi hoặc vật chứa sinh vật ngoài hành tinh. Một số truyện tập trung vào cứu thế giới trước va chạm, số khác tập trung vào hậu quả sau khi rơi xuống.",
+    "lien_quan": [
+      "tan-the",
+      "ky-bang-ha",
+      "dai-hong-thuy",
+      "sinh-vat-dot-bien",
+      "dich-benh-toan-cau"
+    ],
     "tags": [
       "thien_thach",
-      "mat_the"
+      "meteor",
+      "mat_the",
+      "va_cham"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Impact event)",
+      "TV Tropes (Colony Drop / Meteorite of Doom)",
+      "Armageddon (1998)",
+      "The Colour Out of Space"
+    ]
   },
   {
     "id": "ky-bang-ha",
     "ten": "Kỷ Băng Hà",
     "ten_khac": [
       "Ice Age",
-      "Đại Tuyết"
+      "Đại Tuyết",
+      "Mùa Đông Vĩnh Cửu"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 96,
@@ -887,44 +924,80 @@
       "khoa_huyen",
       "fantasy"
     ],
+    "pham_vi": "Hiện tượng khí hậu lạnh cực đoan kéo dài bao trùm một vùng lớn hoặc toàn thế giới trong truyện. Không dùng cho mùa đông bình thường hay tuyết cục bộ không tạo biến cố sinh tồn quy mô lớn.",
     "mo_ta": "Thời kỳ lạnh giá bao trùm thế giới, đe dọa sự sống và buộc con người thích nghi hoặc diệt vong.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kỷ băng hà là thời kỳ lạnh kéo dài đến mức thay đổi cách sống của toàn bộ sinh giới. Biển đóng băng, đất canh tác chết, đường đi bị chôn dưới tuyết và hơi thở cũng trở thành dấu hiệu mong manh của sự sống. Khác với một cơn bão tuyết, băng hà không đi qua sau vài ngày. Nó ở lại đủ lâu để buộc con người đổi luật sinh tồn.\n\nTrong hư cấu, kỷ băng hà có thể đến từ biến đổi khí hậu, núi lửa, thiên thạch, vũ khí hoặc lời nguyền. Dù nguyên nhân nào, nó tạo ra một thế giới chậm, đói và im lặng. Mọi quyết định đều có giá: đốt củi hay giữ ấm lâu hơn, mở cửa cứu người hay để mất nhiệt, chia thức ăn hay giữ cho nhóm nhỏ sống sót."
+      },
+      {
+        "tieu_de": "Nguyên nhân & diễn biến",
+        "noi_dung": "Diễn biến của kỷ băng hà thường bắt đầu bằng dấu hiệu nhỏ: mùa đông dài bất thường, mùa màng thất bát, động vật di cư sai hướng. Sau đó nhiệt độ sụt nhanh, bão tuyết liên tục và hạ tầng sụp đổ. Khi điện, nhiên liệu và logistics đứt, lạnh không còn là thời tiết mà là kẻ thù hành chính. Thành phố hiện đại có thể chết nhanh hơn làng quê quen tự cung tự cấp.\n\nỞ bản khoa học viễn tưởng, băng hà gắn với khí hậu, bụi núi lửa hoặc va chạm thiên thạch. Ở bản fantasy, nó có thể là mùa đông do thần, quỷ hoặc phép thuật tạo ra. Dù cơ chế khác nhau, nhịp truyện thường giống nhau: nhân vật phải đi từ chống chọi ngắn hạn sang xây dựng cách sống mới cho một kỷ nguyên lạnh."
+      },
+      {
+        "tieu_de": "Sinh tồn & xã hội",
+        "noi_dung": "Băng hà bào mòn đạo đức theo cách rất đời. Nhiệt, thức ăn, thuốc và nhiên liệu trở thành tiền tệ. Người lạ gõ cửa có thể là người cần cứu hoặc là rủi ro làm cả nhóm chết lạnh. Các cộng đồng phải chọn giữa mở rộng để cứu nhiều người và thu hẹp để giữ sống những người còn lại. Vì vậy kỷ băng hà là bối cảnh tốt cho câu chuyện chính trị sinh tồn.\n\nXã hội trong băng hà thường co lại quanh lò sưởi, nhà máy nhiệt, thành phố vòm hoặc đoàn di cư. Luật mới xuất hiện: ai được vào trong, ai phải tuần tra, ai giữ hạt giống. Công nghệ và phép thuật đều bị thử ở cùng một câu hỏi: nó có giữ được hơi ấm không. Những câu chuyện như Frostpunk cho thấy lạnh giá không chỉ giết cơ thể, mà còn ép con người định nghĩa lại cái giá của trật tự."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của kỷ băng hà gồm băng hà tự nhiên, băng hà đột ngột do thảm họa, và mùa đông phép thuật vĩnh cửu. Có bản tập trung vào sinh tồn vật chất, có bản dùng cái lạnh để nói về cô lập và tuyệt vọng. Băng hà cũng có thể đi kèm sinh vật thích nghi với lạnh, tạo thêm lớp nguy hiểm ngoài thời tiết.\n\nRanh giới cần rõ với các mô-típ khác. Đêm Dài Vô Tận nhấn vào mất ánh sáng; Kỷ Băng Hà nhấn vào nhiệt độ và sụp đổ sinh thái do lạnh. Hai mô-típ có thể đi cùng nhau nhưng không giống nhau. Nếu trọng tâm là băng, đói, nhiên liệu và hơi ấm, đó là kỷ băng hà."
+      }
+    ],
     "dac_diem": [
-      "Nhiệt độ giảm sâu",
-      "Tài nguyên khan hiếm",
-      "Sinh vật thích nghi hoặc chết"
+      "Nhiệt độ giảm sâu kéo dài trên phạm vi lớn",
+      "Làm sụp đổ nông nghiệp, giao thông và hạ tầng sinh tồn",
+      "Biến nhiệt, thức ăn, nhiên liệu thành tài nguyên chiến lược",
+      "Ép xã hội tái tổ chức quanh nơi trú ẩn và nguồn sưởi",
+      "Có thể có nguyên nhân tự nhiên, khoa học hoặc phép thuật",
+      "Khác Đêm Dài Vô Tận ở trọng tâm là lạnh và sinh thái băng giá"
     ],
     "vi_du": [
       {
-        "tac_pham": "The Day After Tomorrow",
-        "chi_tiet": "Biến đổi khí hậu gây kỷ băng hà đột ngột."
+        "tac_pham": "Frostpunk (11 bit studios)",
+        "chi_tiet": "Kỷ băng hà buộc con người xây thành phố quanh lò sưởi và đưa ra các luật sinh tồn khắc nghiệt."
       },
       {
-        "tac_pham": "Frostpunk",
-        "chi_tiet": "Kỷ băng hà buộc con người sống trong thành phố sưởi."
+        "tac_pham": "The Day After Tomorrow (2004)",
+        "chi_tiet": "Biến đổi khí hậu kích hoạt siêu bão và đóng băng nhanh, nhấn chìm đô thị vào băng tuyết."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Mùa đông vĩnh cửu do lời nguyền gây ra."
+        "tac_pham": "Snowpiercer (Bong Joon-ho)",
+        "chi_tiet": "Thế giới đóng băng sau thảm họa khí hậu, để lại xã hội thu nhỏ trên một chuyến tàu chạy vô tận."
+      },
+      {
+        "tac_pham": "A Song of Ice and Fire (George R.R. Martin)",
+        "chi_tiet": "Mùa đông kéo dài và lời đe dọa từ phương Bắc tạo cảm giác băng hà như một vận mệnh chính trị lẫn sinh tồn."
       }
     ],
-    "bien_the": "Có thể là tự nhiên hoặc do phép thuật gây ra.",
+    "bien_the": "Có thể là băng hà tự nhiên, băng hà đột ngột sau thảm họa, hoặc mùa đông phép thuật. Một số bản thiên về sinh tồn hậu tận thế, số khác dùng cái lạnh như hình phạt thần linh hoặc lời nguyền.",
+    "lien_quan": [
+      "bien-doi-khi-hau",
+      "dem-dai-vo-tan",
+      "tan-the",
+      "mua-mang",
+      "dai-hong-thuy"
+    ],
     "tags": [
       "bang_ha",
-      "mat_the"
+      "ice_age",
+      "mat_the",
+      "sinh_ton"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Ice age)",
+      "TV Tropes (Endless Winter)",
+      "Frostpunk",
+      "Snowpiercer"
+    ]
   },
   {
     "id": "bao-ma-thuat",
     "ten": "Bão Ma Thuật",
     "ten_khac": [
       "Magic Storm",
-      "Wild Magic Surge"
+      "Wild Magic Surge",
+      "Bão Mana"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 97,
@@ -932,37 +1005,72 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Hiện tượng ma thuật bùng phát mất kiểm soát trên phạm vi rộng, làm nhiễu phép, biến đổi sinh vật hoặc môi trường. Khác phép thuật đơn lẻ của một người và khác vùng ma thuật ổn định.",
     "mo_ta": "Đợt bùng phát ma thuật hỗn loạn, gây biến đổi sinh vật và môi trường. Thường là hậu quả của việc phá vỡ cân bằng phép thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bão ma thuật là lúc năng lượng phép vượt khỏi các kênh dẫn thông thường và tràn vào thế giới như một cơn thời tiết. Thay vì gió và mưa, thứ quét qua là mana rối loạn: phép thuật thất bại, bùa chú biến dạng, vật vô tri phát sáng, còn sinh vật sống có thể bị đổi hình. Người trong vùng bão không chỉ cần trú mưa, họ phải trú khỏi cả quy luật ma thuật đang bị méo.\n\nMô-típ này thường xuất hiện khi thế giới fantasy đã phụ thuộc quá nhiều vào phép thuật. Khi hệ thống đó mất cân bằng, hậu quả không nhỏ như một phép hỏng. Bão ma thuật cho thấy ma thuật cũng có khí hậu, có tai họa và có vùng nguy hiểm. Nó biến phép thuật từ công cụ thành môi trường."
+      },
+      {
+        "tieu_de": "Nguyên nhân & cơ chế",
+        "noi_dung": "Nguyên nhân có thể là vết nứt giữa các mặt phẳng, nghi lễ lớn thất bại, chiến tranh pháp sư, di vật bị vỡ hoặc mạng lưới ley line quá tải. Khi dòng mana không còn lưu thông ổn định, nó tích tụ rồi phóng ra như sét. Có bão kéo dài vài phút, có bão treo trên một vùng suốt nhiều năm, biến nơi đó thành đất hoang ma thuật.\n\nCơ chế của bão thường được thể hiện qua sự ngẫu nhiên có quy luật. Phép chữa có thể thành phép độc, dịch chuyển có thể lệch vài cây số, vật chết có thể bật dậy. Người dùng ma thuật càng mạnh càng dễ bị cuốn vào vì họ là cột thu phát năng lượng. Điều này tạo nghịch lý thú vị: pháp sư giỏi nhất lại có thể là người nguy hiểm nhất khi bão đến."
+      },
+      {
+        "tieu_de": "Hệ quả",
+        "noi_dung": "Hệ quả trước mắt là tai nạn phép thuật và hỗn loạn xã hội. Thành phố dựa vào đèn ma thuật, cổng dịch chuyển hay kết giới có thể tê liệt. Quân đội dùng phù phép mất lợi thế. Trong vùng tâm bão, địa hình có thể tự đổi: đá nổi lên, rừng phát sáng, sinh vật lai xuất hiện. Những biến đổi này tạo ra sinh thái mới mà không ai kiểm soát được.\n\nVề dài hạn, bão ma thuật để lại vùng nhiễm mana. Người sống sót có thể mang dị năng, dị tật hoặc ký ức bị nhiễu. Một số phe xem đây là thảm họa cần phong tỏa, số khác xem là mỏ tài nguyên. Vì vậy bão ma thuật thường sinh ra xung đột giữa an toàn và lợi nhuận, giống các thảm họa công nghiệp trong thế giới hiện đại."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Bão ma thuật khác ma thuật hỗn loạn cục bộ ở quy mô và tính khí hậu. Một phép Wild Magic của một nhân vật chỉ ảnh hưởng quanh họ; bão ma thuật ảnh hưởng cả khu vực hoặc cả thế giới. Nó cũng khác vùng phép thuật ổn định, nơi quy luật lạ nhưng nhất quán. Trong bão, quy luật tự mâu thuẫn.\n\nBiến thể gồm bão mana theo mùa, bão do chiến tranh thần linh, và bão do công nghệ phép thuật rò rỉ. Có bản thiên tai, có bản hậu quả chính trị. Dù dạng nào, mô-típ này luôn đặt câu hỏi: khi nền văn minh sống nhờ phép thuật, chuyện gì xảy ra nếu phép thuật bị cảm."
+      }
+    ],
     "dac_diem": [
-      "Ma thuật mất kiểm soát",
-      "Biến đổi sinh vật",
-      "Thay đổi môi trường"
+      "Bùng phát năng lượng ma thuật hỗn loạn trên phạm vi rộng",
+      "Làm phép thuật sai lệch, mất kiểm soát hoặc tạo hiệu ứng ngẫu nhiên",
+      "Có thể biến đổi sinh vật, địa hình và vật dụng",
+      "Để lại vùng nhiễm mana hoặc dị biến sau bão",
+      "Tạo xung đột giữa phong tỏa an toàn và khai thác tài nguyên",
+      "Khác Wild Magic cá nhân ở quy mô khí hậu/thảm họa"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dungeons & Dragons",
-        "chi_tiet": "Wild Magic gây hiệu ứng ngẫu nhiên."
-      },
-      {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Bão ma thuật tạo ra quái vật và vùng đất kỳ dị."
+        "tac_pham": "Dungeons & Dragons (Wild Magic)",
+        "chi_tiet": "Các hiệu ứng ma thuật ngẫu nhiên minh họa ý niệm mana mất kiểm soát, thường được mở rộng thành vùng bão trong nhiều thế giới."
       },
       {
         "tac_pham": "Warcraft",
-        "chi_tiet": "Ma thuật hỗn loạn biến đổi vùng đất."
+        "chi_tiet": "Năng lượng ma thuật hỗn loạn và dư chấn phép thuật làm biến dạng vùng đất, sinh vật và trật tự chính trị."
+      },
+      {
+        "tac_pham": "The Stormlight Archive (Brandon Sanderson)",
+        "chi_tiet": "Highstorm là bão mang năng lượng Stormlight, cho thấy hình ảnh bão trở thành nguồn phép thuật và tái cấu trúc sinh thái."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Bão mana xuất hiện sau chiến tranh pháp sư, tạo ra quái vật, vùng cấm và nghề săn phế tích ma thuật."
       }
     ],
-    "bien_the": "Có thể là thảm họa hoặc cơ hội để học ma thuật mới.",
+    "bien_the": "Có thể là bão ngắn như thời tiết, bão vĩnh cửu quanh một vùng, hoặc sóng mana lan toàn thế giới. Một số bản là thiên tai thuần túy, số khác là hậu quả của tham vọng khai thác phép thuật.",
+    "lien_quan": [
+      "pha-phong-an",
+      "ham-nguc-xuat-hien",
+      "thuc-tinh-toan-cau",
+      "sinh-vat-dot-bien",
+      "di-vat-nguyen-rua"
+    ],
     "tags": [
       "ma_thuat",
+      "bao_mana",
+      "wild_magic",
       "hon_loan"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Wild Magic)",
+      "D&D (Wild Magic)",
+      "The Stormlight Archive",
+      "Warcraft lore"
+    ]
   },
   {
     "id": "dem-dai-vo-tan",
@@ -979,38 +1087,72 @@
       "kinh_di",
       "mat_the"
     ],
+    "pham_vi": "Hiện tượng bóng tối kéo dài bất thường khiến mặt trời không mọc hoặc ánh sáng không trở lại như bình thường. Trọng tâm là mất chu kỳ ngày đêm và hệ quả sinh tồn/tâm lý.",
     "mo_ta": "Mặt trời biến mất hoặc đêm kéo dài không dứt, khiến thế giới chìm trong bóng tối và lạnh giá.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đêm dài vô tận là khi mặt trời không còn là điều có thể trông đợi. Bình minh bị trì hoãn, rồi bị quên, rồi trở thành truyền thuyết. Không gian vẫn còn đó, nhưng thời gian mất đi nhịp quen thuộc của ngày và đêm. Con người ăn lúc nào cũng được, ngủ lúc nào cũng không yên, và mọi quyết định đều diễn ra dưới cảm giác chờ một buổi sáng không tới.\n\nMô-típ này đặc biệt mạnh trong kinh dị và tận thế vì nó lấy đi thứ tưởng như hiển nhiên nhất: ánh sáng. Bóng tối kéo dài không chỉ giúp quái vật ẩn nấp, mà còn bào mòn tâm lý cộng đồng. Khi không còn mặt trời, lịch, mùa vụ, giấc ngủ và hy vọng đều phải được dựng lại từ đầu."
+      },
+      {
+        "tieu_de": "Nguyên nhân & diễn biến",
+        "noi_dung": "Nguyên nhân có thể là thần linh che mặt trời, lời nguyền, bụi tro từ thảm họa, hiện tượng thiên văn hoặc một thế lực bóng tối thắng thế. Diễn biến thường bắt đầu bằng những đêm dài hơn bình thường. Người dân vẫn tin mặt trời sẽ quay lại, cho đến khi đồng hồ sinh học và lương thực cùng sụp. Đêm không cần ập đến ngay lập tức; nó chỉ cần kéo đủ lâu để trở thành bình thường mới.\n\nTrong fantasy, màn đêm có thể mang ý chí, như một vị thần hoặc chúa tể bóng tối phủ trời. Trong khoa học viễn tưởng và mạt thế, nó có thể đến từ bụi khí quyển, va chạm hoặc hỏng hệ sinh thái. Dù cách giải thích nào, điểm chung là ánh sáng trở thành tài nguyên khan hiếm và có giá trị chính trị."
+      },
+      {
+        "tieu_de": "Hệ quả",
+        "noi_dung": "Hệ quả đầu tiên là sinh thái. Cây chết, nhiệt giảm, động vật đổi hành vi, còn con người phụ thuộc vào lửa, điện hoặc phép sáng. Sau đó là hệ quả tâm lý: trầm cảm, hoảng loạn, mất cảm giác thời gian, tăng bạo lực. Khi không biết bao giờ trời sáng, con người dễ tin vào giáo phái, lời cứu thế hoặc kẻ hứa mang lại ánh sáng.\n\nĐêm dài cũng là sân nhà của các thế lực bóng tối. Quái vật, ma quỷ, săn mồi đêm và những kẻ quen hành động trong bí mật có lợi thế lớn. Nhưng phe người cũng có thể thích nghi bằng đèn, pháo sáng, phép thuật ánh sáng hoặc cộng đồng canh gác. Truyện hay ở chỗ cho thấy ánh sáng không chỉ là vật lý, mà là tổ chức xã hội."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Đêm dài vô tận khác nhật thực ở thời lượng và hệ quả. Nhật thực là khoảng che khuất ngắn, còn đêm dài vô tận là sự sụp đổ của chu kỳ ngày đêm. Nó cũng khác Kỷ Băng Hà: băng hà nhấn vào lạnh, còn đêm dài nhấn vào mất ánh sáng và rối loạn thời gian sinh học. Hai hiện tượng có thể chồng lên nhau nhưng không thay thế nhau.\n\nBiến thể gồm đêm do lời nguyền, cực đêm địa lý, hoặc màn đêm siêu nhiên bao phủ một vùng. Có bản toàn cầu, có bản chỉ một thành phố bị nuốt bởi bóng tối. Dù quy mô nào, câu chuyện vẫn xoay quanh một câu hỏi: con người giữ được trật tự ra sao khi bình minh không còn hứa hẹn."
+      }
+    ],
     "dac_diem": [
-      "Mặt trời biến mất",
-      "Bóng tối bao trùm",
-      "Sinh vật bóng tối mạnh lên"
+      "Ánh sáng mặt trời biến mất hoặc bị trì hoãn vô hạn",
+      "Phá vỡ chu kỳ ngày đêm, giấc ngủ và lịch sinh hoạt",
+      "Gây khủng hoảng sinh thái, lương thực và tâm lý",
+      "Tăng lợi thế cho sinh vật hoặc phe lực bóng tối",
+      "Buộc xã hội dựa vào lửa, điện, đèn hoặc phép sáng nhân tạo",
+      "Khác Nhật Thực ở thời lượng và khác Kỷ Băng Hà ở trọng tâm"
     ],
     "vi_du": [
       {
-        "tac_pham": "Norse",
-        "chi_tiet": "Mùa đông vĩnh cửu báo trước Ragnarök."
+        "tac_pham": "30 Days of Night (Steve Niles)",
+        "chi_tiet": "Thị trấn Alaska bước vào đêm cực kéo dài, tạo điều kiện cho ma cà rồng tấn công liên tục."
+      },
+      {
+        "tac_pham": "A Song of Ice and Fire (George R.R. Martin)",
+        "chi_tiet": "Đêm dài trong truyền thuyết gắn với thời kỳ kinh hoàng khi thế lực bóng tối trỗi dậy."
+      },
+      {
+        "tac_pham": "The Legend of Zelda: Majora's Mask",
+        "chi_tiet": "Bầu trời và mặt trăng đe dọa tạo cảm giác thời gian bị bóp méo, nhấn mạnh nỗi sợ ngày mới không đến."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Chúa tể bóng tối che khuất mặt trời."
-      },
-      {
-        "tac_pham": "Kinh dị",
-        "chi_tiet": "Đêm không kết thúc là dấu hiệu tận thế."
+        "chi_tiet": "Chúa tể bóng tối che mặt trời để quân đoàn đêm hành quân và làm suy yếu các vương quốc sống nhờ ánh sáng."
       }
     ],
-    "bien_the": "Có thể là lời nguyền hoặc hiện tượng thiên văn.",
+    "bien_the": "Có thể là màn đêm phép thuật, cực đêm kéo dài, hoặc bầu trời bị che bởi tro/bóng tối siêu nhiên. Một số bản nhấn vào kinh dị săn mồi, số khác nhấn vào sinh tồn và niềm tin vào bình minh.",
+    "lien_quan": [
+      "nhat-thuc",
+      "bong-toi",
+      "mat-troi",
+      "anh-sang",
+      "ky-bang-ha"
+    ],
     "tags": [
       "dem",
       "bong_toi",
-      "tan_the"
+      "endless_night",
+      "mat_the"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Endless Night)",
+      "30 Days of Night",
+      "A Song of Ice and Fire",
+      "Norse mythology"
+    ]
   },
   {
     "id": "nguoi-chet-troi-day",
@@ -1099,7 +1241,8 @@
     "ten": "Ngày Phán Xét",
     "ten_khac": [
       "Judgment Day",
-      "Ngày Tận Thế"
+      "Ngày Tận Thế",
+      "Doomsday"
     ],
     "loai": "hien_tuong",
     "so_toan_cuc": 100,
@@ -1109,37 +1252,72 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Hiện tượng hoặc sự kiện mang tính kết thúc chu kỳ, trong đó thế giới/cá nhân bị phán xét, thanh toán hoặc tái lập trật tự. Không dùng cho mọi thảm họa thông thường nếu không có yếu tố phán xét hoặc kết thúc có chủ đích.",
     "mo_ta": "Thời điểm cuối cùng khi mọi linh hồn bị phán xét và thế giới kết thúc hoặc được tái tạo.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngày phán xét là thời điểm một trật tự tuyên bố hết hạn. Nó có thể đến từ thần linh, từ luật vũ trụ, từ một hệ thống tối cao hoặc từ công nghệ vượt tầm kiểm soát. Điểm chung là mọi hành động trước đó bị gọi ra để cân đo. Không còn chuyện trì hoãn, che giấu hay mặc cả: thế giới bước vào phiên kết.\n\nMô-típ này vừa đáng sợ vừa hấp dẫn vì nó hứa hẹn sự rõ ràng tuyệt đối. Sau hỗn loạn, ai đúng ai sai sẽ được phân định. Nhưng sự rõ ràng đó cũng tàn nhẫn, vì nó không chắc ưu tiên lòng thương. Trong hư cấu, ngày phán xét có thể là ngày cứu rỗi, ngày trừng phạt hoặc ngày cả hai cùng xảy ra."
+      },
+      {
+        "tieu_de": "Tiêu chí & cơ chế",
+        "noi_dung": "Cơ chế phán xét phụ thuộc vào nguồn quyền lực. Ở truyền thống tôn giáo, tiêu chí là đức tin, tội lỗi và công lý thiêng. Ở fantasy, có thể là bản khế ước với thần, cán cân linh hồn hoặc luật của thế giới. Ở khoa học viễn tưởng, “phán xét” có thể là cuộc thanh toán của máy móc, AI hoặc hệ thống sinh tồn tự kích hoạt. Dù hình thức khác nhau, đều có một thẩm quyền đứng trên cá nhân.\n\nTruyện thường thể hiện cơ chế bằng hình ảnh mạnh: sách được mở, kèn vang lên, cánh cửa trời mở, máy móc nổi dậy, hoặc bầu trời đổi sắc. Những dấu hiệu này cho người dân biết thời gian thường đã hết. Từ đây xung đột chuyển từ chiến thắng kẻ thù sang chứng minh mình đáng tồn tại trong trật tự mới."
+      },
+      {
+        "tieu_de": "Hệ quả",
+        "noi_dung": "Hệ quả của ngày phán xét không chỉ là chết hay sống. Nó có thể là phân loại linh hồn, tái tạo thế giới, xóa bỏ một nền văn minh, hoặc khóa một dòng lịch sử. Những người tưởng đã thoát tội có thể bị gọi tên, còn những người nhỏ bé có thể được cứu vì một lựa chọn âm thầm. Vì vậy mô-típ này tạo ra cảm giác công lý vũ trụ, dù công lý đó có thể khắc nghiệt.\n\nỞ quy mô xã hội, ngày phán xét làm lộ bản chất của cộng đồng. Có người hoảng loạn, có người ăn năn, có người tận dụng hỗn loạn. Nó cũng thử các hệ tư tưởng: luật nào đáng theo khi thế giới sắp kết thúc. Nhờ vậy mô-típ này không chỉ dành cho tôn giáo mà còn dùng tốt trong chính trị, khoa học viễn tưởng và hậu tận thế."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm phán xét tôn giáo, phán xét bởi thần linh, phán xét bởi công nghệ như Judgment Day của Terminator, và phán xét sinh thái khi thế giới tự phản ứng với con người. Có bản nhấn cứu rỗi, có bản nhấn hủy diệt. Điểm chung là có sự kết toán có chủ đích hoặc có quy luật, không đơn thuần là tai nạn.\n\nRanh giới với Tận Thế nằm ở chữ “phán xét”. Tận thế có thể chỉ là kết thúc; ngày phán xét hỏi ai chịu trách nhiệm và điều gì xảy ra sau đó. Nó cũng gần Ragnarök nhưng rộng hơn, không gắn riêng với thần thoại Bắc Âu. Khi câu chuyện nhấn vào phiên xét xử cuối cùng của linh hồn hay lịch sử, đó là ngày phán xét."
+      }
+    ],
     "dac_diem": [
-      "Phán xét linh hồn",
-      "Kết thúc thế giới cũ",
-      "Mở ra thế giới mới"
+      "Đánh dấu kết thúc một trật tự và mở ra kết cục hoặc tái tạo",
+      "Có thẩm quyền phán xét: thần linh, luật vũ trụ, hệ thống hoặc công nghệ",
+      "Nhấn vào trách nhiệm, tội lỗi, cứu rỗi hoặc thanh toán lịch sử",
+      "Tạo cảm giác mọi hành động cũ đều bị gọi ra đối chất",
+      "Có thể dẫn tới hủy diệt, phân loại linh hồn hoặc tái lập thế giới",
+      "Khác Tận Thế thuần túy ở yếu tố xét xử/cân đo có chủ đích"
     ],
     "vi_du": [
       {
-        "tac_pham": "Kinh Thánh",
-        "chi_tiet": "Ngày phán xét cuối cùng của nhân loại."
+        "tac_pham": "Truyền thống Kinh Thánh",
+        "chi_tiet": "Ngày phán xét cuối cùng là thời điểm linh hồn bị xét xử, gắn với cứu rỗi và trừng phạt."
       },
       {
-        "tac_pham": "Terminator",
-        "chi_tiet": "Judgment Day là ngày máy móc nổi loạn."
+        "tac_pham": "Terminator 2: Judgment Day (1991)",
+        "chi_tiet": "Judgment Day là ngày hệ thống máy móc gây hủy diệt, biến khái niệm phán xét thành thảm họa công nghệ."
+      },
+      {
+        "tac_pham": "Good Omens (Neil Gaiman & Terry Pratchett)",
+        "chi_tiet": "Armageddon được viết như cuộc phán xét cuối cùng giữa Thiên đường và Địa ngục, nhưng bị đảo bởi lựa chọn cá nhân."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Các thần phán xét linh hồn trước khi tái tạo thế giới."
+        "chi_tiet": "Thần linh mở đại điện phán xét sau chiến tranh, quyết định linh hồn nào được tái sinh hay bị tiêu hủy."
       }
     ],
-    "bien_the": "Có thể là sự kiện tôn giáo hoặc thảm họa công nghệ.",
+    "bien_the": "Có thể là phán xét tôn giáo, phán xét thần thoại, phán xét công nghệ hoặc phán xét sinh thái. Một số bản kết thúc bằng tái tạo thế giới, số khác chỉ để lại đống tro và câu hỏi về công lý.",
+    "lien_quan": [
+      "tan-the",
+      "ragnarok",
+      "cai-chet",
+      "thien-dao",
+      "sang-tao"
+    ],
     "tags": [
       "phan_xet",
-      "tan_the"
+      "judgment_day",
+      "tan_the",
+      "ket_thuc"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Last Judgment)",
+      "TV Tropes (Judgment of the Dead / Day of Judgment)",
+      "Terminator 2",
+      "Good Omens"
+    ]
   },
   {
     "id": "khe-nut-khong-gian",

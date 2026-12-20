@@ -1940,10 +1940,12 @@
     "ma_ho_so": "№95HT11",
     "tags": [
       "thien_thach",
-      "mat_the"
+      "meteor",
+      "mat_the",
+      "va_cham"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ky-bang-ha",
@@ -1954,10 +1956,12 @@
     "ma_ho_so": "№96HT12",
     "tags": [
       "bang_ha",
-      "mat_the"
+      "ice_age",
+      "mat_the",
+      "sinh_ton"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bao-ma-thuat",
@@ -1968,10 +1972,12 @@
     "ma_ho_so": "№97HT13",
     "tags": [
       "ma_thuat",
+      "bao_mana",
+      "wild_magic",
       "hon_loan"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dem-dai-vo-tan",
@@ -1983,10 +1989,11 @@
     "tags": [
       "dem",
       "bong_toi",
-      "tan_the"
+      "endless_night",
+      "mat_the"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "nguoi-chet-troi-day",
@@ -2014,10 +2021,12 @@
     "ma_ho_so": "№100HT16",
     "tags": [
       "phan_xet",
-      "tan_the"
+      "judgment_day",
+      "tan_the",
+      "ket_thuc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "khe-nut-khong-gian",
