@@ -2117,10 +2117,12 @@
     "ma_ho_so": "№106HT22",
     "tags": [
       "tien_tri",
-      "dinh_menh"
+      "ung_nghiem",
+      "dinh_menh",
+      "loi_sam"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ham-nguc-xuat-hien",
@@ -2216,10 +2218,12 @@
     "ma_ho_so": "№108HE2",
     "tags": [
       "mana",
-      "nang_luong"
+      "nang_luong",
+      "phep_thuat",
+      "litrpg"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "he-thong-cap-do",
@@ -2230,10 +2234,12 @@
     "ma_ho_so": "№109HE3",
     "tags": [
       "cap_do",
-      "litrpg"
+      "level",
+      "litrpg",
+      "chi_so"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "ky-nang",
@@ -2244,10 +2250,12 @@
     "ma_ho_so": "№110HE4",
     "tags": [
       "ky_nang",
-      "litrpg"
+      "skill",
+      "litrpg",
+      "nang_luc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "tu-luyen",
@@ -2258,10 +2266,12 @@
     "ma_ho_so": "№111HE5",
     "tags": [
       "tu_luyen",
-      "tu_tien"
+      "cultivation",
+      "canh_gioi",
+      "huyen_huyen"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "khi",

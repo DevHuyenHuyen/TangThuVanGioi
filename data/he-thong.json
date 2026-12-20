@@ -86,8 +86,9 @@
     "id": "mana",
     "ten": "Mana",
     "ten_khac": [
-      "Năng Lượng",
-      "Linh Lực"
+      "Năng Lượng Phép",
+      "Linh Lực",
+      "MP"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 108,
@@ -97,45 +98,80 @@
       "litrpg",
       "huyen_huyen"
     ],
+    "pham_vi": "Nguồn năng lượng được dùng để vận hành phép thuật, kỹ năng hoặc cơ chế siêu nhiên trong một hệ thống rõ ràng. Không bao gồm mọi dạng sức mạnh mơ hồ không có quy tắc tiêu hao/hồi phục.",
     "mo_ta": "Nguồn năng lượng dùng để thi triển phép thuật hoặc kỹ năng. Thường được đo bằng thanh năng lượng và hồi phục theo thời gian.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Mana là nhiên liệu của phép thuật. Khi một nhân vật niệm chú, dựng kết giới hay kích hoạt kỹ năng, mana là thứ bị tiêu hao phía sau. Nhờ có mana, sức mạnh siêu nhiên không còn là phép màu tùy hứng mà trở thành tài nguyên có thể đo, quản lý và cạn kiệt. Điều này giúp người đọc hiểu vì sao nhân vật mạnh không thể ra đòn mãi mãi.\n\nMô-típ mana phổ biến từ game nhập vai đến LitRPG và fantasy. Nó tạo ra ngôn ngữ chung cho nhiều hệ thống khác nhau: phép thuật cần năng lượng, năng lượng có giới hạn, và giới hạn tạo chiến thuật. Dù tên gọi có thể là mana, linh lực, nội lực hay MP, vai trò cốt lõi vẫn là biến sức mạnh thành thứ phải trả giá bằng tài nguyên."
+      },
+      {
+        "tieu_de": "Tiêu hao & hồi phục",
+        "noi_dung": "Mana thường giảm khi dùng kỹ năng và hồi phục theo thời gian, nghỉ ngơi, thiền định, vật phẩm hoặc hấp thụ từ môi trường. Mức tiêu hao có thể phụ thuộc vào độ khó phép, khoảng cách, thời lượng duy trì và mức kiểm soát của người dùng. Một pháp sư giỏi không chỉ có nhiều mana mà còn biết dùng ít mana hơn cho cùng hiệu quả.\n\nCơ chế hồi phục tạo nhịp cho trận chiến. Nhân vật phải chọn lúc bùng nổ, lúc giữ sức, lúc rút lui. Trong game, thanh mana là chỉ báo trực quan; trong tiểu thuyết, nó có thể hiện thành mệt mỏi, chóng mặt, lạnh người hoặc đau đầu. Khi mana cạn, nhân vật vẫn có thể còn sống nhưng mất quyền lựa chọn chiến thuật."
+      },
+      {
+        "tieu_de": "Nguồn gốc & biến thể",
+        "noi_dung": "Nguồn mana có thể đến từ bên trong cơ thể, từ không khí, từ linh mạch, từ vật phẩm hoặc từ sinh vật khác. Hệ nội sinh nhấn vào tu luyện và thể chất; hệ ngoại sinh nhấn vào môi trường và vị trí đứng. Có thế giới nơi mana dày đặc như khí trời, có nơi mana hiếm đến mức mỗi phép thuật là một quyết định kinh tế.\n\nBiến thể còn nằm ở cách đo. LitRPG cho con số rõ ràng, fantasy cổ điển mô tả bằng cảm giác, huyền huyễn có thể gọi là linh lực nhưng vận hành tương tự. Cũng có hệ dùng mana bẩn, mana rắn hoặc mana nguyên tố, khiến việc hấp thụ không chỉ là nạp năng lượng mà còn là chọn loại năng lượng phù hợp."
+      },
+      {
+        "tieu_de": "Hệ quả & ranh giới",
+        "noi_dung": "Mana tạo ra hệ quả xã hội. Người có bể mana lớn được đào tạo làm pháp sư, người ít mana bị xếp vào vai trò khác. Vật phẩm hồi mana, suối mana, tinh thể mana trở thành tài nguyên chiến lược. Khi một khu vực cạn mana, cả nền văn minh dựa trên phép thuật có thể suy sụp như một xã hội mất điện.\n\nRanh giới của mana là phải có quy tắc vận hành. Nếu năng lượng xuất hiện không giới hạn, không tiêu hao, không cần hồi phục, nó khó gọi là mana theo nghĩa hệ thống. Mana cũng không nhất thiết là Khí; Khí thường gắn thân thể và võ học nhiều hơn, còn mana thường gắn phép thuật và kỹ năng. Hai khái niệm có thể giao nhau nhưng không phải lúc nào cũng đồng nhất."
+      }
+    ],
     "dac_diem": [
-      "Tiêu hao khi dùng phép",
-      "Hồi phục theo thời gian hoặc vật phẩm",
-      "Có thể bị cạn kiệt"
+      "Là tài nguyên tiêu hao cho phép thuật hoặc kỹ năng",
+      "Có giới hạn dung lượng và cơ chế hồi phục",
+      "Buộc nhân vật tính toán nhịp bùng nổ và phòng thủ",
+      "Có thể đến từ cơ thể, môi trường hoặc vật phẩm",
+      "Tạo nền kinh tế quanh hồi mana, tinh thể và vùng giàu mana",
+      "Khác sức mạnh mơ hồ ở chỗ có quy tắc tiêu hao rõ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Game nhập vai",
-        "chi_tiet": "Mana là thanh năng lượng cho phép thuật."
+        "tac_pham": "Dungeons & Dragons / RPG nói chung",
+        "chi_tiet": "Tài nguyên phép thuật như spell slot hoặc điểm mana giới hạn số lần nhân vật có thể dùng năng lực."
       },
       {
-        "tac_pham": "LitRPG",
-        "chi_tiet": "Mana hiển thị như một chỉ số."
+        "tac_pham": "Final Fantasy",
+        "chi_tiet": "MP là chỉ số năng lượng tiêu hao khi dùng phép, trở thành hình ảnh mana quen thuộc với người chơi."
       },
       {
-        "tac_pham": "Nhiều huyền huyễn",
-        "chi_tiet": "Linh lực là năng lượng tu luyện."
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Mana được dùng để đo năng lượng của thợ săn, quái vật và cổng, tạo thước đo chung cho sức mạnh."
+      },
+      {
+        "tac_pham": "Nhiều web novel LitRPG",
+        "chi_tiet": "Nhân vật theo dõi thanh mana, tối ưu kỹ năng và dùng bình hồi phục để sống sót trong dungeon."
       }
     ],
-    "bien_the": "Có thể là năng lượng bên trong, bên ngoài hoặc lấy từ sinh vật khác.",
+    "bien_the": "Có thể gọi là MP, linh lực, ma lực, aether hoặc năng lượng tinh thần. Dị bản game hóa dùng con số rõ; dị bản fantasy mô tả bằng cảm giác cạn kiệt hoặc quá tải.",
+    "lien_quan": [
+      "he-thong-cap-do",
+      "ky-nang",
+      "bang-trang-thai",
+      "ma-thuat",
+      "khi"
+    ],
     "tags": [
       "mana",
-      "nang_luong"
+      "nang_luong",
+      "phep_thuat",
+      "litrpg"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Magic point)",
+      "TV Tropes (Mana)",
+      "Final Fantasy",
+      "Solo Leveling"
+    ]
   },
   {
     "id": "he-thong-cap-do",
     "ten": "Hệ Thống Cấp Độ",
     "ten_khac": [
       "Level System",
-      "Chỉ Số"
+      "Chỉ Số",
+      "Leveling"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 109,
@@ -145,44 +181,80 @@
       "mat_the",
       "huyen_huyen"
     ],
+    "pham_vi": "Cơ chế đo tăng trưởng bằng cấp độ, chỉ số hoặc ngưỡng mở khóa. Có thể tồn tại như luật thế giới, giao diện hệ thống hoặc quy ước game hóa; trọng tâm là sự tiến triển theo cấp.",
     "mo_ta": "Cơ chế đo sức mạnh bằng cấp độ và chỉ số, thường xuất hiện sau khi thực tại bị game hóa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hệ thống cấp độ biến sự trưởng thành thành thứ có thể nhìn thấy. Thay vì nói một nhân vật mạnh lên một cách mơ hồ, thế giới gắn sức mạnh với cấp, chỉ số, ngưỡng và mở khóa. Khi lên cấp, nhân vật nhận thêm sức mạnh, kỹ năng hoặc quyền truy cập. Người đọc biết rõ họ đang đứng đâu và cần gì để đi tiếp.\n\nMô-típ này đặc biệt phổ biến trong LitRPG, mạt thế hệ thống và game fantasy. Nó tạo cảm giác tiến bộ liên tục, nhưng cũng tạo áp lực: kẻ cấp thấp sống khác kẻ cấp cao. Vì vậy cấp độ không chỉ là con số cá nhân, mà còn là cấu trúc xã hội."
+      },
+      {
+        "tieu_de": "Quy tắc vận hành",
+        "noi_dung": "Cấp độ thường tăng khi nhân vật tích đủ kinh nghiệm, hoàn thành nhiệm vụ, đánh bại kẻ địch hoặc vượt qua mốc tu luyện. Mỗi lần tăng cấp có thể cộng chỉ số như sức mạnh, tốc độ, trí lực, hoặc mở kỹ năng mới. Hệ thống cũng có thể đặt trần cấp, giới hạn đột phá, hoặc yêu cầu điều kiện đặc biệt để vượt bậc.\n\nSức hấp dẫn nằm ở vòng lặp rõ ràng: hành động tạo kinh nghiệm, kinh nghiệm tạo cấp độ, cấp độ tạo lựa chọn mới. Nhưng hệ thống hay còn có ma sát: kinh nghiệm cần nhiều dần, kẻ địch mạnh hơn, và một lựa chọn cộng điểm sai có thể làm nhân vật yếu đi. Nhờ vậy cấp độ không chỉ là phần thưởng mà còn là bài toán xây dựng nhân vật."
+      },
+      {
+        "tieu_de": "Tác động xã hội",
+        "noi_dung": "Khi cấp độ được công khai, xã hội sẽ phân tầng theo con số. Cổng dungeon chỉ cho người đủ cấp vào, quân đội tuyển theo ngưỡng chỉ số, hội thợ săn xếp hạng theo level. Điều này tạo sự minh bạch tàn nhẫn: một người có thể bị đánh giá trước khi kịp nói câu nào. Cấp độ trở thành hộ chiếu lẫn bản án.\n\nMặt khác, hệ thống cấp độ cũng tạo hy vọng. Người yếu có thể nhìn thấy đường đi lên, dù gian nan. Nhiều câu chuyện mạt thế dùng cấp độ để biến hỗn loạn thành trò chơi sinh tồn có luật. Nhưng chính sự rõ ràng đó cũng khiến người ta dễ quên rằng đằng sau con số là mạng sống."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của hệ thống cấp độ là tính quy giản. Một con số không nói hết kinh nghiệm thực chiến, ý chí hay may mắn. Truyện hay thường cho thấy người cấp thấp thắng người cấp cao nhờ chiến thuật, kiến thức hoặc kỹ năng phù hợp. Như vậy cấp độ là thước đo quan trọng nhưng không phải chân lý duy nhất.\n\nRanh giới với Bảng Trạng Thái và Điểm Kinh Nghiệm cần rõ. Bảng trạng thái là giao diện hiển thị; điểm kinh nghiệm là tài nguyên để tăng; hệ thống cấp độ là cơ chế tiến trình bao trùm. Ba thứ thường đi cùng nhau, nhưng vai trò khác nhau. Khi câu chuyện nói về ngưỡng lên cấp và phân tầng sức mạnh, đó là hệ thống cấp độ."
+      }
+    ],
     "dac_diem": [
-      "Đo sức mạnh bằng cấp độ",
-      "Tăng chỉ số khi lên cấp",
-      "Có thể hiển thị như bảng trạng thái"
+      "Đo tăng trưởng sức mạnh bằng cấp, ngưỡng và chỉ số",
+      "Tạo vòng lặp hành động - kinh nghiệm - mở khóa",
+      "Có thể kèm giới hạn cấp, điều kiện đột phá hoặc chuyên môn hóa",
+      "Dễ tạo phân tầng xã hội và thứ bậc nghề nghiệp",
+      "Minh bạch nhưng có thể quy giản sức mạnh thật",
+      "Bao trùm điểm kinh nghiệm và thường hiển thị qua bảng trạng thái"
     ],
     "vi_du": [
       {
-        "tac_pham": "Solo Leveling",
-        "chi_tiet": "Nhân vật chính lên cấp và tăng chỉ số."
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Nhân vật tăng cấp qua nhiệm vụ và chiến đấu, nhìn thấy sức mạnh tăng theo từng ngưỡng rõ ràng."
       },
       {
-        "tac_pham": "LitRPG phương Tây",
-        "chi_tiet": "Bảng trạng thái hiển thị cấp độ và kỹ năng."
+        "tac_pham": "Sword Art Online (Reki Kawahara)",
+        "chi_tiet": "Cấp độ và chỉ số quyết định khả năng sống sót trong thế giới game nguy hiểm."
+      },
+      {
+        "tac_pham": "That Time I Got Reincarnated as a Slime (Fuse)",
+        "chi_tiet": "Các kỹ năng và tiến hóa gắn với mức sức mạnh có thể phân tầng, dù không hoàn toàn giống RPG số."
       },
       {
         "tac_pham": "Nhiều web novel mạt thế",
-        "chi_tiet": "Hệ thống cấp độ quyết định vị thế sinh tồn."
+        "chi_tiet": "Cấp độ quyết định quyền vào dungeon, phân chia tổ đội và địa vị trong xã hội sau biến cố."
       }
     ],
-    "bien_the": "Có thể công khai cho mọi người hoặc chỉ nhân vật chính thấy.",
+    "bien_the": "Có bản hiển thị số rõ ràng, bản ẩn chỉ hiện ngưỡng, và bản lai với cảnh giới tu luyện. Một số hệ thống công khai cho mọi người, số khác chỉ dành cho người được chọn.",
+    "lien_quan": [
+      "diem-kinh-nghiem",
+      "bang-trang-thai",
+      "ky-nang",
+      "he-thong-giang-lam",
+      "nhiem-vu"
+    ],
     "tags": [
       "cap_do",
-      "litrpg"
+      "level",
+      "litrpg",
+      "chi_so"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (RPG Mechanics 'Verse)",
+      "Solo Leveling",
+      "Sword Art Online",
+      "LitRPG"
+    ]
   },
   {
     "id": "ky-nang",
     "ten": "Kỹ Năng",
     "ten_khac": [
       "Skill",
-      "Năng Lực"
+      "Năng Lực Hệ Thống",
+      "Ability"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 110,
@@ -192,44 +264,80 @@
       "mat_the",
       "fantasy"
     ],
+    "pham_vi": "Đơn vị năng lực cụ thể có tên, hiệu ứng và điều kiện sử dụng trong một hệ thống sức mạnh. Không dùng cho tài năng đời thường mơ hồ nếu không có cơ chế hoặc vai trò rõ trong hệ thống.",
     "mo_ta": "Năng lực cụ thể được học hoặc nhận, thường có cấp độ và hiệu ứng riêng. Là đơn vị cơ bản của hệ thống sức mạnh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kỹ năng là viên gạch nhỏ nhất của một hệ thống sức mạnh. Thay vì nói nhân vật có thể chiến đấu, hệ thống chia năng lực thành những đơn vị cụ thể: chém lửa, tàng hình, hồi máu, nhìn đêm, đàm phán. Mỗi kỹ năng có tên, phạm vi, giới hạn và cách dùng. Nhờ vậy sức mạnh trở nên đọc được và so sánh được.\n\nTrong LitRPG và fantasy, kỹ năng tạo cảm giác sưu tầm và phát triển. Nhân vật không chỉ mạnh lên, họ còn lắp ráp bộ công cụ của mình. Hai người cùng cấp có thể hoàn toàn khác nhau vì bộ kỹ năng khác nhau. Điều này làm chiến đấu và xây dựng nhân vật giàu biến thể hơn."
+      },
+      {
+        "tieu_de": "Phân loại & cơ chế",
+        "noi_dung": "Kỹ năng thường chia thành chủ động, bị động và kích hoạt theo điều kiện. Kỹ năng chủ động cần hành động hoặc mana để dùng. Kỹ năng bị động luôn chạy nền như tăng sức bền hay giảm tiếng động. Kỹ năng điều kiện chỉ bật khi gặp đúng tình huống, như phản đòn khi bị đánh. Sự phân loại này giúp hệ thống có chiều sâu mà không cần quá nhiều luật phức tạp.\n\nCơ chế kỹ năng còn gồm cấp độ, độ thành thạo, thời gian hồi và điều kiện mở khóa. Một kỹ năng cấp thấp có thể yếu nhưng rẻ; cấp cao thì mạnh nhưng tốn tài nguyên hoặc có rủi ro. Truyện hay thường cho kỹ năng tưởng tầm thường trở nên quan trọng khi đặt đúng bối cảnh, ví dụ kỹ năng nấu ăn, làm sạch hay nói dối."
+      },
+      {
+        "tieu_de": "Tiến hóa & tổ hợp",
+        "noi_dung": "Kỹ năng hiếm khi đứng yên. Nó có thể tăng cấp, hợp nhất, tiến hóa hoặc biến dị thành phiên bản hiếm. Một kỹ năng cắt gió có thể thành bão kiếm; một kỹ năng quan sát có thể mở ra phân tích chiến đấu. Sự tiến hóa tạo cảm giác phần thưởng và khiến người đọc tò mò về dạng cuối của kỹ năng.\n\nTổ hợp kỹ năng còn thú vị hơn nâng cấp đơn lẻ. Nhân vật có thể ghép tàng hình với đâm lén, hoặc ghép hồi phục với độc để tạo chiến thuật riêng. Vì vậy kỹ năng không chỉ là nút bấm sức mạnh, mà là ngôn ngữ thiết kế lối chơi của nhân vật. Người viết có thể dùng nó để thể hiện tính cách: người cẩn thận chọn kỹ năng phòng thủ, kẻ liều lĩnh chọn kỹ năng bùng nổ."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Kỹ năng cần giới hạn để không phá truyện. Giới hạn có thể là mana, hồi chiêu, điều kiện môi trường, độ chính xác hoặc cái giá cơ thể. Nếu kỹ năng nào cũng dùng được mọi lúc, xung đột sẽ biến mất. Giới hạn còn tạo khoảnh khắc quyết định: dùng kỹ năng này bây giờ hay giữ cho cửa sau.\n\nRanh giới với Năng Lực nói chung là tính hệ thống. Kỹ năng thường có tên, cấp, mô tả và quy tắc kích hoạt; năng lực có thể rộng và mơ hồ hơn. Kỹ năng cũng khác nghề nghiệp hay cấp độ: cấp độ là khung tăng trưởng, còn kỹ năng là công cụ cụ thể. Khi hồ sơ nói về một khả năng có cơ chế dùng rõ, đó là kỹ năng."
+      }
+    ],
     "dac_diem": [
-      "Có cấp độ và hiệu ứng riêng",
-      "Có thể học hoặc nhận",
-      "Có thể tiến hóa"
+      "Là đơn vị năng lực có tên, hiệu ứng và điều kiện dùng",
+      "Có thể chủ động, bị động hoặc kích hoạt theo điều kiện",
+      "Có cấp độ, độ thành thạo, hồi chiêu hoặc chi phí sử dụng",
+      "Có thể tiến hóa, hợp nhất hoặc tạo tổ hợp chiến thuật",
+      "Giúp phân biệt hai nhân vật cùng cấp bằng lối xây dựng khác nhau",
+      "Khác năng lực mơ hồ ở chỗ có cơ chế vận hành rõ"
     ],
     "vi_du": [
       {
-        "tac_pham": "LitRPG",
-        "chi_tiet": "Kỹ năng hiển thị trong bảng trạng thái."
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Các kỹ năng như Stealth hay Shadow Extraction có tên, điều kiện và vai trò riêng trong lối đánh của nhân vật."
       },
       {
-        "tac_pham": "Nhiều web novel",
-        "chi_tiet": "Kỹ năng độc nhất quyết định sức mạnh nhân vật."
+        "tac_pham": "Overlord (Kugane Maruyama)",
+        "chi_tiet": "Hệ thống kỹ năng và phép của thế giới game tạo ra bộ công cụ cực kỳ cụ thể cho từng nhân vật."
       },
       {
-        "tac_pham": "Game nhập vai",
-        "chi_tiet": "Kỹ năng mở khóa theo cấp độ."
+        "tac_pham": "Nhiều web novel hệ thống",
+        "chi_tiet": "Nhân vật nhận kỹ năng hiếm, luyện độ thành thạo và ghép kỹ năng để tạo lối chiến đấu riêng."
+      },
+      {
+        "tac_pham": "RPG nói chung",
+        "chi_tiet": "Cây kỹ năng cho phép người chơi mở khóa, nâng cấp và chuyên môn hóa theo hướng mong muốn."
       }
     ],
-    "bien_the": "Có thể là kỹ năng chủ động, bị động hoặc thụ động.",
+    "bien_the": "Có kỹ năng chủ động, bị động, kỹ năng nghề, kỹ năng độc nhất và kỹ năng tiến hóa. Một số hệ thống cho kỹ năng rơi ra như vật phẩm, số khác yêu cầu luyện tập hoặc lĩnh ngộ.",
+    "lien_quan": [
+      "he-thong-cap-do",
+      "bang-trang-thai",
+      "mana",
+      "diem-kinh-nghiem",
+      "nhiem-vu"
+    ],
     "tags": [
       "ky_nang",
-      "litrpg"
+      "skill",
+      "litrpg",
+      "nang_luc"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Skill Scores and Perks)",
+      "Solo Leveling",
+      "Overlord",
+      "RPG systems"
+    ]
   },
   {
     "id": "tu-luyen",
     "ten": "Tu Luyện",
     "ten_khac": [
       "Cultivation",
-      "Tu Tiên"
+      "Tu Tiên",
+      "Tu Chân"
     ],
     "loai": "he_thong",
     "so_toan_cuc": 111,
@@ -238,37 +346,72 @@
       "huyen_huyen",
       "fantasy"
     ],
+    "pham_vi": "Hệ thống tăng trưởng dựa trên rèn luyện thân tâm, tích lũy năng lượng và đột phá cảnh giới. Trọng tâm là con đường tu hành dài hạn; không đồng nhất với mọi hệ thống level số học của LitRPG.",
     "mo_ta": "Quá trình rèn luyện thân tâm để tích lũy năng lượng và thăng cấp cảnh giới, hướng tới bất tử hoặc thành thần.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tu luyện là con đường biến một người phàm thành kẻ có thể chạm tới sức mạnh phi thường bằng tích lũy dài hạn. Nhân vật không chỉ tập đánh hay học phép, mà còn rèn thân thể, ý chí, hơi thở và cách hiểu thế giới. Mỗi bước tiến thường đi kèm nguy cơ lùi lại, tẩu hỏa hoặc chết. Vì vậy tu luyện vừa là hệ thống sức mạnh vừa là lối sống.\n\nMô-típ này quen thuộc trong huyền huyễn và tiên hiệp. Nó hấp dẫn vì hứa hẹn một lộ trình vượt khỏi giới hạn con người: mạnh hơn, sống lâu hơn, thoát bệnh tật, rồi hướng tới bất tử. Nhưng cái giá là cô độc, cạnh tranh tài nguyên và nguy cơ đánh mất phần người khi chỉ còn nhìn vào cảnh giới."
+      },
+      {
+        "tieu_de": "Cảnh giới & đột phá",
+        "noi_dung": "Tu luyện thường được chia thành cảnh giới. Mỗi cảnh giới là một ngưỡng chất lượng khác nhau của năng lượng và thân thể. Tăng cấp không chỉ là cộng điểm mà là thay đổi bản chất: xương cốt bền hơn, thần thức mạnh hơn, tuổi thọ dài hơn. Vì có ngưỡng, nhân vật phải đột phá. Đột phá là khoảnh khắc nguy hiểm nhất, nơi tích lũy trước đó bị thử bằng một cú nhảy.\n\nCác truyện thường gắn đột phá với thiên kiếp, tâm ma, bình cảnh hoặc thiếu tài nguyên. Điều này tạo nhịp truyện rõ: gom tài nguyên, bế quan, đột phá, chịu hậu quả. Khi thành công, nhân vật đổi địa vị; khi thất bại, có thể trọng thương hoặc chết. Nhờ vậy tu luyện luôn có cảm giác đánh cược."
+      },
+      {
+        "tieu_de": "Tài nguyên & phương pháp",
+        "noi_dung": "Không ai tu luyện trong khoảng không. Họ cần công pháp, linh dược, động phủ, linh mạch, sư phụ hoặc bí cảnh. Tài nguyên khan hiếm khiến tu luyện gắn liền với tranh đoạt. Một viên đan có thể cứu mạng, cũng có thể gây ra huyết án. Vì vậy thế giới tu luyện thường đầy tông môn, gia tộc và phe phái bảo vệ mỏ linh thạch hay bí cảnh.\n\nPhương pháp tu luyện cũng định hình đạo đức. Có người tu chánh đạo, chú trọng tâm tính và cân bằng. Có người tu tà đạo, dùng huyết tế, đoạt mệnh hoặc cắn nuốt người khác. Hai con đường có thể cùng dẫn tới sức mạnh, nhưng cái giá trả khác nhau. Đây là nơi mô-típ vượt khỏi bảng cấp độ và chạm vào câu hỏi về con người."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Tu luyện khác hệ thống cấp độ ở chỗ nó thường nhấn vào cảnh giới, thể chất và triết lý tu hành hơn là con số thuần túy. Dù nhiều truyện vẫn dùng tầng, cấp, sao, nhưng cảm giác cốt lõi là tôi luyện và đột phá. Nó cũng gần với rèn luyện năng lượng như mana hay khí, nhưng rộng hơn vì bao gồm đạo tâm, kinh mạch, đan dược và thọ nguyên.\n\nBiến thể gồm tu tiên, tu chân, tu ma, tu võ, hoặc tu linh dựa vào hệ năng lượng khác nhau. Có bản trọng tâm là cá nhân vượt nghịch cảnh, có bản là cả tông môn tranh tài nguyên. Dù khác chi tiết, tu luyện luôn giữ một ý: sức mạnh phải được tích lũy qua thời gian và trả giá bằng rủi ro thật."
+      }
+    ],
     "dac_diem": [
-      "Tích lũy năng lượng",
-      "Thăng cấp cảnh giới",
-      "Có thể đột phá hoặc tẩu hỏa nhập ma"
+      "Tăng trưởng dài hạn qua rèn luyện thân tâm và tích lũy năng lượng",
+      "Chia sức mạnh theo cảnh giới và ngưỡng đột phá",
+      "Gắn với tài nguyên như công pháp, linh dược, linh mạch, bí cảnh",
+      "Đột phá có rủi ro: thất bại, tẩu hỏa, tâm ma hoặc thiên kiếp",
+      "Tạo xã hội cạnh tranh quanh tông môn, gia tộc và cơ duyên",
+      "Khác level thuần số ở chỗ nhấn vào cảnh giới và tu hành"
     ],
     "vi_du": [
       {
-        "tac_pham": "Nhiều web novel tu tiên",
-        "chi_tiet": "Tu sĩ vượt thiên kiếp để thăng cảnh giới."
+        "tac_pham": "Nhiều tiểu thuyết tu tiên / xianxia",
+        "chi_tiet": "Nhân vật bế quan, luyện khí, đột phá cảnh giới và đối mặt thiên kiếp để tiến gần bất tử."
       },
       {
-        "tac_pham": "Huyền huyễn",
-        "chi_tiet": "Cảnh giới chia thành nhiều tầng sức mạnh."
+        "tac_pham": "A Record of a Mortal's Journey to Immortality (Wang Yu)",
+        "chi_tiet": "Con đường tu luyện chậm, đầy tính toán tài nguyên và rủi ro, nhấn mạnh sự sống còn của tu sĩ cấp thấp."
       },
       {
-        "tac_pham": "Fantasy",
-        "chi_tiet": "Thiền định và rèn luyện để mở khóa sức mạnh."
+        "tac_pham": "Stellar Transformations (I Eat Tomatoes)",
+        "chi_tiet": "Hệ thống tu luyện kết hợp tích lũy, đột phá và chuyển hóa thân thể qua nhiều cảnh giới."
+      },
+      {
+        "tac_pham": "The Untamed / tu chân fantasy nói chung",
+        "chi_tiet": "Các môn phái tu hành, linh khí và pháp khí cho thấy tu luyện như một xã hội có luật và truyền thống."
       }
     ],
-    "bien_the": "Có thể là con đường chính đạo hoặc tà đạo đầy nguy hiểm.",
+    "bien_the": "Có thể là tu tiên, tu chân, tu ma, tu võ hoặc song tu nhiều hệ. Trọng tâm có thể nghiêng về chiến đấu, trường sinh, đạo tâm hoặc tranh đoạt tài nguyên.",
+    "lien_quan": [
+      "thien-kiep",
+      "khi",
+      "mana",
+      "linh-hon",
+      "can-bang"
+    ],
     "tags": [
       "tu_luyen",
-      "tu_tien"
+      "cultivation",
+      "canh_gioi",
+      "huyen_huyen"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Cultivation)",
+      "Xianxia genre overview",
+      "A Record of a Mortal's Journey to Immortality",
+      "Stellar Transformations"
+    ]
   },
   {
     "id": "khi",

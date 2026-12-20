@@ -1747,37 +1747,72 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Khoảnh khắc hoặc quá trình một lời tiên tri trở thành sự thật trong cốt truyện. Trọng tâm là sự ứng nghiệm và cách nó xảy ra, không phải khả năng tiên tri nói chung.",
     "mo_ta": "Thời điểm lời tiên tri trở thành hiện thực, thường theo cách bất ngờ hoặc bi kịch do chính nỗ lực tránh né gây ra.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tiên tri ứng nghiệm là lúc lời nói về tương lai chạm vào hiện tại. Trước đó, tiên tri có thể chỉ là câu đố, lời đồn hoặc một câu cảnh báo bị bỏ qua. Khi ứng nghiệm, mọi chi tiết cũ bỗng có trọng lượng mới: người nghe nhớ lại từng chữ, từng biểu tượng, từng lần mình hiểu sai. Sự rùng mình không đến từ phép màu, mà đến từ cảm giác tương lai đã đứng đó từ lâu.\n\nMô-típ này thường mang sắc thái bi kịch. Lời tiên tri càng bị chống lại, nó càng có xu hướng thành thật theo cách không ai ngờ. Vì vậy ứng nghiệm không chỉ xác nhận năng lực tiên tri, mà còn thử thách ý chí tự do của nhân vật. Câu chuyện khiến người đọc tự hỏi: kết cục xảy ra vì số mệnh, hay vì cách con người phản ứng với số mệnh?"
+      },
+      {
+        "tieu_de": "Cơ chế ứng nghiệm",
+        "noi_dung": "Có nhiều cách để một lời tiên tri ứng nghiệm. Cách trực tiếp là mọi thứ diễn ra đúng như lời nói. Cách xoắn là lời tiên tri đúng nhưng bị hiểu sai nghĩa, đúng người nhưng sai thời điểm, hoặc đúng sự kiện nhưng sai nguyên nhân. Kiểu xoắn này phổ biến vì nó giữ được bất ngờ mà không phá lời tiên tri. Người nghe tưởng đã thoát, hóa ra chỉ đứng vào đúng vị trí đã được mô tả.\n\nMột cơ chế khác là tự ứng nghiệm. Nhân vật nghe lời tiên tri, sợ nó, rồi hành động để né tránh. Chính hành động đó tạo ra kết cục. Oedipus là ví dụ kinh điển: chạy khỏi lời sấm lại dẫn đến lời sấm. Mô-típ này biến tiên tri thành tấm gương soi nỗi sợ và tính cách, không chỉ là thông báo về tương lai."
+      },
+      {
+        "tieu_de": "Hệ quả",
+        "noi_dung": "Khi tiên tri ứng nghiệm, nó lập tức thay đổi quyền lực của người nói tiên tri. Một lời từng bị cười nhạo có thể biến nhà tiên tri thành thánh, kẻ bị sợ hoặc công cụ chính trị. Các phe phái bắt đầu săn các lời tiên tri khác, cố giải mã trước khi quá muộn. Xã hội quanh nhân vật chuyển từ hoài nghi sang mê tín, đôi khi quá nhanh.\n\nVới nhân vật, ứng nghiệm là cú va chạm tâm lý. Nếu họ từng cố chống lại định mệnh, thất bại có thể tạo cảm giác bất lực. Nếu họ từng tin, thành công có thể tạo sự kiêu ngạo nguy hiểm. Cả hai đều mở ra câu chuyện tiếp theo: sau khi biết tương lai có thể thành thật, nhân vật sẽ phục tùng, lợi dụng hay tiếp tục chống lại nó?"
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể phổ biến gồm ứng nghiệm chữ nghĩa, ứng nghiệm qua hiểu lầm, ứng nghiệm tự hoàn thành và ứng nghiệm một phần. Có truyện dùng mô-típ này để khép vòng, có truyện dùng nó làm cú lật ở cuối. Giá trị nằm ở việc gieo manh mối đủ sớm để người đọc có thể nhìn lại và thấy mọi thứ hợp lý.\n\nRanh giới với Tiên Tri nằm ở động từ. Tiên Tri là nội dung hoặc khả năng nhìn thấy tương lai; Tiên Tri Ứng Nghiệm là sự kiện tương lai đó thật sự xảy ra. Một lời tiên tri chưa xảy ra vẫn chỉ là lời tiên tri. Khi câu chuyện đặt trọng tâm vào khoảnh khắc lời nói thành sự kiện, đó là tiên tri ứng nghiệm."
+      }
+    ],
     "dac_diem": [
-      "Lời tiên tri thành hiện thực",
-      "Thường theo cách bất ngờ",
-      "Có thể do nỗ lực tránh né gây ra"
+      "Lời tiên tri chuyển từ cảnh báo sang sự thật có hậu quả",
+      "Thường ứng nghiệm theo cách bất ngờ, chữ nghĩa hoặc bị hiểu sai",
+      "Nỗ lực tránh né có thể chính là nguyên nhân khiến nó xảy ra",
+      "Làm tăng quyền lực của lời sấm và người nói tiên tri",
+      "Tạo cú lật mạnh nhưng cần manh mối được gieo từ trước",
+      "Khác Tiên Tri ở chỗ tập trung vào sự ứng nghiệm, không chỉ dự báo"
     ],
     "vi_du": [
       {
-        "tac_pham": "Oedipus Rex",
-        "chi_tiet": "Oedipus cố tránh lời sấm nhưng chính hành động ấy ứng nghiệm."
+        "tac_pham": "Oedipus Rex (Sophocles)",
+        "chi_tiet": "Oedipus bỏ quê để tránh lời sấm nhưng chính hành trình đó đưa anh tới việc giết cha và cưới mẹ, ứng nghiệm lời tiên tri."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Lời tiên tri về người được chọn dần thành hiện thực."
+        "tac_pham": "Macbeth (William Shakespeare)",
+        "chi_tiet": "Các lời tiên tri của phù thủy thành hiện thực qua tham vọng và cách Macbeth hiểu sai dấu hiệu an toàn."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Anh hùng hoàn thành sứ mệnh đã được báo trước."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời tiên tri về Harry và Voldemort được định hình bởi cách Voldemort phản ứng với nó."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Các tầm nhìn tương lai và niềm tin cứu thế dần khóa Paul vào con đường mà anh vừa thấy trước vừa không thoát được."
       }
     ],
-    "bien_the": "Có thể là định mệnh không thể tránh hoặc sự thật chỉ đúng theo cách hiểu bất ngờ.",
+    "bien_the": "Có thể ứng nghiệm đúng chữ, đúng ý nhưng sai hình thức, hoặc tự hoàn thành do nỗ lực né tránh. Một số truyện cho phép bẻ cong lời tiên tri, số khác chỉ cho bẻ cong cách hiểu của nó.",
+    "lien_quan": [
+      "tien-tri",
+      "dinh-menh",
+      "loi-nguyen",
+      "tu-do-y-chi",
+      "qua-cau-tien-tri"
+    ],
     "tags": [
       "tien_tri",
-      "dinh_menh"
+      "ung_nghiem",
+      "dinh_menh",
+      "loi_sam"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Self-Fulfilling Prophecy)",
+      "Oedipus Rex",
+      "Macbeth",
+      "Harry Potter"
+    ]
   },
   {
     "id": "ham-nguc-xuat-hien",
