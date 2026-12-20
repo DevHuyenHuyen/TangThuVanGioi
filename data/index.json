@@ -2476,10 +2476,12 @@
     "ma_ho_so": "№124NL11",
     "tags": [
       "tien_kien",
+      "precognition",
+      "tuong_lai",
       "tien_tri"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "hap-thu-nang-luong",
@@ -2490,10 +2492,12 @@
     "ma_ho_so": "№125NL12",
     "tags": [
       "hap_thu",
-      "nang_luong"
+      "nang_luong",
+      "absorption",
+      "phan_cong"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sieu-suc-manh",
@@ -2556,10 +2560,11 @@
     "tags": [
       "niem_luc",
       "telekinesis",
+      "psychokinesis",
       "ngoai_cam"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "doc-suy-nghi",
@@ -2588,11 +2593,11 @@
     "tags": [
       "khien",
       "barrier",
-      "phong_thu",
-      "force_field"
+      "force_field",
+      "phong_thu"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "cam-nhan-nguy-hiem",
@@ -2608,7 +2613,7 @@
       "canh_bao"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dieu-khien-thoi-tiet",

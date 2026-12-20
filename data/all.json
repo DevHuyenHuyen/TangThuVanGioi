@@ -12408,7 +12408,8 @@
     "ten": "Tiên Kiến",
     "ten_khac": [
       "Precognition",
-      "Nhìn Trước Tương Lai"
+      "Nhìn Trước Tương Lai",
+      "Tiên Cảm"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 124,
@@ -12418,45 +12419,79 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực nhìn thấy, cảm nhận hoặc mơ thấy tương lai trước khi nó xảy ra. Trọng tâm là thông tin về tương lai; không đồng nhất với du hành thời gian hay khả năng phán đoán logic thông thường.",
     "mo_ta": "Năng lực nhìn thấy hoặc cảm nhận tương lai, thường mơ hồ và có thể bị thay đổi bởi lựa chọn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tiên kiến là khả năng chạm vào tương lai trước khi nó tới. Nó có thể đến như một giấc mơ, một hình ảnh chớp lóe, một linh cảm khó chịu hoặc một viễn cảnh rõ ràng như đang xem phim. Người sở hữu tiên kiến không nhất thiết hiểu ngay điều mình thấy; họ chỉ biết rằng một chuyện chưa xảy ra đã bắt đầu để lại dấu vết.\n\nMô-típ này tạo sức căng rất tự nhiên. Nếu biết trước tai nạn, nhân vật có cứu được người khác không? Nếu cảnh báo, liệu chính cảnh báo có làm mọi thứ tệ hơn? Tiên kiến vì thế không chỉ là năng lực thông tin. Nó là gánh nặng của việc biết sớm nhưng chưa chắc làm đúng."
+      },
+      {
+        "tieu_de": "Cơ chế & hình thức",
+        "noi_dung": "Tiên kiến có nhiều dạng. Dạng linh cảm cho cảm giác mơ hồ về nguy hiểm. Dạng thị kiến cho hình ảnh cụ thể nhưng thiếu bối cảnh. Dạng mơ tiên tri đến khi ngủ, lẫn giữa biểu tượng và sự thật. Dạng chiến đấu chỉ cho thấy vài giây tới, đủ để né đòn. Mỗi dạng đổi cách nhân vật sử dụng thông tin.\n\nĐộ chính xác cũng khác nhau. Có tương lai cố định, xem như một đường ray. Có tương lai phân nhánh, nơi mỗi lựa chọn đổi kết quả. Truyện hay thường giữ sự mơ hồ vừa đủ: đủ để nhân vật hành động, nhưng không đủ để họ chắc mình đang cứu rỗi hay đang gây ra chính thảm họa."
+      },
+      {
+        "tieu_de": "Cái giá & giới hạn",
+        "noi_dung": "Nhìn trước tương lai thường gây tổn hao. Nhân vật có thể đau đầu, mất ngủ, hoảng loạn hoặc bị ám ảnh bởi viễn cảnh không thể quên. Nếu thấy quá nhiều khả năng, họ có thể tê liệt vì không biết chọn đường nào. Tiên kiến mạnh nhất đôi khi lại là thứ làm nhân vật mất khả năng sống ở hiện tại.\n\nGiới hạn còn nằm ở phạm vi và độ rõ. Một người chỉ thấy tai họa gắn với chính mình, người khác thấy thảm họa của cả thế giới nhưng không biết thời điểm. Nhiều hệ cũng cho rằng can thiệp vào tương lai làm hình ảnh thay đổi, khiến tiên kiến trở thành mục tiêu di động. Nhờ vậy năng lực này không phá hỏng cốt truyện."
+      },
+      {
+        "tieu_de": "Ranh giới & ý nghĩa",
+        "noi_dung": "Tiên kiến gần với Ngoại Cảm nhưng hẹp hơn: nó tập trung vào tương lai. Nó cũng gần với Tiên Tri Ứng Nghiệm, nhưng tiên kiến là khả năng/viễn cảnh còn ứng nghiệm là sự kiện hoàn tất. Ranh giới này giúp phân biệt người thấy trước và lời tiên tri đã thành hiện thực.\n\nVề ý nghĩa, tiên kiến thường hỏi về tự do ý chí. Biết trước có phải là bị trói không? Nếu tương lai có thể đổi, người thấy trước có trách nhiệm can thiệp bao nhiêu? Câu hỏi đó khiến tiên kiến vừa là công cụ cốt truyện vừa là chủ đề đạo đức."
+      }
+    ],
     "dac_diem": [
-      "Nhìn thấy tương lai",
-      "Có thể là mơ hoặc ảo ảnh",
-      "Thường không chính xác tuyệt đối"
+      "Cung cấp thông tin về tương lai qua linh cảm, mơ hoặc thị kiến",
+      "Thông tin thường mơ hồ, thiếu bối cảnh hoặc có nhiều cách hiểu",
+      "Có thể gây kiệt sức tinh thần, ám ảnh hoặc tê liệt quyết định",
+      "Mạnh trong phòng ngừa nguy hiểm và né đòn tức thời",
+      "Đặt ra câu hỏi về định mệnh và tự do ý chí",
+      "Khác Tiên Tri Ứng Nghiệm ở chỗ là khả năng/viễn cảnh, chưa phải kết cục"
     ],
     "vi_du": [
       {
-        "tac_pham": "Minority Report",
-        "chi_tiet": "Những người tiên tri dự đoán tội ác."
+        "tac_pham": "Minority Report (Philip K. Dick / phim)",
+        "chi_tiet": "Các precog nhìn thấy tội ác trước khi xảy ra, đặt câu hỏi về tự do ý chí và trừng phạt trước hành vi."
+      },
+      {
+        "tac_pham": "Final Destination",
+        "chi_tiet": "Nhân vật thấy trước thảm họa trong thoáng chốc, nhưng việc trốn khỏi cái chết không đơn giản như tưởng."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Khả năng nhìn thấy các đường tương lai trở thành sức mạnh chính trị lẫn gánh nặng tinh thần."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Nhà tiên tri thấy trước tai họa."
-      },
-      {
-        "tac_pham": "Anime",
-        "chi_tiet": "Nhân vật thấy trước đòn đánh trong vài giây."
+        "chi_tiet": "Nhà tiên tri đưa ra lời cảnh báo mơ hồ, buộc anh hùng tự diễn giải và chịu trách nhiệm lựa chọn."
       }
     ],
-    "bien_the": "Có thể là tương lai cố định hoặc chỉ là một khả năng.",
+    "bien_the": "Có thể là tiên cảm vài giây, mơ báo trước, thị kiến biểu tượng hoặc nhìn thấy nhiều nhánh tương lai. Một số bản cho tương lai cố định, số khác cho tương lai thay đổi theo lựa chọn.",
+    "lien_quan": [
+      "tien-tri",
+      "tien-tri-ung-nghiem",
+      "ngoai-cam",
+      "dinh-menh",
+      "tu-do-y-chi"
+    ],
     "tags": [
       "tien_kien",
+      "precognition",
+      "tuong_lai",
       "tien_tri"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Precognition)",
+      "TV Tropes (Seers)",
+      "Minority Report",
+      "Dune"
+    ]
   },
   {
     "id": "hap-thu-nang-luong",
     "ten": "Hấp Thụ Năng Lượng",
     "ten_khac": [
       "Energy Absorption",
-      "Năng Lượng Hấp Thụ"
+      "Hấp Thụ Sức Mạnh"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 125,
@@ -12466,37 +12501,72 @@
       "khoa_huyen",
       "huyen_huyen"
     ],
+    "pham_vi": "Năng lực hút, chuyển hóa hoặc vô hiệu hóa năng lượng/sức mạnh từ đòn tấn công, môi trường hay đối tượng khác để dùng cho bản thân. Không bao gồm ăn uống thông thường hay hấp thụ tài nguyên không tạo hiệu ứng năng lực.",
     "mo_ta": "Năng lực hấp thụ năng lượng hoặc sức mạnh từ bên ngoài để tăng cường bản thân hoặc vô hiệu hóa đòn tấn công.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hấp thụ năng lượng là năng lực biến đòn đánh của đối thủ thành tài nguyên của mình. Lửa, điện, phép thuật, cú đấm động năng hay bức xạ có thể bị hút vào cơ thể hoặc thiết bị, rồi được tiêu hao, tích trữ hoặc chuyển hóa. Nhờ vậy kẻ tấn công càng mạnh tay, người hấp thụ càng có thêm nhiên liệu.\n\nMô-típ này tạo sự đảo chiều rất đã tay trong chiến đấu. Nó làm thay đổi câu hỏi từ ai đánh mạnh hơn thành ai đang nuôi ai. Nhưng nếu không có giới hạn, nó sẽ quá bá. Vì vậy các truyện hay luôn gắn hấp thụ năng lượng với nguy cơ quá tải, sai loại năng lượng hoặc thời gian xử lý."
+      },
+      {
+        "tieu_de": "Cơ chế hấp thụ",
+        "noi_dung": "Có nhiều cách hấp thụ. Một số nhân vật dùng cơ thể như pin sống, hấp thụ trực tiếp qua da hoặc tế bào. Một số dùng vũ khí, giáp hay trận pháp để hút năng lượng vào kho chứa. Cũng có kiểu hấp thụ chọn lọc: chỉ hút nhiệt, chỉ hút điện, chỉ hút mana. Kiểu chọn lọc yếu hơn nhưng dễ kiểm soát.\n\nQuá trình hấp thụ thường gồm ba bước: tiếp nhận, chứa và xả. Tiếp nhận quyết định có chặn được đòn không. Chứa quyết định giữ được bao lâu. Xả quyết định năng lượng đó được dùng để đấm mạnh hơn, hồi phục hay bắn trả. Nếu một bước hỏng, năng lượng sẽ rò rỉ hoặc nổ ngược."
+      },
+      {
+        "tieu_de": "Ứng dụng & rủi ro",
+        "noi_dung": "Trong chiến đấu, hấp thụ năng lượng là khắc chế tự nhiên của các đối thủ dựa vào năng lượng thuần túy. Nó cho phép nhân vật đứng yên trước bão phép, rồi phản công bằng chính sức mạnh đó. Ngoài chiến đấu, nó có thể dùng để sạc thiết bị, dọn vùng phóng xạ hoặc hút năng lượng khỏi phong ấn.\n\nRủi ro lớn nhất là quá tải. Kho chứa có giới hạn, còn năng lượng vào có thể vượt ngưỡng chịu đựng. Nhân vật có thể bị bỏng, nổ tung, mất kiểm soát hoặc nhiễm tính chất của nguồn năng lượng. Hấp thụ năng lượng độc hại, ma lực bẩn hay cảm xúc tiêu cực cũng có thể làm biến dạng người dùng. Sức mạnh càng tiện thì cái giá càng phải rõ."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Hấp thụ năng lượng khác Hấp Thụ Sự Sống hay ăn ý chí ở chỗ nó nhắm vào năng lượng/công kích. Nó cũng khác phản xạ đòn đánh: phản xạ đẩy năng lượng đi, còn hấp thụ giữ năng lượng lại. Một số nhân vật làm được cả hai, nhưng cơ chế vẫn nên phân biệt.\n\nBiến thể gồm hấp thụ động năng, hấp thụ ma lực, hấp thụ điện, hấp thụ nhiệt và hấp thụ sinh lực. Có bản anh hùng dùng để bảo vệ thành phố, có bản phản diện biến mọi cuộc tấn công thành bữa ăn. Khi một nhân vật mạnh lên vì kẻ địch cứ đánh mình, đó là nhịp đặc trưng của mô-típ này."
+      }
+    ],
     "dac_diem": [
-      "Hấp thụ năng lượng",
-      "Vô hiệu hóa đòn tấn công",
-      "Có thể bị quá tải"
+      "Hút năng lượng hoặc sức mạnh từ đòn đánh, môi trường hay đối tượng",
+      "Có thể vô hiệu hóa tấn công và chuyển hóa thành tài nguyên riêng",
+      "Phụ thuộc loại năng lượng, dung lượng chứa và khả năng xả",
+      "Rủi ro quá tải, nhiễm độc năng lượng hoặc phản phệ",
+      "Tạo thế đảo chiều khi đối thủ dựa vào đòn năng lượng",
+      "Khác phản xạ/miễn nhiễm vì thực sự tiếp nhận và giữ năng lượng"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dragon Ball",
-        "chi_tiet": "Nhân vật hấp thụ năng lượng để mạnh lên."
+        "tac_pham": "X-Men (Marvel Comics)",
+        "chi_tiet": "Rogue và một số dị nhân có khả năng hấp thụ năng lực/sinh lực, cho thấy sức mạnh đi kèm cái giá xã hội."
+      },
+      {
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Android 19/20 và Cell hấp thụ năng lượng để tăng sức mạnh, biến đòn của đối thủ thành lợi thế."
+      },
+      {
+        "tac_pham": "Black Panther (Marvel)",
+        "chi_tiet": "Bộ giáp Vibranium hấp thụ động năng từ đòn đánh rồi giải phóng lại thành sóng xung kích."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Quái vật hấp thụ phép thuật của kẻ thù."
-      },
-      {
-        "tac_pham": "Sci-fi",
-        "chi_tiet": "Công nghệ hấp thụ năng lượng để nạp."
+        "chi_tiet": "Quái vật hoặc pháp sư hút mana từ phép thuật bị bắn tới, buộc đối thủ đổi sang chiến thuật vật lý."
       }
     ],
-    "bien_the": "Có thể có giới hạn hoặc nguy hiểm nếu hấp thụ quá nhiều.",
+    "bien_the": "Có thể hấp thụ mana, nhiệt, điện, động năng, ánh sáng hoặc sinh lực. Một số bản chỉ vô hiệu hóa, số khác tích trữ để phản công.",
+    "lien_quan": [
+      "di-nang",
+      "mana",
+      "tao-khien",
+      "can-bang",
+      "ma-thuat"
+    ],
     "tags": [
       "hap_thu",
-      "nang_luong"
+      "nang_luong",
+      "absorption",
+      "phan_cong"
     ],
     "nguon": [
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "TV Tropes (Energy Absorption)",
+      "Marvel Comics",
+      "Dragon Ball",
+      "Black Panther"
+    ]
   },
   {
     "id": "sieu-suc-manh",
@@ -12750,7 +12820,7 @@
     "ten_khac": [
       "Telekinesis",
       "Psychokinesis",
-      "Ngoại cảm lực"
+      "Ngoại Cảm Lực"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 160,
@@ -12760,45 +12830,72 @@
       "kinh_di",
       "khoa_huyen"
     ],
+    "pham_vi": "Chỉ tác động vật lý bằng ý nghĩ hoặc năng lực tinh thần: nâng, đẩy, ép, cắt, tạo khiên lực. Không bao gồm đọc suy nghĩ, điều khiển tâm trí, hay ảo giác nếu không có lực tác động vật lý.",
     "mo_ta": "Năng lực tác động lên vật thể hoặc lực vật lý bằng ý nghĩ. Niệm lực có thể dùng để nâng vật, tạo khiên vô hình, ép đối thủ hoặc gây biến dạng môi trường mà không cần chạm trực tiếp.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Niệm lực là khả năng dùng ý nghĩ để tạo ra lực. Không cần chạm, người sở hữu vẫn có thể nhấc đá, bẻ khóa, kéo vũ khí, đẩy kẻ địch hoặc giữ một mảnh trần khỏi rơi xuống. Đây là dạng ngoại cảm dễ thấy nhất vì nó để lại kết quả vật lý rõ ràng: đồ vật thật sự di chuyển.\n\nMô-típ niệm lực vừa quen vừa linh hoạt. Ở mức nhỏ, nó giống trò ảo thuật đáng sợ. Ở mức lớn, nó có thể nghiền nát xe cộ, dựng tường chắn hay xé toạc chiến trường. Điều làm nó thú vị không phải chỉ là sức mạnh, mà là cảm giác tâm trí đang trực tiếp đè lên vật chất."
+      },
+      {
+        "tieu_de": "Cách dùng & mức độ",
+        "noi_dung": "Niệm lực có thể tinh vi hoặc thô bạo. Dạng tinh vi điều khiển vật nhỏ, mở khóa, viết chữ, xoay viên đạn. Dạng thô bạo hất người, ép tường, tạo sóng xung kích. Một số nhân vật dùng niệm lực như đôi tay vô hình, số khác dùng như một áp lực bao quanh cơ thể. Sự khác nhau nằm ở độ chính xác và hình ảnh lực.\n\nMức độ mạnh thường gắn với khối lượng, khoảng cách, số mục tiêu và thời gian duy trì. Nâng một chiếc chìa khóa khác hoàn toàn với giữ cả một tòa nhà. Vì vậy niệm lực giỏi không chỉ là người có lực lớn, mà là người biết phân bổ lực đúng chỗ, đúng lúc."
+      },
+      {
+        "tieu_de": "Cái giá & giới hạn",
+        "noi_dung": "Niệm lực thường đánh đổi bằng sự tập trung và sức chịu đựng thần kinh. Khi dùng quá mức, nhân vật có thể chảy máu mũi, đau đầu, run tay, mất ý thức hoặc nổ năng lượng mất kiểm soát. Cảm xúc mạnh cũng ảnh hưởng lớn: giận dữ có thể làm sức mạnh bùng lên nhưng giảm độ chính xác.\n\nGiới hạn thường gặp là cần tầm nhìn, cần đường tác động rõ hoặc không thể tác động lên vật quá lớn. Một số hệ không cho niệm lực ảnh hưởng sinh thể sống trực tiếp, số khác cho phép nhưng rất nguy hiểm. Những luật này giúp niệm lực không biến thành quyền năng sửa mọi tình huống."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Niệm lực nằm trong vùng giao nhau với Ngoại Cảm. Có thể xem nó là một nhánh ngoại cảm thiên về lực vật lý. Tuy nhiên khi hồ sơ cần nhấn vào việc tác động vật thể, niệm lực là tên chính xác hơn. Nó cũng khác điều khiển nguyên tố: lửa do pháp sư tạo ra và điều khiển là phép nguyên tố; nâng một tảng đá bằng ý nghĩ là niệm lực.\n\nBiến thể gồm kéo/đẩy từ xa, bóp nén, tạo khiên lực, dao cắt vô hình và bay bằng niệm lực. Có truyện dùng nó như năng lực khoa học giả tưởng, có truyện dùng như sức mạnh tâm linh. Dù bối cảnh nào, dấu hiệu nhận diện vẫn là bàn tay vô hình của ý chí."
+      }
+    ],
     "dac_diem": [
-      "Di chuyển hoặc giữ vật thể từ xa",
-      "Cường độ phụ thuộc tập trung và sức chịu đựng tinh thần",
-      "Có thể tạo đẩy, kéo, ép, nghiền hoặc chắn",
-      "Thường có giới hạn về khối lượng, tầm nhìn hoặc tầm xa",
-      "Dễ gây mệt mỏi, chảy máu mũi hoặc quá tải khi lạm dụng"
+      "Tác động vật lý lên vật thể hoặc môi trường bằng ý nghĩ",
+      "Có thể nâng, đẩy, kéo, ép, cắt hoặc tạo lá chắn lực",
+      "Cường độ phụ thuộc tập trung, cảm xúc và sức chịu đựng thần kinh",
+      "Giới hạn bởi khối lượng, tầm xa, số mục tiêu và độ chính xác",
+      "Dễ quá tải gây đau đầu, chảy máu hoặc mất kiểm soát",
+      "Là nhánh ngoại cảm thiên về lực vật lý, không phải đọc tâm"
     ],
     "vi_du": [
       {
         "tac_pham": "Akira (Katsuhiro Otomo)",
-        "chi_tiet": "Tetsuo và các esper dùng niệm lực ở mức phá hủy hạ tầng, thể hiện mặt nguy hiểm của năng lực tâm linh."
+        "chi_tiet": "Niệm lực bộc phát ở mức phá hủy hạ tầng, cho thấy sức mạnh tâm linh vượt ngoài khả năng kiểm soát."
       },
       {
         "tac_pham": "Carrie (Stephen King)",
-        "chi_tiet": "Carrie White bộc phát telekinesis trong trạng thái bị dồn nén, gắn niệm lực với cảm xúc và bi kịch."
+        "chi_tiet": "Telekinesis gắn với cảm xúc bị dồn nén, biến năng lực thành bi kịch kinh dị."
       },
       {
         "tac_pham": "Star Wars",
-        "chi_tiet": "The Force cho phép Jedi/Sith kéo, đẩy và bóp nghẹt từ xa, là dạng niệm lực trong khung fantasy không gian."
+        "chi_tiet": "The Force cho phép kéo, đẩy, nâng vật và chế áp đối thủ từ xa."
       },
       {
         "tac_pham": "Mob Psycho 100 (ONE)",
-        "chi_tiet": "Shigeo Kageyama dùng năng lực ngoại cảm để nâng vật, tạo rào chắn và giải phóng sức mạnh theo cảm xúc."
+        "chi_tiet": "Shigeo dùng niệm lực để nâng vật, dựng chắn và phản ứng mạnh khi cảm xúc vượt ngưỡng."
       }
     ],
-    "bien_the": "Có dạng niệm lực tinh vi (điều khiển vật nhỏ, mở khóa) và dạng niệm lực thô bạo (nghiền nát, hất xe). Một số tác phẩm tách telekinesis (di chuyển vật) khỏi psychokinesis (tác động năng lượng rộng hơn).",
+    "bien_the": "Có dạng tinh vi điều khiển vật nhỏ và dạng thô bạo nghiền nát môi trường. Một số hệ tách telekinesis khỏi psychokinesis rộng hơn, nhưng đều lấy lực ý chí tác động vật chất làm lõi.",
+    "lien_quan": [
+      "ngoai-cam",
+      "dieu-khien-tam-tri",
+      "tao-khien",
+      "di-nang",
+      "linh-hon"
+    ],
     "tags": [
       "niem_luc",
       "telekinesis",
+      "psychokinesis",
       "ngoai_cam"
     ],
     "nguon": [
       "Wikipedia (Telekinesis)",
-      "TV Tropes (Mind over Matter)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ tác động vật lý bằng ý nghĩ/năng lực tinh thần. Không bao gồm đọc suy nghĩ, điều khiển tâm trí hay tạo ảo giác nếu không có lực tác động vật lý."
+      "TV Tropes (Mind over Matter)",
+      "Akira",
+      "Carrie"
+    ]
   },
   {
     "id": "doc-suy-nghi",
@@ -12887,9 +12984,9 @@
     "id": "tao-khien",
     "ten": "Tạo Khiên",
     "ten_khac": [
-      "Shield creation",
+      "Shield Creation",
       "Barrier",
-      "Force field"
+      "Force Field"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 173,
@@ -12898,54 +12995,80 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực tạo lớp bảo vệ chủ động để chặn hoặc làm lệch sát thương. Không bao gồm áo giáp mặc sẵn, tường xây dựng cố định hay khả năng chịu đòn thụ động của cơ thể.",
     "mo_ta": "Năng lực tạo ra lớp bảo vệ để chặn sát thương, năng lượng hoặc xâm nhập. Khiên có thể là trường lực vô hình, vách ma thuật, tường nguyên tố hoặc màng năng lượng công nghệ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tạo khiên là năng lực dựng ra ranh giới giữa an toàn và nguy hiểm. Khi đòn đánh tới, người dùng không né mà tạo ra một lớp bảo vệ ngay trước mặt: bức tường ánh sáng, vòm lực, khiên ma thuật hay màng năng lượng. Khác với áo giáp, khiên kiểu này được gọi ra theo ý chí và có thể biến hình tùy tình huống.\n\nMô-típ này đại diện cho quyền kiểm soát không gian phòng thủ. Người tạo khiên quyết định nơi nào được bảo vệ, ai được đứng phía sau, và đòn nào được phép đi tiếp. Dù không flashy như năng lực tấn công, nó thường là thứ giữ cho cả đội sống sót."
+      },
+      {
+        "tieu_de": "Cơ chế & hình dạng",
+        "noi_dung": "Khiên có thể là trường lực vô hình, mặt phẳng ma thuật, bức tường nguyên tố hoặc cấu trúc hình học. Hình dạng quyết định công dụng: khiên tròn nhỏ để đỡ đòn trực diện, vòm lớn để che nhóm, tường dài để chặn đường, bong bóng kín để cách ly môi trường độc hại. Một số hệ còn cho phép khiên phản xạ hoặc bẻ hướng đòn.\n\nCơ chế vận hành thường dựa trên mana, năng lượng tinh thần, công nghệ hoặc ý chí. Khiên mạnh thì tốn nhiều tài nguyên hơn. Người dùng phải giữ tập trung để duy trì; mất tập trung là khiên nứt. Vì vậy tạo khiên không chỉ là bật/tắt, mà là quản lý diện tích, độ dày và thời điểm."
+      },
+      {
+        "tieu_de": "Chiến thuật & vai trò",
+        "noi_dung": "Trong chiến đấu, tạo khiên cho phép đội hình chơi chậm và chắc. Người cận chiến có chỗ lao lên, người chữa thương có vài giây cứu người, dân thường có một vùng trú ẩn tạm thời. Khiên còn có thể dùng tấn công gián tiếp: chặn đường rút, ép đối thủ vào góc, hoặc tạo bậc đỡ để di chuyển.\n\nVai trò của người tạo khiên thường là đọc tình huống. Họ phải biết đòn nào cần đỡ, đòn nào nên né, và khi nào phải thả khiên để tiết kiệm năng lượng. Một khiên đặt đúng lúc đáng giá hơn nhiều đòn đánh. Mô-típ này vì vậy đề cao phán đoán và trách nhiệm bảo vệ."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Khiên luôn có giới hạn: độ bền, diện tích, thời gian duy trì, góc bảo vệ hoặc loại sát thương có thể chặn. Có khiên chặn vật lý tốt nhưng yếu trước ma thuật, có khiên chống năng lượng nhưng không cản được khí độc. Quá tải là nguy cơ chung; khi khiên vỡ, phản lực có thể làm người dùng choáng hoặc bị thương.\n\nRanh giới với Niệm Lực là niệm lực có thể tạo lực nói chung, còn tạo khiên là ứng dụng chuyên biệt cho phòng thủ. Ranh giới với Phong Ấn cũng cần rõ: phong ấn nhằm giam giữ hoặc khóa mục tiêu, còn khiên nhằm che chắn và chặn xâm nhập. Khi mục đích chính là bảo vệ, đó là tạo khiên."
+      }
+    ],
     "dac_diem": [
-      "Chặn hoặc giảm sát thương vật lý, phép thuật, năng lượng",
-      "Có thể tạo khiên cá nhân, vòm bảo vệ hoặc tường chắn",
-      "Độ bền phụ thuộc năng lượng, tập trung hoặc thời gian",
-      "Có thể phản đòn, làm chệch hướng hoặc chỉ hấp thụ",
-      "Dễ bị phá khi quá tải hoặc bị tấn công đúng điểm yếu"
+      "Tạo lớp bảo vệ chủ động theo ý chí người dùng",
+      "Có thể đổi hình dạng: tấm chắn, vòm, tường, bong bóng",
+      "Tốn năng lượng/tập trung và có giới hạn độ bền",
+      "Mạnh trong bảo vệ đội hình, kiểm soát không gian và cứu nguy",
+      "Có thể yếu trước sát thương đúng loại hoặc tấn công quá tải",
+      "Khác áo giáp thụ động và khác phong ấn ở mục đích bảo vệ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Dune (Frank Herbert)",
-        "chi_tiet": "Holtzman shield tạo trường lực cá nhân chặn vật tốc độ cao, làm thay đổi hoàn toàn cách chiến đấu."
-      },
-      {
         "tac_pham": "The Incredibles (Pixar)",
-        "chi_tiet": "Violet Parr tạo trường lực vô hình để bảo vệ và bao bọc đồng đội."
+        "chi_tiet": "Violet Parr tạo trường lực vô hình để che chắn bản thân và đồng đội trong các tình huống nguy cấp."
       },
       {
-        "tac_pham": "Rising of the Shield Hero (Aneko Yusagi)",
-        "chi_tiet": "Naofumi dùng khiên như năng lực/hệ thống chiến đấu trung tâm, thiên về phòng thủ và phản chế."
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Holtzman shield chặn vật tốc độ cao, làm thay đổi hoàn toàn chiến thuật cận chiến và vũ khí."
       },
       {
         "tac_pham": "Steven Universe",
-        "chi_tiet": "Steven tạo khiên/bong bóng bảo vệ từ sức mạnh gem để che chắn nhóm."
+        "chi_tiet": "Steven tạo khiên và bong bóng bảo vệ, thể hiện vai trò phòng thủ linh hoạt của năng lực này."
+      },
+      {
+        "tac_pham": "Rising of the Shield Hero (Aneko Yusagi)",
+        "chi_tiet": "Nhân vật chính xây dựng toàn bộ lối chiến đấu quanh phòng thủ, phản đòn và bảo vệ đồng đội."
       }
     ],
-    "bien_the": "Có khiên tĩnh (bong bóng, vòm), khiên động (đỡ đòn tức thời), và khiên phản xạ. Một số hệ thống cho phép khiên tấn công bằng cách ép hoặc cắt.",
+    "bien_the": "Có khiên cá nhân, khiên vòm che nhóm, khiên phản xạ, khiên tạm thời và khiên duy trì lâu dài. Nguồn có thể là ma thuật, trường lực công nghệ hoặc năng lực tinh thần.",
+    "lien_quan": [
+      "niem-luc",
+      "ma-thuat",
+      "phong-an",
+      "can-bang",
+      "di-nang"
+    ],
     "tags": [
       "khien",
       "barrier",
-      "phong_thu",
-      "force_field"
+      "force_field",
+      "phong_thu"
     ],
     "nguon": [
+      "TV Tropes (Barrier Warrior)",
       "TV Tropes (Deflector Shields)",
-      "TV Tropes (Barrier Warrior)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ năng lực tạo ra lớp bảo vệ chủ động. Không bao gồm áo giáp mặc sẵn, tường đá xây dựng hay da cứng thụ động."
+      "Dune",
+      "The Incredibles"
+    ]
   },
   {
     "id": "cam-nhan-nguy-hiem",
     "ten": "Cảm Nhận Nguy Hiểm",
     "ten_khac": [
-      "Danger sense",
-      "Spider-sense",
-      "Trực giác nguy hiểm"
+      "Danger Sense",
+      "Spider-Sense",
+      "Trực Giác Nguy Hiểm"
     ],
     "loai": "nang_luc",
     "so_toan_cuc": 174,
@@ -12954,33 +13077,60 @@
       "fantasy",
       "khoa_huyen"
     ],
+    "pham_vi": "Năng lực cảnh báo nguy hiểm sắp xảy ra trước khi nó biểu hiện rõ. Trọng tâm là cảnh báo sớm và phản xạ; không bao gồm xem đầy đủ tương lai hay siêu tốc độ đơn thuần.",
     "mo_ta": "Năng lực cảnh báo người sở hữu về mối đe dọa sắp xảy ra trước khi nó biểu hiện rõ. Cảm giác có thể là nhói đau, linh cảm, âm thanh trong đầu hoặc bản năng né tránh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cảm nhận nguy hiểm là năng lực kéo tương lai gần sát vào bản năng. Trước khi mũi tên bay tới, trước khi cạm bẫy kích hoạt, cơ thể người sở hữu đã biết phải né. Cảnh báo có thể đến như tiếng rít trong đầu, gai lạnh sau gáy, nhói đau hoặc một cú giật phản xạ. Nó không nhất thiết cho biết nguy hiểm là gì, chỉ cho biết đừng đứng yên.\n\nMô-típ này rất phổ biến vì nó tạo nhịp hành động nhanh mà không cần giải thích dài. Nhân vật né đòn trong tích tắc, quay lại đúng lúc, hoặc dừng bước trước cánh cửa độc. Người xem hiểu ngay: có thứ gì đó sắp xảy ra, và nhân vật cảm được nó trước mọi người."
+      },
+      {
+        "tieu_de": "Cơ chế & mức độ",
+        "noi_dung": "Mức độ cảnh báo có nhiều tầng. Tầng thấp chỉ là linh cảm mơ hồ: có gì đó sai. Tầng giữa cho biết hướng hoặc thời điểm. Tầng cao gần như phản xạ tự động, cơ thể né trước khi não kịp nghĩ. Một số hệ chỉ cảnh báo nguy hiểm vật lý, số khác cảnh báo cả độc, mai phục, phản bội hoặc bẫy phép thuật.\n\nCách kích hoạt cũng khác nhau. Có thể là bản năng sinh học, giác quan siêu phàm, trực giác tâm linh hoặc năng lực kiểu tiên kiến cận tương lai. Dù cơ chế nào, cảm nhận nguy hiểm thường không cung cấp bức tranh đầy đủ. Nó là còi báo động, không phải bản đồ."
+      },
+      {
+        "tieu_de": "Ứng dụng trong truyện",
+        "noi_dung": "Trong chiến đấu, năng lực này cho lợi thế phòng thủ cực lớn. Nhân vật có thể sống sót trong phục kích, đánh tay đôi với đối thủ nhanh hơn, hoặc tránh được sát thủ. Nhưng nó không tự động giúp thắng; người dùng vẫn phải có kỹ năng phản ứng. Còi báo động vang lên mà cơ thể không kịp xử lý thì vẫn bị trúng.\n\nNgoài chiến đấu, cảm nhận nguy hiểm còn hữu ích trong khám phá hầm ngục, điều tra và sinh tồn. Nó tạo cảnh căng thẳng kiểu nhân vật dừng cả nhóm lại ngay trước khi sàn sập. Đồng thời nó cũng có thể bị lợi dụng: kẻ địch tạo nhiều tín hiệu giả để làm người sở hữu quá tải và mất tin vào bản năng của mình."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn thường gặp là cảnh báo không rõ nguyên nhân, không phân biệt được mức nguy hiểm, hoặc không hoạt động với thứ người dùng không xem là nguy hiểm. Một số nhân vật bị nhiễu trong đám đông, tiếng ồn lớn hoặc môi trường nhiều mối đe dọa cùng lúc. Có hệ còn khiến cảnh báo đau đớn đến mức gây choáng.\n\nRanh giới với Tiên Kiến nằm ở độ chi tiết. Tiên kiến có thể cho hình ảnh tương lai; cảm nhận nguy hiểm chủ yếu cho tín hiệu cảnh báo. Ranh giới với phản xạ nhanh cũng cần rõ: phản xạ nhanh xử lý tốt khi nguy hiểm đã đến, còn danger sense báo trước khi nó tới. Khi nhân vật được cứu bởi một linh cảm bật lên sớm, đó là cảm nhận nguy hiểm."
+      }
+    ],
     "dac_diem": [
-      "Kích hoạt trước khi nguy hiểm xảy ra",
-      "Có thể cảnh báo hướng, mức độ hoặc chỉ sự tồn tại mối nguy",
-      "Thường gắn với phản xạ né tránh tự động",
-      "Có thể bị nhiễu bởi môi trường quá nhiều kích thích",
-      "Không nhất thiết cho biết bản chất chính xác của mối nguy"
+      "Cảnh báo mối đe dọa trước khi nguy hiểm xảy ra rõ ràng",
+      "Có thể biểu hiện bằng linh cảm, đau nhói hoặc phản xạ tự động",
+      "Hữu ích cho né đòn, chống phục kích và phát hiện bẫy",
+      "Thường không cho biết đầy đủ bản chất mối nguy",
+      "Có thể bị quá tải hoặc nhiễu trong môi trường nhiều kích thích",
+      "Khác tiên kiến ở chỗ thiên về cảnh báo nhanh hơn là thấy viễn cảnh"
     ],
     "vi_du": [
       {
         "tac_pham": "Spider-Man (Marvel Comics)",
-        "chi_tiet": "Spider-sense cảnh báo Peter Parker về nguy hiểm tức thời, giúp anh né đòn và phục kích."
+        "chi_tiet": "Spider-Sense cảnh báo Peter Parker ngay trước nguy hiểm, trở thành biểu tượng kinh điển của danger sense."
       },
       {
         "tac_pham": "Dragon Ball (Akira Toriyama)",
-        "chi_tiet": "Bản năng chiến đấu và Ultra Instinct giúp cơ thể tự phản ứng trước đòn đánh."
+        "chi_tiet": "Bản năng chiến đấu và Ultra Instinct cho phép cơ thể tự phản ứng trước đòn đánh nguy hiểm."
       },
       {
         "tac_pham": "The Witcher (Andrzej Sapkowski)",
-        "chi_tiet": "Medallion và giác quan witcher rung lên khi có quái vật hoặc ma thuật nguy hiểm gần đó."
+        "chi_tiet": "Medallion và giác quan witcher rung lên khi quái vật hoặc ma thuật đe dọa ở gần."
       },
       {
-        "tac_pham": "Percy Jackson & the Olympians (Rick Riordan)",
-        "chi_tiet": "Các á thần thường có linh cảm nguy hiểm trong chiến đấu; Percy phản ứng theo bản năng trước phục kích và quái vật."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Linh cảm và phản xạ chiến đấu của nhiều nhân vật thường được mô tả như trực giác cảnh báo, dù không phải hệ thống danger sense rõ ràng như siêu anh hùng."
       }
     ],
-    "bien_the": "Có dạng linh cảm mơ hồ, dạng cảnh báo chính xác theo hướng, và dạng phản xạ cơ thể tự né. Một số hệ thống gắn nó với bản năng, số khác với tiên tri cận tương lai.",
+    "bien_the": "Có thể là linh cảm mơ hồ, cảnh báo theo hướng, phản xạ cơ thể tự động hoặc bản năng chiến đấu. Một số bản gắn với tâm linh, số khác gắn với giác quan tăng cường.",
+    "lien_quan": [
+      "tien-kien",
+      "ngoai-cam",
+      "di-nang",
+      "tao-khien",
+      "thoi-mien"
+    ],
     "tags": [
       "danger_sense",
       "truc_giac",
@@ -12989,11 +13139,10 @@
     ],
     "nguon": [
       "TV Tropes (Spider-Sense)",
-      "Marvel Database (Spider-Sense)"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": "Chỉ khả năng cảnh báo nguy hiểm sắp tới. Không bao gồm nhìn thấy tương lai đầy đủ, đọc suy nghĩ hay siêu tốc độ đơn thuần."
+      "Marvel Database (Spider-Sense)",
+      "Dragon Ball",
+      "The Witcher"
+    ]
   },
   {
     "id": "dieu-khien-thoi-tiet",
