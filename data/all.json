@@ -14805,7 +14805,8 @@
     "ten": "Chén Thánh",
     "ten_khac": [
       "Holy Grail",
-      "Grail"
+      "Grail",
+      "Thánh Bôi"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 133,
@@ -14814,45 +14815,79 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Cổ vật huyền thoại gắn với ban phước, chữa lành, trường sinh hoặc thực hiện ước nguyện trong thần thoại và hư cấu. Không dùng cho mọi chiếc cốc tôn giáo thông thường không có vai trò mô-típ truyện.",
     "mo_ta": "Cổ vật huyền thoại ban sự sống vĩnh cửu, ước nguyện hoặc quyền năng thần thánh. Xuất hiện trong nhiều tác phẩm với ý nghĩa khác nhau.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Chén Thánh là một trong những cổ vật mang hình ảnh giản dị nhưng sức nặng lớn nhất của huyền thoại phương Tây. Bề ngoài nó chỉ là một chiếc chén, nhưng trong truyện nó có thể ban sự sống, chữa lành, tha thứ, trường sinh hoặc đáp ứng ước nguyện. Chính khoảng cách giữa vẻ ngoài bình thường và quyền năng siêu nhiên khiến Chén Thánh trở thành mục tiêu truy tìm đầy ám ảnh.\n\nMô-típ này không chỉ nói về một món đồ. Nó nói về khao khát của con người: muốn được cứu rỗi, muốn sửa sai, muốn sống lâu hơn, muốn chạm vào điều thiêng liêng. Vì vậy Chén Thánh thường đứng ở cuối hành trình, nơi nhân vật phải tự hỏi mình xứng đáng với điều mình tìm kiếm hay không."
+      },
+      {
+        "tieu_de": "Nguồn gốc & ý nghĩa",
+        "noi_dung": "Trong truyền thuyết Arthur, Chén Thánh gắn với hành trình của các hiệp sĩ và phép thử đạo đức. Nó không dành cho người mạnh nhất, mà dành cho người đủ thuần khiết hoặc đủ tỉnh thức trước cám dỗ. Từ gốc thần thoại Kitô giáo và truyền thuyết hiệp sĩ, hình ảnh Chén Thánh lan sang fantasy, phim phiêu lưu và game, nơi nó trở thành báu vật tối hậu.\n\nÝ nghĩa của Chén Thánh thay đổi theo tác phẩm. Có nơi nó là vật chứa ân sủng thần thánh. Có nơi nó là cỗ máy ban điều ước. Có nơi nó chỉ là chiếc cốc thử thách lòng tham. Sự linh hoạt này giúp mô-típ sống lâu: người viết có thể giữ hình dáng quen thuộc nhưng thay lõi ý nghĩa để phục vụ câu chuyện."
+      },
+      {
+        "tieu_de": "Hành trình truy tìm",
+        "noi_dung": "Chén Thánh hiếm khi nằm sẵn trên bàn. Nó thường được giấu sau mê cung, lời đố, ngôi đền, thử thách đạo đức hoặc một chuỗi manh mối lịch sử. Hành trình đi tìm nó vì vậy quan trọng không kém bản thân món đồ. Những người truy tìm bị lộ bản chất: kẻ muốn cứu người, kẻ muốn quyền lực, kẻ muốn sống mãi.\n\nTrong nhiều câu chuyện, thử thách thật sự của Chén Thánh là lựa chọn. Có thể có nhiều chiếc cốc và chỉ một chiếc thật; có thể điều ước được ban nhưng phải trả giá; có thể Chén Thánh chữa lành cơ thể nhưng không sửa được tham vọng. Mô-típ này thường dùng vật phẩm để soi nhân vật, không chỉ để thưởng cho họ."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của Chén Thánh rất rộng. Nó có thể là thánh tích chữa lành, nguồn trường sinh, thiết bị triệu hồi, hay một hệ thống ban điều ước như trong Fate. Cũng có phiên bản tối: Chén Thánh bị nguyền, bị làm giả hoặc ban điều ước theo cách méo mó. Khi đó vật phẩm thiêng trở thành cái bẫy cho lòng tham.\n\nRanh giới của mô-típ nằm ở vai trò biểu tượng. Chén Thánh không chỉ là vật hồi máu hay vật tăng sức mạnh. Nó phải mang ý nghĩa lớn hơn: cứu rỗi, ước nguyện, phán xét hoặc thử thách xứng đáng. Nếu chỉ là một công cụ chức năng, nó nên được xếp vào vật phẩm hệ thống hoặc di vật khác."
+      }
+    ],
     "dac_diem": [
-      "Ban sự sống vĩnh cửu hoặc ước nguyện",
-      "Thường là mục tiêu tìm kiếm",
-      "Có thể là giả hoặc bị nguyền rủa"
+      "Vật phẩm huyền thoại gắn với ơn cứu rỗi, trường sinh hoặc ước nguyện",
+      "Thường là mục tiêu của hành trình truy tìm và thử thách đạo đức",
+      "Mang hình ảnh đơn giản nhưng hàm nghĩa biểu tượng lớn",
+      "Có thể được hiểu là thánh tích, di vật ma thuật hoặc bẫy nguyền rủa",
+      "Kẻ tìm kiếm thường bị soi rõ động cơ thật khi chạm tới nó",
+      "Khác vật phẩm hồi phục thông thường ở tính biểu tượng và tính thử thách"
     ],
     "vi_du": [
       {
-        "tac_pham": "Truyền thuyết Arthur",
-        "chi_tiet": "Các hiệp sĩ tìm kiếm Chén Thánh."
+        "tac_pham": "Truyền thuyết Vua Arthur",
+        "chi_tiet": "Các hiệp sĩ Bàn Tròn truy tìm Chén Thánh như hành trình thiêng liêng thử thách đức hạnh."
       },
       {
-        "tac_pham": "Indiana Jones",
-        "chi_tiet": "Chén Thánh ban sự sống vĩnh cửu."
+        "tac_pham": "Indiana Jones and the Last Crusade (1989)",
+        "chi_tiet": "Chén Thánh xuất hiện giữa nhiều chén giả, và lựa chọn đúng đòi hỏi sự khiêm nhường."
       },
       {
-        "tac_pham": "Fate",
-        "chi_tiet": "Chén Thánh là phần thưởng cho cuộc chiến."
+        "tac_pham": "Fate/stay night (Type-Moon)",
+        "chi_tiet": "Chén Thánh là phần thưởng của cuộc chiến, được hiểu như cỗ máy ban điều ước đầy rủi ro."
+      },
+      {
+        "tac_pham": "Monty Python and the Holy Grail (1975)",
+        "chi_tiet": "Bộ phim parody mô-típ truy tìm Chén Thánh, cho thấy sức lan tỏa văn hóa của cổ vật này."
       }
     ],
-    "bien_the": "Có thể là thánh vật, cái bẫy hoặc nguồn sức mạnh bị tranh đoạt.",
+    "bien_the": "Có thể là thánh tích chữa lành, cốc trường sinh, vật ban điều ước hoặc di vật bị bóp méo. Một số phiên bản chân thật thần thánh, số khác là bẫy được dựng từ kỳ vọng của con người.",
+    "lien_quan": [
+      "bat-tu",
+      "loi-nguyen",
+      "di-vat-nguyen-rua",
+      "thien-dao",
+      "dinh-menh"
+    ],
     "tags": [
       "chen_thanh",
-      "co_vat"
+      "holy_grail",
+      "thanh_tich",
+      "uoc_nguyen"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Holy Grail)",
+      "TV Tropes (Holy Grail)",
+      "Arthurian legend",
+      "Fate/stay night"
+    ]
   },
   {
     "id": "guom-than",
     "ten": "Gươm Thần",
     "ten_khac": [
+      "Legendary Sword",
       "Excalibur",
-      "Sword of Destiny",
       "Thần Kiếm"
     ],
     "loai": "vat_pham",
@@ -14862,45 +14897,80 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Vũ khí kiếm huyền thoại gắn với người được chọn, vương quyền, lời tiên tri hoặc sức mạnh đặc biệt. Không dùng cho mọi thanh kiếm sắc bén thông thường trong chiến tranh.",
     "mo_ta": "Thanh gươm huyền thoại chỉ người xứng đáng mới rút được hoặc sử dụng được, tượng trưng cho quyền lực chính danh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Gươm thần là vũ khí nhưng cũng là lời tuyên bố. Khi một thanh kiếm được gọi là thần kiếm, nó không chỉ sắc bén; nó mang theo lịch sử, lời thề, vận mệnh và quyền lực chính danh. Người cầm nó thường không chỉ đang cầm một công cụ chiến đấu, mà đang cầm một vai trò mà thế giới buộc phải công nhận.\n\nMô-típ này phổ biến vì kiếm là vũ khí gần gũi với anh hùng trong thần thoại và fantasy. Một thanh gươm cắm trong đá, ngủ trong hồ hay bị phong ấn trong đền cổ tạo ra câu hỏi rất mạnh: ai có quyền rút nó ra? Và sau khi rút ra, người đó phải trở thành ai?"
+      },
+      {
+        "tieu_de": "Tính chính danh",
+        "noi_dung": "Nhiều gươm thần không chọn người mạnh nhất, mà chọn người phù hợp. Tiêu chí có thể là dòng máu, phẩm chất, lời tiên tri, hoặc sự đồng thuận của một sức mạnh siêu nhiên. Excalibur gắn với quyền vua của Arthur là ví dụ tiêu biểu: thanh kiếm xác nhận vị thế, nhưng cũng đặt lên vai người cầm nó trách nhiệm trị vì.\n\nChính tính chính danh khiến gươm thần khác vũ khí thường. Đánh cắp một thanh kiếm có thể dễ, nhưng được nó công nhận thì khó. Có truyện cho phép kẻ xấu cầm gươm thần mà không phát huy được sức mạnh, hoặc bị chính thanh kiếm phản phệ. Như vậy gươm thần cũng là một hệ thống phán xét."
+      },
+      {
+        "tieu_de": "Sức mạnh & nghi thức",
+        "noi_dung": "Gươm thần thường có năng lực đặc biệt: chém được thứ vô hình, phát sáng trước kẻ thù, cắt lời nguyền, mở phong ấn hoặc khuếch đại ý chí chủ nhân. Sức mạnh này có thể đi kèm nghi thức: rút kiếm khỏi đá, nhận từ hồ linh, được rèn trong lửa thiêng hoặc phải gọi đúng tên thật.\n\nViệc đặt nghi thức cho thanh kiếm làm nó trở thành trung tâm của nghi lễ truyền quyền. Khi kiếm đổi tay, triều đại đổi vận. Khi kiếm bị gãy, niềm tin sụp đổ. Vì vậy gươm thần thường gắn với cả cá nhân anh hùng lẫn số phận cộng đồng."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của gươm thần gồm kiếm vua, kiếm diệt quỷ, kiếm thánh, kiếm ma và kiếm gắn với hiệp ước. Có thanh chỉ có thể dùng để bảo vệ, có thanh chỉ chọn người báo thù, có thanh vừa ban sức mạnh vừa đòi máu. Ranh giới giữa thần kiếm và ma kiếm đôi khi rất mỏng, tùy vào lời nguyền và mục đích.\n\nRanh giới với vũ khí huyền thoại nói chung là biểu tượng vương quyền hoặc tính được chọn. Một cây giáo có thể rất mạnh nhưng không mang cùng cấu trúc truyện. Gươm thần thường đi cùng nghi thức công nhận, thử thách rút kiếm, hoặc lời tiên tri về người mang nó."
+      }
+    ],
     "dac_diem": [
-      "Chỉ người xứng đáng dùng được",
-      "Tăng sức mạnh hoặc quyền uy",
-      "Thường gắn với vương quyền"
+      "Kiếm huyền thoại gắn với chính danh, lời tiên tri hoặc người được chọn",
+      "Thường có nghi thức sở hữu như rút kiếm, được ban tặng hoặc chứng minh xứng đáng",
+      "Mang sức mạnh đặc biệt vượt vũ khí thông thường",
+      "Tượng trưng cho vương quyền, sứ mệnh hoặc lời thề",
+      "Có thể từ chối, phản phệ hoặc im lìm khi rơi vào tay kẻ không phù hợp",
+      "Khác kiếm mạnh thông thường ở tính biểu tượng và tính chọn chủ"
     ],
     "vi_du": [
       {
-        "tac_pham": "Truyền thuyết Arthur",
-        "chi_tiet": "Excalibur chọn Arthur làm vua."
+        "tac_pham": "Truyền thuyết Vua Arthur",
+        "chi_tiet": "Excalibur gắn với quyền trị vì hợp pháp và số phận của Arthur."
       },
       {
-        "tac_pham": "The Witcher",
-        "chi_tiet": "Gươm bạc và gươm thép chuyên biệt."
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Andúril, thanh kiếm được rèn lại của Aragorn, biểu trưng cho dòng vua trở về."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Thần kiếm chỉ anh hùng mới sử dụng được."
+        "tac_pham": "The Legend of Zelda",
+        "chi_tiet": "Master Sword chỉ người hùng đủ điều kiện mới nhấc được và dùng để chống lại cái ác."
+      },
+      {
+        "tac_pham": "Nhiều fantasy sử thi",
+        "chi_tiet": "Thần kiếm được phong ấn chờ anh hùng, biến việc rút kiếm thành dấu mốc mở đầu cuộc phiêu lưu."
       }
     ],
-    "bien_the": "Có thể là vũ khí thuần túy hoặc biểu tượng quyền lực thiêng liêng.",
+    "bien_the": "Có thể là kiếm thánh chọn vua, kiếm diệt quỷ, kiếm phong ấn tà thần hoặc kiếm song sinh. Một số bản ban sức mạnh, số khác chỉ kích hoạt khi người cầm giữ đúng lời thề.",
+    "lien_quan": [
+      "vuong-mien",
+      "chien-tranh",
+      "phong-an",
+      "anh-sang",
+      "loi-nguyen"
+    ],
     "tags": [
-      "guom",
-      "than_khi"
+      "guom_than",
+      "than_kiem",
+      "excalibur",
+      "vu_khi"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Excalibur)",
+      "TV Tropes (Legendary Weapon)",
+      "Arthurian legend",
+      "The Legend of Zelda"
+    ]
   },
   {
     "id": "dua-phep",
     "ten": "Đũa Phép",
     "ten_khac": [
       "Magic Wand",
-      "Wand"
+      "Wand",
+      "Đũa Thần"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 135,
@@ -14908,45 +14978,80 @@
     "the_loai": [
       "fantasy"
     ],
+    "pham_vi": "Vật dẫn cầm tay dùng để tập trung, khuếch đại hoặc định hướng phép thuật. Không bao gồm mọi vũ khí phép nói chung như trượng chiến hoặc pháp khí không có vai trò dẫn phép theo kiểu đũa.",
     "mo_ta": "Vật dẫn dùng để tập trung và thi triển phép thuật. Thường được chọn bởi pháp sư hoặc có ý chí riêng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đũa phép là vật dẫn nhỏ nhưng mang tính biểu tượng rất lớn trong fantasy. Nó không nhất thiết là nguồn sức mạnh, mà là nơi sức mạnh được gom lại, định hình và bắn ra. Nhờ đũa phép, một ý niệm mơ hồ như muốn tạo lửa hay mở khóa trở thành hành động phép thuật có hướng và có độ chính xác.\n\nHình ảnh chiếc đũa cũng tạo ra sự thân mật. Khác đại kiếm hay áo giáp, đũa phép nhẹ, cá nhân và thường gắn bó lâu dài với người dùng. Nó giống như nhạc cụ của pháp sư: cùng một bản nhạc, người khác nhau sẽ tạo ra âm sắc khác nhau. Vì vậy đũa phép vừa là công cụ vừa là dấu hiệu bản sắc."
+      },
+      {
+        "tieu_de": "Cơ chế dẫn phép",
+        "noi_dung": "Đũa phép thường hoạt động như ống dẫn. Pháp sư cung cấp mana, ý chí và công thức; đũa giúp ổn định dòng năng lượng, giảm thất thoát và làm phép chính xác hơn. Ở một số thế giới, không có đũa vẫn dùng phép được nhưng kém ổn định. Ở thế giới khác, đũa là điều kiện gần như bắt buộc với ma thuật phức tạp.\n\nChất liệu làm đũa thường mang ý nghĩa. Gỗ, lõi, kim loại, tinh thể hay xương sinh vật đều có thể ảnh hưởng tới tính cách phép thuật. Một đũa hợp với chữa lành có thể tệ với hắc thuật. Sự tương thích giữa đũa và người dùng vì thế là chủ đề quen thuộc: đũa chọn chủ, hoặc chủ phải học cách lắng nghe đũa."
+      },
+      {
+        "tieu_de": "Quan hệ với người dùng",
+        "noi_dung": "Nhiều tác phẩm biến đũa phép thành vật có tính cách. Nó phản ứng với chủ nhân, từ chối kẻ lạ, hoặc phát huy sức mạnh khác nhau tùy người cầm. Điều này tạo ra quan hệ gần giống cộng tác hơn là sở hữu. Khi đũa bị gãy, mất hoặc đổi chủ, nhân vật không chỉ mất công cụ mà mất một phần cảm giác làm chủ phép thuật.\n\nĐũa phép cũng phản ánh tiến trình trưởng thành. Người mới học cần đũa để không làm phép nổ tung. Pháp sư trưởng thành có thể hiểu đũa như phần kéo dài của cơ thể. Ở mức cao, có người vượt qua nhu cầu dùng đũa, nhưng khoảnh khắc bỏ đũa thường mang ý nghĩa rất lớn: họ đã tự kiểm soát được sức mạnh."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Đũa phép có giới hạn rõ. Nó có thể bị gãy, bị cướp, bị khóa bởi chủ nhân cũ hoặc không tương thích với loại phép. Phụ thuộc quá nhiều vào đũa cũng là điểm yếu chiến thuật. Khi đũa rơi khỏi tay, pháp sư có thể mất lợi thế ngay lập tức. Vì vậy các câu chuyện hay thường cho thấy cả sức mạnh lẫn sự mong manh của vật dẫn.\n\nRanh giới với Sách Phép nằm ở chức năng. Sách phép chứa tri thức; đũa phép dẫn năng lượng. Một bên dạy cách làm, một bên giúp làm ra. Ranh giới với vũ khí ma thuật khác nằm ở hình thức và vai trò: đũa thường không dùng để đâm chém chính, mà để tập trung và thi triển phép."
+      }
+    ],
     "dac_diem": [
-      "Tập trung phép thuật",
-      "Có thể chọn chủ nhân",
-      "Mất đi thì yếu đi"
+      "Vật dẫn cầm tay giúp tập trung và định hướng phép thuật",
+      "Thường có sự tương thích riêng giữa đũa và người dùng",
+      "Có thể tăng độ chính xác, ổn định hoặc khuếch đại phép",
+      "Dễ trở thành điểm yếu khi bị mất, gãy hoặc bị cướp",
+      "Mang tính biểu tượng cao với hình ảnh pháp sư trong fantasy",
+      "Khác sách phép ở chức năng dẫn phép, không phải lưu tri thức"
     ],
     "vi_du": [
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Đũa phép chọn phù thủy và có lõi riêng."
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Đũa phép chọn phù thủy, có lõi và chất liệu riêng, ảnh hưởng rõ đến cách phép thuật được thi triển."
       },
       {
-        "tac_pham": "Cổ tích",
-        "chi_tiet": "Đũa thần biến điều ước thành hiện thực."
+        "tac_pham": "Cinderella / truyện cổ tích",
+        "chi_tiet": "Đũa thần của bà tiên đỡ đầu biến điều ước thành phép màu, tạo hình ảnh đũa phép kinh điển."
       },
       {
-        "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Pháp sư dùng trượng hoặc đũa để dẫn phép."
+        "tac_pham": "Cardcaptor Sakura (CLAMP)",
+        "chi_tiet": "Đũa phong ấn là công cụ tập trung sức mạnh ma thuật và nghi thức của Sakura."
+      },
+      {
+        "tac_pham": "Nhiều tác phẩm fantasy",
+        "chi_tiet": "Pháp sư dùng wand hoặc staff nhỏ để định hướng phép, phân biệt người thường và người biết phép."
       }
     ],
-    "bien_the": "Có thể là công cụ trung lập hoặc vật phẩm có ý chí.",
+    "bien_the": "Có thể là đũa gỗ, trượng ngắn, que tinh thể hoặc đũa nghi lễ. Một số đũa trung tính hoàn toàn, số khác có ý chí riêng hoặc gắn với truyền thừa.",
+    "lien_quan": [
+      "ma-thuat",
+      "phep-nguyen-to",
+      "ky-nang",
+      "sach-phep",
+      "phong-an"
+    ],
     "tags": [
       "dua_phep",
-      "phap_cu"
+      "wand",
+      "phap_cu",
+      "ma_thuat"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Wand)",
+      "TV Tropes (Magic Wand)",
+      "Harry Potter",
+      "Cardcaptor Sakura"
+    ]
   },
   {
     "id": "sach-phep",
     "ten": "Sách Phép",
     "ten_khac": [
       "Grimoire",
-      "Ma Thư"
+      "Ma Thư",
+      "Spellbook"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 136,
@@ -14955,45 +15060,80 @@
       "fantasy",
       "kinh_di"
     ],
+    "pham_vi": "Sách hoặc bản ghi chứa tri thức ma thuật, nghi lễ, thần chú, hợp đồng hoặc cấm thuật. Không dùng cho sách thường chỉ kể về phép thuật mà không có chức năng trong thế giới truyện.",
     "mo_ta": "Cuốn sách chứa tri thức phép thuật, thần chú hoặc bí mật nguy hiểm. Thường là di sản của pháp sư cổ đại.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Sách phép là nơi ma thuật được chép lại, nén lại và chờ người mở ra. Nó có thể là sách học trò của pháp sư tập sự, cũng có thể là ma thư khiến người đọc trả giá bằng lý trí. Giá trị của sách phép không nằm ở bìa da hay chữ mực, mà ở thứ nó cho phép tiếp cận: công thức gọi sức mạnh từ thế giới.\n\nMô-típ này hấp dẫn vì nó biến tri thức thành vật phẩm nguy hiểm. Một thanh kiếm nguy hiểm khi vung lên; một cuốn sách phép nguy hiểm ngay cả khi nằm yên. Chỉ cần đọc sai trang, nói sai câu, hoặc hiểu sai điều kiện, người đọc có thể tự mở ra thứ họ không đóng nổi."
+      },
+      {
+        "tieu_de": "Nội dung & chức năng",
+        "noi_dung": "Sách phép có thể chứa thần chú, vòng tròn triệu hồi, công thức thuốc, ký hiệu phong ấn, lịch thiên văn hoặc ghi chép thí nghiệm. Một số sách là giáo trình có hệ thống, số khác là nhật ký điên loạn của pháp sư thất bại. Mức độ nguy hiểm phụ thuộc vào thứ bên trong và người đọc nó.\n\nNgoài việc dạy phép, sách phép còn có thể là chìa khóa. Nó chứa mật khẩu mở di tích, tên thật của thực thể, hoặc cách phá một phong ấn. Vì vậy nhiều cuộc truy tìm kho báu thực chất là truy tìm một cuốn sách. Ai có sách, người đó có bản đồ của thứ vô hình."
+      },
+      {
+        "tieu_de": "Ý chí & nguyền rủa",
+        "noi_dung": "Trong fantasy và kinh dị, sách phép thường không hoàn toàn thụ động. Nó có thể tự lật trang, chọn chủ, thì thầm, hoặc cám dỗ người đọc đi sâu hơn. Một số cuốn sách bị nguyền: đọc đến đoạn cuối sẽ bị nhập, bị mất ký ức, hoặc bị ràng buộc với thực thể bên trong. Khi đó việc sở hữu sách phép giống như ký một hợp đồng chưa đọc hết.\n\nNgay cả sách không có ý chí cũng có thể nguy hiểm vì tri thức sai. Ghi chép của pháp sư cổ đại có thể thiếu một bước, dùng ngôn ngữ mơ hồ hoặc cố ý giấu điều kiện. Người đọc thiếu nền tảng sẽ trả giá thay cho tác giả. Sách phép vì thế là mô-típ về tri thức bị mất ngữ cảnh."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Sách phép khác Đũa Phép ở chức năng: sách lưu tri thức, đũa dẫn năng lượng. Nó cũng khác sách lịch sử phép thuật thông thường vì phải có khả năng tác động thực sự lên cốt truyện: dạy phép, mở nghi lễ, triệu hồi, phong ấn hoặc nguyền rủa.\n\nBiến thể gồm grimoire cá nhân, ma thư cổ, sách phép tự viết, sách triệu hồi và sách cấm. Có bản là kho tàng quý giá, có bản là bẫy trí tuệ. Điểm chung là khi mở sách, nhân vật không chỉ nhận thông tin; họ nhận một trách nhiệm hoặc một nguy cơ."
+      }
+    ],
     "dac_diem": [
-      "Chứa thần chú và nghi lễ",
-      "Có thể nguy hiểm nếu đọc sai",
-      "Thường có ý chí hoặc lời nguyền"
+      "Lưu giữ thần chú, nghi thức, ký hiệu hoặc tri thức ma thuật",
+      "Có thể là giáo trình, nhật ký, ma thư hoặc khóa mở phong ấn",
+      "Nguy hiểm khi đọc sai, thiếu điều kiện hoặc bị cám dỗ bởi nội dung",
+      "Có thể có ý chí riêng, nguyền rủa hoặc cơ chế chọn chủ",
+      "Biến tri thức thành vật phẩm tranh đoạt trong cốt truyện",
+      "Khác đũa phép ở chỗ lưu tri thức thay vì dẫn năng lượng"
     ],
     "vi_du": [
       {
-        "tac_pham": "Necronomicon (Lovecraft)",
-        "chi_tiet": "Ma thư chứa tri thức khiến người đọc phát điên."
+        "tac_pham": "H.P. Lovecraft (Cthulhu Mythos)",
+        "chi_tiet": "Necronomicon là ma thư biểu tượng, chứa tri thức cấm khiến người đọc đối mặt điều không nên biết."
+      },
+      {
+        "tac_pham": "The Evil Dead",
+        "chi_tiet": "Necronomicon Ex-Mortis là sách phép nguyền rủa, mở ra lực lượng quỷ dữ khi bị đọc."
+      },
+      {
+        "tac_pham": "Black Clover (Yūki Tabata)",
+        "chi_tiet": "Grimoire xuất hiện cùng pháp sư và quyết định phạm vi phép thuật họ có thể phát triển."
       },
       {
         "tac_pham": "Nhiều fantasy",
-        "chi_tiet": "Grimoire của pháp sư cổ đại chứa phép mạnh."
-      },
-      {
-        "tac_pham": "Anime",
-        "chi_tiet": "Sách phép tự chọn chủ nhân."
+        "chi_tiet": "Sách phép của pháp sư cổ đại trở thành mục tiêu săn tìm vì chứa công thức bị thất truyền."
       }
     ],
-    "bien_the": "Có thể là kho tàng tri thức hoặc cái bẫy chết người.",
+    "bien_the": "Có thể là grimoire học thuật, sách triệu hồi, ma thư cấm, sách gia phả ma thuật hoặc sách tự viết dần khi chủ nhân lớn mạnh. Một số bản trung tính, số khác có ý chí hoặc nguyền.",
+    "lien_quan": [
+      "ma-thuat",
+      "phep-cam",
+      "tu-linh-thuat",
+      "dua-phep",
+      "loi-nguyen"
+    ],
     "tags": [
       "sach_phep",
-      "grimoire"
+      "grimoire",
+      "ma_thu",
+      "tri_thuc"
     ],
     "nguon": [
-      "Wikipedia",
-      "TV Tropes"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Grimoire)",
+      "TV Tropes (Tome of Eldritch Lore)",
+      "Cthulhu Mythos",
+      "The Evil Dead"
+    ]
   },
   {
     "id": "da-hien-triet",
     "ten": "Đá Hiền Triết",
     "ten_khac": [
       "Philosopher's Stone",
-      "Đá Trường Sinh"
+      "Đá Giả Kim",
+      "Sorcerer's Stone"
     ],
     "loai": "vat_pham",
     "so_toan_cuc": 137,
@@ -15002,37 +15142,72 @@
       "fantasy",
       "than_thoai"
     ],
+    "pham_vi": "Cổ vật giả kim huyền thoại gắn với biến đổi vật chất, tạo vàng, trường sinh hoặc hoàn thiện tri thức. Không dùng cho mọi viên đá phép thuật chung chung không có chủ đề giả kim/chuyển hóa.",
     "mo_ta": "Cổ vật huyền thoại có khả năng chuyển kim loại thành vàng và tạo thuốc trường sinh. Mục tiêu của giả kim thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đá Hiền Triết là đỉnh cao trong tưởng tượng giả kim: một vật chất hoặc cổ vật có thể hoàn thiện những gì chưa hoàn thiện. Trong truyền thuyết, nó có thể biến kim loại thường thành vàng và tạo ra thuốc trường sinh. Trong hư cấu hiện đại, nó còn là biểu tượng của tri thức tối thượng, thứ khiến con người tưởng như chạm tới bí mật cuối cùng của vật chất và sự sống.\n\nSức hấp dẫn của Đá Hiền Triết nằm ở lời hứa vừa vật chất vừa tinh thần. Nó hứa sự giàu có, sự sống dài, và cả sự hiểu biết. Nhưng đúng vì lời hứa quá trọn vẹn, nó luôn kéo theo câu hỏi: muốn có nó thì phải đánh đổi gì? Đá Hiền Triết vì thế vừa là giấc mơ vừa là phép thử."
+      },
+      {
+        "tieu_de": "Giả kim & biểu tượng",
+        "noi_dung": "Trong bối cảnh giả kim, Đá Hiền Triết không chỉ là máy tạo vàng. Nó đại diện cho sự hoàn thiện, bước chuyển từ thấp lên cao, từ thô sang tinh. Vàng ở đây vừa là kim loại vừa là biểu tượng của sự tinh luyện. Thuốc trường sinh cũng vậy: nó không chỉ là sống lâu, mà là vượt qua giới hạn mục rữa của con người.\n\nKhi đưa vào truyện, tác giả có thể giữ lớp biểu tượng này hoặc biến nó thành vật phẩm cụ thể. Có bản là viên đá đỏ, có bản là chất lỏng, có bản là công thức. Dù hình thức nào, nó vẫn là mục tiêu của những người tin rằng thế giới có thể được viết lại bằng tri thức đúng."
+      },
+      {
+        "tieu_de": "Cái giá & nguy hiểm",
+        "noi_dung": "Nhiều phiên bản hiện đại làm tối mô-típ này bằng cách hỏi nguyên liệu của Đá Hiền Triết là gì. Nếu nó có thể tạo sự sống và vàng, liệu nó có được tạo từ sinh mạng không? Fullmetal Alchemist là ví dụ nổi bật khi gắn đá giả kim với cái giá đạo đức khủng khiếp. Nhờ đó, vật phẩm không còn là phần thưởng đơn thuần mà thành bằng chứng của tội lỗi.\n\nNgay cả phiên bản nhẹ hơn, Đá Hiền Triết vẫn nguy hiểm vì nó phá cân bằng. Ai có nó sẽ có tiền, quyền, tuổi thọ và sức hấp dẫn chính trị. Nó có thể làm sụp kinh tế, tạo chiến tranh hoặc biến một người thành mục tiêu của mọi phe phái. Một vật phẩm quá hoàn hảo sẽ làm lộ sự không hoàn hảo của xã hội."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của Đá Hiền Triết gồm đá tạo vàng, thuốc trường sinh, chất xúc tác phép thuật cực mạnh hoặc lõi năng lượng giả kim. Có bản là thành quả của trí tuệ, có bản là vật cấm tạo từ sinh mạng. Cũng có tác phẩm dùng nó như tên gọi ẩn dụ cho kiến thức hoàn thiện.\n\nRanh giới với các vật phẩm trường sinh khác nằm ở nguồn gốc giả kim và khả năng chuyển hóa. Thuốc trường sinh chỉ kéo dài sự sống; Đá Hiền Triết thường mang thêm ý niệm biến đổi vật chất và hoàn thiện. Khi một cổ vật vừa hứa vàng vừa hứa sự sống vĩnh cửu trong khung giả kim, đó chính là Đá Hiền Triết."
+      }
+    ],
     "dac_diem": [
-      "Chuyển kim loại thành vàng",
-      "Tạo thuốc trường sinh",
-      "Thường bị tranh đoạt"
+      "Cổ vật giả kim gắn với chuyển hóa vật chất và trường sinh",
+      "Mang biểu tượng hoàn thiện tri thức lẫn dục vọng con người",
+      "Có thể tạo vàng, thuốc trường sinh hoặc năng lượng vượt quy luật thường",
+      "Thường trở thành mục tiêu truy tìm của giả kim sư và thế lực quyền lực",
+      "Dễ kéo theo tranh đoạt, tham lam và câu hỏi đạo đức về cái giá",
+      "Khác vật phẩm trường sinh thuần túy ở chủ đề giả kim/chuyển hóa"
     ],
     "vi_du": [
       {
-        "tac_pham": "Giả kim thuật",
-        "chi_tiet": "Đá Hiền Triết là thành tựu tối cao của giả kim."
+        "tac_pham": "Truyền thuyết giả kim châu Âu",
+        "chi_tiet": "Đá Hiền Triết là mục tiêu tối thượng của giả kim thuật, gắn với phép chuyển kim loại và thuốc trường sinh."
       },
       {
-        "tac_pham": "Harry Potter",
-        "chi_tiet": "Đá Hiền Triết tạo vàng và thuốc trường sinh."
+        "tac_pham": "Harry Potter and the Philosopher's Stone (J.K. Rowling)",
+        "chi_tiet": "Đá do Nicolas Flamel tạo ra có thể tạo vàng và thuốc trường sinh, trở thành mục tiêu bị săn lùng."
       },
       {
-        "tac_pham": "Fullmetal Alchemist",
-        "chi_tiet": "Viên đá hiền triết tạo từ sinh mạng."
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "Đá giả kim khuếch đại giả kim thuật nhưng được hé lộ là có thể được tạo từ sinh mạng con người."
+      },
+      {
+        "tac_pham": "The Alchemist (Paulo Coelho)",
+        "chi_tiet": "Đá Hiền Triết xuất hiện như biểu tượng của hành trình đạt tới tri thức và ý nghĩa."
       }
     ],
-    "bien_the": "Có thể là món quà của khoa học hoặc kết quả của tội ác.",
+    "bien_the": "Có thể là viên đá, chất lỏng, tinh thể hoặc công thức. Một số bản thiên thần thoại chữa lành, số khác gắn với hiến tế và cấm thuật giả kim.",
+    "lien_quan": [
+      "bat-tu",
+      "tu-luyen",
+      "di-vat-nguyen-rua",
+      "ma-thuat",
+      "sach-phep"
+    ],
     "tags": [
       "da_hien_triet",
-      "gia_kim"
+      "gia_kim",
+      "truong_sinh",
+      "chuyen_hoa"
     ],
     "nguon": [
-      "Wikipedia"
-    ],
-    "bai_viet": [],
-    "lien_quan": [],
-    "pham_vi": ""
+      "Wikipedia (Philosopher's stone)",
+      "TV Tropes (Philosopher's Stone)",
+      "Harry Potter",
+      "Fullmetal Alchemist"
+    ]
   },
   {
     "id": "bua-ho-menh",

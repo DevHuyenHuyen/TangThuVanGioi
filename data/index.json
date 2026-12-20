@@ -2949,10 +2949,12 @@
     "ma_ho_so": "№133VP1",
     "tags": [
       "chen_thanh",
-      "co_vat"
+      "holy_grail",
+      "thanh_tich",
+      "uoc_nguyen"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "guom-than",
@@ -2962,11 +2964,13 @@
     "so_trong_nhom": 2,
     "ma_ho_so": "№134VP2",
     "tags": [
-      "guom",
-      "than_khi"
+      "guom_than",
+      "than_kiem",
+      "excalibur",
+      "vu_khi"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "dua-phep",
@@ -2977,10 +2981,12 @@
     "ma_ho_so": "№135VP3",
     "tags": [
       "dua_phep",
-      "phap_cu"
+      "wand",
+      "phap_cu",
+      "ma_thuat"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "sach-phep",
@@ -2991,10 +2997,12 @@
     "ma_ho_so": "№136VP4",
     "tags": [
       "sach_phep",
-      "grimoire"
+      "grimoire",
+      "ma_thu",
+      "tri_thuc"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "da-hien-triet",
@@ -3005,10 +3013,12 @@
     "ma_ho_so": "№137VP5",
     "tags": [
       "da_hien_triet",
-      "gia_kim"
+      "gia_kim",
+      "truong_sinh",
+      "chuyen_hoa"
     ],
-    "so_vi_du": 3,
-    "so_muc": 0
+    "so_vi_du": 4,
+    "so_muc": 4
   },
   {
     "id": "bua-ho-menh",
