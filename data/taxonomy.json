@@ -112,5 +112,19 @@
       "Công dụng & điều kiện",
       "Cái giá & lời nguyền"
     ]
+  },
+  "dia_canh": {
+    "label": "Địa cảnh",
+    "plural": "địa cảnh & không gian",
+    "accent": "#7fae8a",
+    "glyph": "09",
+    "code": "DC",
+    "desc": "Hầm ngục, mê cung, bí cảnh, rừng cấm và những không gian mô-típ nơi câu chuyện vận hành.",
+    "order": 9,
+    "sections": [
+      "Đặc điểm & cấu trúc",
+      "Luật lệ & nguy hiểm",
+      "Vai trò trong truyện"
+    ]
   }
 }

@@ -27,6 +27,7 @@ SLUG_BY_TYPE = {
     "he_thong": "he-thong",
     "nang_luc": "nang-luc",
     "vat_pham": "vat-pham",
+    "dia_canh": "dia-canh",
 }
 
 

@@ -3260,5 +3260,213 @@
     ],
     "so_vi_du": 4,
     "so_muc": 4
+  },
+  {
+    "id": "ham-nguc",
+    "ten": "Hầm Ngục",
+    "loai": "dia_canh",
+    "so_toan_cuc": 200,
+    "so_trong_nhom": 1,
+    "ma_ho_so": "№200DC1",
+    "tags": [
+      "ham_nguc",
+      "dungeon",
+      "dia_canh",
+      "tham_hiem"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "me-cung",
+    "ten": "Mê Cung",
+    "loai": "dia_canh",
+    "so_toan_cuc": 201,
+    "so_trong_nhom": 2,
+    "ma_ho_so": "№201DC2",
+    "tags": [
+      "me_cung",
+      "labyrinth",
+      "maze",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thap-thu-luyen",
+    "ten": "Tháp Thử Luyện",
+    "loai": "dia_canh",
+    "so_toan_cuc": 202,
+    "so_trong_nhom": 3,
+    "ma_ho_so": "№202DC3",
+    "tags": [
+      "thap",
+      "tower",
+      "thu_luyen",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "bi-canh",
+    "ten": "Bí Cảnh",
+    "loai": "dia_canh",
+    "so_toan_cuc": 203,
+    "so_trong_nhom": 4,
+    "ma_ho_so": "№203DC4",
+    "tags": [
+      "bi_canh",
+      "secret_realm",
+      "dia_canh",
+      "co_duyen"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "rung-cam",
+    "ten": "Rừng Cấm",
+    "loai": "dia_canh",
+    "so_toan_cuc": 204,
+    "so_trong_nhom": 5,
+    "ma_ho_so": "№204DC5",
+    "tags": [
+      "rung_cam",
+      "forest",
+      "dia_canh",
+      "cam_dia"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dao-bay",
+    "ten": "Đảo Bay",
+    "loai": "dia_canh",
+    "so_toan_cuc": 205,
+    "so_trong_nhom": 6,
+    "ma_ho_so": "№205DC6",
+    "tags": [
+      "dao_bay",
+      "floating_island",
+      "sky",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "vung-dat-chet",
+    "ten": "Vùng Đất Chết",
+    "loai": "dia_canh",
+    "so_toan_cuc": 206,
+    "so_trong_nhom": 7,
+    "ma_ho_so": "№206DC7",
+    "tags": [
+      "vung_dat_chet",
+      "wasteland",
+      "dia_canh",
+      "hau_tan_the"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "di-tich-co-dai-dia-canh",
+    "ten": "Di Tích Cổ Thành",
+    "loai": "dia_canh",
+    "so_toan_cuc": 207,
+    "so_trong_nhom": 8,
+    "ma_ho_so": "№207DC8",
+    "tags": [
+      "di_tich",
+      "ruins",
+      "co_thanh",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thanh-pho-ngam",
+    "ten": "Thành Phố Ngầm",
+    "loai": "dia_canh",
+    "so_toan_cuc": 208,
+    "so_trong_nhom": 9,
+    "ma_ho_so": "№208DC9",
+    "tags": [
+      "thanh_pho_ngam",
+      "underground",
+      "dia_canh",
+      "do_thi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "thanh-pho-chim",
+    "ten": "Thành Phố Chìm",
+    "loai": "dia_canh",
+    "so_toan_cuc": 209,
+    "so_trong_nhom": 10,
+    "ma_ho_so": "№209DC10",
+    "tags": [
+      "thanh_pho_chim",
+      "sunken_city",
+      "atlantis",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "hoc-vien-ma-phap",
+    "ten": "Học Viện Ma Pháp",
+    "loai": "dia_canh",
+    "so_toan_cuc": 210,
+    "so_trong_nhom": 11,
+    "ma_ho_so": "№210DC11",
+    "tags": [
+      "hoc_vien",
+      "magic_academy",
+      "dia_canh",
+      "truong_hoc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dau-truong-co",
+    "ten": "Đấu Trường Cổ",
+    "loai": "dia_canh",
+    "so_toan_cuc": 211,
+    "so_trong_nhom": 12,
+    "ma_ho_so": "№211DC12",
+    "tags": [
+      "dau_truong",
+      "arena",
+      "colosseum",
+      "dia_canh"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "dao-hoang",
+    "ten": "Đảo Hoang",
+    "loai": "dia_canh",
+    "so_toan_cuc": 212,
+    "so_trong_nhom": 13,
+    "ma_ho_so": "№212DC13",
+    "tags": [
+      "dao_hoang",
+      "deserted_island",
+      "dia_canh",
+      "sinh_ton"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
   }
 ]

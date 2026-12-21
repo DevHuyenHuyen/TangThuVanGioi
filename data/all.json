@@ -16444,5 +16444,861 @@
       "The Monkey's Paw",
       "Jujutsu Kaisen"
     ]
+  },
+  {
+    "id": "ham-nguc",
+    "ten": "Hầm Ngục",
+    "ten_khac": [
+      "Dungeon",
+      "Mê Cung Ngầm",
+      "Ngục Tối"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 200,
+    "so_trong_nhom": 1,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Không gian ngầm hoặc cấu trúc khép kín nhiều tầng, có quái vật, bẫy, kho báu và luật vận hành riêng. Trọng tâm là nơi chốn để thám hiểm/chinh phục; khác Hầm Ngục Xuất Hiện (hiện tượng/sự kiện bùng nổ dungeon).",
+    "mo_ta": "Không gian ngầm hoặc công trình khép kín nhiều tầng, nơi quái vật, bẫy và kho báu cùng tồn tại. Hầm ngục là địa cảnh thử thách quen thuộc trong fantasy, game và litRPG.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Cấu trúc nhiều tầng/khu vực với độ nguy hiểm tăng dần",
+      "Có quái vật, bẫy, cạm bẫy hoặc cơ quan canh giữ",
+      "Thường chứa kho báu, tài nguyên hoặc boss cuối",
+      "Có luật vào ra, hồi sinh hoặc đóng mở riêng",
+      "Khuyến khích thám hiểm, lập đội và quản lý rủi ro",
+      "Khác Hầm Ngục Xuất Hiện ở chỗ là nơi chốn, không phải sự kiện"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Dungeon crawl là cấu trúc phiêu lưu kinh điển: đi sâu vào ngục tối, vượt bẫy và đánh quái để lấy báu vật."
+      },
+      {
+        "tac_pham": "The Legend of Zelda",
+        "chi_tiet": "Các dungeon là mê cung có khóa, câu đố, quái và boss, mỗi nơi thử một kỹ năng của người chơi."
+      },
+      {
+        "tac_pham": "Solo Leveling (Chugong)",
+        "chi_tiet": "Dungeon là không gian độc lập có boss và phần thưởng, gắn với hệ thống thợ săn."
+      },
+      {
+        "tac_pham": "Dark Souls (FromSoftware)",
+        "chi_tiet": "Các khu vực ngầm như Catacombs hay Depths vận hành như hầm ngục đầy bẫy, quái và lối tắt hiểm hóc."
+      }
+    ],
+    "bien_the": "Có thể là ngục tối cổ, mỏ bỏ hoang, hang động tự nhiên, dungeon do hệ thống tạo ra hoặc mê cung ngầm nhiều tầng. Một số hầm ngục có boss canh cửa, số khác vận hành như hệ sinh thái khép kín.",
+    "lien_quan": [
+      "ham-nguc-xuat-hien",
+      "di-vat-co-dai",
+      "di-tich-co-dai-dia-canh",
+      "cua-hang-he-thong",
+      "nhiem-vu"
+    ],
+    "tags": [
+      "ham_nguc",
+      "dungeon",
+      "dia_canh",
+      "tham_hiem"
+    ],
+    "nguon": [
+      "TV Tropes (Dungeon Crawling)",
+      "Dungeons & Dragons",
+      "The Legend of Zelda",
+      "Solo Leveling"
+    ]
+  },
+  {
+    "id": "me-cung",
+    "ten": "Mê Cung",
+    "ten_khac": [
+      "Labyrinth",
+      "Maze",
+      "Mê Lộ"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 201,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "pham_vi": "Không gian đường đi rối rắm được thiết kế có chủ đích để làm lạc, thử thách hoặc giam giữ. Không dùng cho mọi nơi rộng lớn khó đi; trọng tâm là cấu trúc mê lộ và quy tắc tìm đường.",
+    "mo_ta": "Không gian với lối đi ngoắt ngoéo, bẫy định hướng và điểm mù, được tạo ra để thử trí, nhốt kẻ xâm nhập hoặc che giấu bí mật. Mê cung là địa cảnh của sự lạc lối và giải đố.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Cấu trúc đường đi rối, đánh lừa cảm giác phương hướng",
+      "Có thể thay đổi hình dạng, dịch chuyển hoặc tự tái sắp xếp",
+      "Thường gắn với thử thách trí tuệ, nghi lễ hoặc phong ấn",
+      "Ẩn chứa quái vật, bẫy hoặc phần thưởng ở trung tâm",
+      "Cần bản đồ, dấu hiệu hoặc quy tắc riêng để vượt qua",
+      "Khác hầm ngục ở chỗ trọng tâm là mê lộ/giải đố, không chỉ chiến đấu"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Mê cung Labyrinth của Daedalus giam Minotaur, là hình mẫu kinh điển của mê cung thần thoại."
+      },
+      {
+        "tac_pham": "Harry Potter and the Goblet of Fire (J.K. Rowling)",
+        "chi_tiet": "Mê cung trong nhiệm vụ Tam Pháp Thuật tự dịch chuyển và đe dọa thí sinh."
+      },
+      {
+        "tac_pham": "The Maze Runner (James Dashner)",
+        "chi_tiet": "Mê cung khổng lồ thay đổi mỗi đêm, vừa là nhà tù vừa là bài kiểm tra sinh tồn."
+      },
+      {
+        "tac_pham": "Labyrinth (1986)",
+        "chi_tiet": "Mê cung của Goblin King là không gian kỳ ảo đầy quy tắc lừa đảo và thử thách cá nhân."
+      }
+    ],
+    "bien_the": "Có thể là mê cung đá cổ, mê cung cây, mê cung gương, mê cung sống tự thay đổi hoặc mê cung tinh thần. Một số có quái vật ở trung tâm, số khác chỉ thử người đi qua.",
+    "lien_quan": [
+      "ham-nguc",
+      "di-tich-co-dai-dia-canh",
+      "phong-an",
+      "dinh-menh",
+      "nhiem-vu"
+    ],
+    "tags": [
+      "me_cung",
+      "labyrinth",
+      "maze",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (The Maze)",
+      "Greek mythology (Labyrinth)",
+      "Harry Potter",
+      "The Maze Runner"
+    ]
+  },
+  {
+    "id": "thap-thu-luyen",
+    "ten": "Tháp Thử Luyện",
+    "ten_khac": [
+      "Tower Trial",
+      "Tháp Thí Luyện",
+      "Tower of Trials"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 202,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "litrpg",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Công trình nhiều tầng nơi mỗi tầng là thử thách tăng dần về sức mạnh, trí tuệ hoặc ý chí. Trọng tâm là cấu trúc leo tháp và luật vượt tầng; không dùng cho tòa tháp thông thường.",
+    "mo_ta": "Công trình dựng đứng chia thành nhiều tầng thử thách, nơi người leo tháp phải trả giá để đổi lấy sức mạnh, phần thưởng hoặc sự thật. Tháp thử luyện là địa cảnh tiến cấp điển hình của fantasy và litRPG.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Phân tầng rõ ràng, độ khó tăng theo độ cao",
+      "Mỗi tầng có thử thách, luật hoặc phần thưởng riêng",
+      "Thường gắn với xếp hạng, phần thưởng và quyền vào tầng cao",
+      "Có thể do hệ thống, thần linh hoặc nền văn minh cổ tạo ra",
+      "Khuyến khích cạnh tranh, liên minh tạm thời và leo hạng",
+      "Khác hầm ngục ở cấu trúc đi lên và tính thử thách tuyến tính hơn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tower of God (SIU)",
+        "chi_tiet": "Tháp là toàn bộ thế giới thử thách, nơi leo tầng đồng nghĩa đổi lấy quyền lực, ước muốn và sự thật."
+      },
+      {
+        "tac_pham": "Sword Art Online: Aincrad (Reki Kawahara)",
+        "chi_tiet": "Aincrad là tòa tháp 100 tầng phải chinh phục từng tầng để thoát khỏi trò chơi tử thần."
+      },
+      {
+        "tac_pham": "DanMachi (Fujino Ōmori)",
+        "chi_tiet": "Dungeon Orario có cấu trúc tầng sâu với độ nguy hiểm tăng dần, vận hành như tháp thử thách đi xuống."
+      },
+      {
+        "tac_pham": "Nhiều web novel/litRPG",
+        "chi_tiet": "Tháp thử luyện dùng để phân bậc người chơi, phát thưởng và mở khóa sức mạnh theo tầng."
+      }
+    ],
+    "bien_the": "Có thể là tháp thần, tháp hệ thống, tháp ma thuật, hoặc tháp đi xuống dưới đất. Một số cho rút lui giữa tầng, số khác khóa người chơi đến khi vượt ải.",
+    "lien_quan": [
+      "ham-nguc",
+      "he-thong-cap-do",
+      "nhiem-vu",
+      "he-thong-giang-lam",
+      "ky-nang"
+    ],
+    "tags": [
+      "thap",
+      "tower",
+      "thu_luyen",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (Tower of Babel)",
+      "Tower of God",
+      "Sword Art Online",
+      "DanMachi"
+    ]
+  },
+  {
+    "id": "bi-canh",
+    "ten": "Bí Cảnh",
+    "ten_khac": [
+      "Secret Realm",
+      "Tiểu Thế Giới",
+      "Mystic Realm"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 203,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy"
+    ],
+    "pham_vi": "Không gian ẩn hoặc cách ly khỏi thế giới chính, mở ra theo điều kiện và có luật riêng. Trọng tâm là địa cảnh/cửa vào cơ duyên; khác Cổng Không Gian hay Khe Nứt Không Gian (hiện tượng) ở chỗ đây là nơi chốn có cấu trúc.",
+    "mo_ta": "Không gian bí mật tách khỏi thế giới chính, thường ẩn trong di tích, trận pháp hoặc khe giới. Bí cảnh là nơi chứa cơ duyên, di bảo và hiểm nguy dành cho người đủ điều kiện bước vào.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Bị ẩn hoặc cách ly, chỉ mở theo thời điểm, chìa khóa hay điều kiện",
+      "Có luật tự nhiên/linh khí khác với thế giới bên ngoài",
+      "Thường chứa bảo vật, truyền thừa, linh dược hoặc di tích",
+      "Thời gian hoặc không gian bên trong có thể lệch với bên ngoài",
+      "Thu hút tranh đoạt vì tài nguyên hiếm và cơ duyên lớn",
+      "Khác cổng/khe không gian ở chỗ là địa cảnh có cấu trúc bên trong"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Tu tiên/huyền huyễn (mô-típ phổ biến)",
+        "chi_tiet": "Bí cảnh mở ra theo chu kỳ, các môn phái phái đệ tử vào tranh cơ duyên và di bảo."
+      },
+      {
+        "tac_pham": "Harry Potter and the Chamber of Secrets (J.K. Rowling)",
+        "chi_tiet": "Phòng chứa bí mật là không gian ẩn trong Hogwarts, chỉ mở với điều kiện đặc biệt."
+      },
+      {
+        "tac_pham": "The Legend of Zelda: Breath of the Wild",
+        "chi_tiet": "Các shrine ẩn hoạt động như không gian thử thách tách khỏi thế giới lớn."
+      },
+      {
+        "tac_pham": "Made in Abyss (Akihito Tsukushi)",
+        "chi_tiet": "Abyss là không gian biệt lập có tầng lớp, sinh thái và luật riêng, vừa là cơ duyên vừa là hiểm địa."
+      }
+    ],
+    "bien_the": "Có thể là động phủ, tiểu thế giới, di tích phong ấn, không gian túi mở ra theo mùa, hoặc bí cảnh do cường giả tạo ra. Một số cho vào tự do, số khác giới hạn tu vi hoặc số người.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "di-tich-co-dai-dia-canh",
+      "phong-an",
+      "ma-thuat",
+      "di-vat-co-dai"
+    ],
+    "tags": [
+      "bi_canh",
+      "secret_realm",
+      "dia_canh",
+      "co_duyen"
+    ],
+    "nguon": [
+      "TV Tropes (Hidden Elf Village)",
+      "Xianxia cultivation fiction",
+      "The Legend of Zelda",
+      "Made in Abyss"
+    ]
+  },
+  {
+    "id": "rung-cam",
+    "ten": "Rừng Cấm",
+    "ten_khac": [
+      "Forbidden Forest",
+      "Cấm Lâm",
+      "Enchanted Forest"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 204,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "pham_vi": "Khu rừng mang tính cấm kỵ hoặc nguy hiểm cao, có sinh vật, quy luật hoặc lời nguyền riêng. Không dùng cho rừng thông thường; trọng tâm là ranh giới cấm và hiểm họa mô-típ.",
+    "mo_ta": "Khu rừng bị luật lệ, mê tín hoặc nguy hiểm thật sự biến thành nơi cấm. Rừng cấm là địa cảnh ranh giới, nơi người lạc bước đối mặt quái vật, phép lạ và những thứ không thuộc về thế giới thường.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Có ranh giới rõ với khu dân cư, thường gắn lệnh cấm hoặc mê tín",
+      "Sinh thái dị thường: quái vật, linh thể, thực vật nguy hiểm",
+      "Dễ làm lạc hướng, che giấu lối đi và bóp méo cảm giác thời gian",
+      "Thường giữ bí mật cổ xưa, di tích hoặc sinh vật bị lãng quên",
+      "Đóng vai trò thử thách, nơi trốn chạy hoặc cấm địa của thế lực",
+      "Khác vùng đất chết ở chỗ vẫn có sự sống nhưng hoang dã và nguy hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Forbidden Forest cạnh Hogwarts là khu rừng cấm với nhân mã, nhện khổng lồ và sinh vật nguy hiểm."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Mirkwood và Fangorn là những khu rừng cổ có ý chí, nguy hiểm và luật riêng với người lữ hành."
+      },
+      {
+        "tac_pham": "Princess Mononoke (Hayao Miyazaki)",
+        "chi_tiet": "Khu rừng của Thần Rừng là không gian linh thiêng, vừa nuôi sống vừa trừng phạt kẻ xâm phạm."
+      },
+      {
+        "tac_pham": "Truyện cổ tích châu Âu",
+        "chi_tiet": "Khu rừng tối là nơi nhân vật lạc vào phép thuật, gặp quái vật và bước qua thử thách biến đổi."
+      }
+    ],
+    "bien_the": "Có thể là rừng linh, rừng độc, rừng ma, rừng nguyên sinh bị nguyền, hoặc rừng do thần linh bảo hộ. Một số cấm người ngoài, số khác chỉ nguy hiểm với kẻ không tôn trọng luật rừng.",
+    "lien_quan": [
+      "linh-hon",
+      "loi-nguyen",
+      "elf",
+      "quy",
+      "ky-lan"
+    ],
+    "tags": [
+      "rung_cam",
+      "forest",
+      "dia_canh",
+      "cam_dia"
+    ],
+    "nguon": [
+      "TV Tropes (Enchanted Forest)",
+      "TV Tropes (Forbidden Zone)",
+      "Harry Potter",
+      "The Lord of the Rings"
+    ]
+  },
+  {
+    "id": "dao-bay",
+    "ten": "Đảo Bay",
+    "ten_khac": [
+      "Floating Island",
+      "Sky Island",
+      "Đảo Lơ Lửng"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 205,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "than_thoai"
+    ],
+    "pham_vi": "Khối đất, đảo hoặc quần thể địa hình lơ lửng trên không trung và có thể sinh sống/thám hiểm. Không dùng cho vật thể bay thông thường như tàu hay đá nhỏ; trọng tâm là địa cảnh nơi chốn.",
+    "mo_ta": "Vùng đất lơ lửng giữa bầu trời, tách khỏi mặt đất bởi phép thuật, công nghệ hoặc quy luật kỳ dị. Đảo bay là địa cảnh của sự cô lập, khám phá và nền văn minh trên cao.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Tách khỏi mặt đất, lơ lửng ổn định hoặc trôi theo quỹ đạo",
+      "Có thể hình thành do ma thuật, phản trọng lực, khoáng vật hoặc thần lực",
+      "Tạo lợi thế phòng thủ tự nhiên và sự cô lập địa lý",
+      "Thường gắn với nền văn minh hiếm, di tích hoặc sinh thái trên cao",
+      "Lối tiếp cận bị giới hạn: bay, cổng, dây leo, hoặc bão khí",
+      "Khác phi thuyền/công trình bay ở chỗ là địa hình/nơi sinh sống"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Laputa: Castle in the Sky (Hayao Miyazaki)",
+        "chi_tiet": "Laputa là đảo bay mang di tích nền văn minh cổ và công nghệ bị lãng quên."
+      },
+      {
+        "tac_pham": "Avatar (James Cameron)",
+        "chi_tiet": "Dãy núi Hallelujah lơ lửng tạo thành địa hình sống và chiến đấu đặc trưng của Pandora."
+      },
+      {
+        "tac_pham": "One Piece (Eiichiro Oda)",
+        "chi_tiet": "Skypiea là xã hội đảo trời tách biệt, có văn hóa và xung đột riêng trên biển mây."
+      },
+      {
+        "tac_pham": "The Legend of Zelda: Tears of the Kingdom",
+        "chi_tiet": "Các sky island tạo tầng địa hình mới cho thám hiểm, câu đố và di tích."
+      }
+    ],
+    "bien_the": "Có thể là đảo đá tự nhiên, lục địa trời, thành phố bay, hay mảnh đất bị nhổ khỏi mặt đất. Một số cố định, số khác trôi hoặc chỉ xuất hiện theo chu kỳ.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "di-tich-co-dai-dia-canh",
+      "chien-tranh",
+      "ma-thuat",
+      "isekai"
+    ],
+    "tags": [
+      "dao_bay",
+      "floating_island",
+      "sky",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (Floating Continent)",
+      "Laputa: Castle in the Sky",
+      "Avatar (2009)",
+      "One Piece"
+    ]
+  },
+  {
+    "id": "vung-dat-chet",
+    "ten": "Vùng Đất Chết",
+    "ten_khac": [
+      "Wasteland",
+      "Blighted Land",
+      "Hoang Địa"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 206,
+    "so_trong_nhom": 7,
+    "the_loai": [
+      "fantasy",
+      "mat_the",
+      "kinh_di"
+    ],
+    "pham_vi": "Vùng địa lý bị tàn phá hoặc ô uế đến mức sự sống suy kiệt, thường là hậu quả kéo dài của chiến tranh, ma thuật, lời nguyền hay thảm họa. Trọng tâm là địa cảnh; khác thảm họa/sự kiện gây ra nó.",
+    "mo_ta": "Dải đất bị tước mất sức sống, nơi đất đai, nước và không khí mang dấu vết của hủy diệt. Vùng đất chết là địa cảnh của hậu quả, thử thách sinh tồn và ký ức về thảm họa.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Môi trường suy kiệt: đất cằn, nước độc, bầu trời xám hoặc ma khí",
+      "Sinh vật biến dị, thưa thớt hoặc hoàn toàn vắng bóng",
+      "Thường là hậu quả của chiến tranh, nguyền rủa, ma thuật hoặc ô nhiễm",
+      "Tài nguyên hiếm nhưng có thể chứa di vật nguy hiểm",
+      "Tạo áp lực sinh tồn: lạc đường, thiếu nước, bão độc, phục kích",
+      "Khác sự kiện thảm họa ở chỗ là trạng thái địa cảnh còn tồn tại lâu dài"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Mordor và vùng Dead Marshes là đất chết bị quyền lực hắc ám bào mòn, gần như không còn sự sống."
+      },
+      {
+        "tac_pham": "Mad Max: Fury Road (2015)",
+        "chi_tiet": "Hoang mạc hậu tận thế là vùng đất chết nơi nước, nhiên liệu và sự sống đều khan hiếm."
+      },
+      {
+        "tac_pham": "Fallout (Bethesda)",
+        "chi_tiet": "Wasteland sau chiến tranh hạt nhân là địa cảnh hoang tàn đầy phóng xạ, biến dị và tàn tích."
+      },
+      {
+        "tac_pham": "Naussicaä of the Valley of the Wind (Hayao Miyazaki)",
+        "chi_tiet": "Vùng rừng độc và đất hoang cho thấy địa cảnh chết/ô nhiễm như hậu quả của văn minh cũ."
+      }
+    ],
+    "bien_the": "Có thể là hoang mạc phóng xạ, vùng ma khí, đất bị nguyền, chiến trường hóa đá hoặc biển tro. Một số vùng có thể hồi sinh, số khác là sẹo vĩnh viễn của thế giới.",
+    "lien_quan": [
+      "tham-hoa-hat-nhan",
+      "dai-hong-thuy",
+      "chien-tranh",
+      "quy",
+      "di-tich-co-dai-dia-canh"
+    ],
+    "tags": [
+      "vung_dat_chet",
+      "wasteland",
+      "dia_canh",
+      "hau_tan_the"
+    ],
+    "nguon": [
+      "TV Tropes (Wasteland)",
+      "TV Tropes (Polluted Wasteland)",
+      "The Lord of the Rings",
+      "Fallout"
+    ]
+  },
+  {
+    "id": "di-tich-co-dai-dia-canh",
+    "ten": "Di Tích Cổ Thành",
+    "ten_khac": [
+      "Ancient Ruins",
+      "Ruined City",
+      "Tàn Tích Cổ Đại"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 207,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "pham_vi": "Tàn tích kiến trúc của nền văn minh đã mất, tồn tại như một địa cảnh để khám phá. Trọng tâm là không gian/địa điểm (đường phố, đền, cung điện đổ nát); khác Di Vật Cổ Đại (№146VP14, vật phẩm) và khác hồ sơ văn minh (khái niệm/bối cảnh).",
+    "mo_ta": "Quần thể tàn tích của một nền văn minh từng hưng thịnh rồi biến mất. Di tích cổ thành là địa cảnh của bí mật, bẫy cũ và dấu vết lịch sử còn mắc kẹt trong đá.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Kiến trúc đổ nát nhưng còn dấu công nghệ/phép thuật của nền văn minh cũ",
+      "Ẩn bẫy, cơ quan, chữ khắc hoặc bản đồ dẫn sâu hơn vào di tích",
+      "Thường có quái vật trú ngụ, phong ấn yếu hoặc sinh thái mới hình thành",
+      "Là nơi tìm di vật, tri thức thất lạc hoặc manh mối lịch sử",
+      "Mang cảm giác vượt thời đại: người vào sau nhỏ bé trước quá khứ",
+      "Khác Di Vật Cổ Đại (vật phẩm) ở chỗ đây là nơi chốn để đi vào"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Legend of Zelda: Breath of the Wild",
+        "chi_tiet": "Tàn tích Sheikah và lâu đài đổ nát là địa cảnh khám phá gắn với nền văn minh cổ."
+      },
+      {
+        "tac_pham": "Tomb Raider / Indiana Jones",
+        "chi_tiet": "Các thành cổ và đền đổ là không gian thám hiểm với bẫy, cơ quan và bí mật lịch sử."
+      },
+      {
+        "tac_pham": "Shadow of the Colossus (Team Ico)",
+        "chi_tiet": "Vùng đất đổ nát khổng lồ kể câu chuyện của nền văn minh biến mất qua chính không gian."
+      },
+      {
+        "tac_pham": "Made in Abyss (Akihito Tsukushi)",
+        "chi_tiet": "Tàn tích trong Abyss cho thấy dấu vết của những tầng văn minh và chuyến thám hiểm trước."
+      }
+    ],
+    "bien_the": "Có thể là thành phố bỏ hoang, đền cổ, cung điện sụp, pháo đài đổ, hay khu công nghiệp-công nghệ bị bỏ lại. Một số còn hoạt động bằng cơ quan cổ, số khác chỉ là vỏ rỗng.",
+    "lien_quan": [
+      "di-vat-co-dai",
+      "ham-nguc",
+      "me-cung",
+      "bi-canh",
+      "an-phong-an"
+    ],
+    "tags": [
+      "di_tich",
+      "ruins",
+      "co_thanh",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (Ruins for Ruins' Sake)",
+      "TV Tropes (Advanced Ancient Acropolis)",
+      "The Legend of Zelda",
+      "Tomb Raider"
+    ]
+  },
+  {
+    "id": "thanh-pho-ngam",
+    "ten": "Thành Phố Ngầm",
+    "ten_khac": [
+      "Underground City",
+      "Đô Thị Ngầm",
+      "Subterranean City"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 208,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "than_thoai"
+    ],
+    "pham_vi": "Khu cư trú hoặc đô thị nằm dưới lòng đất, có cấu trúc không gian và chức năng xã hội riêng. Trọng tâm là địa cảnh; khác Người Lùn (chủng tộc) dù thường liên quan, và khác hầm ngục tự nhiên.",
+    "mo_ta": "Đô thị ẩn dưới mặt đất, nơi ánh sáng, không khí và nhịp sống tuân theo luật khác với bề mặt. Thành phố ngầm là địa cảnh của sự ẩn mình, khai khoáng và những xã hội tách biệt.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Nằm sâu dưới đất với hệ thống hang, đường hầm và đại sảnh",
+      "Có nguồn sáng, lương thực và nước riêng (nấm, khoáng, ma thạch, lò địa nhiệt)",
+      "Thường gắn với chủng tộc/tộc nhóm sống ngầm hoặc tị nạn",
+      "Kiến trúc thích nghi với áp lực đá, bóng tối và không gian khép kín",
+      "Dễ phòng thủ nhưng cũng dễ bị cô lập, sập hoặc ngập",
+      "Khác hầm ngục ở chỗ có chức năng cư trú/xã hội, không chỉ để thám hiểm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Moria/Khazad-dûm là thành phố ngầm vĩ đại của người lùn, sau trở thành di tích nguy hiểm."
+      },
+      {
+        "tac_pham": "Norse mythology",
+        "chi_tiet": "Svartalfheim/Niðavellir gắn với xưởng và nơi ở dưới đất của các thợ rèn dwarf."
+      },
+      {
+        "tac_pham": "Metro 2033 (Dmitry Glukhovsky)",
+        "chi_tiet": "Hệ thống metro trở thành thành phố ngầm hậu tận thế nơi con người sinh sống sau thảm họa."
+      },
+      {
+        "tac_pham": "Journey to the Center of the Earth (Jules Verne)",
+        "chi_tiet": "Thế giới dưới lòng đất mở ra địa cảnh khổng lồ với hệ sinh thái và không gian riêng."
+      }
+    ],
+    "bien_the": "Có thể là vương quốc dwarf, đô thị tị nạn, hầm trú ẩn hậu tận thế, hay mạng hang động có người ở. Một số còn thịnh vượng, số khác đã thành phế tích dưới đất.",
+    "lien_quan": [
+      "dwarf",
+      "ham-nguc",
+      "di-tich-co-dai-dia-canh",
+      "ky-bang-ha",
+      "chien-tranh"
+    ],
+    "tags": [
+      "thanh_pho_ngam",
+      "underground",
+      "dia_canh",
+      "do_thi"
+    ],
+    "nguon": [
+      "TV Tropes (Underground City)",
+      "The Lord of the Rings",
+      "Metro 2033",
+      "Jules Verne"
+    ]
+  },
+  {
+    "id": "thanh-pho-chim",
+    "ten": "Thành Phố Chìm",
+    "ten_khac": [
+      "Sunken City",
+      "Thành Phố Dưới Biển",
+      "Lost City Underwater"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 209,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "khoa_huyen"
+    ],
+    "pham_vi": "Đô thị từng tồn tại trên mặt đất hoặc được xây dưới nước nhưng nay chìm/ẩn dưới biển, hồ hoặc vực sâu. Trọng tâm là địa cảnh nơi chốn; tên riêng như Atlantis chỉ là ví dụ, không phải tên hồ sơ.",
+    "mo_ta": "Tàn tích hoặc đô thị còn sót lại dưới lớp nước, nơi kiến trúc và lịch sử bị biển cả nuốt chửng. Thành phố chìm là địa cảnh của văn minh mất tích, bí mật và sự lôi cuốn nguy hiểm.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Nằm dưới mặt nước, bị bao phủ bởi áp lực, dòng chảy và bóng tối",
+      "Thường là hậu quả của đại hồng thủy, động đất, thần phạt hoặc chiến tranh",
+      "Lưu giữ kiến trúc, di vật và dấu vết của một nền văn minh biến mất",
+      "Có thể còn cư dân, quái vật biển hoặc cơ chế cổ đang hoạt động",
+      "Tiếp cận bị giới hạn bởi hơi thở, áp suất và định hướng dưới nước",
+      "Khác di tích trên cạn ở môi trường nước và cảm giác bị thời gian chôn vùi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Atlantis (Plato)",
+        "chi_tiet": "Atlantis là hình mẫu nổi tiếng nhất của thành phố/civilization chìm xuống biển sau đại họa."
+      },
+      {
+        "tac_pham": "BioShock (Irrational Games)",
+        "chi_tiet": "Rapture là thành phố dưới đáy biển, nơi lý tưởng sụp đổ biến không gian thành địa cảnh kinh dị."
+      },
+      {
+        "tac_pham": "The Little Mermaid / thần thoại biển",
+        "chi_tiet": "Các vương quốc dưới biển xây dựng hình ảnh đô thị chìm như không gian sống song song."
+      },
+      {
+        "tac_pham": "Subnautica (Unknown Worlds)",
+        "chi_tiet": "Tàn tích người ngoài hành tinh dưới biển tạo địa cảnh khám phá tàn tích văn minh mất tích."
+      }
+    ],
+    "bien_the": "Có thể là thành phố bị thần phạt chìm, đô thị kỹ thuật dưới nước, hay tàn tích bị nước biển dâng nhấn chìm. Một số đã chết hẳn, số khác vẫn có sinh thái hoặc cư dân riêng.",
+    "lien_quan": [
+      "dai-hong-thuy",
+      "di-tich-co-dai-dia-canh",
+      "di-vat-co-dai",
+      "bien",
+      "cong-khong-gian"
+    ],
+    "tags": [
+      "thanh_pho_chim",
+      "sunken_city",
+      "atlantis",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (Sunken City)",
+      "Plato (Atlantis)",
+      "BioShock",
+      "Subnautica"
+    ]
+  },
+  {
+    "id": "hoc-vien-ma-phap",
+    "ten": "Học Viện Ma Pháp",
+    "ten_khac": [
+      "Magic Academy",
+      "Học Viện Phép Thuật",
+      "Trường Pháp Thuật"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 210,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "litrpg"
+    ],
+    "pham_vi": "Cơ sở/không gian đào tạo năng lực siêu nhiên mang tính mô-típ, với khuôn viên, quy tắc, khu cấm và thử thách riêng. Trọng tâm là địa cảnh-mô-típ; tên học viện riêng của từng tác phẩm chỉ là ví dụ.",
+    "mo_ta": "Không gian đào tạo nơi người học rèn phép, chiến đấu hoặc nghiên cứu sức mạnh trong khuôn khổ luật lệ riêng. Học viện ma pháp là địa cảnh quen thuộc của truyện trưởng thành và fantasy học đường.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Có khuôn viên, lớp học, khu cấm, ký túc xá và đấu trường thử thách",
+      "Vận hành theo luật riêng: tuyển chọn, xếp hạng, thi cử, kỷ luật",
+      "Tập trung tri thức, thầy giỏi, tài nguyên và bí mật nguy hiểm",
+      "Là nơi va chạm giữa trưởng thành, cạnh tranh và âm mưu",
+      "Thường ẩn thư viện cấm, di tích hoặc lối vào bí cảnh",
+      "Khác tổ chức thuần túy ở chỗ hồ sơ nhấn vào không gian và luật vận hành nơi chốn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Hogwarts là học viện phép thuật với khuôn viên, luật nhà, khu cấm và bí mật gắn vào chính địa điểm."
+      },
+      {
+        "tac_pham": "The Worst Witch (Jill Murphy) / Little Witch Academia",
+        "chi_tiet": "Học viện phù thủy là mô-típ học đường nơi phép thuật được dạy qua bài học, thử thách và tai nạn."
+      },
+      {
+        "tac_pham": "Nhiều web novel/litRPG fantasy",
+        "chi_tiet": "Học viện ma pháp/chiến đấu dùng làm bối cảnh xếp hạng, thi đấu và phát hiện thiên tài."
+      },
+      {
+        "tac_pham": "The Magicians (Lev Grossman)",
+        "chi_tiet": "Brakebills là học viện đào tạo pháp sư trưởng thành, nơi kiến thức ma thuật gắn với nguy cơ thật."
+      }
+    ],
+    "bien_the": "Có thể là học viện ma pháp, trường tu tiên, học viện hiệp sĩ, hoặc trường quân sự dị năng. Một số mở cho mọi tầng lớp, số khác chỉ nhận người có tư chất/ huyết thống.",
+    "lien_quan": [
+      "ma-thuat",
+      "phep-nguyen-to",
+      "he-thong-cap-do",
+      "nhiem-vu",
+      "ky-nang"
+    ],
+    "tags": [
+      "hoc_vien",
+      "magic_academy",
+      "dia_canh",
+      "truong_hoc"
+    ],
+    "nguon": [
+      "TV Tropes (Wizarding School)",
+      "Harry Potter",
+      "Little Witch Academia",
+      "The Magicians"
+    ]
+  },
+  {
+    "id": "dau-truong-co",
+    "ten": "Đấu Trường Cổ",
+    "ten_khac": [
+      "Ancient Arena",
+      "Đấu Trường Sinh Tử",
+      "Colosseum"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 211,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Không gian chiến đấu được thiết kế cho trình diễn, thử luyện hoặc sinh tử, với luật khán giả/ban thưởng rõ. Trọng tâm là địa cảnh và luật của nơi đó; khác Chiến Tranh (sự kiện) và không dùng cho mọi chiến trường.",
+    "mo_ta": "Đấu trường nơi các chiến binh, quái vật hoặc tù nhân bị đẩy vào trận đấu theo luật định sẵn. Đấu trường cổ là địa cảnh của bạo lực được thể chế hóa, danh vọng và sự sống còn.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Không gian khép kín có khán đài, cổng ra vào và khu giam giữ",
+      "Luật trận đấu rõ: sinh tử, tính điểm, thưởng phạt, xếp hạng",
+      "Kết hợp trình diễn công khai với bạo lực và kiểm soát xã hội",
+      "Có thể dùng quái vật, bẫy, địa hình thay đổi để tăng nguy hiểm",
+      "Là nơi tạo danh vọng, tự do, nô lệ hoặc phần thưởng lớn",
+      "Khác chiến trường ở chỗ được thiết kế như sân chơi có luật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Đấu trường La Mã (Colosseum)",
+        "chi_tiet": "Đấu trường cổ đại là hình mẫu lịch sử của không gian trình diễn chiến đấu có khán giả và luật sinh tử."
+      },
+      {
+        "tac_pham": "Gladiator (Ridley Scott, 2000)",
+        "chi_tiet": "Đấu trường biến chiến đấu cá nhân thành công cụ chính trị và giải trí bạo lực."
+      },
+      {
+        "tac_pham": "Thor: Ragnarok (Marvel, 2017)",
+        "chi_tiet": "Đấu trường Sakaar dùng nhà vô địch và quái vật để duy trì quyền lực của Grandmaster."
+      },
+      {
+        "tac_pham": "Nhiều fantasy/litRPG",
+        "chi_tiet": "Arena là địa cảnh thi đấu xếp hạng, thử sức quái vật và kiếm phần thưởng trước đám đông."
+      }
+    ],
+    "bien_the": "Có thể là colosseum lịch sử giả tưởng, đấu trường quái vật, sân đấu hệ thống, hoặc hố sinh tử của đế chế. Một số vì vinh quang, số khác vì nô lệ và trừng phạt.",
+    "lien_quan": [
+      "chien-tranh",
+      "giant",
+      "he-thong-cap-do",
+      "nhiem-vu",
+      "vu-khi-huy-diet"
+    ],
+    "tags": [
+      "dau_truong",
+      "arena",
+      "colosseum",
+      "dia_canh"
+    ],
+    "nguon": [
+      "TV Tropes (Gladiator Games)",
+      "Roman Colosseum",
+      "Gladiator (2000)",
+      "Thor: Ragnarok"
+    ]
+  },
+  {
+    "id": "dao-hoang",
+    "ten": "Đảo Hoang",
+    "ten_khac": [
+      "Deserted Island",
+      "Desert Island",
+      "Hoang Đảo"
+    ],
+    "loai": "dia_canh",
+    "so_toan_cuc": 212,
+    "so_trong_nhom": 13,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "pham_vi": "Hòn đảo cô lập, ít hoặc không có cộng đồng hiện hữu, nơi người mắc kẹt phải tự sinh tồn. Trọng tâm là địa cảnh cô lập/sinh tồn; không dùng cho đảo có đô thị bình thường hay đảo bay (địa hình lơ lửng).",
+    "mo_ta": "Hòn đảo tách biệt khỏi đất liền và cứu viện, nơi tài nguyên giới hạn và môi trường buộc con người lộ bản chất. Đảo hoang là địa cảnh sinh tồn, thử thách và khám phá dấu vết lạ.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Cô lập địa lý, khó tiếp cận và khó rời đi",
+      "Tài nguyên hạn chế: nước ngọt, thức ăn, nơi trú ẩn, tín hiệu cứu hộ",
+      "Môi trường có thể ẩn nguy hiểm tự nhiên, quái vật hoặc bí mật cũ",
+      "Tạo áp lực sinh tồn và xung đột giữa các nhân vật mắc kẹt",
+      "Thường chứa dấu vết người trước đó: tàu đắm, trại, di tích, hầm",
+      "Khác đảo bay ở chỗ nhấn vào cô lập/sinh tồn chứ không phải lơ lửng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Robinson Crusoe (Daniel Defoe)",
+        "chi_tiet": "Đảo hoang là nơi Robinson phải tự dựng lại đời sống, trở thành mẫu gốc của mô-típ sinh tồn cô lập."
+      },
+      {
+        "tac_pham": "Lord of the Flies (William Golding)",
+        "chi_tiet": "Đảo hoang cô lập nhóm trẻ em khỏi xã hội, làm lộ xung đột quyền lực và bản năng."
+      },
+      {
+        "tac_pham": "The Tempest (William Shakespeare)",
+        "chi_tiet": "Hòn đảo biệt lập là không gian phép thuật nơi quyền lực, trả thù và tha thứ được dàn đặt."
+      },
+      {
+        "tac_pham": "Lost (TV series)",
+        "chi_tiet": "Hòn đảo hoang kết hợp sinh tồn với bí ẩn siêu nhiên, di tích và lực lượng không giải thích được."
+      }
+    ],
+    "bien_the": "Có thể là đảo nhiệt đới, đảo đá lạnh, đảo có quái vật, đảo di tích, hoặc đảo bị thời tiết/ma thuật cô lập. Một số chỉ thử sinh tồn, số khác ẩn bí mật lớn.",
+    "lien_quan": [
+      "dai-hong-thuy",
+      "vung-dat-chet",
+      "di-tich-co-dai-dia-canh",
+      "ky-sinh-trung",
+      "cong-khong-gian"
+    ],
+    "tags": [
+      "dao_hoang",
+      "deserted_island",
+      "dia_canh",
+      "sinh_ton"
+    ],
+    "nguon": [
+      "TV Tropes (Deserted Island)",
+      "Robinson Crusoe",
+      "Lord of the Flies",
+      "Lost (TV series)"
+    ]
   }
 ]

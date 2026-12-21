@@ -120,6 +120,13 @@ Không cần mục nào cũng dài bằng nhau. Giới hạn dưới là bắt b
 3. Công dụng & điều kiện
 4. Cái giá & lời nguyền
 
+### Địa cảnh
+
+1. Tổng quan
+2. Đặc điểm & cấu trúc
+3. Luật lệ & nguy hiểm
+4. Vai trò trong truyện
+
 ## 5. Quy tắc đặt tên và phân biệt
 
 - Tên hồ sơ phải đủ để phân biệt. Dùng “Rồng phương Tây”, không dùng “Rồng” cho một hồ sơ trộn nhiều truyền thống.
@@ -152,7 +159,7 @@ Không cần mục nào cũng dài bằng nhau. Giới hạn dưới là bắt b
 ## 9. Kiểm tra trước khi giao
 
 - [ ] `id` duy nhất, không dấu, không khoảng trắng.
-- [ ] `loai` nằm trong 8 loại.
+- [ ] `loai` nằm trong taxonomy (`data/taxonomy.json`).
 - [ ] `mo_ta` 25–40 từ.
 - [ ] `bai_viet` có tối thiểu 3 mục, mỗi mục ≥ 50 từ, tổng ≥ 200 từ (không giới hạn trên).
 - [ ] `dac_diem` có 5–7 mục.
