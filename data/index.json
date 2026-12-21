@@ -3275,7 +3275,7 @@
       "tham_hiem"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "me-cung",
@@ -3291,7 +3291,7 @@
       "dia_canh"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thap-thu-luyen",
@@ -3307,7 +3307,7 @@
       "dia_canh"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "bi-canh",
@@ -3323,7 +3323,7 @@
       "co_duyen"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "rung-cam",
@@ -3387,7 +3387,7 @@
       "dia_canh"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thanh-pho-ngam",

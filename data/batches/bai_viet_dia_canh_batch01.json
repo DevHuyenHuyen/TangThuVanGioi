@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ham-nguc",
+    "ten": "Hầm Ngục",
+    "ten_khac": ["Dungeon", "Mê Cung Ngầm", "Ngục Tối"],
+    "loai": "dia_canh",
+    "the_loai": ["fantasy", "litrpg", "huyen_huyen"],
+    "pham_vi": "Không gian ngầm hoặc cấu trúc khép kín nhiều tầng, có quái vật, bẫy, kho báu và luật vận hành riêng. Trọng tâm là nơi chốn để thám hiểm/chinh phục; khác Hầm Ngục Xuất Hiện (hiện tượng/sự kiện bùng nổ dungeon).",
+    "mo_ta": "Không gian ngầm hoặc công trình khép kín nhiều tầng, nơi quái vật, bẫy và kho báu cùng tồn tại. Hầm ngục là địa cảnh thử thách quen thuộc trong fantasy, game và litRPG.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hầm ngục (dungeon) là địa cảnh khép kín nằm dưới lòng đất hoặc trong công trình bị cô lập, nơi người đi vào phải đối mặt với nguy hiểm có tổ chức. Trong fantasy, game và litRPG, hầm ngục thường được xây như một chuỗi thử thách: đi sâu hơn nghĩa là rủi ro cao hơn nhưng phần thưởng cũng lớn hơn.\n\nKhác với Hầm Ngục Xuất Hiện (hiện tượng mô tả việc dungeon bùng nổ trong thế giới), hồ sơ này nói về bản thân nơi chốn. Một hầm ngục có thể tồn tại từ lâu như tàn tích, nhà tù cổ, mỏ bỏ hoang, hoặc được hệ thống tạo ra; điểm chung là nó vận hành như một không gian thám hiểm có luật riêng."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Cấu trúc hầm ngục thường chia theo tầng, khu hoặc phòng, mỗi đoạn có chủ đề và mức nguy hiểm riêng. Lối đi có thể gồm hành lang, phòng bẫy, phòng khóa, khu nghỉ tạm và phòng boss. Thiết kế này tạo nhịp tiến vào rõ ràng: dò đường, đánh quái, lấy tài nguyên, rồi quyết định đi tiếp hay rút lui.\n\nHầm ngục còn là hệ sinh thái vật phẩm. Quái vật giữ vai trò cản bước, bẫy và cơ quan bảo vệ đường đi, còn kho báu, mỏ tài nguyên hoặc di vật là lý do khiến người ta quay lại. Trong Dungeons & Dragons, dungeon crawl gắn với bản đồ, bẫy và chiến lợi phẩm; trong The Legend of Zelda, mỗi dungeon là cấu trúc câu đố có khóa, vật phẩm chìa và boss kiểm tra kỹ năng của người chơi."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Nguy hiểm của hầm ngục không chỉ là quái mạnh, mà là sự cộng dồn rủi ro: lạc đường, hết tiếp tế, bẫy cơ học, độc khí, sập hầm, hoặc bị chặn đường rút. Nhiều tác phẩm cho hầm ngục luật riêng như cửa chỉ mở khi đánh bại boss, khu vực hồi sinh quái, hoặc không gian đóng kín đến khi hoàn thành điều kiện.\n\nTrong các tác phẩm litRPG như Solo Leveling, dungeon còn có quy tắc hệ thống rõ ràng: cổng vào, hạng nguy hiểm, boss và phần thưởng. Ngược lại, các khu ngầm trong Dark Souls (như Catacombs hay Depths) nhấn mạnh hiểm địa tự nhiên-công trình: lối tắt nguy hiểm, phục kích và cảm giác không có nơi an toàn. Dù kiểu nào, hầm ngục cũng buộc người vào phải quản lý thông tin và tài nguyên."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Hầm ngục là công cụ kể chuyện tiện dụng vì nó gom mục tiêu, nguy hiểm và phần thưởng vào cùng một không gian. Tác giả có thể dùng nó để thử năng lực nhân vật, đẩy xung đột đội nhóm, hoặc giấu manh mối về lịch sử thế giới ở những tầng sâu.\n\nỞ quy mô thế giới, hầm ngục cũng tạo ra nghề nghiệp và kinh tế: thợ săn, mạo hiểm giả, thương nhân vật phẩm, hoặc bang hội kiểm soát cửa vào. Vì vậy địa cảnh này vừa là điểm phiêu lưu, vừa là hạ tầng làm vận hành các xã hội fantasy và game hóa."
+      }
+    ],
+    "dac_diem": [
+      "Cấu trúc nhiều tầng/khu vực với độ nguy hiểm tăng dần",
+      "Có quái vật, bẫy, cạm bẫy hoặc cơ quan canh giữ",
+      "Thường chứa kho báu, tài nguyên hoặc boss cuối",
+      "Có luật vào ra, hồi sinh hoặc đóng mở riêng",
+      "Khuyến khích thám hiểm, lập đội và quản lý rủi ro",
+      "Khác Hầm Ngục Xuất Hiện ở chỗ là nơi chốn, không phải sự kiện"
+    ],
+    "vi_du": [
+      {"tac_pham": "Dungeons & Dragons", "chi_tiet": "Dungeon crawl là cấu trúc phiêu lưu kinh điển: đi sâu vào ngục tối, vượt bẫy và đánh quái để lấy báu vật."},
+      {"tac_pham": "The Legend of Zelda", "chi_tiet": "Các dungeon là mê cung có khóa, câu đố, quái và boss, mỗi nơi thử một kỹ năng của người chơi."},
+      {"tac_pham": "Solo Leveling (Chugong)", "chi_tiet": "Dungeon là không gian độc lập có boss và phần thưởng, gắn với hệ thống thợ săn."},
+      {"tac_pham": "Dark Souls (FromSoftware)", "chi_tiet": "Các khu vực ngầm như Catacombs hay Depths vận hành như hầm ngục đầy bẫy, quái và lối tắt hiểm hóc."}
+    ],
+    "bien_the": "Có thể là ngục tối cổ, mỏ bỏ hoang, hang động tự nhiên, dungeon do hệ thống tạo ra hoặc mê cung ngầm nhiều tầng. Một số hầm ngục có boss canh cửa, số khác vận hành như hệ sinh thái khép kín.",
+    "lien_quan": ["ham-nguc-xuat-hien", "di-vat-co-dai", "di-tich-co-dai-dia-canh", "cua-hang-he-thong", "nhiem-vu"],
+    "tags": ["ham_nguc", "dungeon", "dia_canh", "tham_hiem"],
+    "nguon": ["TV Tropes (Dungeon Crawling)", "Dungeons & Dragons (Gary Gygax, Dave Arneson)", "The Legend of Zelda (Nintendo)", "Solo Leveling (Chugong)", "Dark Souls (FromSoftware)"]
+  },
+  {
+    "id": "me-cung",
+    "ten": "Mê Cung",
+    "ten_khac": ["Labyrinth", "Maze", "Mê Lộ"],
+    "loai": "dia_canh",
+    "the_loai": ["fantasy", "than_thoai", "kinh_di"],
+    "pham_vi": "Không gian đường đi rối rắm được thiết kế có chủ đích để làm lạc, thử thách hoặc giam giữ. Không dùng cho mọi nơi rộng lớn khó đi; trọng tâm là cấu trúc mê lộ và quy tắc tìm đường.",
+    "mo_ta": "Không gian với lối đi ngoắt ngoéo, bẫy định hướng và điểm mù, được tạo ra để thử trí, nhốt kẻ xâm nhập hoặc che giấu bí mật. Mê cung là địa cảnh của sự lạc lối và giải đố.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Mê cung là địa cảnh được thiết kế để đánh lừa phương hướng: đường đi lặp lại, ngõ cụt, vòng xoắn và điểm mù khiến người bên trong khó lập bản đồ tinh thần. Khác với vùng hoang dã chỉ \"khó đi\", mê cung có chủ đích rõ ràng — giam giữ, thử thách, bảo vệ hoặc che giấu thứ gì đó.\n\nHình mẫu này có lịch sử dài từ thần thoại đến trò chơi hiện đại. Trọng tâm của mê cung không nhất thiết là chiến đấu, mà là câu hỏi tìm đường: đi đâu, quay lại đâu, và tin vào dấu hiệu nào khi không gian cố tình làm mình sai."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Một mê cung điển hình có lối vào hẹp, các nhánh rẽ gây nhiễu, điểm đánh dấu giả và một mục tiêu ở trung tâm hoặc ở lối thoát. Có loại mê cung cố định có thể giải bằng quy tắc, cũng có loại thay đổi khi người đi bước qua, khiến bản đồ cũ lập tức vô dụng.\n\nTrong thần thoại Hy Lạp, Labyrinth của Daedalus là cấu trúc giam Minotaur, nổi bật ở tính bất khả xâm nhập. Harry Potter and the Goblet of Fire dùng mê cung Tam Pháp Thuật biết di chuyển để biến địa hình thành đối thủ. The Maze Runner xây mê cung khổng lồ thay đổi mỗi đêm, vừa là nhà tù vừa là hệ thống thử nghiệm."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Nguy hiểm của mê cung nằm ở sự mất phương hướng. Người đi có thể cạn thức ăn, kiệt sức, hoảng loạn hoặc bị tách khỏi nhóm trước khi gặp quái vật. Vì vậy các câu chuyện mê cung thường nhấn vào dấu vết, sợi chỉ, ký hiệu, bản đồ hoặc quy tắc lạ của không gian.\n\nMê cung cũng có thể mang luật siêu nhiên: bức tường tự dịch chuyển, ảo ảnh đổi lối rẽ, thời gian trôi khác thường, hoặc lời hứa giả ở ngã rẽ. Trong Labyrinth (1986), mê cung của Goblin King vận hành bằng logic kỳ ảo và đánh lừa nhận thức; vượt qua nó đòi hỏi hiểu luật, không chỉ chạy nhanh hơn."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Mê cung là địa cảnh tốt để thử trí và ý chí nhân vật. Nó tạo cảm giác bị nhốt mà không cần nhà tù, và khiến mỗi quyết định rẽ hướng mang hậu quả. Khi đặt quái vật ở trung tâm, mê cung còn biến hành trình đến mục tiêu thành phần thử thách chính.\n\nTrong thiết kế truyện, mê cung cũng tách nhóm nhân vật, buộc họ lộ điểm yếu hoặc tin tưởng lẫn nhau. Vì thế nó thường xuất hiện ở các chương thử luyện, truy tìm di vật hoặc đào tẩu khỏi không gian bị phong ấn."
+      }
+    ],
+    "dac_diem": [
+      "Cấu trúc đường đi rối, đánh lừa cảm giác phương hướng",
+      "Có thể thay đổi hình dạng, dịch chuyển hoặc tự tái sắp xếp",
+      "Thường gắn với thử thách trí tuệ, nghi lễ hoặc phong ấn",
+      "Ẩn chứa quái vật, bẫy hoặc phần thưởng ở trung tâm",
+      "Cần bản đồ, dấu hiệu hoặc quy tắc riêng để vượt qua",
+      "Khác hầm ngục ở chỗ trọng tâm là mê lộ/giải đố, không chỉ chiến đấu"
+    ],
+    "vi_du": [
+      {"tac_pham": "Thần thoại Hy Lạp", "chi_tiet": "Mê cung Labyrinth của Daedalus giam Minotaur, là hình mẫu kinh điển của mê cung thần thoại."},
+      {"tac_pham": "Harry Potter and the Goblet of Fire (J.K. Rowling)", "chi_tiet": "Mê cung trong nhiệm vụ Tam Pháp Thuật tự dịch chuyển và đe dọa thí sinh."},
+      {"tac_pham": "The Maze Runner (James Dashner)", "chi_tiet": "Mê cung khổng lồ thay đổi mỗi đêm, vừa là nhà tù vừa là bài kiểm tra sinh tồn."},
+      {"tac_pham": "Labyrinth (1986)", "chi_tiet": "Mê cung của Goblin King là không gian kỳ ảo đầy quy tắc lừa đảo và thử thách cá nhân."}
+    ],
+    "bien_the": "Có thể là mê cung đá cổ, mê cung cây, mê cung gương, mê cung sống tự thay đổi hoặc mê cung tinh thần. Một số có quái vật ở trung tâm, số khác chỉ thử người đi qua.",
+    "lien_quan": ["ham-nguc", "di-tich-co-dai-dia-canh", "phong-an", "dinh-menh", "nhiem-vu"],
+    "tags": ["me_cung", "labyrinth", "maze", "dia_canh"],
+    "nguon": ["TV Tropes (The Maze)", "Greek mythology (Daedalus & Labyrinth)", "Harry Potter and the Goblet of Fire (J.K. Rowling)", "The Maze Runner (James Dashner)", "Labyrinth (Jim Henson, 1986)"]
+  },
+  {
+    "id": "thap-thu-luyen",
+    "ten": "Tháp Thử Luyện",
+    "ten_khac": ["Tower Trial", "Tháp Thí Luyện", "Tower of Trials"],
+    "loai": "dia_canh",
+    "the_loai": ["fantasy", "litrpg", "huyen_huyen"],
+    "pham_vi": "Công trình nhiều tầng nơi mỗi tầng là thử thách tăng dần về sức mạnh, trí tuệ hoặc ý chí. Trọng tâm là cấu trúc leo tháp và luật vượt tầng; không dùng cho tòa tháp thông thường.",
+    "mo_ta": "Công trình dựng đứng chia thành nhiều tầng thử thách, nơi người leo tháp phải trả giá để đổi lấy sức mạnh, phần thưởng hoặc sự thật. Tháp thử luyện là địa cảnh tiến cấp điển hình của fantasy và litRPG.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tháp thử luyện là địa cảnh được tổ chức theo chiều dọc: càng lên cao (hoặc càng xuống sâu), thử thách càng khó và phần thưởng càng lớn. Khác với hầm ngục vốn trải rộng theo mạng lưới, tháp nhấn mạnh tiến trình tuyến tính từng tầng, khiến sự tiến bộ của nhân vật nhìn thấy rất rõ.\n\nMô-típ này phổ biến trong fantasy, web novel và litRPG vì nó gắn tự nhiên với hệ thống cấp bậc. Mỗi tầng có thể là một bài kiểm tra độc lập, nhưng toàn bộ tòa tháp vẫn là một cấu trúc lớn với luật chung và mục tiêu ở đỉnh."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Tháp thường có cổng vào, tầng khởi đầu, các tầng thử thách, khu nghỉ hoặc khu an toàn, rồi tầng boss hay tầng thưởng. Luật leo tháp có thể là đánh bại người giữ tầng, giải câu đố, sống sót trước giới hạn thời gian, hoặc hoàn thành điều kiện do hệ thống đặt ra.\n\nTrong Tower of God, toàn bộ tháp là thế giới thử thách nơi việc leo tầng gắn với quyền lực và mong muốn. Sword Art Online: Aincrad biến tòa tháp 100 tầng thành bản đồ sinh tồn: phải chinh phục từng tầng để thoát khỏi trò chơi. DanMachi dùng Dungeon Orario theo cấu trúc tầng sâu tăng dần, cho thấy biến thể \"tháp đi xuống\" vẫn giữ logic thử thách theo cấp."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của tháp quyết định tính công bằng và độ tàn khốc của địa cảnh. Có tháp cho rút lui, lập nhóm, mua đồ chuẩn bị; có tháp khóa người chơi đến khi vượt ải hoặc buộc trả giá bằng sinh mạng. Sự minh bạch hay mập mờ của luật cũng tạo ra loại căng thẳng khác nhau: thử thách công khai hay trò chơi sinh tử.\n\nNguy hiểm đặc trưng là leo quá sức. Vì tháp thưởng cho việc tiến lên, nhân vật dễ bị cám dỗ vượt tầng khi chưa đủ chuẩn bị. Ngoài quái và boss, tháp còn có thể dùng cạn kiệt thể lực, phản bội giữa người leo, hoặc luật phần thưởng gây xung đột."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Tháp thử luyện giúp tác giả đo tăng trưởng nhân vật theo từng mốc rất cụ thể. Mỗi tầng là một chương thử, mỗi lần lên tầng là một dấu mốc tiến cấp có thể nhìn thấy. Nhờ vậy mô-típ này đặc biệt hợp với truyện dài kỳ, game hóa và các hệ thống xếp hạng.\n\nNgoài vai trò cơ chế, tháp còn là biểu tượng: càng lên cao càng gần sự thật, quyền lực hoặc tự do. Vì có nhiều người cùng leo, địa cảnh này cũng tự nhiên sinh ra cạnh tranh, liên minh, phản bội và thứ bậc xã hội."
+      }
+    ],
+    "dac_diem": [
+      "Phân tầng rõ ràng, độ khó tăng theo độ cao",
+      "Mỗi tầng có thử thách, luật hoặc phần thưởng riêng",
+      "Thường gắn với xếp hạng, phần thưởng và quyền vào tầng cao",
+      "Có thể do hệ thống, thần linh hoặc nền văn minh cổ tạo ra",
+      "Khuyến khích cạnh tranh, liên minh tạm thời và leo hạng",
+      "Khác hầm ngục ở cấu trúc đi lên và tính thử thách tuyến tính hơn"
+    ],
+    "vi_du": [
+      {"tac_pham": "Tower of God (SIU)", "chi_tiet": "Tháp là toàn bộ thế giới thử thách, nơi leo tầng đồng nghĩa đổi lấy quyền lực, ước muốn và sự thật."},
+      {"tac_pham": "Sword Art Online: Aincrad (Reki Kawahara)", "chi_tiet": "Aincrad là tòa tháp 100 tầng phải chinh phục từng tầng để thoát khỏi trò chơi tử thần."},
+      {"tac_pham": "DanMachi (Fujino Ōmori)", "chi_tiet": "Dungeon Orario có cấu trúc tầng sâu với độ nguy hiểm tăng dần, vận hành như tháp thử thách đi xuống."},
+      {"tac_pham": "SSS-Class Suicide Hunter (Shin Noah)", "chi_tiet": "Tháp là cấu trúc thử luyện phân tầng, nơi người leo đối mặt thử thách và phần thưởng theo từng mức."}
+    ],
+    "bien_the": "Có thể là tháp thần, tháp hệ thống, tháp ma thuật, hoặc tháp đi xuống dưới đất. Một số cho rút lui giữa tầng, số khác khóa người chơi đến khi vượt ải.",
+    "lien_quan": ["ham-nguc", "he-thong-cap-do", "nhiem-vu", "he-thong-giang-lam", "ky-nang"],
+    "tags": ["thap", "tower", "thu_luyen", "dia_canh"],
+    "nguon": ["TV Tropes (Tower of Babel)", "Tower of God (SIU)", "Sword Art Online (Reki Kawahara)", "DanMachi (Fujino Ōmori)", "SSS-Class Suicide Hunter (Shin Noah)"]
+  },
+  {
+    "id": "bi-canh",
+    "ten": "Bí Cảnh",
+    "ten_khac": ["Secret Realm", "Tiểu Thế Giới", "Mystic Realm"],
+    "loai": "dia_canh",
+    "the_loai": ["huyen_huyen", "fantasy"],
+    "pham_vi": "Không gian ẩn hoặc cách ly khỏi thế giới chính, mở ra theo điều kiện và có luật riêng. Trọng tâm là địa cảnh/cửa vào cơ duyên; khác Cổng Không Gian hay Khe Nứt Không Gian (hiện tượng) ở chỗ đây là nơi chốn có cấu trúc.",
+    "mo_ta": "Không gian bí mật tách khỏi thế giới chính, thường ẩn trong di tích, trận pháp hoặc khe giới. Bí cảnh là nơi chứa cơ duyên, di bảo và hiểm nguy dành cho người đủ điều kiện bước vào.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bí cảnh là một không gian ẩn, tách khỏi thế giới chính và chỉ xuất hiện khi đủ điều kiện. Nó có thể nằm trong di tích, động phủ, trận pháp, khe giới hoặc một tiểu thế giới riêng. Điểm quan trọng là bên trong bí cảnh có cấu trúc và luật tồn tại, không chỉ là một lối đi như cổng không gian.\n\nTrong huyền huyễn và fantasy, bí cảnh thường gắn với cơ duyên: truyền thừa, linh dược, bảo vật, hoặc di tích của cường giả. Vì được che giấu và giới hạn lối vào, nó tạo ra cuộc đua vừa khám phá vừa tranh đoạt."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Bí cảnh thường có ba lớp: cửa vào/điều kiện mở, không gian bên trong, và quy tắc rời đi. Bên trong có thể là rừng linh dược, hồ dung nham, cung điện cổ, lăng mộ, hoặc cả một tiểu thế giới với khí hậu riêng. Sự khác biệt về linh khí, thời gian hoặc địa hình giúp bí cảnh tách khỏi bản đồ chính.\n\nVí dụ trong Harry Potter and the Chamber of Secrets, Phòng Chứa Bí Mật là không gian ẩn trong Hogwarts chỉ mở với điều kiện đặc biệt. Trong The Legend of Zelda: Breath of the Wild, các shrine hoạt động như không gian thử thách tách khỏi thế giới lớn. Made in Abyss xây Abyss thành một không gian biệt lập có tầng lớp, sinh thái và quy luật riêng, nơi càng đi sâu càng gặp hiểm nguy và di vật."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của bí cảnh thường nằm ở điều kiện vào ra: chỉ mở theo chu kỳ, cần chìa khóa, huyết mạch, tu vi, hoặc đáp án cơ quan. Nhiều bí cảnh còn giới hạn số người, cấm mang vật phẩm tertentu, hoặc tự đóng sau một khoảng thời gian. Điều này khiến việc vào bí cảnh luôn có yếu tố đánh cược.\n\nNguy hiểm bên trong không chỉ đến từ quái vật hay cấm chế, mà còn từ chính cơ duyên. Bảo vật hiếm khiến đồng minh dễ trở mặt; không gian lệch thời gian có thể khiến người vào lạc nhịp với thế giới ngoài; còn di tích phong ấn có thể sụp khi bị chạm vào. Bí cảnh vì thế vừa là nơi ban thưởng, vừa là bẫy thử lòng tham."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Bí cảnh giúp tác giả đưa nhân vật vào một \"bản đồ phụ\" mà không phá cấu trúc thế giới chính. Trong đó, tác giả có thể tăng tốc trưởng nhân vật bằng truyền thừa, tạo xung đột tranh đoạt, hoặc hé lộ lịch sử cổ đại thông qua di tích.\n\nMô-típ này cũng tạo nhịp mở khóa tự nhiên cho cốt truyện: khi thế giới chính bế tắc, một bí cảnh mở ra sẽ mang tới tài nguyên, manh mối hoặc kẻ địch mới. Vì ranh giới với hiện tượng không gian dễ mờ, hồ sơ này chỉ dùng cho những không gian có nội dung và cấu trúc địa cảnh rõ ràng, không dùng cho mọi cổng hoặc khe nứt."
+      }
+    ],
+    "dac_diem": [
+      "Bị ẩn hoặc cách ly, chỉ mở theo thời điểm, chìa khóa hay điều kiện",
+      "Có luật tự nhiên/linh khí khác với thế giới bên ngoài",
+      "Thường chứa bảo vật, truyền thừa, linh dược hoặc di tích",
+      "Thời gian hoặc không gian bên trong có thể lệch với bên ngoài",
+      "Thu hút tranh đoạt vì tài nguyên hiếm và cơ duyên lớn",
+      "Khác cổng/khe không gian ở chỗ là địa cảnh có cấu trúc bên trong"
+    ],
+    "vi_du": [
+      {"tac_pham": "Tu tiên/huyền huyễn (mô-típ phổ biến)", "chi_tiet": "Bí cảnh mở ra theo chu kỳ, các môn phái phái đệ tử vào tranh cơ duyên và di bảo."},
+      {"tac_pham": "Harry Potter and the Chamber of Secrets (J.K. Rowling)", "chi_tiet": "Phòng Chứa Bí Mật là không gian ẩn trong Hogwarts, chỉ mở với điều kiện đặc biệt."},
+      {"tac_pham": "The Legend of Zelda: Breath of the Wild", "chi_tiet": "Các shrine ẩn hoạt động như không gian thử thách tách khỏi thế giới lớn."},
+      {"tac_pham": "Made in Abyss (Akihito Tsukushi)", "chi_tiet": "Abyss là không gian biệt lập có tầng lớp, sinh thái và luật riêng, vừa là cơ duyên vừa là hiểm địa."}
+    ],
+    "bien_the": "Có thể là động phủ, tiểu thế giới, di tích phong ấn, không gian túi mở ra theo mùa, hoặc bí cảnh do cường giả tạo ra. Một số cho vào tự do, số khác giới hạn tu vi hoặc số người.",
+    "lien_quan": ["cong-khong-gian", "di-tich-co-dai-dia-canh", "phong-an", "ma-thuat", "di-vat-co-dai"],
+    "tags": ["bi_canh", "secret_realm", "dia_canh", "co_duyen"],
+    "nguon": ["TV Tropes (Hidden Elf Village)", "Xianxia cultivation fiction (mô-típ bí cảnh)", "Harry Potter and the Chamber of Secrets (J.K. Rowling)", "The Legend of Zelda: Breath of the Wild (Nintendo)", "Made in Abyss (Akihito Tsukushi)"]
+  },
+  {
+    "id": "di-tich-co-dai-dia-canh",
+    "ten": "Di Tích Cổ Thành",
+    "ten_khac": ["Ancient Ruins", "Ruined City", "Tàn Tích Cổ Đại"],
+    "loai": "dia_canh",
+    "the_loai": ["fantasy", "khoa_huyen", "kinh_di"],
+    "pham_vi": "Tàn tích kiến trúc của nền văn minh đã mất, tồn tại như một địa cảnh để khám phá. Trọng tâm là không gian/địa điểm (đường phố, đền, cung điện đổ nát); khác Di Vật Cổ Đại (№146VP14, vật phẩm) và khác hồ sơ văn minh (khái niệm/bối cảnh).",
+    "mo_ta": "Quần thể tàn tích của một nền văn minh từng hưng thịnh rồi biến mất. Di tích cổ thành là địa cảnh của bí mật, bẫy cũ và dấu vết lịch sử còn mắc kẹt trong đá.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Di tích cổ thành là phần còn lại của một nền văn minh đã biến mất: thành phố đổ nát, đền thờ sụp, cung điện bị cát lấp hoặc pháo đài bỏ hoang. Nó không chỉ là phông nền đẹp, mà là một địa cảnh có thể đi vào, đọc được và gây nguy hiểm.\n\nHồ sơ này nhấn vào nơi chốn. Nó khác Di Vật Cổ Đại (vật phẩm có thể mang đi) ở chỗ trọng tâm là kiến trúc, bố cục không gian và dấu vết lịch sử nằm tại chỗ. Một mảnh di vật có thể được lấy khỏi di tích, nhưng chính di tích mới là nơi kể câu chuyện về sự sụp đổ."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Di tích cổ thành thường có lớp kiến trúc còn đọc được: cổng vào, quảng trường, đường hầm, phòng nghi lễ, kho, hoặc trung tâm điều khiển. Dù đổ nát, các chi tiết như chữ khắc, tượng, bản đồ tường và cơ quan máy móc vẫn cho thấy xã hội từng sống ở đó vận hành thế nào.\n\nTrong The Legend of Zelda: Breath of the Wild, tàn tích Sheikah và lâu đài đổ nát gợi ra nền văn minh công nghệ-cổ đại đã từng rất phát triển. Shadow of the Colossus dùng vùng đất đổ nát khổng lồ để kể lịch sử bằng không gian thay vì lời giải thích trực tiếp. Các tác phẩm kiểu Tomb Raider hay Indiana Jones đặt đền cổ và thành mất tích thành mê lộ bẫy, nơi kiến trúc chính là thử thách."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Nguy hiểm của di tích đến từ ba lớp: cấu trúc xuống cấp, cơ chế cũ còn hoạt động, và sinh vật mới chiếm chỗ. Sàn sụp, bẫy cơ quan, phòng kín độc khí, phong ấn yếu đi hay robot canh gác đều có thể cùng tồn tại. Người khám phá phải vừa đọc dấu vết lịch sử vừa sống sót.\n\nDi tích cũng mang nguy hiểm thông tin. Mở sai cánh cửa có thể kích hoạt cơ chế cổ; giải sai ký hiệu có thể đánh thức thứ bị chôn; mang đi đồ vật có thể phá cân bằng của nơi đó. Trong Made in Abyss, các tàn tích trong Abyss nhắc rằng dấu vết của người đi trước vừa là manh mối vừa là cảnh báo."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Di tích cổ thành là công cụ kể chuyện về quá khứ. Nó cho phép tác giả để thế giới tự kể lịch sử: một nền văn minh từng mạnh đến đâu, sụp đổ vì chiến tranh, thần linh, công nghệ hay tham vọng. Nhân vật hiện tại bước vào di tích cũng giống như bước vào câu hỏi của người đi trước.\n\nVề nhịp truyện, địa cảnh này kết hợp khám phá, giải đố và nguy hiểm. Nó dẫn nhân vật tới di vật, tri thức thất lạc hoặc chân tướng lịch sử, nhưng luôn đòi cái giá: thời gian, sức lực, hoặc việc đánh thức điều nên để yên."
+      }
+    ],
+    "dac_diem": [
+      "Kiến trúc đổ nát nhưng còn dấu công nghệ/phép thuật của nền văn minh cũ",
+      "Ẩn bẫy, cơ quan, chữ khắc hoặc bản đồ dẫn sâu hơn vào di tích",
+      "Thường có quái vật trú ngụ, phong ấn yếu hoặc sinh thái mới hình thành",
+      "Là nơi tìm di vật, tri thức thất lạc hoặc manh mối lịch sử",
+      "Mang cảm giác vượt thời đại: người vào sau nhỏ bé trước quá khứ",
+      "Khác Di Vật Cổ Đại (vật phẩm) ở chỗ đây là nơi chốn để đi vào"
+    ],
+    "vi_du": [
+      {"tac_pham": "The Legend of Zelda: Breath of the Wild", "chi_tiet": "Tàn tích Sheikah và lâu đài đổ nát là địa cảnh khám phá gắn với nền văn minh cổ."},
+      {"tac_pham": "Tomb Raider / Indiana Jones", "chi_tiet": "Các thành cổ và đền đổ là không gian thám hiểm với bẫy, cơ quan và bí mật lịch sử."},
+      {"tac_pham": "Shadow of the Colossus (Team Ico)", "chi_tiet": "Vùng đất đổ nát khổng lồ kể câu chuyện của nền văn minh biến mất qua chính không gian."},
+      {"tac_pham": "Made in Abyss (Akihito Tsukushi)", "chi_tiet": "Tàn tích trong Abyss cho thấy dấu vết của những tầng văn minh và chuyến thám hiểm trước."}
+    ],
+    "bien_the": "Có thể là thành phố bỏ hoang, đền cổ, cung điện sụp, pháo đài đổ, hay khu công nghiệp-công nghệ bị bỏ lại. Một số còn hoạt động bằng cơ quan cổ, số khác chỉ là vỏ rỗng.",
+    "lien_quan": ["di-vat-co-dai", "ham-nguc", "me-cung", "bi-canh", "an-phong-an"],
+    "tags": ["di_tich", "ruins", "co_thanh", "dia_canh"],
+    "nguon": ["TV Tropes (Ruins for Ruins' Sake)", "TV Tropes (Advanced Ancient Acropolis)", "The Legend of Zelda: Breath of the Wild (Nintendo)", "Shadow of the Colossus (Team Ico)", "Made in Abyss (Akihito Tsukushi)"]
+  }
+]
