@@ -3339,7 +3339,7 @@
       "cam_dia"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dao-bay",
@@ -3355,7 +3355,7 @@
       "dia_canh"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "vung-dat-chet",
@@ -3371,7 +3371,7 @@
       "hau_tan_the"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "di-tich-co-dai-dia-canh",
@@ -3403,7 +3403,7 @@
       "do_thi"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "thanh-pho-chim",
@@ -3467,6 +3467,6 @@
       "sinh_ton"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   }
 ]

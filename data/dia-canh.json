@@ -352,7 +352,24 @@
     ],
     "pham_vi": "Khu rừng mang tính cấm kỵ hoặc nguy hiểm cao, có sinh vật, quy luật hoặc lời nguyền riêng. Không dùng cho rừng thông thường; trọng tâm là ranh giới cấm và hiểm họa mô-típ.",
     "mo_ta": "Khu rừng bị luật lệ, mê tín hoặc nguy hiểm thật sự biến thành nơi cấm. Rừng cấm là địa cảnh ranh giới, nơi người lạc bước đối mặt quái vật, phép lạ và những thứ không thuộc về thế giới thường.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Rừng cấm là khu rừng bị tách khỏi không gian sinh hoạt bình thường bằng một lệnh cấm, một nỗi sợ tập thể, hoặc bằng nguy hiểm có thật. Người trong cộng đồng biết rằng không nên đi vào, nhưng cốt truyện gần như luôn buộc ai đó phải bước qua ranh giới ấy.\n\nMô-típ này xuất hiện từ truyện cổ tích đến fantasy hiện đại. Điểm cốt lõi không phải \"có cây\", mà là rừng như một biên giới: bên ngoài là luật của làng, trường học hay vương quốc; bên trong là luật của thú dữ, linh thể, phép thuật và những thứ chưa được đặt tên."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Rừng cấm thường có rìa rõ ràng — hàng cây tối, con đường bị quên, biển cảnh báo, hoặc lời đồn đủ mạnh để người thường không dám tới. Bên trong, địa hình dễ lặp và gây mất phương hướng: cây che ánh sáng, tiếng vọng bất thường, sương mù, dấu đường biến mất. Sự sống ở đây không rỗng; nó chỉ không thân thiện với người lạ.\n\nTrong Harry Potter, Forbidden Forest cạnh Hogwarts là khu cấm chứa nhân mã, nhện khổng lồ và nhiều sinh vật nguy hiểm. The Lord of the Rings có Mirkwood và Fangorn, những khu rừng cổ có lịch sử và ý chí riêng. Princess Mononoke cho thấy biến thể rừng linh thiêng, nơi thần rừng vừa nuôi dưỡng sự sống vừa trừng phạt kẻ xâm phạm."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của rừng cấm có thể là luật xã hội (cấm vào), luật tự nhiên (độc, thú dữ, lạc), hoặc luật siêu nhiên (lời nguyền, giao ước, vùng linh). Người đi vào thường phải trả giá vì vi phạm ranh giới, vì không hiểu quy tắc, hoặc vì mang ý định xâm hại.\n\nNguy hiểm đặc trưng là sự mơ hồ. Rừng che khuất tầm nhìn, làm chậm di chuyển và khiến mọi âm thanh đều có thể là mối đe dọa. Truyện cổ tích châu Âu dùng khu rừng tối như nơi nhân vật bị thử thách và biến đổi; các tác phẩm kinh dị lại khai thác cảm giác bị nhìn từ trong bóng cây. Dù theo hướng nào, rừng cấm vẫn là nơi con người mất lợi thế quen thuộc."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Rừng cấm tạo ra một \"ngoại vi\" ngay sát thế giới thường. Nhân vật không cần đi xa để gặp điều dị thường; chỉ cần bước qua lằn ranh bị cấm. Nhờ đó, địa cảnh này rất hữu dụng cho truyện học đường, thị trấn nhỏ hay vương quốc có biên giới rõ.\n\nVề chủ đề, rừng cấm thường đại diện cho điều chưa được kiểm soát: bản năng, tự nhiên, ký ức cổ, hoặc phần tối của thế giới. Khi nhân vật đi vào và quay ra, họ thường mang theo tri thức, vết thương hoặc một thay đổi trong cách nhìn thế giới."
+      }
+    ],
     "dac_diem": [
       "Có ranh giới rõ với khu dân cư, thường gắn lệnh cấm hoặc mê tín",
       "Sinh thái dị thường: quái vật, linh thể, thực vật nguy hiểm",
@@ -396,8 +413,9 @@
     "nguon": [
       "TV Tropes (Enchanted Forest)",
       "TV Tropes (Forbidden Zone)",
-      "Harry Potter",
-      "The Lord of the Rings"
+      "Harry Potter (J.K. Rowling)",
+      "The Lord of the Rings (J.R.R. Tolkien)",
+      "Princess Mononoke (Hayao Miyazaki)"
     ]
   },
   {
@@ -418,7 +436,24 @@
     ],
     "pham_vi": "Khối đất, đảo hoặc quần thể địa hình lơ lửng trên không trung và có thể sinh sống/thám hiểm. Không dùng cho vật thể bay thông thường như tàu hay đá nhỏ; trọng tâm là địa cảnh nơi chốn.",
     "mo_ta": "Vùng đất lơ lửng giữa bầu trời, tách khỏi mặt đất bởi phép thuật, công nghệ hoặc quy luật kỳ dị. Đảo bay là địa cảnh của sự cô lập, khám phá và nền văn minh trên cao.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đảo bay là một vùng địa hình có thật trong thế giới truyện nhưng không nằm trên mặt đất. Nó lơ lửng giữa bầu trời, trên biển mây hoặc giữa hư không, tạo ra một lớp không gian thứ hai phía trên bản đồ quen thuộc. Người ở dưới nhìn lên thấy điều không thể; người lên được mới thấy một thế giới khác.\n\nMô-típ này có thể giải thích bằng phép thuật, thần lực, khoáng vật phản trọng lực hoặc công nghệ. Dù nguyên nhân nào, điều quan trọng là đảo bay phải là nơi chốn có thể được: có đất, sinh thái, kiến trúc, di tích hoặc cộng đồng cư trú."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Đảo bay thường có rìa đổ xuống vực trời, thác nước rơi thẳng xuống đất, và bề mặt đủ rộng để chứa rừng, đền, thành phố hoặc mỏ tài nguyên. Vì tách khỏi mặt đất, nó dễ phát triển sinh thái và văn hóa khác biệt: loài chim khổng lồ, tàn tích trên mây, hoặc cộng đồng không còn liên hệ với bên dưới.\n\nLaputa: Castle in the Sky dùng đảo bay để chứa di tích văn minh cổ và công nghệ đã mất. Avatar biến dãy núi Hallelujah lơ lửng thành địa hình sống, nơi địa chất và sinh thái quyết định cách chiến đấu. Trong One Piece, Skypiea là xã hội đảo trời có lịch sử và xung đột riêng. The Legend of Zelda: Tears of the Kingdom dùng sky island như tầng địa hình mới cho thám hiểm và câu đố."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật quan trọng nhất của đảo bay là cách nó ở lại trên không và cách người khác tiếp cận nó. Đảo có thể ổn định nhờ lõi ma thuật, trôi theo gió, chỉ xuất hiện ở độ cao nhất định, hoặc rơi khi cơ chế giữ nó hỏng. Vì vậy khám phá đảo bay luôn đi kèm câu hỏi về rủi ro rơi xuống và đường thoát.\n\nNguy hiểm không chỉ là độ cao. Đảo bay có thể bị bão bao quanh, được phòng thủ bởi cư dân trên cao, hoặc ẩn cơ chế cổ chưa ổn định. Việc lên được đảo đã là thử thách: cần bay, leo, dịch chuyển, hoặc chờ đúng thời điểm. Điều này khiến đảo bay vừa hấp dẫn vừa tự nhiên khan hiếm."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Đảo bay tạo cảm giác kỳ quan ngay lập tức. Nó mở rộng bản đồ theo chiều thẳng đứng, cho tác giả một tầng thế giới mới mà không cần sang lục địa khác. Nhân vật lên đảo cũng giống như bước sang một vùng luật khác, nơi lịch sử và quy tắc có thể đã rẽ khỏi mặt đất từ lâu.\n\nTrong cốt truyện, đảo bay thường giữ di tích, tài nguyên quý hoặc nền văn minh ẩn. Nó cũng là địa điểm phòng thủ lý tưởng cho thế lực muốn tách khỏi thế giới bên dưới. Vì vậy mô-típ này vừa phục vụ khám phá, vừa phục vụ xung đột chính trị và chiến tranh."
+      }
+    ],
     "dac_diem": [
       "Tách khỏi mặt đất, lơ lửng ổn định hoặc trôi theo quỹ đạo",
       "Có thể hình thành do ma thuật, phản trọng lực, khoáng vật hoặc thần lực",
@@ -441,7 +476,7 @@
         "chi_tiet": "Skypiea là xã hội đảo trời tách biệt, có văn hóa và xung đột riêng trên biển mây."
       },
       {
-        "tac_pham": "The Legend of Zelda: Tears of the Kingdom",
+        "tac_pham": "The Legend of Zelda: Tears of the Kingdom (Nintendo)",
         "chi_tiet": "Các sky island tạo tầng địa hình mới cho thám hiểm, câu đố và di tích."
       }
     ],
@@ -461,9 +496,10 @@
     ],
     "nguon": [
       "TV Tropes (Floating Continent)",
-      "Laputa: Castle in the Sky",
-      "Avatar (2009)",
-      "One Piece"
+      "Laputa: Castle in the Sky (Hayao Miyazaki)",
+      "Avatar (James Cameron, 2009)",
+      "One Piece (Eiichiro Oda)",
+      "The Legend of Zelda: Tears of the Kingdom (Nintendo)"
     ]
   },
   {
@@ -484,7 +520,24 @@
     ],
     "pham_vi": "Vùng địa lý bị tàn phá hoặc ô uế đến mức sự sống suy kiệt, thường là hậu quả kéo dài của chiến tranh, ma thuật, lời nguyền hay thảm họa. Trọng tâm là địa cảnh; khác thảm họa/sự kiện gây ra nó.",
     "mo_ta": "Dải đất bị tước mất sức sống, nơi đất đai, nước và không khí mang dấu vết của hủy diệt. Vùng đất chết là địa cảnh của hậu quả, thử thách sinh tồn và ký ức về thảm họa.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vùng đất chết là địa cảnh mang dấu vết của một sự hủy diệt đã xảy ra và chưa buông tha. Đất đai cằn cỗi, nước bị nhiễm độc, cây cối khô héo hoặc biến dị, và sự sống bình thường bị đẩy lùi. Đây không phải khoảnh khắc thảm họa, mà là hậu quả kéo dài thành địa lý.\n\nMô-típ này xuất hiện ở fantasy, hậu tận thế và kinh dị. Nó có thể do chiến tranh, ma thuật hắc ám, ô nhiễm, lời nguyền hay tai họa tự nhiên tạo ra. Trọng tâm của hồ sơ là vùng đất sau thảm họa, không phải bản thân sự kiện gây ra nó."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Một vùng đất chết thường có dấu hiệu nhận ra ngay: màu sắc bạc đi, bầu trời xám, tro bụi, công trình đổ nát, và khoảng trống nơi từng có cộng đồng sống. Tài nguyên cơ bản như nước sạch, thức ăn, ánh sáng an toàn hay đường đi đều trở nên hiếm. Bản đồ vì thế không chỉ để đi, mà để tính toán khả năng sống sót.\n\nTrong The Lord of the Rings, Mordor và Dead Marshes là những vùng bị quyền lực hắc ám bào mòn đến mức gần như không còn sự sống. Mad Max: Fury Road dùng hoang mạc hậu tận thế làm địa cảnh khan hiếm nước và nhiên liệu. Fallout đặt người chơi vào wasteland phóng xạ đầy tàn tích và biến dị. Nausicaä of the Valley of the Wind cho thấy biến thể ô nhiễm sinh thái, nơi rừng độc là hậu quả của văn minh cũ."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của vùng đất chết là luật khan hiếm. Mỗi quyết định di chuyển đều có giá: đi xa hơn để tìm nước, hay ở lại chỗ trú ẩn nhưng cạn lương. Ngoài nguy hiểm môi trường, khu vực này thường có bão độc, bức xạ, ma khí, sinh vật biến dị hoặc băng nhóm tranh giành tài nguyên.\n\nVùng đất chết cũng giữ ký ức vật chất của thảm họa. Xe đổ, thành phố vỡ, vũ khí cũ, hài cốt hay di vật nguy hiểm nằm lại trong đất. Chúng vừa là manh mối lịch sử, vừa là nguồn nguy cơ mới. Vì thế nhân vật bước vào vùng này phải vừa sinh tồn vừa đối mặt với dấu vết của thứ đã giết chết nơi đây."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Địa cảnh này cho thấy hậu quả thật sự của bạo lực, ma thuật hoặc công nghệ vượt kiểm soát. Thay vì kể thảm họa bằng lời, tác giả để nhân vật đi qua vùng đất chết và tự thấy thế giới đã trả giá thế nào. Nó tạo cảm giác nặng nề và làm tăng giá trị của những nơi còn sự sống.\n\nTrong cốt truyện, vùng đất chết thường là hành lang nguy hiểm giữa hai khu vực, nơi thử lòng người khi thiếu thốn, hoặc nơi chôn giấu bí mật từ thời trước sụp đổ. Nhân vật vượt qua nó không chỉ để đến đích, mà còn để chứng minh họ có thể giữ nhân tính trong môi trường đã mất sự sống."
+      }
+    ],
     "dac_diem": [
       "Môi trường suy kiệt: đất cằn, nước độc, bầu trời xám hoặc ma khí",
       "Sinh vật biến dị, thưa thớt hoặc hoàn toàn vắng bóng",
@@ -496,10 +549,10 @@
     "vi_du": [
       {
         "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "Mordor và vùng Dead Marshes là đất chết bị quyền lực hắc ám bào mòn, gần như không còn sự sống."
+        "chi_tiet": "Mordor và Dead Marshes là đất chết bị quyền lực hắc ám bào mòn, gần như không còn sự sống."
       },
       {
-        "tac_pham": "Mad Max: Fury Road (2015)",
+        "tac_pham": "Mad Max: Fury Road (George Miller, 2015)",
         "chi_tiet": "Hoang mạc hậu tận thế là vùng đất chết nơi nước, nhiên liệu và sự sống đều khan hiếm."
       },
       {
@@ -507,8 +560,8 @@
         "chi_tiet": "Wasteland sau chiến tranh hạt nhân là địa cảnh hoang tàn đầy phóng xạ, biến dị và tàn tích."
       },
       {
-        "tac_pham": "Naussicaä of the Valley of the Wind (Hayao Miyazaki)",
-        "chi_tiet": "Vùng rừng độc và đất hoang cho thấy địa cảnh chết/ô nhiễm như hậu quả của văn minh cũ."
+        "tac_pham": "Nausicaä of the Valley of the Wind (Hayao Miyazaki)",
+        "chi_tiet": "Vùng đất ô nhiễm và rừng độc cho thấy địa cảnh bị tàn phá như hậu quả của văn minh cũ."
       }
     ],
     "bien_the": "Có thể là hoang mạc phóng xạ, vùng ma khí, đất bị nguyền, chiến trường hóa đá hoặc biển tro. Một số vùng có thể hồi sinh, số khác là sẹo vĩnh viễn của thế giới.",
@@ -528,8 +581,9 @@
     "nguon": [
       "TV Tropes (Wasteland)",
       "TV Tropes (Polluted Wasteland)",
-      "The Lord of the Rings",
-      "Fallout"
+      "The Lord of the Rings (J.R.R. Tolkien)",
+      "Mad Max: Fury Road (George Miller, 2015)",
+      "Fallout (Bethesda)"
     ]
   },
   {
@@ -634,7 +688,24 @@
     ],
     "pham_vi": "Khu cư trú hoặc đô thị nằm dưới lòng đất, có cấu trúc không gian và chức năng xã hội riêng. Trọng tâm là địa cảnh; khác Người Lùn (chủng tộc) dù thường liên quan, và khác hầm ngục tự nhiên.",
     "mo_ta": "Đô thị ẩn dưới mặt đất, nơi ánh sáng, không khí và nhịp sống tuân theo luật khác với bề mặt. Thành phố ngầm là địa cảnh của sự ẩn mình, khai khoáng và những xã hội tách biệt.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thành phố ngầm là một khu cư trú có quy mô và chức năng đô thị nằm dưới mặt đất. Khác với hầm ngục chỉ để thám hiểm, nơi này có người sống, có luật lệ, có hạ tầng và có lý do tồn tại: khai khoáng, lánh nạn, tôn giáo, bí mật quân sự hoặc tách biệt khỏi thế giới trên mặt.\n\nMô-típ này xuất hiện trong fantasy, thần thoại, khoa học viễn tưởng và hậu tận thế. Dù người ở là dwarf, người sống sót sau thảm họa hay một nền văn minh ẩn, điểm chung là địa hình dưới đất định hình toàn bộ cách xã hội vận hành."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Một thành phố ngầm thường có đại sảnh, khu nhà ở, đường hầm giao thông, giếng khí, nguồn nước, khu sản xuất và tuyến phòng thủ. Ánh sáng có thể đến từ nấm phát quang, tinh thể, dung nham, đèn kỹ thuật hoặc ma pháp. Kiến trúc phải chịu áp lực đá và không gian hẹp, nên thường có cột chống lớn, vòm đá và cửa cống kiên cố.\n\nTrong The Lord of the Rings, Moria/Khazad-dûm là vương đô ngầm của người lùn với quy mô và tay nghề kiến tạo khổng lồ. Thần thoại Bắc Âu gắn Svartalfheim/Niðavellir với xưởng rèn và nơi ở dưới đất. Metro 2033 biến hệ thống tàu điện ngầm thành đô thị hậu tận thế. Journey to the Center of the Earth mở ra hình ảnh thế giới dưới lòng đất như một địa cảnh rộng lớn có quy luật riêng."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Sống dưới đất đồng nghĩa với phụ thuộc vào hạ tầng. Không khí, ánh sáng, nước và lối thoát phải được kiểm soát liên tục. Một vụ sập hầm, ngập nước, khí độc hay đứt nguồn sáng có thể biến cả thành phố thành bẫy. Vì vậy thành phố ngầm thường có luật nghiêm về cửa chặn, kho dự trữ và quyền tiếp cận các tuyến chính.\n\nNguy hiểm cũng đến từ cô lập. Thành phố càng kín thì càng dễ phát triển thành xã hội khép kín, nghi ngờ người ngoài, hoặc phụ thuộc vào một nguồn tài nguyên duy nhất. Khi bị bỏ hoang, những công trình này lại trở thành di tích nguy hiểm: rộng lớn, tối và đầy dấu vết của cuộc sống từng tồn tại."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Thành phố ngầm cho tác giả một xã hội \"song song\" với mặt đất. Nó có thể là nơi ẩn náu an toàn, trung tâm văn minh bí mật, hoặc pháo đài cuối cùng sau thảm họa. Sự khác biệt về ánh sáng, âm thanh và không gian tạo cảm giác lạ ngay cả khi cư dân ở đó rất văn minh.\n\nĐịa cảnh này cũng rất tốt cho các câu chuyện về tài nguyên và quyền lực. Ai kiểm soát mỏ, nguồn nước, lối lên mặt đất hay cổng khí sẽ kiểm soát thành phố. Khi nhân vật từ mặt đất đi xuống, họ thường không chỉ khám phá một nơi, mà bước vào một trật tự xã hội khác."
+      }
+    ],
     "dac_diem": [
       "Nằm sâu dưới đất với hệ thống hang, đường hầm và đại sảnh",
       "Có nguồn sáng, lương thực và nước riêng (nấm, khoáng, ma thạch, lò địa nhiệt)",
@@ -677,9 +748,10 @@
     ],
     "nguon": [
       "TV Tropes (Underground City)",
-      "The Lord of the Rings",
-      "Metro 2033",
-      "Jules Verne"
+      "The Lord of the Rings (J.R.R. Tolkien)",
+      "Norse mythology (Svartalfheim/Niðavellir)",
+      "Metro 2033 (Dmitry Glukhovsky)",
+      "Journey to the Center of the Earth (Jules Verne)"
     ]
   },
   {
@@ -897,7 +969,24 @@
     ],
     "pham_vi": "Hòn đảo cô lập, ít hoặc không có cộng đồng hiện hữu, nơi người mắc kẹt phải tự sinh tồn. Trọng tâm là địa cảnh cô lập/sinh tồn; không dùng cho đảo có đô thị bình thường hay đảo bay (địa hình lơ lửng).",
     "mo_ta": "Hòn đảo tách biệt khỏi đất liền và cứu viện, nơi tài nguyên giới hạn và môi trường buộc con người lộ bản chất. Đảo hoang là địa cảnh sinh tồn, thử thách và khám phá dấu vết lạ.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đảo hoang là địa cảnh cô lập kinh điển: một hòn đảo tách khỏi đất liền, thiếu xã hội sẵn có và thiếu đường thoát dễ dàng. Khi nhân vật bị mắc kẹt ở đây, mọi thứ quen thuộc như luật pháp, thị trường hay sự giúp đỡ đều biến mất, chỉ còn lại nhu cầu sống còn và các mối quan hệ trực tiếp.\n\nMô-típ này có thể đi theo hướng sinh tồn thực tế, phiêu lưu, kinh dị hoặc kỳ ảo. Dù có quái vật hay không, bản chất của đảo hoang vẫn là sự giới hạn: tài nguyên ít, không gian kín, và cảm giác bị thế giới bên ngoài bỏ quên."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Đảo hoang thường có bờ biển kín, rừng hoặc núi đá bên trong, nguồn nước ngọt khó tìm, và vài dấu vết của người từng tới trước như tàu đắm, trại bỏ, mộ, hay di tích. Cấu trúc địa hình đơn giản nhưng khắc nghiệt: biển bao quanh khiến việc rời đi khó hơn nhiều so với việc vào.\n\nRobinson Crusoe là mẫu gốc của sinh tồn đảo hoang, nơi nhân vật phải tự dựng nơi ở, tìm thức ăn và tái tạo trật tự sống. Lord of the Flies dùng đảo hoang để cô lập nhóm trẻ em khỏi xã hội người lớn. The Tempest đặt đảo biệt lập thành sân khấu của phép thuật và quyền lực. Lost kết hợp đảo với bí ẩn, di tích và các lực lượng khó giải thích, cho thấy mô-típ này có thể mở sang kỳ ảo."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Nguy hiểm cơ bản của đảo hoang là thời gian. Nước ngọt, thực phẩm, thuốc men và nơi trú ẩn không tự có sẵn; nhân vật phải quan sát môi trường và xây thói quen sinh tồn. Thiên tai, thương tích, bệnh tật và cô độc có thể giết người chậm hơn quái vật nhưng chắc không kém.\n\nKhi đảo hoang mang yếu tố giả tưởng, nguy hiểm còn đến từ những gì bị cô lập cùng họ: sinh vật lạ, di tích cổ, thử nghiệm bị bỏ lại, hoặc quy luật siêu nhiên của hòn đảo. Nhưng dù mở rộng theo hướng nào, ranh giới của mô-típ vẫn nằm ở sự mắc kẹt và giới hạn tiếp tế."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Đảo hoang là phòng thí nghiệm kể chuyện về con người. Khi tách khỏi xã hội lớn, nhân vật buộc phải lộ ưu tiên thật: hợp tác hay tranh giành, giữ kỷ luật hay buông xuôi, cứu người khác hay giữ tài nguyên cho mình. Địa cảnh này vì vậy rất mạnh ở xung đột nhân vật.\n\nNó cũng là nơi thuận lợi để giấu bí mật. Một hòn đảo tưởng như trống rỗng có thể chứa di tích, kho báu, căn cứ bí mật hoặc sinh vật chưa ai biết. Sự cô lập khiến mọi phát hiện trên đảo đều có trọng lượng lớn hơn bình thường."
+      }
+    ],
     "dac_diem": [
       "Cô lập địa lý, khó tiếp cận và khó rời đi",
       "Tài nguyên hạn chế: nước ngọt, thức ăn, nơi trú ẩn, tín hiệu cứu hộ",
@@ -940,9 +1029,10 @@
     ],
     "nguon": [
       "TV Tropes (Deserted Island)",
-      "Robinson Crusoe",
-      "Lord of the Flies",
-      "Lost (TV series)"
+      "Robinson Crusoe (Daniel Defoe)",
+      "Lord of the Flies (William Golding)",
+      "The Tempest (William Shakespeare)",
+      "Lost (ABC)"
     ]
   }
 ]
