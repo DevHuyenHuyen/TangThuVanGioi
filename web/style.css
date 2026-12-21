@@ -199,7 +199,7 @@ img{max-width:100%}
 .section-head .link:hover{border-bottom-color:var(--accent)}
 
 /* ===== category cards ===== */
-.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .cat{
   --accent:#d9735f;
   position:relative;overflow:hidden;border:1px solid color-mix(in srgb,var(--accent) 18%, var(--line));border-radius:6px;
