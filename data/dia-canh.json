@@ -772,7 +772,24 @@
     ],
     "pham_vi": "Đô thị từng tồn tại trên mặt đất hoặc được xây dưới nước nhưng nay chìm/ẩn dưới biển, hồ hoặc vực sâu. Trọng tâm là địa cảnh nơi chốn; tên riêng như Atlantis chỉ là ví dụ, không phải tên hồ sơ.",
     "mo_ta": "Tàn tích hoặc đô thị còn sót lại dưới lớp nước, nơi kiến trúc và lịch sử bị biển cả nuốt chửng. Thành phố chìm là địa cảnh của văn minh mất tích, bí mật và sự lôi cuốn nguy hiểm.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thành phố chìm là đô thị bị nước bao phủ, hoặc vì bị nhấn chìm sau thảm họa, hoặc vì được dựng nên dưới đáy biển từ đầu. Điểm khiến mô-típ này ám ảnh là sự chồng lớp: nơi từng có đường phố, đền đài và nhịp sống nay chỉ còn thấy qua lớp nước tối, dòng chảy và tàn tích im lặng.\n\nĐây là địa cảnh của văn minh mất tích. Nó có thể là phế tích chết, nhưng cũng có thể vẫn còn cư dân, máy móc, sinh vật hoặc phong ấn đang hoạt động. Tên riêng như Atlantis chỉ là một ví dụ nổi tiếng; mô-típ rộng hơn nhiều và xuất hiện ở thần thoại, fantasy lẫn khoa học viễn tưởng."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Không gian của thành phố chìm bị định hình bởi nước: ánh sáng yếu, âm thanh truyền khác, áp lực tăng theo độ sâu, và chuyển động bị chậm lại. Kiến trúc thường còn nhận ra qua mái vòm, tượng, quảng trường, tháp hay cửa cổng phủ rong rêu. Những gì ở trên cạn là bình thường lại trở nên lạ lẫm khi nằm dưới đáy biển.\n\nTruyền thuyết Atlantis do Plato ghi lại là hình mẫu sớm của thành phố biến mất dưới biển sau đại họa. BioShock dựng Rapture như đô thị dưới đáy đại dương, nơi lý tưởng sụp đổ và không gian đẹp đẽ trở thành bẫy. Subnautica dùng tàn tích dưới nước của nền văn minh khác để dẫn người chơi khám phá lịch sử bằng môi trường. Các câu chuyện về vương quốc dưới biển cũng khai thác hình ảnh đô thị bị ngăn cách bởi mặt nước như một thế giới song song."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật đầu tiên của thành phố chìm là giới hạn sinh tồn của con người: hơi thở, áp suất, nhiệt độ và khả năng định hướng. Chỉ cần mất đèn, rối dây hay bị dòng chảy cuốn là địa cảnh lập tức trở thành mê cung ba chiều. Vì vậy mỗi chuyến lặn xuống đều phải tính trước đường quay lại.\n\nNguy hiểm thứ hai nằm ở thứ còn sót lại. Công trình có thể sập, sinh vật biển có thể chiếm tổ, và công nghệ hay phép thuật cổ có thể vẫn hoạt động mà không còn ai kiểm soát. Thành phố chìm vừa hứa hẹn di vật và tri thức, vừa trừng phạt sự tò mò thiếu chuẩn bị."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Thành phố chìm là cách kể chuyện về sự sụp đổ mà không cần nhân chứng sống. Qua kiến trúc ngập nước, tác giả cho thấy một nền văn minh từng thịnh vượng, từng kiêu ngạo, hoặc từng gặp tai họa vượt quá sức chịu đựng. Nước biển vừa bảo tồn vừa xóa nhòa dấu vết ấy.\n\nTrong cốt truyện, địa cảnh này thường là mục tiêu của chuyến thám hiểm, nơi chứa câu trả lời về quá khứ hoặc chìa khóa cho hiện tại. Nó cũng tạo sắc thái cảm xúc đặc biệt: vừa đẹp, vừa buồn, vừa nguy hiểm, như đi vào một ký ức bị chôn dưới đại dương."
+      }
+    ],
     "dac_diem": [
       "Nằm dưới mặt nước, bị bao phủ bởi áp lực, dòng chảy và bóng tối",
       "Thường là hậu quả của đại hồng thủy, động đất, thần phạt hoặc chiến tranh",
@@ -784,15 +801,15 @@
     "vi_du": [
       {
         "tac_pham": "Truyền thuyết Atlantis (Plato)",
-        "chi_tiet": "Atlantis là hình mẫu nổi tiếng nhất của thành phố/civilization chìm xuống biển sau đại họa."
+        "chi_tiet": "Atlantis là hình mẫu nổi tiếng của thành phố/văn minh chìm xuống biển sau đại họa."
       },
       {
         "tac_pham": "BioShock (Irrational Games)",
         "chi_tiet": "Rapture là thành phố dưới đáy biển, nơi lý tưởng sụp đổ biến không gian thành địa cảnh kinh dị."
       },
       {
-        "tac_pham": "The Little Mermaid / thần thoại biển",
-        "chi_tiet": "Các vương quốc dưới biển xây dựng hình ảnh đô thị chìm như không gian sống song song."
+        "tac_pham": "20,000 Leagues Under the Sea (Jules Verne)",
+        "chi_tiet": "Hình ảnh tàn tích văn minh dưới biển củng cố cảm giác đại dương che giấu lịch sử đã mất."
       },
       {
         "tac_pham": "Subnautica (Unknown Worlds)",
@@ -810,14 +827,15 @@
     "tags": [
       "thanh_pho_chim",
       "sunken_city",
-      "atlantis",
-      "dia_canh"
+      "dia_canh",
+      "duoi_bien"
     ],
     "nguon": [
       "TV Tropes (Sunken City)",
-      "Plato (Atlantis)",
-      "BioShock",
-      "Subnautica"
+      "Plato (Timaeus/Critias, Atlantis)",
+      "BioShock (Irrational Games)",
+      "20,000 Leagues Under the Sea (Jules Verne)",
+      "Subnautica (Unknown Worlds)"
     ]
   },
   {
@@ -838,7 +856,24 @@
     ],
     "pham_vi": "Cơ sở/không gian đào tạo năng lực siêu nhiên mang tính mô-típ, với khuôn viên, quy tắc, khu cấm và thử thách riêng. Trọng tâm là địa cảnh-mô-típ; tên học viện riêng của từng tác phẩm chỉ là ví dụ.",
     "mo_ta": "Không gian đào tạo nơi người học rèn phép, chiến đấu hoặc nghiên cứu sức mạnh trong khuôn khổ luật lệ riêng. Học viện ma pháp là địa cảnh quen thuộc của truyện trưởng thành và fantasy học đường.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Học viện ma pháp là địa cảnh nơi sức mạnh siêu nhiên được dạy, kiểm soát và xếp hạng trong một khuôn viên có luật riêng. Thay vì để nhân vật tự học giữa chiến trường, mô-típ này gom đào tạo, thi cử, kỷ luật và xung đột tuổi trẻ vào cùng một không gian.\n\nDù mang tên \"ma pháp\", biến thể của nó có thể là học viện phép thuật, học viện hiệp sĩ, trường tu luyện hay học viện dị năng. Điểm cốt lõi là nơi chốn: có lớp học, khu luyện tập, ký túc, khu cấm và những quy tắc khiến sức mạnh nguy hiểm trở thành môn học."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Cấu trúc của học viện ma pháp thường gồm cổng tuyển chọn, giảng đường, thư viện, sân luyện, ký túc xá, khu thi đấu và khu cấm. Mỗi khu vực phản ánh một mặt của việc học sức mạnh: tiếp thu lý thuyết, thực hành, cạnh tranh, và đụng vào tri thức không nên chạm tới.\n\nHogwarts trong Harry Potter là ví dụ quen thuộc: khuôn viên, luật nhà, khu rừng cấm và những hành lang bí mật khiến chính địa điểm tạo ra cốt truyện. Little Witch Academia khai thác mô-típ học viện phù thủy theo nhịp học đường và thử thách. The Magicians dùng Brakebills để cho thấy trường pháp thuật dành cho người trưởng thành vẫn đầy rủi ro. Nhiều web novel/litRPG cũng dùng học viện chiến đấu như nơi xếp hạng và bộc lộ thiên tài."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của học viện ma pháp vừa giống trường học, vừa khác trường học. Ngoài điểm số và kỷ luật, còn có luật về phép cấm, khu vực bị phong ấn, đấu tay đôi, tư cách vào thư viện, hay hậu quả của ma thuật thất bại. Những luật này tạo cảm giác an toàn giả tạo: bên trong trường vẫn là nơi sức mạnh có thể gây chết người.\n\nNguy hiểm thường nằm ở ba chỗ: bài học vượt khả năng học viên, cạnh tranh thứ bậc giữa học viên, và bí mật bị giấu trong chính khuôn viên. Thư viện cấm, phòng thí nghiệm cũ, di tích dưới trường hay giáo trình bị niêm phong là cách địa cảnh tự sinh ra phiêu lưu."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Học viện ma pháp là nền hoàn hảo cho truyện trưởng thành. Nó cho nhân vật một lộ trình học kỹ năng, kết bạn, đối đầu và thất bại trong môi trường tương đối có kiểm soát. Đồng thời, việc đặt nhiều người trẻ có sức mạnh vào cùng một nơi tự nhiên tạo ra phe phái, ganh đua và âm mưu.\n\nVề xây dựng thế giới, học viện cũng là nơi tập trung tri thức và chuẩn mực của hệ thống ma pháp. Tác giả có thể dùng nó để giải thích luật sức mạnh, giới thiệu thế lực, rồi phá vỡ cảm giác an toàn khi mối đe dọa lọt vào đúng ngôi trường tưởng như được bảo vệ nhất."
+      }
+    ],
     "dac_diem": [
       "Có khuôn viên, lớp học, khu cấm, ký túc xá và đấu trường thử thách",
       "Vận hành theo luật riêng: tuyển chọn, xếp hạng, thi cử, kỷ luật",
@@ -853,19 +888,19 @@
         "chi_tiet": "Hogwarts là học viện phép thuật với khuôn viên, luật nhà, khu cấm và bí mật gắn vào chính địa điểm."
       },
       {
-        "tac_pham": "The Worst Witch (Jill Murphy) / Little Witch Academia",
-        "chi_tiet": "Học viện phù thủy là mô-típ học đường nơi phép thuật được dạy qua bài học, thử thách và tai nạn."
-      },
-      {
-        "tac_pham": "Nhiều web novel/litRPG fantasy",
-        "chi_tiet": "Học viện ma pháp/chiến đấu dùng làm bối cảnh xếp hạng, thi đấu và phát hiện thiên tài."
+        "tac_pham": "Little Witch Academia (Trigger)",
+        "chi_tiet": "Luna Nova là học viện phù thủy kiểu học đường, nơi phép thuật được học qua bài học, thử thách và sai lầm."
       },
       {
         "tac_pham": "The Magicians (Lev Grossman)",
         "chi_tiet": "Brakebills là học viện đào tạo pháp sư trưởng thành, nơi kiến thức ma thuật gắn với nguy cơ thật."
+      },
+      {
+        "tac_pham": "A Certain Magical Index (Kazuma Kamachi)",
+        "chi_tiet": "Thành phố học viện đặt đào tạo năng lực vào một không gian đô thị-học viện với quy tắc và thứ bậc riêng."
       }
     ],
-    "bien_the": "Có thể là học viện ma pháp, trường tu tiên, học viện hiệp sĩ, hoặc trường quân sự dị năng. Một số mở cho mọi tầng lớp, số khác chỉ nhận người có tư chất/ huyết thống.",
+    "bien_the": "Có thể là học viện ma pháp, trường tu tiên, học viện hiệp sĩ, hoặc trường quân sự dị năng. Một số mở cho mọi tầng lớp, số khác chỉ nhận người có tư chất/huyết thống.",
     "lien_quan": [
       "ma-thuat",
       "phep-nguyen-to",
@@ -881,9 +916,10 @@
     ],
     "nguon": [
       "TV Tropes (Wizarding School)",
-      "Harry Potter",
-      "Little Witch Academia",
-      "The Magicians"
+      "Harry Potter (J.K. Rowling)",
+      "Little Witch Academia (Trigger)",
+      "The Magicians (Lev Grossman)",
+      "A Certain Magical Index (Kazuma Kamachi)"
     ]
   },
   {
@@ -903,7 +939,24 @@
     ],
     "pham_vi": "Không gian chiến đấu được thiết kế cho trình diễn, thử luyện hoặc sinh tử, với luật khán giả/ban thưởng rõ. Trọng tâm là địa cảnh và luật của nơi đó; khác Chiến Tranh (sự kiện) và không dùng cho mọi chiến trường.",
     "mo_ta": "Đấu trường nơi các chiến binh, quái vật hoặc tù nhân bị đẩy vào trận đấu theo luật định sẵn. Đấu trường cổ là địa cảnh của bạo lực được thể chế hóa, danh vọng và sự sống còn.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Đấu trường cổ là không gian chiến đấu được xây dựng để người khác xem. Khác với chiến trường hỗn loạn, đấu trường có ranh giới, cổng vào, luật thi đấu và vị trí cho khán giả. Bạo lực ở đây không chỉ xảy ra; nó được tổ chức, trình diễn và biến thành quy tắc.\n\nMô-típ này đi từ hình ảnh lịch sử như colosseum đến fantasy và thần thoại. Nó có thể phục vụ giải trí, trừng phạt, tuyển chọn chiến binh, hoặc thử thách sinh tử. Dù mục đích là gì, địa cảnh luôn đặt nhân vật vào một trận đấu mà người xem cũng là một phần của quyền lực."
+      },
+      {
+        "tieu_de": "Đặc điểm & cấu trúc",
+        "noi_dung": "Đấu trường thường có sàn đấu mở, khán đài bao quanh, lồng giam, cổng nâng, kho vũ khí và khu vực dành cho người cầm quyền. Kiến trúc này tạo ra sự bất cân xứng rõ rệt: người đấu bị nhìn từ mọi phía, còn khán giả đứng ở vị trí an toàn để phán xét.\n\nĐấu trường La Mã (Colosseum) là hình mẫu lịch sử nổi tiếng của không gian trình diễn chiến đấu có luật và khán giả. Gladiator (2000) khai thác rõ vai trò chính trị của đấu trường, nơi chiến thắng có thể biến nô lệ thành biểu tượng. Thor: Ragnarok dựng Sakaar như đấu trường giả tưởng dùng nhà vô địch để duy trì quyền lực của kẻ cai trị. Trong nhiều fantasy/litRPG, arena còn là nơi xếp hạng, cược thưởng và thử sức trước đám đông."
+      },
+      {
+        "tieu_de": "Luật lệ & nguy hiểm",
+        "noi_dung": "Luật của đấu trường là thứ phân biệt nó với hỗn chiến. Có thể là luật sinh tử, luật tính điểm, luật cấm vũ khí, luật gọi quái vật, hoặc luật do người chủ sân đặt ra. Người đấu có thể mạnh nhưng vẫn thua nếu không hiểu luật hoặc bị luật thay đổi giữa trận.\n\nNguy hiểm không chỉ đến từ đối thủ. Địa hình sân đấu có thể thay đổi, cổng bẫy có thể mở thêm quái vật, và khán giả có thể quyết định sự sống còn bằng tiếng hô. Vì vậy đấu trường vừa là nơi thử sức mạnh, vừa là nơi thử khả năng đọc tình huống dưới áp lực bị quan sát."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Đấu trường là địa cảnh cô đọng xung đột rất tốt. Chỉ trong một không gian kín, tác giả có thể cho thấy hệ thống quyền lực, cách xã hội tiêu thụ bạo lực, và nhân vật phản ứng ra sao khi bị biến thành trò giải trí. Một trận đấu có thể quyết định tự do, danh vọng hoặc mạng sống.\n\nVới mạch truyện, đấu trường thường đánh dấu bước ngoặt: nhân vật buộc phải lộ thực lực, kiếm đồng minh, hoặc nhận ra mình đang bị dùng như công cụ. Nó cũng tạo nhịp cao trào rõ ràng vì luật trận đấu, giới hạn không gian và sự hiện diện của khán giả đều đẩy căng thẳng lên nhanh."
+      }
+    ],
     "dac_diem": [
       "Không gian khép kín có khán đài, cổng ra vào và khu giam giữ",
       "Luật trận đấu rõ: sinh tử, tính điểm, thưởng phạt, xếp hạng",
@@ -922,12 +975,12 @@
         "chi_tiet": "Đấu trường biến chiến đấu cá nhân thành công cụ chính trị và giải trí bạo lực."
       },
       {
-        "tac_pham": "Thor: Ragnarok (Marvel, 2017)",
+        "tac_pham": "Thor: Ragnarok (Taika Waititi, 2017)",
         "chi_tiet": "Đấu trường Sakaar dùng nhà vô địch và quái vật để duy trì quyền lực của Grandmaster."
       },
       {
-        "tac_pham": "Nhiều fantasy/litRPG",
-        "chi_tiet": "Arena là địa cảnh thi đấu xếp hạng, thử sức quái vật và kiếm phần thưởng trước đám đông."
+        "tac_pham": "The Hunger Games (Suzanne Collins)",
+        "chi_tiet": "Arena được thiết kế như sân đấu có luật và khán giả, nơi bạo lực bị biến thành trình diễn công khai."
       }
     ],
     "bien_the": "Có thể là colosseum lịch sử giả tưởng, đấu trường quái vật, sân đấu hệ thống, hoặc hố sinh tử của đế chế. Một số vì vinh quang, số khác vì nô lệ và trừng phạt.",
@@ -946,9 +999,10 @@
     ],
     "nguon": [
       "TV Tropes (Gladiator Games)",
-      "Roman Colosseum",
-      "Gladiator (2000)",
-      "Thor: Ragnarok"
+      "Roman Colosseum (lịch sử La Mã)",
+      "Gladiator (Ridley Scott, 2000)",
+      "Thor: Ragnarok (Taika Waititi, 2017)",
+      "The Hunger Games (Suzanne Collins)"
     ]
   },
   {

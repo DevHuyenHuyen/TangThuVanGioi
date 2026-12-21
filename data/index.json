@@ -3415,11 +3415,11 @@
     "tags": [
       "thanh_pho_chim",
       "sunken_city",
-      "atlantis",
-      "dia_canh"
+      "dia_canh",
+      "duoi_bien"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "hoc-vien-ma-phap",
@@ -3435,7 +3435,7 @@
       "truong_hoc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dau-truong-co",
@@ -3451,7 +3451,7 @@
       "dia_canh"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "dao-hoang",
