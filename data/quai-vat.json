@@ -977,7 +977,8 @@
       "phuong-hoang",
       "rong",
       "giac-mo",
-      "yeu-tinh"
+      "yeu-tinh",
+      "rong-phuong-dong"
     ],
     "tags": [
       "ky_lan",
@@ -1061,7 +1062,8 @@
       "rong",
       "elemental",
       "bat-tu",
-      "lua"
+      "lua",
+      "rong-phuong-dong"
     ],
     "tags": [
       "phuong_hoang",
