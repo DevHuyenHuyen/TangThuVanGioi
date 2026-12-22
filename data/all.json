@@ -17654,7 +17654,24 @@
     ],
     "pham_vi": "Hải quái khổng lồ mô-típ trong truyền thuyết biển phương Bắc và fantasy, thường có xúc tu và khả năng kéo chìm tàu. Trọng tâm là quái vật biển; khác thần biển (sinh vật thần linh) và khác rồng/thuồng luồng.",
     "mo_ta": "Quái vật biển khổng lồ với xúc tu hoặc thân thể tựa mực/tuộc, nổi tiếng vì nhấn chìm tàu thuyền. Kraken là hình ảnh của đại dương sâu thẳm và nỗi sợ không kiểm soát được trên biển.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kraken là mô-típ hải quái khổng lồ gắn với biển phương Bắc, được hình dung như sinh vật xúc tu đủ mạnh để tấn công tàu thuyền. Trong văn hóa đại chúng, nó trở thành biểu tượng gọn nhất cho nỗi sợ đại dương: thứ gì đó ở dưới mặt nước có thể nhấc bổng con người và con tàu khỏi thế giới quen thuộc.\n\nHồ sơ này xem Kraken như quái vật biển mô-típ, không phải thần linh cai trị biển. Nó có thể được thần thoại hóa, nhưng vai trò cốt lõi là hiểm họa săn mồi hoặc thiên tai sống, khác với thần biển mang quyền uy tôn giáo và trật tự tự nhiên."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Kraken thường được mô tả có thân thể tựa mực hoặc bạch tuộc khổng lồ, với nhiều xúc tu dài, giác hút và cái mỏ hoặc miệng lớn. Một số phiên bản pha thêm giáp, vây, mai hoặc kích thước đủ to để bị nhầm với đảo nổi. Điểm chung là cơ thể nó không dành cho mặt đất mà cho áp lực, dòng chảy và bóng tối của biển sâu.\n\nMôi trường sống của Kraken là vùng nước sâu, eo biển nguy hiểm, rãnh đại dương hoặc khu hải trình bị đồn là có “quái vật”. Trong truyện phiêu lưu, sự xuất hiện của nó thường đi kèm xoáy nước, cá bỏ chạy, tàu vỡ hoặc bóng lớn dưới mũi thuyền. Vì hiếm khi lên cạn, Kraken thường được biết đến qua dấu vết hơn là hình ảnh toàn thân."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Kraken thường được xây dựng như kẻ săn mồi phục kích. Nó ở dưới sâu, chờ bóng tàu đi qua rồi quấn xúc tu quanh thân thuyền, bẻ cột buồm hoặc kéo thủy thủ xuống nước. Với quy mô này, việc săn người đôi khi chỉ là hệ quả: con tàu có thể bị tấn công vì là vật lạ xâm nhập lãnh thổ.\n\nTrong một số tác phẩm, Kraken không hành động đơn thuần theo bản năng mà bị triệu hồi, điều khiển hoặc trói buộc bởi một thế lực khác. Pirates of the Caribbean: Dead Man's Chest dùng Kraken như công cụ trừng phạt của Davy Jones. Dù vậy, kể cả khi bị sai khiến, mô-típ vẫn giữ cảm giác của một lực lượng biển quá lớn để thương lượng."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của Kraken nằm ở kích thước, xúc tu và môi trường. Trên biển, nó có lợi thế tuyệt đối: có thể lật tàu, tạo xoáy nước, siết nát vật cản và kéo đối thủ vào không gian mà con người không thở hay chiến đấu được. Nhiều phiên bản còn cho nó da dày, khả năng lặn sâu hoặc sức bền khiến vũ khí thường gần như vô dụng.\n\nĐiểm yếu thường đến từ giới hạn địa hình và khả năng bị dụ. Kraken mạnh ở biển sâu nhưng khó đe dọa trực tiếp trên đất liền; nó cũng có thể bị đánh lạc hướng, bị thương ở mắt/mồm, hoặc bị trói bởi vũ khí/cơ chế đặc biệt. Trong các câu chuyện hiện đại, cách vượt qua Kraken thường là tránh vùng săn của nó, làm hỏng xúc tu để thoát, hoặc chấp nhận rằng đánh bại nó đồng nghĩa với việc sống sót rời khỏi biển."
+      }
+    ],
     "dac_diem": [
       "Thân thể khổng lồ gắn với biển sâu và vùng nước nguy hiểm",
       "Thường có xúc tu, mỏ hoặc khả năng tạo xoáy nước",
@@ -17697,9 +17714,9 @@
     ],
     "nguon": [
       "Norse sagas (kraken lore)",
-      "Jules Verne",
-      "Pirates of the Caribbean",
-      "Clash of the Titans"
+      "Twenty Thousand Leagues Under the Seas (Jules Verne)",
+      "Pirates of the Caribbean: Dead Man's Chest (2006)",
+      "Clash of the Titans (1981/2010)"
     ]
   },
   {
@@ -17720,7 +17737,24 @@
     ],
     "pham_vi": "Mô-típ gorgon trong thần thoại Hy Lạp và fantasy, nổi bật với ánh nhìn/lời nguyền hóa đá. Medusa là hình mẫu trung tâm; hồ sơ không dùng cho mọi sinh vật có rắn trên đầu nếu không có cơ chế nguyền đá.",
     "mo_ta": "Quái vật nữ mang tóc rắn với ánh nhìn có thể hóa đá kẻ nhìn thẳng. Medusa/Gorgon là mô-típ về vẻ đẹp nguy hiểm, lời nguyền và cái nhìn chết chóc.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Medusa là hình mẫu nổi tiếng nhất của gorgon: một sinh vật mang nét người nhưng có mái tóc rắn và năng lực hóa đá nạn nhân. Chỉ cần nhìn trực diện, kẻ đối diện có thể bị biến thành tượng đá, khiến cuộc chạm trán với Medusa trở thành bài toán về ánh nhìn và khoảng cách.\n\nTrong thần thoại Hy Lạp, Medusa là một trong các gorgon và gắn với câu chuyện của anh hùng Perseus. Trong fantasy hiện đại, mô-típ này được tái dùng như quái vật nguyền rủa, đôi khi mang thêm lớp bi kịch. Hồ sơ này tập trung vào cơ chế “gorgon hóa đá”, không gom mọi sinh vật rắn nữ hình."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Hình thái thường thấy của Medusa là thân người nữ với tóc rắn sống, mắt sắc, da lạnh và đôi khi có đuôi hoặc đặc điểm bò sát. Dấu vết đặc trưng của nơi ở gorgon không phải hang ổ ấm, mà là những bức tượng người và thú đứng giữa tư thế hoảng loạn, như khoảnh khắc cuối cùng bị đóng băng.\n\nMedusa thường được đặt trong đền đổ, hang tối, đảo hoang hoặc mê cung đá. Môi trường này giúp tăng ưu thế của năng lực hóa đá: không gian hẹp, ánh sáng yếu, nhiều góc khuất và nạn nhân dễ vô tình nhìn thẳng. Ở các tác phẩm hiện đại, gorgon có thể sống lẫn trong xã hội loài người, nhưng vẫn phải che mắt hoặc kiểm soát ánh nhìn."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Medusa ít được mô tả như quái vật lao vào cắn xé ngay lập tức. Sức nguy hiểm của nó nằm ở sự chờ đợi: nạn nhân tự bước vào lãnh địa, tự nhìn, và tự biến thành đá. Vì vậy các câu chuyện về Medusa thường có nhịp chậm, đầy cảnh báo, nơi người đi vào phải đọc dấu vết trước khi thấy chủ nhân.\n\nKhi giao chiến, gorgon có thể dùng tóc rắn tấn công, di chuyển nhanh trong không gian hẹp hoặc dụ đối thủ nhìn lên. Clash of the Titans (1981/2010) xây Medusa như sinh vật săn mồi trong hang tối, nơi từng tượng đá là mồi nhử tâm lý cho người kế tiếp. Percy Jackson đưa Medusa vào bối cảnh hiện đại như quái vật vẫn giữ bản năng nguyền rủa cũ."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh cốt lõi của Medusa là hóa đá bằng ánh nhìn trực diện, biến điều kiện chiến thắng thành thứ rất đơn giản: đừng nhìn. Cơ chế này vượt qua chênh lệch cơ bắp, vì một chiến binh mạnh vẫn có thể thua nếu phạm sai lầm một giây. Tóc rắn, nọc độc hoặc tốc độ linh hoạt chỉ làm tăng thêm mức nguy hiểm.\n\nĐiểm yếu kinh điển là quan sát gián tiếp. Gương, mặt khiên bóng, phản chiếu trên nước, hoặc chiến đấu bằng cảm âm đều có thể phá lợi thế của gorgon. Thần thoại Perseus dùng khiên phản chiếu để tránh nhìn trực tiếp; mô-típ này được fantasy và game kế thừa như quy tắc giải đố. Vì vậy Medusa là quái vật của sự tự chủ: thắng hay thua phụ thuộc vào việc người đối đầu có kiểm soát được ánh mắt của mình hay không."
+      }
+    ],
     "dac_diem": [
       "Ngoại hình kết hợp người và rắn, thường có tóc rắn",
       "Ánh nhìn hoặc lời nguyền khiến nạn nhân hóa đá",
@@ -17764,9 +17798,9 @@
     ],
     "nguon": [
       "Greek mythology (Medusa)",
-      "Clash of the Titans",
-      "Percy Jackson (Rick Riordan)",
-      "Dungeons & Dragons"
+      "Clash of the Titans (1981/2010)",
+      "Percy Jackson & the Olympians (Rick Riordan)",
+      "Dungeons & Dragons (Wizards of the Coast)"
     ]
   },
   {
@@ -17786,7 +17820,24 @@
     ],
     "pham_vi": "Người khổng lồ một mắt mô-típ trong thần thoại Hy Lạp và fantasy. Trọng tâm là đặc điểm độc nhãn và sức mạnh thô bạo; khác Giant (người khổng lồ nói chung) và khác quái vật một mắt không mang mô-típ cyclops.",
     "mo_ta": "Cự nhân một mắt với sức mạnh thể chất lớn, thường sống hoang dã hoặc làm thợ rèn thần thoại. Cyclops là mô-típ của sức mạnh thô kệch và mối đe dọa khổng lồ.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cyclops là cự nhân một mắt trong truyền thống Hy Lạp, sau này trở thành mô-típ quen thuộc của fantasy. Dù có phiên bản man rợ hay phiên bản thợ rèn, cyclops luôn gây ấn tượng bằng thân hình vượt trội và sự hiện diện áp đảo của một sinh vật \"to hơn con người quá nhiều\".\n\nĐiểm khác biệt của cyclops không chỉ là kích thước, mà là con mắt duy nhất giữa trán. Chi tiết này vừa tạo hình ảnh dễ nhận ra, vừa mở ra điểm yếu rõ ràng trong truyện anh hùng: một kẻ địch mạnh đến đâu cũng có thể bị đánh bại nếu hiểu cơ thể và thói quen của nó."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Cyclops thường được mô tả cao lớn như người khổng lồ, với một mắt tròn ở giữa trán, tay chân khỏe, giọng ầm và sức cầm nắm đủ để ném đá hay dùng cây gỗ như vũ khí. Một số dị bản mặc đồ da thô, sống gần bầy đàn gia súc; dị bản khác có công cụ rèn và sống gần núi lửa hoặc xưởng thần.\n\nMôi trường sống phổ biến là hang động, đảo xa, vùng núi đá hoặc xưởng rèn cổ. Sự cô lập địa lý giải thích vì sao cyclops thường không theo luật xã hội loài người. Trong thần thoại, cũng có các cyclops thợ rèn gắn với Hephaestus hay Zeus, tạo ra vũ khí mạnh cho thần linh, cho thấy mô-típ này không chỉ là quái vật hoang dã."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Trong các câu chuyện kiểu Odyssey, cyclops là sinh vật lãnh thổ: nó chăn gia súc, canh hang và coi người lạ như thức ăn hoặc tài sản. Polyphemus không cần chiến thuật phức tạp; chỉ cần bịt cửa hang bằng tảng đá đã đủ biến nơi ở thành bẫy. Sự nguy hiểm đến từ sức mạnh thẳng thừng và cảm giác rằng con người quá nhỏ để chống lại.\n\nTuy vậy, cyclops thường bị khắc họa là thiếu sự cảnh giác tinh vi. Nó có thể bị lừa bởi rượu, lời nói, cái tên giả hoặc kế đánh lạc hướng. Vì vậy các cuộc đối đầu với cyclops thường nghiêng về mưu trí: trốn thoát, gây mù mắt, hoặc lợi dụng lúc nó ngủ. Đây là mẫu truyện mà não thắng cơ bắp trong điều kiện bất lợi."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của cyclops là thể lực tuyệt đối, khả năng chịu đòn và sự thống trị không gian gần. Một cú đập của nó có thể phá vỡ đội hình người thường; trong các phiên bản fantasy, cyclops còn dùng chùy đá, lao hoặc giáp thô để trở thành đơn vị công phá.\n\nĐiểm yếu nổi bật nhất là con mắt duy nhất. Khi mắt bị che, bị thương hoặc bị đánh lừa, lợi thế nhận thức của cyclops giảm mạnh. Ngoài ra, kích thước lớn khiến nó chậm trong không gian hẹp, khó truy đuổi mục tiêu nhỏ và phụ thuộc vào địa hình quen thuộc. Cyclops vì thế thường đáng sợ trong hang của nó, nhưng dễ bị hạ khi đối thủ buộc nó rời khỏi lợi thế đó."
+      }
+    ],
     "dac_diem": [
       "Một mắt ở giữa trán, thân hình khổng lồ",
       "Sức mạnh cơ bắp vượt trội, vũ khí thô hoặc đá",
@@ -17830,8 +17881,8 @@
     "nguon": [
       "Homer (Odyssey)",
       "Greek mythology",
-      "Percy Jackson (Rick Riordan)",
-      "The 7th Voyage of Sinbad"
+      "Percy Jackson & the Olympians (Rick Riordan)",
+      "The 7th Voyage of Sinbad (1958)"
     ]
   },
   {
@@ -17852,7 +17903,24 @@
     ],
     "pham_vi": "Dị thú ghép nhiều loài trong một thân thể theo mô-típ thần thoại/fantasy (ví dụ sư tử-dê-rắn). Không dùng cho sinh vật lai tạo khoa học thuần túy hay thú lai đơn giản không mang tính quái vật mô-típ.",
     "mo_ta": "Quái thú mang thân thể ghép từ nhiều loài khác nhau, thường phun lửa hoặc có nhiều đầu/bộ phận nguy hiểm. Chimera là mô-típ của sự lai tạp quái dị và nguy hiểm khó lường.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Chimera là quái thú ghép từ nhiều sinh vật trong một cơ thể, nổi tiếng nhất qua hình mẫu Hy Lạp có phần sư tử, dê và rắn. Sự ghép nối này không tạo cảm giác hài hòa như sinh vật huyền thoại bình thường, mà tạo cảm giác sai lệch: một cơ thể chứa quá nhiều bản năng và vũ khí cùng lúc.\n\nTrong fantasy và kinh dị, chimera trở thành tên gọi chung cho những tạo vật lai ghép quái dị. Dù nguồn gốc có thể là thần thoại, phép thuật hay thí nghiệm, điểm nhận diện vẫn là cấu trúc cơ thể hỗn tạp và mức độ nguy hiểm vượt khỏi thú tự nhiên."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Hình thái chimera không cố định, nhưng luôn có dấu hiệu của sự lắp ghép: nhiều đầu, nhiều bộ hàm, chi trước và chi sau khác loài, đuôi độc, cánh, hoặc hơi thở lửa. Phiên bản Hy Lạp thường được mô tả có đầu sư tử, thân dê, đuôi rắn và khả năng phun lửa; các phiên bản sau có thể thay linh kiện nhưng giữ logic \"quái vật tổ hợp\".\n\nSinh thái của chimera cũng vì thế mà bất thường. Nó có thể là dị chủng hiếm trong vùng hoang dã, quái vật canh giữ di tích, hoặc sản phẩm của cấm thuật. Ở những thế giới có phòng thí nghiệm hoặc luyện kim, chimera còn là bằng chứng của việc con người can thiệp vào ranh giới sinh học, khiến nơi xuất hiện của nó vừa nguy hiểm vừa mang tính cảnh báo."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Chimera thường được mô tả hung hãn, khó đoán và có phản ứng chiến đấu theo nhiều lớp. Một con chimera có thể cắn bằng hàm sư tử, húc bằng sừng dê, quất bằng đuôi rắn độc và tấn công từ xa bằng lửa. Sự đa dạng này làm nó vượt khỏi khuôn mẫu của một loài săn mồi đơn nhất.\n\nTrong nhiều câu chuyện, chimera không săn vì đói theo cách thú thường mà vì bản năng hỗn loạn hoặc vì bị tạo ra để chiến đấu. Fullmetal Alchemist dùng chimera như sản phẩm luyện kim ghép sinh vật, nhấn mạnh nỗi kinh hoàng của việc xóa ranh giới giữa các sinh thể. Dù bối cảnh nào, chimera thường buộc người đối đầu phải xử lý nhiều kiểu nguy hiểm trong cùng một trận."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh lớn nhất của chimera là tính bất định. Đối thủ khó phòng bị khi một cơ thể mang cùng lúc nanh, nọc, móng, cánh và hơi thở lửa. Nó cũng thường có sức bền cao và phạm vi tấn công rộng, phù hợp với vai trò boss hoặc quái vật dị thường trong fantasy.\n\nĐiểm yếu của chimera thường nằm ở chính sự ghép nối. Cơ thể lai có thể thiếu ổn định, các bản năng xung đột, hoặc có điểm nối dễ tổn thương. Ngoài ra, chimera hiếm khi có chiến thuật xã hội phức tạp như một đội quân; nó mạnh ở cá thể nhưng có thể bị dẫn dụ, chia cắt hoặc tấn công từ khoảng cách an toàn. Khi là tạo vật nhân tạo, nó còn có thể bị ràng buộc bởi người tạo ra hoặc điều kiện duy trì sự sống."
+      }
+    ],
     "dac_diem": [
       "Thân thể kết hợp đặc điểm của nhiều sinh vật",
       "Có thể có nhiều đầu, đuôi độc, cánh hoặc hơi thở lửa",
@@ -17896,8 +17964,8 @@
     "nguon": [
       "Greek mythology (Chimera)",
       "Fullmetal Alchemist (Hiromu Arakawa)",
-      "Dungeons & Dragons",
-      "Percy Jackson (Rick Riordan)"
+      "Dungeons & Dragons (Wizards of the Coast)",
+      "Percy Jackson & the Olympians (Rick Riordan)"
     ]
   },
   {
@@ -17918,7 +17986,24 @@
     ],
     "pham_vi": "Quái vật giả dạng thành vật thể vô tri (rương báu, cửa, đồ nội thất, vật dụng) để phục kích con mồi. Không dùng cho năng lực biến hình nói chung hay gián điệp cải trang.",
     "mo_ta": "Quái vật chuyên ngụy trang thành đồ vật quen thuộc, đặc biệt là rương báu, để đánh úp người tham lam hoặc bất cẩn. Mimic biến hành động nhặt đồ tưởng như an toàn thành bẫy chết người.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Mimic là quái vật giả dạng thành đồ vật, nổi tiếng nhất dưới hình dạng rương báu trong hầm ngục. Nó đánh vào một phản xạ rất con người: thấy vật chứa quý thì tiến lại mở. Chính khoảnh khắc mong đợi phần thưởng biến thành cú cắn là bản sắc của mô-típ này.\n\nKhác với năng lực biến hình của nhân vật, mimic là một loài hoặc một kiểu quái vật có tập tính săn mồi. Nó không giả dạng để hòa nhập xã hội lâu dài, mà để phục kích. Vì vậy mimic đặc biệt gắn với dungeon, di tích và những nơi người thám hiểm quen mở đồ mà không nghi ngờ."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Ở trạng thái ngụy trang, mimic gần như không thể phân biệt với vật thật: rương gỗ có khóa, cửa sắt, bình, sách, ghế hoặc bậc thang. Khi lộ diện, nó thường hiện ra miệng đầy răng, lưỡi dính, xúc tu và thân thể nhớp nháp bám vào bề mặt. Hình dạng thật vì thế thường kém \"đẹp\" hơn hình dạng nó giả làm.\n\nMôi trường sống tự nhiên của mimic là những nơi có dòng người đi qua nhưng ít ai kiểm tra kỹ: hầm ngục, pháo đài bỏ hoang, mê cung kho báu, nhà kho cũ. Trong Delicious in Dungeon, mimic được nhìn như một sinh vật dungeon có sinh thái riêng, không chỉ là trò đùa bất ngờ. Điều này làm mô-típ đáng sợ hơn: nó không phải cái bẫy ngẫu nhiên, mà là loài đã thích nghi với thói quen của con mồi."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Mimic săn bằng sự bất động. Nó chọn vật thể mà người khác có xu hướng chạm vào, đứng yên cho đến khi mục tiêu đủ gần, rồi dính chặt và cắn. Những biến thể nguy hiểm hơn có thể kéo nạn nhân vào thân thể, nuốt trọn hoặc dùng xúc tu quật những người tới cứu.\n\nTập tính của mimic khai thác lòng tham và sự vội vàng. Trong Dark Souls, mimic trừng phạt người chơi mở rương theo phản xạ. Trong Frieren: Beyond Journey's End, trò chạy lặp lại với mimic rương vẫn hiệu quả vì nó bám đúng bản năng loot đồ. Vì vậy kẻ thù của mimic không chỉ là kiếm, mà là thói quen thiếu cảnh giác."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của mimic nằm ở ngụy trang và đòn đánh đầu tiên. Khi chưa bị phát hiện, nó có lợi thế gần như tuyệt đối: mục tiêu tự đặt tay vào miệng kẻ săn mồi. Thân thể dính, hàm khỏe và khả năng bám tường/sàn cũng khiến việc thoát ra khó khăn hơn vẻ ngoài vụng về của nó.\n\nĐiểm yếu của mimic là nó phụ thuộc vào việc bị tin. Người thám hiểm cẩn thận có thể thử bằng đòn chạm xa, quan sát dấu hiệu bất thường, nghe tiếng thở, kiểm tra vị trí vật thể hoặc dùng lửa/ma thuật dò. Khi bị lộ, mimic thường không nhanh hay cơ động bằng quái vật săn đuổi chuyên dụng. Nó nguy hiểm nhất ở khoảnh khắc trước khi bị nhận ra."
+      }
+    ],
     "dac_diem": [
       "Giả dạng gần hoàn hảo thành vật thể vô tri",
       "Phục kích bằng dính, cắn, nuốt hoặc xúc tu",
@@ -17960,7 +18045,7 @@
       "quai_vat"
     ],
     "nguon": [
-      "Dungeons & Dragons",
+      "Dungeons & Dragons (Gary Gygax)",
       "Dark Souls (FromSoftware)",
       "Frieren: Beyond Journey's End (Kanehito Yamada)",
       "Delicious in Dungeon (Ryoko Kui)"

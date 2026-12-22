@@ -3500,7 +3500,7 @@
       "xuc_tu"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "medusa",
@@ -3517,7 +3517,7 @@
       "than_thoai"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "cyclops",
@@ -3533,7 +3533,7 @@
       "than_thoai"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "chimera",
@@ -3549,7 +3549,7 @@
       "than_thoai"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "mimic",
@@ -3565,7 +3565,7 @@
       "quai_vat"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "jiangshi",
