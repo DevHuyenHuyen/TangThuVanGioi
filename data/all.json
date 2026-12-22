@@ -2358,7 +2358,9 @@
       }
     ],
     "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
-    "lien_quan": [],
+    "lien_quan": [
+      "rong-phuong-dong"
+    ],
     "tags": [
       "rong",
       "rong_phuong_tay",
@@ -17533,6 +17535,103 @@
       "Lord of the Flies (William Golding)",
       "The Tempest (William Shakespeare)",
       "Lost (ABC)"
+    ]
+  },
+  {
+    "id": "rong-phuong-dong",
+    "ten": "Rồng Phương Đông",
+    "ten_khac": [
+      "Long",
+      "Ryu",
+      "Yong",
+      "Rồng Đông Á",
+      "Eastern Dragon"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 213,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Hồ sơ này mô tả rồng trong truyền thống Đông Á: sinh vật linh thiêng gắn với nước, mưa, sông biển, trời và quyền uy. Trọng tâm là mô-típ rồng Long/Ryu/Yong và các biến thể Đông Á gần gũi; khác Rồng phương Tây (№29QV1) ở hình tượng, vai trò và quan hệ với con người.",
+    "mo_ta": "Sinh vật linh thiêng của truyền thống Đông Á, thường mang thân rắn vảy, râu, sừng và khả năng gọi mây gọi mưa. Rồng phương Đông gắn với nước, mùa màng, trật tự tự nhiên và quyền uy hơn là với kho báu hay vai trò quái vật bị đánh bại.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Rồng phương Đông (Long/Ryu/Yong) là một mô-típ linh thú trung tâm của thần thoại và văn hóa Đông Á. Khác với rồng phương Tây thường được mô tả như quái vật cánh lửa canh kho báu, rồng phương Đông thường gắn với nước, mưa, sông hồ, biển cả và bầu trời. Nó vừa là sinh vật siêu nhiên, vừa là biểu tượng của trật tự tự nhiên và quyền lực chính đáng.\n\nTrong truyện giả tưởng, rồng phương Đông có thể là thần linh, linh thú hộ quốc, chủng tộc rồng, hoặc sinh vật tu luyện. Hồ sơ này chỉ mô-típ rồng Đông Á; Rồng phương Tây (№29QV1) là một hồ sơ riêng vì khác rõ về hình tượng, chức năng truyện và quan hệ với nhân vật con người."
+      },
+      {
+        "tieu_de": "Đặc điểm & hình tượng",
+        "noi_dung": "Hình tượng thường gặp là thân dài như rắn, phủ vảy, có râu, sừng, móng sắc và bốn chân; nhiều truyền thống mô tả rồng bay bằng mây hoặc năng lực thần dị hơn là bằng cánh như rồng Tây phương. Rồng Đông Á thường liên hệ với mưa, lũ, sấm sét, ngọc châu, sông biển và các cung điện dưới nước.\n\nTrong truyền thống Trung Hoa, long là linh vật gắn với trời, nước và hoàng quyền; các hình tượng như Long Vương hay rồng trong điển tích \"cá chép hóa rồng\" cho thấy vai trò điều hòa tự nhiên và biểu tượng thăng tiến. Ở Nhật Bản, ryu thường xuất hiện như thần nước hoặc rồng biển trong thần thoại và truyền thuyết đền miếu. Ở Việt Nam, rồng gắn với nguồn nước, mùa màng và biểu tượng dựng nước; hình tượng rồng cũng hiện diện mạnh trong nghệ thuật đình đền."
+      },
+      {
+        "tieu_de": "Luật lệ & biến thể",
+        "noi_dung": "Rồng phương Đông không có một \"luật\" thống nhất, nhưng thường vận hành theo logic của linh thú tự nhiên: cai quản thủy vực, ban mưa hoặc gây hạn lũ, canh giữ bảo vật, hoặc thử thách người phàm. Việc chạm tới rồng vì thế không chỉ là đánh quái mà còn là đụng vào trật tự của trời đất, mùa vụ và cộng đồng.\n\nBiến thể phổ biến gồm rồng sông/hồ/biển, long vương cai quản thủy phủ, rồng thần hộ quốc, rồng tu luyện trong huyền huyễn, và rồng mang ngọc châu. Một số tác phẩm hiện đại nhân hóa rồng thành nhân vật đồng hành hoặc chủng tộc văn minh; ví dụ Dragon Ball dùng Shenron như rồng thần ban điều ước, còn Spirited Away có Haku mang hình tượng rồng sông gắn với ký ức và danh tính."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Rồng phương Đông thường tạo ra câu chuyện về quan hệ giữa con người và tự nhiên: hạn hán, lũ lụt, mùa màng, cầu mưa, hiệp ước với thần nước, hoặc việc đánh thức một lực lượng cổ đại. Khi xuất hiện, rồng có thể là đối tượng thờ phụng, người ban phước, đối thủ cần hàng phục, hoặc dấu hiệu cho thấy thế giới đang mất cân bằng.\n\nTrong fantasy và huyền huyễn, mô-típ này còn dùng để xây dựng huyết mạch, truyền thừa, long tộc, vũ khí/đan dược liên quan đến rồng, hoặc thử thách của nhân vật chính. Sức nặng của rồng phương Đông nằm ở tính linh thiêng và hệ quả xã hội-tự nhiên, không chỉ ở sức mạnh chiến đấu."
+      }
+    ],
+    "dac_diem": [
+      "Thân dài dạng rắn, có vảy, râu, sừng; thường bay bằng mây/khí hơn là cánh",
+      "Gắn với nước, mưa, sông biển, mùa màng và trật tự tự nhiên",
+      "Mang sắc thái linh thiêng/điềm lành hoặc quyền uy hơn là quái vật đơn thuần",
+      "Có biến thể thần nước, long vương, linh thú hộ quốc, rồng tu luyện",
+      "Quan hệ với con người thường là thờ phụng, giao ước, cầu mưa, thử thách",
+      "Khác Rồng phương Tây (№29QV1) ở hình tượng, vai trò và bối cảnh văn hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Trung Hoa",
+        "chi_tiet": "Long gắn với mưa, sông biển và thiên mệnh; các hình tượng Long Vương và rồng trong tín ngưỡng dân gian thể hiện quyền năng điều hòa nước."
+      },
+      {
+        "tac_pham": "Thần thoại Nhật Bản",
+        "chi_tiet": "Ryu xuất hiện như thần rồng nước/biển, gắn với đền miếu, cầu mưa và các truyền thuyết địa phương."
+      },
+      {
+        "tac_pham": "Truyền thuyết Việt Nam",
+        "chi_tiet": "Rồng gắn với nước và nguồn gốc văn hóa; mô-típ \"con Rồng cháu Tiên\" và hình tượng rồng trong nghệ thuật thể hiện tính linh thiêng và tổ tiên."
+      },
+      {
+        "tac_pham": "Journey to the West (Ngô Thừa Ân)",
+        "chi_tiet": "Các Long Vương cai quản thủy phủ, là thế lực siêu nhiên có vai trò trong trật tự trời-đất-nước."
+      },
+      {
+        "tac_pham": "Spirited Away (Hayao Miyazaki)",
+        "chi_tiet": "Haku mang hình tượng rồng sông, gắn với nước, ký ức và danh tính bị đánh mất."
+      },
+      {
+        "tac_pham": "Dragon Ball (Akira Toriyama)",
+        "chi_tiet": "Shenron là rồng thần được triệu hồi để ban điều ước, một biến thể hiện đại của mô-típ rồng linh thiêng Đông Á."
+      }
+    ],
+    "bien_the": "Có thể là rồng thần mưa, long vương thủy phủ, rồng sông, rồng hộ quốc, rồng tu luyện thành hình người, hoặc rồng ban điều ước. Mức độ thiện/ác tùy tác phẩm, nhưng thường không phải quái vật cướp kho báu kiểu Tây phương.",
+    "lien_quan": [
+      "rong",
+      "phuong-hoang",
+      "ky-lan",
+      "dai-hong-thuy",
+      "bien",
+      "ma-thuat"
+    ],
+    "tags": [
+      "rong",
+      "rong_phuong_dong",
+      "long",
+      "linh_thu",
+      "nuoc"
+    ],
+    "nguon": [
+      "Chinese dragon (mythology)",
+      "Japanese dragon",
+      "Vietnamese dragon",
+      "Journey to the West (Wu Cheng'en)",
+      "Spirited Away (Hayao Miyazaki)",
+      "Dragon Ball (Akira Toriyama)"
     ]
   }
 ]

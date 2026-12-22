@@ -3468,5 +3468,22 @@
     ],
     "so_vi_du": 4,
     "so_muc": 4
+  },
+  {
+    "id": "rong-phuong-dong",
+    "ten": "Rồng Phương Đông",
+    "loai": "quai_vat",
+    "so_toan_cuc": 213,
+    "so_trong_nhom": 28,
+    "ma_ho_so": "№213QV28",
+    "tags": [
+      "rong",
+      "rong_phuong_dong",
+      "long",
+      "linh_thu",
+      "nuoc"
+    ],
+    "so_vi_du": 6,
+    "so_muc": 4
   }
 ]
