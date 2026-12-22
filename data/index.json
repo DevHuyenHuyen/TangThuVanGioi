@@ -3485,5 +3485,214 @@
     ],
     "so_vi_du": 6,
     "so_muc": 4
+  },
+  {
+    "id": "kraken",
+    "ten": "Kraken",
+    "loai": "quai_vat",
+    "so_toan_cuc": 214,
+    "so_trong_nhom": 29,
+    "ma_ho_so": "№214QV29",
+    "tags": [
+      "kraken",
+      "hai_quai",
+      "bien",
+      "xuc_tu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "medusa",
+    "ten": "Medusa / Gorgon",
+    "loai": "quai_vat",
+    "so_toan_cuc": 215,
+    "so_trong_nhom": 30,
+    "ma_ho_so": "№215QV30",
+    "tags": [
+      "medusa",
+      "gorgon",
+      "hoa_da",
+      "ran",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "cyclops",
+    "ten": "Cyclops",
+    "loai": "quai_vat",
+    "so_toan_cuc": 216,
+    "so_trong_nhom": 31,
+    "ma_ho_so": "№216QV31",
+    "tags": [
+      "cyclops",
+      "doc_nhan",
+      "khong_lo",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "chimera",
+    "ten": "Chimera",
+    "loai": "quai_vat",
+    "so_toan_cuc": 217,
+    "so_trong_nhom": 32,
+    "ma_ho_so": "№217QV32",
+    "tags": [
+      "chimera",
+      "di_thu",
+      "ghep",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "mimic",
+    "ten": "Mimic",
+    "loai": "quai_vat",
+    "so_toan_cuc": 218,
+    "so_trong_nhom": 33,
+    "ma_ho_so": "№218QV33",
+    "tags": [
+      "mimic",
+      "gia_dang",
+      "ham_nguc",
+      "quai_vat"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "jiangshi",
+    "ten": "Cương Thi (Jiangshi)",
+    "loai": "quai_vat",
+    "so_toan_cuc": 219,
+    "so_trong_nhom": 34,
+    "ma_ho_so": "№219QV34",
+    "tags": [
+      "jiangshi",
+      "cuong_thi",
+      "kinh_di",
+      "dong_a"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "kappa",
+    "ten": "Kappa",
+    "loai": "quai_vat",
+    "so_toan_cuc": 220,
+    "so_trong_nhom": 35,
+    "ma_ho_so": "№220QV35",
+    "tags": [
+      "kappa",
+      "yokai",
+      "nuoc",
+      "nhat_ban"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "tengu",
+    "ten": "Tengu",
+    "loai": "quai_vat",
+    "so_toan_cuc": 221,
+    "so_trong_nhom": 36,
+    "ma_ho_so": "№221QV36",
+    "tags": [
+      "tengu",
+      "yokai",
+      "nui",
+      "nhat_ban"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "wendigo",
+    "ten": "Wendigo",
+    "loai": "quai_vat",
+    "so_toan_cuc": 222,
+    "so_trong_nhom": 37,
+    "ma_ho_so": "№222QV37",
+    "tags": [
+      "wendigo",
+      "kinh_di",
+      "doi_khat",
+      "rung"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "yeti",
+    "ten": "Yeti",
+    "loai": "quai_vat",
+    "so_toan_cuc": 223,
+    "so_trong_nhom": 38,
+    "ma_ho_so": "№223QV38",
+    "tags": [
+      "yeti",
+      "nguoi_tuyet",
+      "bang_tuyet",
+      "cryptid"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "hoi-quy",
+    "ten": "Hồi Quy (Regression)",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 224,
+    "so_trong_nhom": 27,
+    "ma_ho_so": "№224HT27",
+    "tags": [
+      "hoi_quy",
+      "regression",
+      "thoi_gian",
+      "tro_ve"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "giao-uoc",
+    "ten": "Giao Ước / Khế Ước",
+    "loai": "khai_niem",
+    "so_toan_cuc": 225,
+    "so_trong_nhom": 29,
+    "ma_ho_so": "№225KN29",
+    "tags": [
+      "giao_uoc",
+      "khe_uoc",
+      "pact",
+      "rang_buoc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
+  },
+  {
+    "id": "ao-tang-hinh",
+    "ten": "Áo Tàng Hình",
+    "loai": "vat_pham",
+    "so_toan_cuc": 226,
+    "so_trong_nhom": 21,
+    "ma_ho_so": "№226VP21",
+    "tags": [
+      "ao_tang_hinh",
+      "invisibility",
+      "vat_pham",
+      "nguy_trang"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 0
   }
 ]

@@ -1643,5 +1643,71 @@
       "The Monkey's Paw",
       "Jujutsu Kaisen"
     ]
+  },
+  {
+    "id": "ao-tang-hinh",
+    "ten": "Áo Tàng Hình",
+    "ten_khac": [
+      "Cloak of Invisibility",
+      "Áo Choàng Tàng Hình",
+      "Invisibility Cloak"
+    ],
+    "loai": "vat_pham",
+    "so_toan_cuc": 226,
+    "so_trong_nhom": 21,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "khoa_huyen"
+    ],
+    "pham_vi": "Vật phẩm (áo choàng, mũ, bùa, thiết bị) ban khả năng tàng hình cho người dùng. Trọng tâm là vật phẩm; khác năng lực Tàng Hình (№135NL21) vốn là khả năng nội tại của nhân vật.",
+    "mo_ta": "Vật phẩm khiến người mặc hoặc kích hoạt biến mất khỏi tầm nhìn. Áo tàng hình là công cụ kinh điển cho do thám, trốn chạy và xâm nhập.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Che giấu hình thể người dùng khỏi mắt thường",
+      "Có thể có giới hạn thời gian, phạm vi hoặc điều kiện kích hoạt",
+      "Thường đi kèm nhược điểm: để lại bóng, tiếng, dấu chân, nhiệt",
+      "Tạo lợi thế chiến thuật nhưng dễ bị phản chế bằng cảm biến/ma thuật",
+      "Có thể là áo choàng, nhẫn, thiết bị công nghệ hoặc bùa",
+      "Khác năng lực tàng hình ở chỗ phụ thuộc vào vật phẩm"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Áo khoác tàng hình là bảo bối cho phép Harry ẩn thân, nhưng vẫn có giới hạn và nguy cơ bị phát hiện."
+      },
+      {
+        "tac_pham": "Thần thoại Hy Lạp (mũ Hades/Helm of Darkness)",
+        "chi_tiet": "Mũ tàng hình của Hades cho phép thần/anh hùng ẩn khỏi tầm nhìn."
+      },
+      {
+        "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
+        "chi_tiet": "Chiếc Nhẫn khiến người đeo vô hình với thế giới thường, nhưng kéo theo hệ quả nguy hiểm."
+      },
+      {
+        "tac_pham": "Predator (1987)",
+        "chi_tiet": "Thiết bị cloaking ngụy trang Predator bằng công nghệ, biến tàng hình thành công cụ săn mồi."
+      }
+    ],
+    "bien_the": "Có thể là áo choàng ma thuật, mũ thần, thiết bị quang học, bùa ngụy trang hoặc nhẫn. Một số chỉ che hình ảnh, số khác che cả mùi/âm thanh/dấu vết.",
+    "lien_quan": [
+      "tang-hinh",
+      "di-vat-co-dai",
+      "hop-pandora",
+      "ao-anh",
+      "cong-dich-chuyen"
+    ],
+    "tags": [
+      "ao_tang_hinh",
+      "invisibility",
+      "vat_pham",
+      "nguy_trang"
+    ],
+    "nguon": [
+      "Harry Potter (J.K. Rowling)",
+      "Greek mythology (Helm of Darkness)",
+      "The Lord of the Rings (J.R.R. Tolkien)",
+      "Predator (1987)"
+    ]
   }
 ]

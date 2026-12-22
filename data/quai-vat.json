@@ -2329,5 +2329,665 @@
       "Spirited Away (Hayao Miyazaki)",
       "Dragon Ball (Akira Toriyama)"
     ]
+  },
+  {
+    "id": "kraken",
+    "ten": "Kraken",
+    "ten_khac": [
+      "Hải Quái Kraken",
+      "Quái Vật Xúc Tu",
+      "Sea Kraken"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 214,
+    "so_trong_nhom": 29,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Hải quái khổng lồ mô-típ trong truyền thuyết biển phương Bắc và fantasy, thường có xúc tu và khả năng kéo chìm tàu. Trọng tâm là quái vật biển; khác thần biển (sinh vật thần linh) và khác rồng/thuồng luồng.",
+    "mo_ta": "Quái vật biển khổng lồ với xúc tu hoặc thân thể tựa mực/tuộc, nổi tiếng vì nhấn chìm tàu thuyền. Kraken là hình ảnh của đại dương sâu thẳm và nỗi sợ không kiểm soát được trên biển.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Thân thể khổng lồ gắn với biển sâu và vùng nước nguy hiểm",
+      "Thường có xúc tu, mỏ hoặc khả năng tạo xoáy nước",
+      "Tấn công tàu thuyền, cảng hoặc sinh vật ven biển",
+      "Xuất hiện như hiểm họa tự nhiên hơn là nhân vật có xã hội",
+      "Mang cảm giác bí ẩn của đại dương chưa được khám phá",
+      "Khác thần biển ở chỗ là quái vật/thú dữ, không phải thần linh cai trị"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Scandinavia",
+        "chi_tiet": "Kraken được mô tả như quái vật biển khổng lồ khiến thủy thủ kinh hãi, có thể làm lật tàu."
+      },
+      {
+        "tac_pham": "Twenty Thousand Leagues Under the Seas (Jules Verne)",
+        "chi_tiet": "Cuộc chạm trán với sinh vật xúc tu khổng lồ củng cố hình ảnh quái vật biển sâu trong văn hóa đại chúng."
+      },
+      {
+        "tac_pham": "Pirates of the Caribbean: Dead Man's Chest (2006)",
+        "chi_tiet": "Kraken là vũ khí biển của Davy Jones, dùng để phá hủy tàu và kéo người xuống đáy."
+      },
+      {
+        "tac_pham": "Clash of the Titans (1981/2010)",
+        "chi_tiet": "Kraken được dùng như quái vật biển hủy diệt được triệu hồi để trừng phạt."
+      }
+    ],
+    "bien_the": "Có thể là mực khổng lồ, cua/quái giáp xác biển, hoặc sinh vật xúc tu thần thoại. Một số biến thể gắn với thần biển, số khác chỉ là thú dữ tự nhiên của vực sâu.",
+    "lien_quan": [
+      "bien",
+      "dai-hong-thuy",
+      "nhan-ngu",
+      "quy",
+      "dao-hoang"
+    ],
+    "tags": [
+      "kraken",
+      "hai_quai",
+      "bien",
+      "xuc_tu"
+    ],
+    "nguon": [
+      "Norse sagas (kraken lore)",
+      "Jules Verne",
+      "Pirates of the Caribbean",
+      "Clash of the Titans"
+    ]
+  },
+  {
+    "id": "medusa",
+    "ten": "Medusa / Gorgon",
+    "ten_khac": [
+      "Medusa",
+      "Gorgon",
+      "Xà Nữ Hóa Đá"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 215,
+    "so_trong_nhom": 30,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Mô-típ gorgon trong thần thoại Hy Lạp và fantasy, nổi bật với ánh nhìn/lời nguyền hóa đá. Medusa là hình mẫu trung tâm; hồ sơ không dùng cho mọi sinh vật có rắn trên đầu nếu không có cơ chế nguyền đá.",
+    "mo_ta": "Quái vật nữ mang tóc rắn với ánh nhìn có thể hóa đá kẻ nhìn thẳng. Medusa/Gorgon là mô-típ về vẻ đẹp nguy hiểm, lời nguyền và cái nhìn chết chóc.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Ngoại hình kết hợp người và rắn, thường có tóc rắn",
+      "Ánh nhìn hoặc lời nguyền khiến nạn nhân hóa đá",
+      "Gắn với nguyền rủa, thần phạt hoặc biến dạng thân thể",
+      "Không gian gặp gorgon thường đầy tượng đá như dấu vết nạn nhân",
+      "Có thể bị đánh bại bằng mẹo quan sát gián tiếp (gương/khiên)",
+      "Khác basilisk ở bối cảnh và hình tượng gorgon/Medusa cụ thể"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Medusa là gorgon bị Perseus chặt đầu; ánh nhìn của nàng hóa đá người phàm."
+      },
+      {
+        "tac_pham": "Clash of the Titans (1981/2010)",
+        "chi_tiet": "Medusa là sinh vật rắn nguy hiểm trong hang tối, nơi các tượng đá báo hiệu nạn nhân trước."
+      },
+      {
+        "tac_pham": "Percy Jackson & the Olympians (Rick Riordan)",
+        "chi_tiet": "Medusa xuất hiện như quái vật thần thoại hiện đại với năng lực hóa đá."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Medusa là quái vật fantasy kinh điển với ánh nhìn petrifying và chủ đề nguyền rủa."
+      }
+    ],
+    "bien_the": "Có thể là Medusa đơn lẻ, chị em Gorgon, hoặc xà nữ trong fantasy. Một số phiên bản nhấn tính bi kịch bị nguyền, số khác nhấn tính quái vật săn mồi.",
+    "lien_quan": [
+      "basilisk",
+      "loi-nguyen",
+      "harpy",
+      "minotaur",
+      "di-vat-co-dai"
+    ],
+    "tags": [
+      "medusa",
+      "gorgon",
+      "hoa_da",
+      "ran",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Greek mythology (Medusa)",
+      "Clash of the Titans",
+      "Percy Jackson (Rick Riordan)",
+      "Dungeons & Dragons"
+    ]
+  },
+  {
+    "id": "cyclops",
+    "ten": "Cyclops",
+    "ten_khac": [
+      "Người Khổng Lồ Một Mắt",
+      "Độc Nhãn Cự Nhân",
+      "Kyklops"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 216,
+    "so_trong_nhom": 31,
+    "the_loai": [
+      "than_thoai",
+      "fantasy"
+    ],
+    "pham_vi": "Người khổng lồ một mắt mô-típ trong thần thoại Hy Lạp và fantasy. Trọng tâm là đặc điểm độc nhãn và sức mạnh thô bạo; khác Giant (người khổng lồ nói chung) và khác quái vật một mắt không mang mô-típ cyclops.",
+    "mo_ta": "Cự nhân một mắt với sức mạnh thể chất lớn, thường sống hoang dã hoặc làm thợ rèn thần thoại. Cyclops là mô-típ của sức mạnh thô kệch và mối đe dọa khổng lồ.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Một mắt ở giữa trán, thân hình khổng lồ",
+      "Sức mạnh cơ bắp vượt trội, vũ khí thô hoặc đá",
+      "Có thể là dã thú, mục súc khổng lồ, hoặc thợ rèn thần thoại",
+      "Thường đối đầu với anh hùng bằng trí lừa hơn là sức ngang",
+      "Gắn với hang động, đảo hoang hoặc xưởng rèn cổ",
+      "Khác giant ở đặc điểm độc nhãn và truyền thống cyclops"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Odyssey (Homer)",
+        "chi_tiet": "Polyphemus là cyclops ăn thịt người, bị Odysseus lừa và chọc mù mắt để thoát khỏi hang."
+      },
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Các cyclops thợ rèn gắn với Hephaestus/Zeus, rèn sấm sét và vũ khí thần."
+      },
+      {
+        "tac_pham": "Percy Jackson & the Olympians (Rick Riordan)",
+        "chi_tiet": "Cyclops xuất hiện như chủng quái vật/cá nhân trong thế giới thần thoại hiện đại."
+      },
+      {
+        "tac_pham": "The 7th Voyage of Sinbad (1958)",
+        "chi_tiet": "Cyclops là quái vật khổng lồ một mắt trong phiêu lưu fantasy kinh điển."
+      }
+    ],
+    "bien_the": "Có thể là cyclops dã man ăn thịt người, cyclops thợ rèn thần thoại, hoặc tộc cyclops trong fantasy. Một số phiên bản thông minh, số khác chỉ là sức mạnh bản năng.",
+    "lien_quan": [
+      "giant",
+      "minotaur",
+      "dao-hoang",
+      "di-tich-co-dai-dia-canh",
+      "di-vat-co-dai"
+    ],
+    "tags": [
+      "cyclops",
+      "doc_nhan",
+      "khong_lo",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Homer (Odyssey)",
+      "Greek mythology",
+      "Percy Jackson (Rick Riordan)",
+      "The 7th Voyage of Sinbad"
+    ]
+  },
+  {
+    "id": "chimera",
+    "ten": "Chimera",
+    "ten_khac": [
+      "Khải Mã",
+      "Quái Thú Ghép",
+      "Chimaira"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 217,
+    "so_trong_nhom": 32,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Dị thú ghép nhiều loài trong một thân thể theo mô-típ thần thoại/fantasy (ví dụ sư tử-dê-rắn). Không dùng cho sinh vật lai tạo khoa học thuần túy hay thú lai đơn giản không mang tính quái vật mô-típ.",
+    "mo_ta": "Quái thú mang thân thể ghép từ nhiều loài khác nhau, thường phun lửa hoặc có nhiều đầu/bộ phận nguy hiểm. Chimera là mô-típ của sự lai tạp quái dị và nguy hiểm khó lường.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Thân thể kết hợp đặc điểm của nhiều sinh vật",
+      "Có thể có nhiều đầu, đuôi độc, cánh hoặc hơi thở lửa",
+      "Tính chất khó đoán vì kết hợp bản năng/năng lực khác nhau",
+      "Thường xuất hiện như quái vật hiếm, thí nghiệm, hoặc dị chủng",
+      "Gắn với hỗn loạn, cấm kỵ hoặc tạo vật bị lỗi",
+      "Khác thú lai bình thường ở mức độ quái dị và vai trò mô-típ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chimera là quái thú đầu sư tử, thân dê, đuôi rắn (thường phun lửa), bị Bellerophon đánh bại."
+      },
+      {
+        "tac_pham": "Fullmetal Alchemist (Hiromu Arakawa)",
+        "chi_tiet": "Chimera là sinh vật ghép do luyện kim tạo ra, đặt câu hỏi về ranh giới đạo đức."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Chimera là quái vật nhiều phần cơ thể, tấn công bằng nhiều kiểu nguy hiểm khác nhau."
+      },
+      {
+        "tac_pham": "Percy Jackson & the Olympians (Rick Riordan)",
+        "chi_tiet": "Chimera xuất hiện như quái vật thần thoại truy sát nhân vật chính."
+      }
+    ],
+    "bien_the": "Có thể là chimera thần thoại, quái vật ghép đa đầu, hoặc tạo vật nhân tạo trong fantasy. Một số là sinh vật tự nhiên của thế giới giả tưởng, số khác là sản phẩm thí nghiệm/cấm thuật.",
+    "lien_quan": [
+      "basilisk",
+      "griffin",
+      "medusa",
+      "rong",
+      "nguoi-soi"
+    ],
+    "tags": [
+      "chimera",
+      "di_thu",
+      "ghep",
+      "than_thoai"
+    ],
+    "nguon": [
+      "Greek mythology (Chimera)",
+      "Fullmetal Alchemist (Hiromu Arakawa)",
+      "Dungeons & Dragons",
+      "Percy Jackson (Rick Riordan)"
+    ]
+  },
+  {
+    "id": "mimic",
+    "ten": "Mimic",
+    "ten_khac": [
+      "Quái Vật Giả Dạng",
+      "Rương Quái",
+      "Mimic Chest"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 218,
+    "so_trong_nhom": 33,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "litrpg"
+    ],
+    "pham_vi": "Quái vật giả dạng thành vật thể vô tri (rương báu, cửa, đồ nội thất, vật dụng) để phục kích con mồi. Không dùng cho năng lực biến hình nói chung hay gián điệp cải trang.",
+    "mo_ta": "Quái vật chuyên ngụy trang thành đồ vật quen thuộc, đặc biệt là rương báu, để đánh úp người tham lam hoặc bất cẩn. Mimic biến hành động nhặt đồ tưởng như an toàn thành bẫy chết người.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Giả dạng gần hoàn hảo thành vật thể vô tri",
+      "Phục kích bằng dính, cắn, nuốt hoặc xúc tu",
+      "Thường xuất hiện ở hầm ngục, di tích, kho báu",
+      "Khai thác thói quen loot đồ của người thám hiểm",
+      "Có thể có biến thể giả dạng nhiều loại đồ vật khác nhau",
+      "Khác biến hình ở chỗ đây là loài/quái vật với tập tính giả dạng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Mimic là quái vật biểu tượng, thường giả dạng rương báu để tấn công người chơi."
+      },
+      {
+        "tac_pham": "Dark Souls (FromSoftware)",
+        "chi_tiet": "Mimic giả dạng rương kho báu, gây cú sốc và nguy hiểm lớn cho người chơi tham lam."
+      },
+      {
+        "tac_pham": "Frieren: Beyond Journey's End (Kanehito Yamada)",
+        "chi_tiet": "Mimic rương báu là trò đùa lặp lại, nhưng vẫn giữ bản chất quái vật giả dạng nguy hiểm."
+      },
+      {
+        "tac_pham": "Delicious in Dungeon (Ryoko Kui)",
+        "chi_tiet": "Mimic được mô tả như sinh vật dungeon giả dạng vật thể, có sinh thái riêng."
+      }
+    ],
+    "bien_the": "Có thể giả dạng rương, cửa, cầu thang, sách, vũ khí hoặc cả căn phòng. Một số phiên bản thông minh, số khác chỉ phản xạ săn mồi.",
+    "lien_quan": [
+      "ham-nguc",
+      "di-tich-co-dai-dia-canh",
+      "di-vat-co-dai",
+      "slime",
+      "ham-nguc-xuat-hien"
+    ],
+    "tags": [
+      "mimic",
+      "gia_dang",
+      "ham_nguc",
+      "quai_vat"
+    ],
+    "nguon": [
+      "Dungeons & Dragons",
+      "Dark Souls (FromSoftware)",
+      "Frieren: Beyond Journey's End (Kanehito Yamada)",
+      "Delicious in Dungeon (Ryoko Kui)"
+    ]
+  },
+  {
+    "id": "jiangshi",
+    "ten": "Cương Thi (Jiangshi)",
+    "ten_khac": [
+      "Jiangshi",
+      "Cương Thi Nhảy",
+      "Hopping Vampire"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 219,
+    "so_trong_nhom": 34,
+    "the_loai": [
+      "kinh_di",
+      "than_thoai",
+      "fantasy"
+    ],
+    "pham_vi": "Xác chết cứng trong dân gian/điện ảnh Hoa ngữ, thường di chuyển bằng nhảy, hút khí/huyết và bị khống chế bằng bùa pháp. Khác zombie/xác sống lây nhiễm theo dịch bệnh ở cơ chế và truyền thống văn hóa.",
+    "mo_ta": "Xác chết đội mồ sống lại theo bùa chú hoặc khí xấu, cử động cứng và nhảy lò cò để tấn công người sống. Cương thi là mô-típ kinh dị dân gian Đông Á rất khác zombie hiện đại.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Cơ thể cứng đờ, thường di chuyển bằng cách nhảy",
+      "Hút khí sống hoặc máu tùy phiên bản",
+      "Liên hệ với bùa chú, đạo sĩ, quan tài và mộ phần",
+      "Bị chế ngự bằng bùa vàng, gương, chuông hoặc nghi thức",
+      "Mang sắc thái dân gian/đạo thuật hơn là dịch bệnh xác sống",
+      "Khác xác sống/zombie ở cơ chế lây nhiễm và bối cảnh văn hóa"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian Hoa ngữ",
+        "chi_tiet": "Cương thi là xác chết bị kích hoạt bởi tà khí hoặc bùa chú, gây hại người sống."
+      },
+      {
+        "tac_pham": "Mr. Vampire (1985)",
+        "chi_tiet": "Phim định hình hình ảnh cương thi nhảy và đạo sĩ trừ tà bằng bùa trong văn hóa đại chúng."
+      },
+      {
+        "tac_pham": "Họa Giang Hồ Chi Bất Lương Nhân (mô-típ dân gian/fiction Hoa ngữ)",
+        "chi_tiet": "Các tác phẩm võ hiệp/giả tưởng Hoa ngữ thường dùng cương thi như xác sống bị điều khiển bằng tà thuật."
+      },
+      {
+        "tac_pham": "Darkstalkers (Capcom)",
+        "chi_tiet": "Hsien-Ko lấy cảm hứng từ cương thi, với bùa và kiểu di chuyển đặc trưng."
+      }
+    ],
+    "bien_the": "Có thể là cương thi hoang dã, cương thi bị đạo sĩ điều khiển, hoặc biến thể hút máu/hút khí. Trang phục quan phục nhà Thanh và bùa trán là hình ảnh phổ biến.",
+    "lien_quan": [
+      "xac-song",
+      "ma-ca-rong",
+      "loi-nguyen",
+      "linh-hon",
+      "phong-an"
+    ],
+    "tags": [
+      "jiangshi",
+      "cuong_thi",
+      "kinh_di",
+      "dong_a"
+    ],
+    "nguon": [
+      "Chinese folklore (jiangshi)",
+      "Mr. Vampire (1985)",
+      "Darkstalkers (Capcom)",
+      "Hong Kong hopping vampire films"
+    ]
+  },
+  {
+    "id": "kappa",
+    "ten": "Kappa",
+    "ten_khac": [
+      "Hà Đồng",
+      "Thủy Đồng",
+      "Kappa Nhật Bản"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 220,
+    "so_trong_nhom": 35,
+    "the_loai": [
+      "than_thoai",
+      "kinh_di",
+      "fantasy"
+    ],
+    "pham_vi": "Yêu quái nước trong dân gian Nhật Bản, sống ở sông/hồ và nổi tiếng với đĩa nước trên đầu cùng các quy tắc ứng xử kỳ lạ. Là mô-típ yokai cụ thể, không gộp chung mọi thủy quái.",
+    "mo_ta": "Yêu quái sông hồ Nhật Bản có hình dạng giống bò sát/ếch lai người, vừa nghịch ngợm vừa nguy hiểm. Kappa là mô-típ dân gian vừa dọa trẻ vừa mang tính quy ước kỳ dị.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Sống ở sông, ao, hồ; gắn với tai nạn nước",
+      "Có đĩa nước trên đầu chứa sức mạnh/sinh lực",
+      "Vừa tinh nghịch vừa có thể gây hại con người",
+      "Bị hóa giải bằng quy tắc ứng xử (cúi chào làm đổ nước...)",
+      "Có thể kéo người xuống nước hoặc thách đấu vật",
+      "Khác thủy quái chung chung ở bộ nhận diện dân gian rõ ràng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian Nhật Bản",
+        "chi_tiet": "Kappa là yokai nước cảnh báo nguy hiểm sông hồ, vừa gây hại vừa có thể bị lừa bởi phép lịch sự."
+      },
+      {
+        "tac_pham": "Sarazanmai (Kunihiko Ikuhara)",
+        "chi_tiet": "Kappa được dùng lại như biểu tượng dân gian Nhật trong câu chuyện hiện đại."
+      },
+      {
+        "tac_pham": "Pokémon (Nintendo/Game Freak)",
+        "chi_tiet": "Nhiều thiết kế thủy quái nhỏ mang cảm hứng từ kappa/yokai nước."
+      },
+      {
+        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
+        "chi_tiet": "Kappa xuất hiện như yokai có cá tính riêng trong thế giới yêu quái Nhật Bản."
+      }
+    ],
+    "bien_the": "Có thể là kappa ác độc gây chết đuối, kappa nghịch ngợm, hoặc kappa thân thiện khi được tôn trọng. Hình ảnh đĩa nước trên đầu là đặc trưng nhận dạng.",
+    "lien_quan": [
+      "bien",
+      "dai-hong-thuy",
+      "nhan-ngu",
+      "yeu-tinh",
+      "linh-hon"
+    ],
+    "tags": [
+      "kappa",
+      "yokai",
+      "nuoc",
+      "nhat_ban"
+    ],
+    "nguon": [
+      "Japanese folklore (kappa)",
+      "Natsume's Book of Friends (Yuki Midorikawa)",
+      "Sarazanmai (Kunihiko Ikuhara)",
+      "Pokémon (Nintendo)"
+    ]
+  },
+  {
+    "id": "tengu",
+    "ten": "Tengu",
+    "ten_khac": [
+      "Thiên Cẩu",
+      "Yêu Quái Núi Tengu",
+      "Karasu Tengu"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 221,
+    "so_trong_nhom": 36,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Yêu quái núi trong dân gian Nhật Bản, thường có mũi dài hoặc mỏ quạ, cánh, và gắn với kiếm thuật/kiêu ngạo. Là mô-típ yokai cụ thể, không gộp mọi yêu quái có cánh.",
+    "mo_ta": "Yêu quái núi Nhật Bản nửa người nửa chim, nổi tiếng với võ nghệ, sự kiêu ngạo và khả năng gây lạc lối người vào núi. Tengu vừa là kẻ quấy phá vừa là bậc thầy nguy hiểm.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Sống trên núi, rừng sâu, gắn với con đường lạc",
+      "Hình tượng mũi đỏ dài hoặc mỏ/cánh quạ tùy biến thể",
+      "Gắn với kiếm thuật, quạt thần, gió và ảo ảnh",
+      "Thường trừng phạt hoặc thử thách kẻ kiêu ngạo",
+      "Có thể là yêu quái nguy hiểm hoặc sư phụ khắc nghiệt",
+      "Khác chim thần/angel ở tính yokai và bối cảnh Nhật Bản"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian Nhật Bản",
+        "chi_tiet": "Tengu là yokai núi gắn với lạc đường, kiêu mạn và những câu chuyện tu luyện kiếm."
+      },
+      {
+        "tac_pham": "Noh/Kyogen và truyền thuyết Sojobo",
+        "chi_tiet": "Dai-tengu như Sojobo được xem là bậc thầy võ nghệ trên núi."
+      },
+      {
+        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
+        "chi_tiet": "Tengu xuất hiện trong hệ sinh thái yokai với đặc trưng núi và cánh."
+      },
+      {
+        "tac_pham": "Ghost of Tsushima (Sucker Punch)",
+        "chi_tiet": "Hình ảnh mặt nạ/quái ảnh tengu được dùng như dấu ấn dân gian Nhật trong văn hóa đại chúng."
+      }
+    ],
+    "bien_the": "Có thể là karasu-tengu (mỏ quạ), hanataku/daitengu (mũi dài), hoặc sư phụ núi. Một số truyện biến tengu thành thần bảo hộ, số khác giữ tính quái dị nguy hiểm.",
+    "lien_quan": [
+      "rung-cam",
+      "yeu-tinh",
+      "linh-hon",
+      "quy",
+      "phep-cam"
+    ],
+    "tags": [
+      "tengu",
+      "yokai",
+      "nui",
+      "nhat_ban"
+    ],
+    "nguon": [
+      "Japanese folklore (tengu)",
+      "Sojobo legends",
+      "Natsume's Book of Friends (Yuki Midorikawa)",
+      "Noh theatre tengu stories"
+    ]
+  },
+  {
+    "id": "wendigo",
+    "ten": "Wendigo",
+    "ten_khac": [
+      "Windigo",
+      "Ác Linh Đói Khát",
+      "Wendigo Spirit"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 222,
+    "so_trong_nhom": 37,
+    "the_loai": [
+      "kinh_di",
+      "than_thoai",
+      "mat_the"
+    ],
+    "pham_vi": "Mô-típ quái vật/linh đói khát trong truyền thuyết Algonquian và kinh dị hiện đại, gắn với mùa đông, ăn thịt người và sự tha hóa. Không dùng như nhãn chung cho mọi quái vật rừng.",
+    "mo_ta": "Thực thể đói khát vô độ gắn với băng giá, rừng hoang và hành vi ăn thịt người. Wendigo là mô-típ kinh dị về sự tha hóa, cô lập và cơn đói không bao giờ no.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Gắn với mùa đông, đói kém, cô lập và rừng bắc",
+      "Biến con người thành kẻ săn người hoặc bị chiếm hữu",
+      "Thường có hình thể gầy gò, cao lớn, thú tính trong hiện đại",
+      "Mang chủ đề tham lam/đói khát vượt giới hạn con người",
+      "Tạo cảm giác bị truy đuổi trong không gian hoang lạnh",
+      "Khác zombie/ma sói ở gốc văn hóa và chủ đề “đói khát”"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Algonquian",
+        "chi_tiet": "Wendigo gắn với nạn đói mùa đông, ăn thịt người và sự biến chất đạo đức."
+      },
+      {
+        "tac_pham": "Pet Sematary (Stephen King)",
+        "chi_tiet": "Wendigo xuất hiện như thế lực đen tối gắn với khu rừng bị nguyền."
+      },
+      {
+        "tac_pham": "Until Dawn (Supermassive Games)",
+        "chi_tiet": "Wendigo là quái vật săn người trong môi trường núi tuyết cô lập."
+      },
+      {
+        "tac_pham": "Hannibal (TV series, mùa 2)",
+        "chi_tiet": "Hình ảnh wendigo được dùng như biểu tượng của cơn đói và bản năng săn mồi."
+      }
+    ],
+    "bien_the": "Có thể là linh chiếm hữu, người bị biến đổi thành quái vật, hoặc thực thể rừng đói khát. Hình ảnh hiện đại thường khác mô tả dân gian gốc nhưng giữ chủ đề đói khát/tha hóa.",
+    "lien_quan": [
+      "rung-cam",
+      "vung-dat-chet",
+      "dao-hoang",
+      "loi-nguyen",
+      "quy"
+    ],
+    "tags": [
+      "wendigo",
+      "kinh_di",
+      "doi_khat",
+      "rung"
+    ],
+    "nguon": [
+      "Algonquian folklore (wendigo)",
+      "Pet Sematary (Stephen King)",
+      "Until Dawn (Supermassive Games)",
+      "Hannibal (TV series)"
+    ]
+  },
+  {
+    "id": "yeti",
+    "ten": "Yeti",
+    "ten_khac": [
+      "Người Tuyết",
+      "Abominable Snowman",
+      "Yeti Himalaya"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 223,
+    "so_trong_nhom": 38,
+    "the_loai": [
+      "than_thoai",
+      "kinh_di",
+      "fantasy"
+    ],
+    "pham_vi": "Sinh vật người tuyết khổng lồ trong truyền thuyết Himalaya và văn hóa đại chúng. Là mô-típ cryptid/folk; không gắn với một IP riêng và không dùng cho mọi quái vật băng tuyết.",
+    "mo_ta": "Sinh vật vượn người phủ lông trắng sống ở vùng núi tuyết, thường được xem là bí ẩn chưa chứng minh. Yeti là mô-típ của thiên nhiên hoang lạnh và thứ chưa biết ngoài bản đồ con người.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Sống ở núi tuyết, hang băng, vùng cô lập cực lạnh",
+      "Thân hình to lớn, phủ lông, dấu chân khổng lồ",
+      "Vừa có thể là thú hoang vừa là sinh vật huyền bí",
+      "Hiếm khi xuất hiện rõ ràng, thường để lại dấu vết",
+      "Gắn với chủ đề khám phá, săn tìm và sinh tồn",
+      "Khác elemental băng ở chỗ là sinh vật sống/cryptid mô-típ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết Himalaya",
+        "chi_tiet": "Yeti được kể như sinh vật người tuyết bí ẩn trên núi cao, đôi khi nguy hiểm với người lữ hành."
+      },
+      {
+        "tac_pham": "Tintin in Tibet (Hergé)",
+        "chi_tiet": "Yeti vừa đáng sợ vừa có nét nhân tính, phá khuôn quái vật đơn giản."
+      },
+      {
+        "tac_pham": "Monsters, Inc. (Pixar)",
+        "chi_tiet": "Abominable Snowman là biến thể thân thiện của mô-típ người tuyết."
+      },
+      {
+        "tac_pham": "The Abominable Snowman (Hammer, 1957)",
+        "chi_tiet": "Phim khai thác nỗi sợ sinh vật bí ẩn trên dãy Himalaya."
+      }
+    ],
+    "bien_the": "Có thể là thú hoang hung dữ, sinh vật thông minh hiếm gặp, hoặc người bảo vệ núi. Hình ảnh thân thiện hài hước cũng phổ biến trong văn hóa hiện đại.",
+    "lien_quan": [
+      "giant",
+      "dao-hoang",
+      "vung-dat-chet",
+      "rung-cam",
+      "di-tich-co-dai-dia-canh"
+    ],
+    "tags": [
+      "yeti",
+      "nguoi_tuyet",
+      "bang_tuyet",
+      "cryptid"
+    ],
+    "nguon": [
+      "Himalayan folklore (Yeti)",
+      "Tintin in Tibet (Hergé)",
+      "Monsters, Inc. (Pixar)",
+      "The Abominable Snowman (1957)"
+    ]
   }
 ]

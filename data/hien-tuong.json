@@ -2145,5 +2145,71 @@
       "A Will Eternal",
       "Journey to the West"
     ]
+  },
+  {
+    "id": "hoi-quy",
+    "ten": "Hồi Quy (Regression)",
+    "ten_khac": [
+      "Regression",
+      "Quay Về Quá Khứ",
+      "Hồi Quy Thời Gian"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 224,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy",
+      "mat_the"
+    ],
+    "pham_vi": "Hiện tượng nhân vật quay về một thời điểm trong quá khứ của chính cuộc đời mình, thường giữ ký ức/kinh nghiệm từ tương lai. Khác isekai (chuyển sang thế giới khác) và khác vòng lặp thời gian lặp lại một đoạn ngắn.",
+    "mo_ta": "Hiện tượng một nhân vật thức tỉnh ở quá khứ của chính mình sau khi chết, thất bại hoặc chạm mốc định mệnh. Hồi quy biến ký ức tương lai thành lợi thế và gánh nặng để sửa sai.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Quay về quá khứ của chính nhân vật, không đổi sang người khác mặc định",
+      "Thường giữ ký ức, kỹ năng hoặc thông tin tương lai",
+      "Động lực chính là sửa sai, trả thù, cứu người hoặc tránh tận thế",
+      "Tạo nghịch lý lựa chọn khi thay đổi quá khứ gây hệ quả mới",
+      "Thường gắn với điểm chết/chuyển mốc làm điểm quay lại",
+      "Khác isekai ở chỗ vẫn là thế giới/đời mình; khác time loop ở quy mô"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "A Returner's Magic Should Be Special (Usonan)",
+        "chi_tiet": "Nhân vật quay về quá khứ để chuẩn bị lại cho thảm họa từng xảy ra."
+      },
+      {
+        "tac_pham": "The Princess Imprints a Traitor (web novel/manhwa)",
+        "chi_tiet": "Mô-típ hồi quy giúp nhân vật sửa lựa chọn và tránh bi kịch đã biết."
+      },
+      {
+        "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+        "chi_tiet": "Cơ chế quay lại điểm lưu tạo cảm giác sửa sai qua nhiều lần (cận biên với loop, thường được thảo luận cùng mô-típ quay về)."
+      },
+      {
+        "tac_pham": "Erased (Kei Sanbe)",
+        "chi_tiet": "Nhân vật bị đưa về quá khứ để ngăn bi kịch, tận dụng ký ức tương lai."
+      }
+    ],
+    "bien_the": "Có thể là hồi quy sau chết, hồi quy khi chạm vật phẩm, hồi quy do thần linh ban cho, hoặc hồi quy nhiều lần. Một số tác phẩm giới hạn số lần quay lại.",
+    "lien_quan": [
+      "isekai",
+      "thoi-gian",
+      "ngung-dong-thoi-gian",
+      "dinh-menh",
+      "trat-tu-than"
+    ],
+    "tags": [
+      "hoi_quy",
+      "regression",
+      "thoi_gian",
+      "tro_ve"
+    ],
+    "nguon": [
+      "TV Tropes (Peggy Sue)",
+      "TV Tropes (Groundhog Peggy Sue)",
+      "A Returner's Magic Should Be Special (Usonan)",
+      "Erased (Kei Sanbe)"
+    ]
   }
 ]

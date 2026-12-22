@@ -2289,5 +2289,72 @@
       "Er Gen works",
       "I Eat Tomatoes works"
     ]
+  },
+  {
+    "id": "giao-uoc",
+    "ten": "Giao Ước / Khế Ước",
+    "ten_khac": [
+      "Khế Ước",
+      "Giao Kèo Siêu Nhiên",
+      "Pact",
+      "Covenant"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 225,
+    "so_trong_nhom": 29,
+    "the_loai": [
+      "fantasy",
+      "than_thoai",
+      "kinh_di"
+    ],
+    "pham_vi": "Ràng buộc siêu nhiên giữa hai hay nhiều bên thông qua lời thề, điều khoản hoặc nghi lễ, có hậu quả khi vi phạm. Khác hợp đồng linh hồn (đánh đổi linh hồn/quỷ) và khác lời nguyền một chiều.",
+    "mo_ta": "Thỏa thuận mang lực ràng buộc siêu nhiên, nơi điều khoản được bảo đảm bằng phép, thần lực hoặc luật thế giới. Giao ước biến lời hứa thành cơ chế không thể phá vỡ vô cớ.",
+    "bai_viet": [],
+    "dac_diem": [
+      "Có điều khoản, bên tham gia, và cái giá khi vi phạm",
+      "Được bảo đảm bằng thần lực, ma thuật, bùa ấn hoặc luật thế giới",
+      "Có thể trao quyền lợi, bảo hộ, triệu hồi hoặc hạn chế hành vi",
+      "Tạo căng thẳng kịch tính vì nhân vật bị trói bởi lời đã nói",
+      "Có thể tự nguyện hoặc bị ép ký trong tình huống bất lợi",
+      "Khác lời nguyền ở tính thỏa thuận; khác hợp đồng linh hồn ở phạm vi rộng hơn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại và Kinh Thánh (mô-típ covenant)",
+        "chi_tiet": "Giao ước giữa thần và con người đặt điều khoản trung thành và phước/phạt."
+      },
+      {
+        "tac_pham": "Fate/stay night (Type-Moon)",
+        "chi_tiet": "Quan hệ Master-Servant vận hành bằng khế ước/Command Spell có điều khoản và ràng buộc."
+      },
+      {
+        "tac_pham": "The Witcher (Andrzej Sapkowski)",
+        "chi_tiet": "Luật bất ngờ (Law of Surprise) là dạng giao ước ràng buộc bằng điều khoản định mệnh."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Binding Vow cho phép đánh đổi điều kiện để tăng sức mạnh, vi phạm sẽ bị trừng phạt."
+      }
+    ],
+    "bien_the": "Có thể là khế ước triệu hồi, lời thề hiệp sĩ, giao ước thần linh, khế máu, hoặc ràng buộc ma thuật. Mức độ công bằng phụ thuộc điều khoản và bên giữ quyền giải thích.",
+    "lien_quan": [
+      "loi-nguyen",
+      "phong-an",
+      "dinh-menh",
+      "trieu-hoi",
+      "trat-tu-than"
+    ],
+    "tags": [
+      "giao_uoc",
+      "khe_uoc",
+      "pact",
+      "rang_buoc"
+    ],
+    "nguon": [
+      "TV Tropes (Magically Binding Contract)",
+      "Fate/stay night (Type-Moon)",
+      "The Witcher (Andrzej Sapkowski)",
+      "Jujutsu Kaisen (Gege Akutami)"
+    ]
   }
 ]
