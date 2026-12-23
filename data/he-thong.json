@@ -66,7 +66,11 @@
       "phep-nguyen-to",
       "mana",
       "trieu-hoi",
-      "phong-an"
+      "phong-an",
+      "bi-canh",
+      "dao-bay",
+      "hoc-vien-ma-phap",
+      "rong-phuong-dong"
     ],
     "tags": [
       "ma_thuat",
@@ -233,7 +237,10 @@
       "bang-trang-thai",
       "ky-nang",
       "he-thong-giang-lam",
-      "nhiem-vu"
+      "nhiem-vu",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap",
+      "dau-truong-co"
     ],
     "tags": [
       "cap_do",
@@ -316,7 +323,9 @@
       "bang-trang-thai",
       "mana",
       "diem-kinh-nghiem",
-      "nhiem-vu"
+      "nhiem-vu",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap"
     ],
     "tags": [
       "ky_nang",
@@ -562,7 +571,8 @@
       "ma-thuat",
       "lua",
       "bong-toi",
-      "anh-sang"
+      "anh-sang",
+      "hoc-vien-ma-phap"
     ],
     "tags": [
       "nguyen_to",
@@ -728,7 +738,8 @@
       "ma-thuat",
       "loi-nguyen",
       "pha-phong-an",
-      "linh-hon"
+      "linh-hon",
+      "tengu"
     ],
     "tags": [
       "cam_thuat",
@@ -1307,7 +1318,12 @@
       "bang-trang-thai",
       "diem-kinh-nghiem",
       "cua-hang-he-thong",
-      "ky-nang"
+      "ky-nang",
+      "ham-nguc",
+      "me-cung",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap",
+      "dau-truong-co"
     ],
     "tags": [
       "nhiem_vu",
@@ -1390,7 +1406,8 @@
       "vat-pham-he-thong",
       "diem-kinh-nghiem",
       "nhiem-vu",
-      "bang-trang-thai"
+      "bang-trang-thai",
+      "ham-nguc"
     ],
     "tags": [
       "cua_hang",

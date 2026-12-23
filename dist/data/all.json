@@ -231,7 +231,11 @@
       "huy-diet",
       "than-gia",
       "can-bang",
-      "linh-hon"
+      "linh-hon",
+      "dao-bay",
+      "vung-dat-chet",
+      "thanh-pho-ngam",
+      "dau-truong-co"
     ],
     "tags": [
       "chien_tranh",
@@ -477,7 +481,11 @@
       "dai-hong-thuy",
       "sam-set",
       "lua",
-      "anh-sang"
+      "anh-sang",
+      "thanh-pho-chim",
+      "rong-phuong-dong",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "bien",
@@ -2275,7 +2283,9 @@
       "trat-tu",
       "hon-mang-than",
       "can-bang",
-      "thien-dao"
+      "thien-dao",
+      "hoi-quy",
+      "giao-uoc"
     ],
     "tags": [
       "trat_tu",
@@ -2359,7 +2369,8 @@
     ],
     "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
     "lien_quan": [
-      "rong-phuong-dong"
+      "rong-phuong-dong",
+      "chimera"
     ],
     "tags": [
       "rong",
@@ -2539,7 +2550,8 @@
       "nguoi-soi",
       "xac-song",
       "bat-tu",
-      "linh-hon"
+      "linh-hon",
+      "jiangshi"
     ]
   },
   {
@@ -2624,7 +2636,8 @@
       "ma-ca-rong",
       "mat-trang",
       "loi-nguyen",
-      "bat-tu"
+      "bat-tu",
+      "chimera"
     ]
   },
   {
@@ -2693,7 +2706,8 @@
       "nguoi-chet-troi-day",
       "dich-benh-toan-cau",
       "ky-sinh-trung",
-      "tan-the"
+      "tan-the",
+      "jiangshi"
     ],
     "tags": [
       "xac_song",
@@ -2940,7 +2954,12 @@
       "dai-quy",
       "ta-than",
       "ngoai-than",
-      "loi-nguyen"
+      "loi-nguyen",
+      "rung-cam",
+      "vung-dat-chet",
+      "kraken",
+      "tengu",
+      "wendigo"
     ],
     "tags": [
       "quy",
@@ -3434,7 +3453,9 @@
       "elf",
       "me-thien-nhien",
       "ao-anh",
-      "goblin"
+      "goblin",
+      "kappa",
+      "tengu"
     ],
     "tags": [
       "fairy",
@@ -3521,7 +3542,9 @@
       "me-thien-nhien",
       "dai-hong-thuy",
       "ao-anh",
-      "gio"
+      "gio",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "nhan_ngu",
@@ -3606,7 +3629,8 @@
       "dwarf",
       "fae",
       "orc",
-      "dragonkin"
+      "dragonkin",
+      "rung-cam"
     ],
     "tags": [
       "elf",
@@ -3693,7 +3717,8 @@
       "elf",
       "giant",
       "orc",
-      "halfling"
+      "halfling",
+      "thanh-pho-ngam"
     ],
     "tags": [
       "dwarf",
@@ -3859,7 +3884,10 @@
       "dwarf",
       "orc",
       "troll",
-      "basilisk"
+      "basilisk",
+      "dau-truong-co",
+      "cyclops",
+      "yeti"
     ],
     "tags": [
       "giant",
@@ -4541,7 +4569,9 @@
       "beastfolk",
       "chien-tranh",
       "hydra",
-      "san-ban"
+      "san-ban",
+      "medusa",
+      "cyclops"
     ],
     "tags": [
       "minotaur",
@@ -4799,7 +4829,8 @@
       "mua-mang",
       "beastfolk",
       "fae",
-      "dragonkin"
+      "dragonkin",
+      "medusa"
     ],
     "tags": [
       "harpy",
@@ -5308,7 +5339,8 @@
       "rong",
       "giac-mo",
       "yeu-tinh",
-      "rong-phuong-dong"
+      "rong-phuong-dong",
+      "rung-cam"
     ],
     "tags": [
       "ky_lan",
@@ -5475,7 +5507,8 @@
       "phuong-hoang",
       "ky-lan",
       "rong",
-      "harpy"
+      "harpy",
+      "chimera"
     ],
     "tags": [
       "griffin",
@@ -5639,7 +5672,9 @@
       "hydra",
       "rong",
       "golem",
-      "troll"
+      "troll",
+      "medusa",
+      "chimera"
     ],
     "tags": [
       "basilisk",
@@ -5722,7 +5757,8 @@
       "ky-sinh-trung",
       "ham-nguc-xuat-hien",
       "nhiem-vu",
-      "ma-thuat"
+      "ma-thuat",
+      "mimic"
     ],
     "tags": [
       "slime",
@@ -6382,7 +6418,8 @@
       "sinh-vat-dot-bien",
       "xac-song",
       "quai-vat-tam-linh",
-      "dieu-khien-tam-tri"
+      "dieu-khien-tam-tri",
+      "dao-hoang"
     ],
     "tags": [
       "ky_sinh",
@@ -6697,7 +6734,10 @@
       "tien-tri",
       "tien-kien",
       "tu-do-y-chi",
-      "dinh-menh-than"
+      "dinh-menh-than",
+      "me-cung",
+      "hoi-quy",
+      "giao-uoc"
     ],
     "tags": [
       "dinh_menh",
@@ -6863,7 +6903,8 @@
       "ngung-dong-thoi-gian",
       "tien-kien",
       "tien-tri",
-      "dinh-menh"
+      "dinh-menh",
+      "hoi-quy"
     ],
     "tags": [
       "thoi_gian",
@@ -7205,7 +7246,11 @@
       "bat-tu",
       "cai-chet",
       "binh-chua-linh-hon",
-      "quai-vat-tam-linh"
+      "quai-vat-tam-linh",
+      "rung-cam",
+      "jiangshi",
+      "kappa",
+      "tengu"
     ]
   },
   {
@@ -7523,7 +7568,12 @@
       "nghiep",
       "khe-uoc",
       "bong-ma",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "rung-cam",
+      "medusa",
+      "jiangshi",
+      "wendigo",
+      "giao-uoc"
     ],
     "tags": [
       "loi_nguyen",
@@ -8674,7 +8724,8 @@
       "su-that",
       "giac-mo",
       "ky-uc",
-      "dieu-khien-tam-tri"
+      "dieu-khien-tam-tri",
+      "ao-tang-hinh"
     ],
     "tags": [
       "ao_anh",
@@ -9090,7 +9141,8 @@
       "nhiem-vu",
       "cua-hang-he-thong",
       "diem-kinh-nghiem",
-      "thuc-tinh-toan-cau"
+      "thuc-tinh-toan-cau",
+      "thap-thu-luyen"
     ],
     "tags": [
       "he_thong",
@@ -9253,7 +9305,13 @@
       "tan-the",
       "ragnarok",
       "thien-kiep",
-      "luan-hoi"
+      "luan-hoi",
+      "vung-dat-chet",
+      "dao-hoang",
+      "thanh-pho-chim",
+      "rong-phuong-dong",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "dai_hong_thuy",
@@ -9583,7 +9641,11 @@
       "dai-hong-thuy",
       "ham-nguc-xuat-hien",
       "di-vat-nguyen-rua",
-      "nguoi-chet-troi-day"
+      "nguoi-chet-troi-day",
+      "bi-canh",
+      "dao-bay",
+      "dao-hoang",
+      "thanh-pho-chim"
     ],
     "tags": [
       "cong_khong_gian",
@@ -9831,7 +9893,8 @@
       "dem-dai-vo-tan",
       "tan-the",
       "mua-mang",
-      "dai-hong-thuy"
+      "dai-hong-thuy",
+      "thanh-pho-ngam"
     ],
     "tags": [
       "bang_ha",
@@ -10408,7 +10471,8 @@
       "sinh-vat-dot-bien",
       "nguoi-chet-troi-day",
       "ai-phan-loan",
-      "tan-the"
+      "tan-the",
+      "vung-dat-chet"
     ],
     "tags": [
       "hat_nhan",
@@ -10736,7 +10800,9 @@
       "thuc-tinh-toan-cau",
       "khe-nut-khong-gian",
       "isekai",
-      "nhiem-vu"
+      "nhiem-vu",
+      "ham-nguc",
+      "mimic"
     ],
     "tags": [
       "ham_nguc",
@@ -10820,7 +10886,9 @@
       "ham-nguc-xuat-hien",
       "khe-nut-khong-gian",
       "luan-hoi",
-      "thuc-tinh-toan-cau"
+      "thuc-tinh-toan-cau",
+      "dao-bay",
+      "hoi-quy"
     ],
     "tags": [
       "isekai",
@@ -11068,7 +11136,11 @@
       "phep-nguyen-to",
       "mana",
       "trieu-hoi",
-      "phong-an"
+      "phong-an",
+      "bi-canh",
+      "dao-bay",
+      "hoc-vien-ma-phap",
+      "rong-phuong-dong"
     ],
     "tags": [
       "ma_thuat",
@@ -11235,7 +11307,10 @@
       "bang-trang-thai",
       "ky-nang",
       "he-thong-giang-lam",
-      "nhiem-vu"
+      "nhiem-vu",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap",
+      "dau-truong-co"
     ],
     "tags": [
       "cap_do",
@@ -11318,7 +11393,9 @@
       "bang-trang-thai",
       "mana",
       "diem-kinh-nghiem",
-      "nhiem-vu"
+      "nhiem-vu",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap"
     ],
     "tags": [
       "ky_nang",
@@ -11647,7 +11724,8 @@
       "ma-thuat",
       "lua",
       "bong-toi",
-      "anh-sang"
+      "anh-sang",
+      "hoc-vien-ma-phap"
     ],
     "tags": [
       "nguyen_to",
@@ -11729,7 +11807,8 @@
       "golem",
       "ma-thuat",
       "cong-khong-gian",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "giao-uoc"
     ],
     "tags": [
       "trieu_hoi",
@@ -12309,7 +12388,8 @@
       "doc-suy-nghi",
       "sieu-toc-do",
       "bien-hinh",
-      "cam-nhan-nguy-hiem"
+      "cam-nhan-nguy-hiem",
+      "ao-tang-hinh"
     ],
     "tags": [
       "tang_hinh",
@@ -12392,7 +12472,8 @@
       "dich-chuyen",
       "tien-tri",
       "he-thong-cap-do",
-      "ky-nang"
+      "ky-nang",
+      "hoi-quy"
     ],
     "tags": [
       "thoi_gian",
@@ -13463,7 +13544,11 @@
       "di-vat-nguyen-rua",
       "loi-nguyen",
       "linh-hon",
-      "ma-thuat"
+      "ma-thuat",
+      "me-cung",
+      "bi-canh",
+      "jiangshi",
+      "giao-uoc"
     ],
     "tags": [
       "phong_an",
@@ -13960,7 +14045,8 @@
       "ma-thuat",
       "loi-nguyen",
       "pha-phong-an",
-      "linh-hon"
+      "linh-hon",
+      "tengu"
     ],
     "tags": [
       "cam_thuat",
@@ -14539,7 +14625,12 @@
       "bang-trang-thai",
       "diem-kinh-nghiem",
       "cua-hang-he-thong",
-      "ky-nang"
+      "ky-nang",
+      "ham-nguc",
+      "me-cung",
+      "thap-thu-luyen",
+      "hoc-vien-ma-phap",
+      "dau-truong-co"
     ],
     "tags": [
       "nhiem_vu",
@@ -14622,7 +14713,8 @@
       "vat-pham-he-thong",
       "diem-kinh-nghiem",
       "nhiem-vu",
-      "bang-trang-thai"
+      "bang-trang-thai",
+      "ham-nguc"
     ],
     "tags": [
       "cua_hang",
@@ -15772,7 +15864,8 @@
       "dich-chuyen",
       "tao-cong",
       "khe-nut-khong-gian",
-      "thoi-gian"
+      "thoi-gian",
+      "ao-tang-hinh"
     ],
     "tags": [
       "cong_dich_chuyen",
@@ -15937,7 +16030,15 @@
       "loi-nguyen",
       "cong-dich-chuyen",
       "ma-thuat",
-      "pha-phong-an"
+      "pha-phong-an",
+      "ham-nguc",
+      "bi-canh",
+      "di-tich-co-dai-dia-canh",
+      "thanh-pho-chim",
+      "medusa",
+      "cyclops",
+      "mimic",
+      "ao-tang-hinh"
     ],
     "tags": [
       "di_vat",
@@ -16020,7 +16121,8 @@
       "chien-tranh",
       "di-vat-co-dai",
       "an-phong-an",
-      "pha-phong-an"
+      "pha-phong-an",
+      "dau-truong-co"
     ],
     "tags": [
       "vu_khi",
@@ -16103,7 +16205,8 @@
       "pha-phong-an",
       "loi-nguyen",
       "linh-hon",
-      "binh-chua-linh-hon"
+      "binh-chua-linh-hon",
+      "di-tich-co-dai-dia-canh"
     ],
     "tags": [
       "phong_an",
@@ -16267,7 +16370,8 @@
       "phong-an",
       "loi-nguyen",
       "than-sup-do",
-      "hy-vong"
+      "hy-vong",
+      "ao-tang-hinh"
     ],
     "tags": [
       "hop_pandora",
@@ -16517,7 +16621,11 @@
       "di-vat-co-dai",
       "di-tich-co-dai-dia-canh",
       "cua-hang-he-thong",
-      "nhiem-vu"
+      "nhiem-vu",
+      "me-cung",
+      "thap-thu-luyen",
+      "thanh-pho-ngam",
+      "mimic"
     ],
     "tags": [
       "ham_nguc",
@@ -16852,7 +16960,10 @@
       "loi-nguyen",
       "elf",
       "quy",
-      "ky-lan"
+      "ky-lan",
+      "tengu",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "rung_cam",
@@ -17020,7 +17131,10 @@
       "dai-hong-thuy",
       "chien-tranh",
       "quy",
-      "di-tich-co-dai-dia-canh"
+      "di-tich-co-dai-dia-canh",
+      "dao-hoang",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "vung_dat_chet",
@@ -17104,7 +17218,15 @@
       "ham-nguc",
       "me-cung",
       "bi-canh",
-      "an-phong-an"
+      "an-phong-an",
+      "dao-bay",
+      "vung-dat-chet",
+      "dao-hoang",
+      "thanh-pho-ngam",
+      "thanh-pho-chim",
+      "cyclops",
+      "mimic",
+      "yeti"
     ],
     "tags": [
       "di_tich",
@@ -17523,7 +17645,11 @@
       "vung-dat-chet",
       "di-tich-co-dai-dia-canh",
       "ky-sinh-trung",
-      "cong-khong-gian"
+      "cong-khong-gian",
+      "kraken",
+      "cyclops",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "dao_hoang",
@@ -17787,7 +17913,8 @@
       "loi-nguyen",
       "harpy",
       "minotaur",
-      "di-vat-co-dai"
+      "di-vat-co-dai",
+      "chimera"
     ],
     "tags": [
       "medusa",

@@ -235,7 +235,8 @@
       "nhiem-vu",
       "cua-hang-he-thong",
       "diem-kinh-nghiem",
-      "thuc-tinh-toan-cau"
+      "thuc-tinh-toan-cau",
+      "thap-thu-luyen"
     ],
     "tags": [
       "he_thong",
@@ -398,7 +399,13 @@
       "tan-the",
       "ragnarok",
       "thien-kiep",
-      "luan-hoi"
+      "luan-hoi",
+      "vung-dat-chet",
+      "dao-hoang",
+      "thanh-pho-chim",
+      "rong-phuong-dong",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "dai_hong_thuy",
@@ -728,7 +735,11 @@
       "dai-hong-thuy",
       "ham-nguc-xuat-hien",
       "di-vat-nguyen-rua",
-      "nguoi-chet-troi-day"
+      "nguoi-chet-troi-day",
+      "bi-canh",
+      "dao-bay",
+      "dao-hoang",
+      "thanh-pho-chim"
     ],
     "tags": [
       "cong_khong_gian",
@@ -976,7 +987,8 @@
       "dem-dai-vo-tan",
       "tan-the",
       "mua-mang",
-      "dai-hong-thuy"
+      "dai-hong-thuy",
+      "thanh-pho-ngam"
     ],
     "tags": [
       "bang_ha",
@@ -1553,7 +1565,8 @@
       "sinh-vat-dot-bien",
       "nguoi-chet-troi-day",
       "ai-phan-loan",
-      "tan-the"
+      "tan-the",
+      "vung-dat-chet"
     ],
     "tags": [
       "hat_nhan",
@@ -1881,7 +1894,9 @@
       "thuc-tinh-toan-cau",
       "khe-nut-khong-gian",
       "isekai",
-      "nhiem-vu"
+      "nhiem-vu",
+      "ham-nguc",
+      "mimic"
     ],
     "tags": [
       "ham_nguc",
@@ -1965,7 +1980,9 @@
       "ham-nguc-xuat-hien",
       "khe-nut-khong-gian",
       "luan-hoi",
-      "thuc-tinh-toan-cau"
+      "thuc-tinh-toan-cau",
+      "dao-bay",
+      "hoi-quy"
     ],
     "tags": [
       "isekai",

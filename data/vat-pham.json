@@ -967,7 +967,8 @@
       "dich-chuyen",
       "tao-cong",
       "khe-nut-khong-gian",
-      "thoi-gian"
+      "thoi-gian",
+      "ao-tang-hinh"
     ],
     "tags": [
       "cong_dich_chuyen",
@@ -1132,7 +1133,15 @@
       "loi-nguyen",
       "cong-dich-chuyen",
       "ma-thuat",
-      "pha-phong-an"
+      "pha-phong-an",
+      "ham-nguc",
+      "bi-canh",
+      "di-tich-co-dai-dia-canh",
+      "thanh-pho-chim",
+      "medusa",
+      "cyclops",
+      "mimic",
+      "ao-tang-hinh"
     ],
     "tags": [
       "di_vat",
@@ -1215,7 +1224,8 @@
       "chien-tranh",
       "di-vat-co-dai",
       "an-phong-an",
-      "pha-phong-an"
+      "pha-phong-an",
+      "dau-truong-co"
     ],
     "tags": [
       "vu_khi",
@@ -1298,7 +1308,8 @@
       "pha-phong-an",
       "loi-nguyen",
       "linh-hon",
-      "binh-chua-linh-hon"
+      "binh-chua-linh-hon",
+      "di-tich-co-dai-dia-canh"
     ],
     "tags": [
       "phong_an",
@@ -1462,7 +1473,8 @@
       "phong-an",
       "loi-nguyen",
       "than-sup-do",
-      "hy-vong"
+      "hy-vong",
+      "ao-tang-hinh"
     ],
     "tags": [
       "hop_pandora",

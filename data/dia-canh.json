@@ -67,7 +67,11 @@
       "di-vat-co-dai",
       "di-tich-co-dai-dia-canh",
       "cua-hang-he-thong",
-      "nhiem-vu"
+      "nhiem-vu",
+      "me-cung",
+      "thap-thu-luyen",
+      "thanh-pho-ngam",
+      "mimic"
     ],
     "tags": [
       "ham_nguc",
@@ -402,7 +406,10 @@
       "loi-nguyen",
       "elf",
       "quy",
-      "ky-lan"
+      "ky-lan",
+      "tengu",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "rung_cam",
@@ -570,7 +577,10 @@
       "dai-hong-thuy",
       "chien-tranh",
       "quy",
-      "di-tich-co-dai-dia-canh"
+      "di-tich-co-dai-dia-canh",
+      "dao-hoang",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "vung_dat_chet",
@@ -654,7 +664,15 @@
       "ham-nguc",
       "me-cung",
       "bi-canh",
-      "an-phong-an"
+      "an-phong-an",
+      "dao-bay",
+      "vung-dat-chet",
+      "dao-hoang",
+      "thanh-pho-ngam",
+      "thanh-pho-chim",
+      "cyclops",
+      "mimic",
+      "yeti"
     ],
     "tags": [
       "di_tich",
@@ -1073,7 +1091,11 @@
       "vung-dat-chet",
       "di-tich-co-dai-dia-canh",
       "ky-sinh-trung",
-      "cong-khong-gian"
+      "cong-khong-gian",
+      "kraken",
+      "cyclops",
+      "wendigo",
+      "yeti"
     ],
     "tags": [
       "dao_hoang",

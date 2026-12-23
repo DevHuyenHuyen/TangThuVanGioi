@@ -231,7 +231,11 @@
       "huy-diet",
       "than-gia",
       "can-bang",
-      "linh-hon"
+      "linh-hon",
+      "dao-bay",
+      "vung-dat-chet",
+      "thanh-pho-ngam",
+      "dau-truong-co"
     ],
     "tags": [
       "chien_tranh",
@@ -477,7 +481,11 @@
       "dai-hong-thuy",
       "sam-set",
       "lua",
-      "anh-sang"
+      "anh-sang",
+      "thanh-pho-chim",
+      "rong-phuong-dong",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "bien",
@@ -2275,7 +2283,9 @@
       "trat-tu",
       "hon-mang-than",
       "can-bang",
-      "thien-dao"
+      "thien-dao",
+      "hoi-quy",
+      "giao-uoc"
     ],
     "tags": [
       "trat_tu",

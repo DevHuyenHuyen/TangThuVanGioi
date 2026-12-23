@@ -133,7 +133,10 @@
       "tien-tri",
       "tien-kien",
       "tu-do-y-chi",
-      "dinh-menh-than"
+      "dinh-menh-than",
+      "me-cung",
+      "hoi-quy",
+      "giao-uoc"
     ],
     "tags": [
       "dinh_menh",
@@ -299,7 +302,8 @@
       "ngung-dong-thoi-gian",
       "tien-kien",
       "tien-tri",
-      "dinh-menh"
+      "dinh-menh",
+      "hoi-quy"
     ],
     "tags": [
       "thoi_gian",
@@ -641,7 +645,11 @@
       "bat-tu",
       "cai-chet",
       "binh-chua-linh-hon",
-      "quai-vat-tam-linh"
+      "quai-vat-tam-linh",
+      "rung-cam",
+      "jiangshi",
+      "kappa",
+      "tengu"
     ]
   },
   {
@@ -959,7 +967,12 @@
       "nghiep",
       "khe-uoc",
       "bong-ma",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "rung-cam",
+      "medusa",
+      "jiangshi",
+      "wendigo",
+      "giao-uoc"
     ],
     "tags": [
       "loi_nguyen",
@@ -2110,7 +2123,8 @@
       "su-that",
       "giac-mo",
       "ky-uc",
-      "dieu-khien-tam-tri"
+      "dieu-khien-tam-tri",
+      "ao-tang-hinh"
     ],
     "tags": [
       "ao_anh",

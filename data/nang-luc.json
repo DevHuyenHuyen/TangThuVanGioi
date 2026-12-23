@@ -149,7 +149,8 @@
       "golem",
       "ma-thuat",
       "cong-khong-gian",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "giao-uoc"
     ],
     "tags": [
       "trieu_hoi",
@@ -729,7 +730,8 @@
       "doc-suy-nghi",
       "sieu-toc-do",
       "bien-hinh",
-      "cam-nhan-nguy-hiem"
+      "cam-nhan-nguy-hiem",
+      "ao-tang-hinh"
     ],
     "tags": [
       "tang_hinh",
@@ -812,7 +814,8 @@
       "dich-chuyen",
       "tien-tri",
       "he-thong-cap-do",
-      "ky-nang"
+      "ky-nang",
+      "hoi-quy"
     ],
     "tags": [
       "thoi_gian",
@@ -1883,7 +1886,11 @@
       "di-vat-nguyen-rua",
       "loi-nguyen",
       "linh-hon",
-      "ma-thuat"
+      "ma-thuat",
+      "me-cung",
+      "bi-canh",
+      "jiangshi",
+      "giao-uoc"
     ],
     "tags": [
       "phong_an",

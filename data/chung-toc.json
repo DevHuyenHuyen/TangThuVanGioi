@@ -232,7 +232,9 @@
       "elf",
       "me-thien-nhien",
       "ao-anh",
-      "goblin"
+      "goblin",
+      "kappa",
+      "tengu"
     ],
     "tags": [
       "fairy",
@@ -319,7 +321,9 @@
       "me-thien-nhien",
       "dai-hong-thuy",
       "ao-anh",
-      "gio"
+      "gio",
+      "kraken",
+      "kappa"
     ],
     "tags": [
       "nhan_ngu",
@@ -404,7 +408,8 @@
       "dwarf",
       "fae",
       "orc",
-      "dragonkin"
+      "dragonkin",
+      "rung-cam"
     ],
     "tags": [
       "elf",
@@ -491,7 +496,8 @@
       "elf",
       "giant",
       "orc",
-      "halfling"
+      "halfling",
+      "thanh-pho-ngam"
     ],
     "tags": [
       "dwarf",
@@ -657,7 +663,10 @@
       "dwarf",
       "orc",
       "troll",
-      "basilisk"
+      "basilisk",
+      "dau-truong-co",
+      "cyclops",
+      "yeti"
     ],
     "tags": [
       "giant",
@@ -1339,7 +1348,9 @@
       "beastfolk",
       "chien-tranh",
       "hydra",
-      "san-ban"
+      "san-ban",
+      "medusa",
+      "cyclops"
     ],
     "tags": [
       "minotaur",
@@ -1597,7 +1608,8 @@
       "mua-mang",
       "beastfolk",
       "fae",
-      "dragonkin"
+      "dragonkin",
+      "medusa"
     ],
     "tags": [
       "harpy",

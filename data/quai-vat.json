@@ -68,7 +68,8 @@
     ],
     "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
     "lien_quan": [
-      "rong-phuong-dong"
+      "rong-phuong-dong",
+      "chimera"
     ],
     "tags": [
       "rong",
@@ -248,7 +249,8 @@
       "nguoi-soi",
       "xac-song",
       "bat-tu",
-      "linh-hon"
+      "linh-hon",
+      "jiangshi"
     ]
   },
   {
@@ -333,7 +335,8 @@
       "ma-ca-rong",
       "mat-trang",
       "loi-nguyen",
-      "bat-tu"
+      "bat-tu",
+      "chimera"
     ]
   },
   {
@@ -402,7 +405,8 @@
       "nguoi-chet-troi-day",
       "dich-benh-toan-cau",
       "ky-sinh-trung",
-      "tan-the"
+      "tan-the",
+      "jiangshi"
     ],
     "tags": [
       "xac_song",
@@ -649,7 +653,12 @@
       "dai-quy",
       "ta-than",
       "ngoai-than",
-      "loi-nguyen"
+      "loi-nguyen",
+      "rung-cam",
+      "vung-dat-chet",
+      "kraken",
+      "tengu",
+      "wendigo"
     ],
     "tags": [
       "quy",
@@ -978,7 +987,8 @@
       "rong",
       "giac-mo",
       "yeu-tinh",
-      "rong-phuong-dong"
+      "rong-phuong-dong",
+      "rung-cam"
     ],
     "tags": [
       "ky_lan",
@@ -1145,7 +1155,8 @@
       "phuong-hoang",
       "ky-lan",
       "rong",
-      "harpy"
+      "harpy",
+      "chimera"
     ],
     "tags": [
       "griffin",
@@ -1309,7 +1320,9 @@
       "hydra",
       "rong",
       "golem",
-      "troll"
+      "troll",
+      "medusa",
+      "chimera"
     ],
     "tags": [
       "basilisk",
@@ -1392,7 +1405,8 @@
       "ky-sinh-trung",
       "ham-nguc-xuat-hien",
       "nhiem-vu",
-      "ma-thuat"
+      "ma-thuat",
+      "mimic"
     ],
     "tags": [
       "slime",
@@ -2052,7 +2066,8 @@
       "sinh-vat-dot-bien",
       "xac-song",
       "quai-vat-tam-linh",
-      "dieu-khien-tam-tri"
+      "dieu-khien-tam-tri",
+      "dao-hoang"
     ],
     "tags": [
       "ky_sinh",
@@ -2481,7 +2496,8 @@
       "loi-nguyen",
       "harpy",
       "minotaur",
-      "di-vat-co-dai"
+      "di-vat-co-dai",
+      "chimera"
     ],
     "tags": [
       "medusa",
