@@ -1,0 +1,423 @@
+[
+  {
+    "id": "vong-lap-thoi-gian",
+    "ten": "Vòng Lặp Thời Gian",
+    "ten_khac": [
+      "Time Loop",
+      "Vòng Lặp Ngày",
+      "Lặp Thời Gian"
+    ],
+    "loai": "hien_tuong",
+    "the_loai": [
+      "khoa_huyen",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Hiện tượng một nhân vật hoặc nhóm bị kẹt lặp lại cùng một đoạn thời gian cho đến khi đạt điều kiện thoát. Khác hồi quy (quay về quá khứ cả đời để sửa vận mệnh) và khác ngưng đọng thời gian (đóng băng thời gian).",
+    "mo_ta": "Hiện tượng thời gian tự đặt lại sau một mốc cố định, khiến nhân vật sống lặp cùng một khoảng sự kiện. Vòng lặp thời gian biến thử-sai thành cơ chế cốt truyện và là phép thử của ký ức, lựa chọn lẫn nhân tính.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vòng lặp thời gian là hiện tượng một đoạn thời gian bị \"cuộn lại\" lặp đi lặp lại. Nhân vật thường tỉnh dậy ở cùng một điểm bắt đầu, gặp lại các sự kiện quen thuộc, và nhận ra thế giới đang reset. Điểm khác biệt cốt lõi là ký ức: người bị kẹt trong vòng lặp nhớ các lần lặp trước, còn thế giới xung quanh thì không.\n\nMô-típ này tạo ra một sân chơi kể chuyện đặc biệt. Khi cái chết hay thất bại không còn là kết thúc, nhân vật có thể thử lại, học quy luật, sửa sai và mạo hiểm hơn. Nhưng chính sự lặp lại vô hạn cũng có thể trở thành tra tấn tâm lý, khiến vòng lặp vừa là cơ hội vừa là nhà tù."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Một vòng lặp thường có ba yếu tố: điểm bắt đầu, điểm reset, và điều kiện thoát. Điểm reset có thể là cái chết, hết một ngày, một tiếng chuông, hoặc một thất bại cụ thể. Điều kiện thoát có thể là sửa được sai lầm, cứu đúng người, hiểu ra chân lý, đánh bại kẻ gây ra vòng lặp, hoặc đơn giản là làm đủ một chuỗi hành động.\n\nPhạm vi lặp cũng khác nhau. Có vòng lặp chỉ kéo dài vài phút như trong Source Code, có vòng lặp một ngày như Groundhog Day, có vòng lặp lặp lại nhiều ngày/chu kỳ như Edge of Tomorrow. Một số tác phẩm cho phép nhiều người giữ ký ức, số khác chỉ có một người nhận ra. Những luật này quyết định vòng lặp là câu đố logic, câu chuyện trưởng thành hay cơn ác mộng kinh dị."
+      },
+      {
+        "tieu_de": "Tác động & kịch tính",
+        "noi_dung": "Vòng lặp thời gian tạo kịch tính bằng cách biến thông tin thành sức mạnh. Nhân vật biết trước lời nói, vị trí, tai nạn và phản ứng của người khác, nên có thể tối ưu từng lựa chọn. Nhưng khi mọi thứ lặp lại quá nhiều, nhân vật dễ rơi vào kiệt sức, cynicism hoặc mất cảm giác giá trị của hành động.\n\nGroundhog Day dùng vòng lặp để ép nhân vật thay đổi bản thân; Edge of Tomorrow biến nó thành cơ chế huấn luyện chiến đấu; Higurashi When They Cry dùng lặp chu kỳ để lật dần sự thật đen tối phía sau một thảm kịch. Dù thể loại khác nhau, điểm chung là vòng lặp buộc nhân vật đối mặt với hậu quả của chính mình nhiều lần hơn bất kỳ ai."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm vòng lặp một ngày, vòng lặp chết-đi-sống-lại, vòng lặp chỉ một người nhớ, vòng lặp cả nhóm nhớ, hoặc vòng lặp do máy móc/công nghệ tạo ra. Có tác phẩm dùng loop như câu đố khoa học viễn tưởng, có tác phẩm dùng như hình phạt siêu nhiên.\n\nRanh giới với hồi quy cần rõ: hồi quy thường đưa nhân vật về một điểm trong quá khứ xa của đời mình để sống lại một quãng đời dài; vòng lặp thời gian thì kẹt trong một đoạn ngắn lặp lại nhiều lần. Ranh giới với ngưng đọng thời gian cũng khác: ngưng đọng là thời gian đứng yên, còn vòng lặp là thời gian chạy rồi reset. Khi nhân vật \"thử lại\" một đoạn y hệt, đó là time loop."
+      }
+    ],
+    "dac_diem": [
+      "Một đoạn thời gian bị reset lặp lại nhiều lần",
+      "Thường có người giữ ký ức qua các lần lặp, thế giới thì không",
+      "Có điểm bắt đầu, điểm reset và điều kiện thoát vòng",
+      "Biến thử-sai thành cách học quy luật, cứu người hoặc phá án",
+      "Có thể gây kiệt sức tâm lý khi lặp quá lâu",
+      "Khác hồi quy ở quy mô (đoạn ngắn lặp lại) và khác ngưng đọng thời gian"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Groundhog Day (Harold Ramis, 1993)",
+        "chi_tiet": "Phil Connors bị kẹt lặp lại cùng một ngày, buộc phải thay đổi cách sống và ứng xử."
+      },
+      {
+        "tac_pham": "Edge of Tomorrow (Doug Liman, 2014) / All You Need Is Kill (Hiroshi Sakurazaka)",
+        "chi_tiet": "Nhân vật chết rồi quay lại điểm bắt đầu của trận chiến, dùng các lần lặp để học cách thắng."
+      },
+      {
+        "tac_pham": "Higurashi When They Cry (Ryukishi07)",
+        "chi_tiet": "Chu kỳ bi kịch lặp lại ở Hinamizawa, dần hé lộ nguyên nhân thật và cách phá vòng."
+      },
+      {
+        "tac_pham": "Source Code (Duncan Jones, 2011)",
+        "chi_tiet": "Nhân vật bị gửi lặp vào 8 phút cuối trước một vụ nổ để tìm hung thủ."
+      },
+      {
+        "tac_pham": "Russian Doll (Netflix)",
+        "chi_tiet": "Nhân vật liên tục chết và quay lại cùng một đêm, phải giải bí ẩn để thoát vòng lặp."
+      }
+    ],
+    "bien_the": "Có thể là vòng lặp một ngày, vòng lặp chết-reset, vòng lặp ngắn vài phút, hoặc vòng lặp nhiều người cùng nhớ. Nguyên nhân có thể là siêu nhiên, công nghệ, hay quy luật bí ẩn.",
+    "lien_quan": [
+      "hoi-quy",
+      "thoi-gian",
+      "ngung-dong-thoi-gian",
+      "dinh-menh",
+      "tien-tri",
+      "cai-chet"
+    ],
+    "tags": [
+      "time_loop",
+      "vong_lap",
+      "thoi_gian",
+      "reset"
+    ],
+    "nguon": [
+      "TV Tropes (Groundhog Day Loop)",
+      "Groundhog Day (Harold Ramis, 1993)",
+      "All You Need Is Kill (Hiroshi Sakurazaka)",
+      "Higurashi When They Cry (Ryukishi07)"
+    ]
+  },
+  {
+    "id": "the-gioi-song-song",
+    "ten": "Thế Giới Song Song",
+    "ten_khac": [
+      "Parallel World",
+      "Đa Vũ Trụ",
+      "Multiverse",
+      "Thế Giới Nhánh"
+    ],
+    "loai": "khai_niem",
+    "the_loai": [
+      "khoa_huyen",
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Khái niệm nhiều thế giới/thực tại/nhánh cùng tồn tại, trong đó lịch sử hoặc quy luật có thể khác nhau. Khác isekai (hành động/hiện tượng chuyển sang thế giới khác) và khác cổng không gian (phương tiện kết nối các thế giới).",
+    "mo_ta": "Cấu trúc thực tại gồm nhiều thế giới cùng tồn tại song song, mỗi thế giới có thể khác nhau ở lịch sử, luật lệ hoặc số phận nhân vật. Mô-típ này mở ra câu hỏi về lựa chọn, bản thể và biến thể của cùng một con người.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thế giới song song là khái niệm cho rằng thực tại không chỉ có một phiên bản. Bên cạnh thế giới nhân vật đang sống, còn có những thế giới khác nơi lịch sử rẽ sang hướng khác, nơi một quyết định tạo ra kết quả khác, hoặc nơi luật vật lý và xã hội vận hành theo cách khác. Các thế giới này có thể gần giống nhau đến mức chỉ lệch một chi tiết, hoặc khác biệt hoàn toàn.\n\nMô-típ này hấp dẫn vì nó nhân bản khả năng. Nó cho phép câu chuyện hỏi: nếu tôi chọn khác thì sao, nếu thế giới không có tôi thì sao, nếu có một phiên bản khác của tôi thì sao. Thế giới song song vì thế không chỉ là phông nền kỳ ảo, mà còn là công cụ để soi nhân vật và lựa chọn."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Các tác phẩm giải thích thế giới song song bằng nhiều cơ chế. Có kiểu đa vũ trụ khoa học viễn tưởng với nhánh lượng tử hoặc chiều không gian; có kiểu fantasy với các cõi tồn tại song song; có kiểu cánh cửa/giấc mơ nối giữa các thực tại. Điểm chung là tồn tại ranh giới giữa các thế giới và một cách nào đó để nhìn thấy, đi qua hoặc bị ảnh hưởng bởi ranh giới ấy.\n\nQuy tắc quan trọng nằm ở mức độ giao thoa. Một số thế giới hoàn toàn tách biệt, chỉ có thể quan sát. Một số cho phép di chuyển, trao đổi vật thể hoặc gặp bản thể khác của chính mình. His Dark Materials dùng dao/cổng để cắt giữa các thế giới; Steins;Gate dùng \"world lines\" để nói về các nhánh hiện thực bị thay đổi bởi lựa chọn và thông tin."
+      },
+      {
+        "tieu_de": "Hệ quả & kịch tính",
+        "noi_dung": "Kịch tính của thế giới song song thường đến từ sự so sánh. Khi thấy một thế giới nơi thảm họa không xảy ra, hoặc nơi mình đã chết, nhân vật buộc phải đối diện với giá trị của thế giới hiện tại. Câu chuyện cũng có thể tạo xung đột bằng việc một bản thể khác của cùng nhân vật đưa ra lựa chọn trái ngược.\n\nSpider-Man: Into the Spider-Verse dùng đa vũ trụ để đặt nhiều phiên bản Người Nhện cạnh nhau, cho thấy cùng một biểu tượng có thể sinh ra từ những con người rất khác. The Man in the High Castle dựng một lịch sử song song nơi phe Trục thắng Thế chiến II, dùng thế giới khác để đặt câu hỏi về hiện thực và ký ức. Sức mạnh của mô-típ nằm ở việc biến \"nếu như\" thành nơi có thật."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm đa vũ trụ nhánh lựa chọn, thế giới gương, lịch sử thay thế, cõi thần/ma song song với nhân giới, hoặc các thực tại lồng nhau. Có tác phẩm coi mọi nhánh đều thật, có tác phẩm coi chỉ một nhánh là \"đúng\". Mức độ khác biệt giữa các thế giới cũng dao động từ một chi tiết nhỏ đến luật tự nhiên hoàn toàn khác.\n\nRanh giới với isekai: isekai là sự kiện nhân vật chuyển đến thế giới khác; thế giới song song là cấu trúc cho thấy các thế giới ấy cùng tồn tại. Ranh giới với cổng không gian: cổng là phương tiện, còn song song là mô hình thực tại. Khi câu chuyện hỏi \"còn những thế giới nào khác cùng tồn tại?\" thì đó là mô-típ thế giới song song."
+      }
+    ],
+    "dac_diem": [
+      "Nhiều thế giới/thực tại/nhánh cùng tồn tại",
+      "Có thể khác nhau ở lịch sử, lựa chọn, luật lệ hoặc số phận",
+      "Cho phép gặp bản thể khác, lịch sử khác hoặc biến thể của sự kiện",
+      "Tạo kịch tính từ sự so sánh và lựa chọn \"nếu như\"",
+      "Có thể nối bằng cổng, công nghệ, phép thuật hoặc sự kiện vũ trụ",
+      "Khác isekai (hành động chuyển thế giới) và khác cổng không gian (phương tiện)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Spider-Man: Into the Spider-Verse (2018)",
+        "chi_tiet": "Nhiều vũ trụ va chạm khiến các phiên bản Người Nhện khác nhau gặp nhau và hợp tác."
+      },
+      {
+        "tac_pham": "His Dark Materials (Philip Pullman)",
+        "chi_tiet": "Các thế giới song song tồn tại cạnh nhau và được nối bởi những vết cắt/cánh cửa giữa thực tại."
+      },
+      {
+        "tac_pham": "Steins;Gate (5pb./Nitroplus)",
+        "chi_tiet": "Các world line là những nhánh thực tại khác nhau hình thành từ thay đổi thông tin và lựa chọn."
+      },
+      {
+        "tac_pham": "The Man in the High Castle (Philip K. Dick)",
+        "chi_tiet": "Tiểu thuyết dựng lịch sử song song nơi phe Trục thắng Thế chiến II để khảo sát thực tại và lựa chọn."
+      },
+      {
+        "tac_pham": "Coherence (James Ward Byrkit, 2013)",
+        "chi_tiet": "Một sự kiện thiên văn tạo ra các phiên bản song song của cùng nhóm người, gây hỗn loạn danh tính."
+      }
+    ],
+    "bien_the": "Có thể là đa vũ trụ khoa học viễn tưởng, thế giới gương fantasy, lịch sử thay thế, hay các nhánh thời gian-chiều không gian. Mức giao thoa giữa các thế giới có thể từ không có đến tự do đi lại.",
+    "lien_quan": [
+      "isekai",
+      "cong-khong-gian",
+      "thoi-gian",
+      "dinh-menh",
+      "ao-anh",
+      "khe-nut-khong-gian"
+    ],
+    "tags": [
+      "song_song",
+      "da_vu_tru",
+      "parallel_world",
+      "multiverse"
+    ],
+    "nguon": [
+      "TV Tropes (Alternate Universe)",
+      "His Dark Materials (Philip Pullman)",
+      "Steins;Gate (5pb./Nitroplus)",
+      "The Man in the High Castle (Philip K. Dick)"
+    ]
+  },
+  {
+    "id": "chiem-huu",
+    "ten": "Chiếm Hữu / Nhập Xác",
+    "ten_khac": [
+      "Possession",
+      "Nhập Hồn",
+      "Chiếm Xác",
+      "Quỷ Nhập"
+    ],
+    "loai": "hien_tuong",
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Hiện tượng một thực thể khác (linh hồn, quỷ, thần, ý thức) nhập vào và chiếm quyền điều khiển cơ thể hoặc vật chủ. Khác ký sinh trùng (ký sinh sinh học) và khác điều khiển tâm trí (tác động từ ngoài, không nhất thiết nhập xác).",
+    "mo_ta": "Hiện tượng một ý thức lạ xâm nhập và nắm quyền cơ thể người khác, đẩy bản ngã gốc vào trạng thái bị đè nén hoặc quan sát bất lực. Chiếm hữu là mô-típ kinh dị về mất quyền sở hữu chính thân thể mình.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Chiếm hữu (nhập xác) là hiện tượng một thực thể bên ngoài xâm nhập vào cơ thể một vật chủ và giành quyền điều khiển. Vật chủ vẫn có thể còn đó — bị nhốt bên trong, bị suy yếu, hoặc thỉnh thoảng vùng lên — nhưng hành động của cơ thể không còn hoàn toàn là của họ. Đây là một trong những mô-típ kinh dị cổ nhất vì nó đánh vào nỗi sợ rất trực tiếp: mất quyền sở hữu chính mình.\n\nMô-típ này xuất hiện từ nghi lễ trừ tà, truyện dân gian đến kinh dị hiện đại. Tùy truyền thống, thực thể chiếm hữu có thể là quỷ, linh hồn, thần, oan hồn hoặc ý thức siêu nhiên khác. Điểm chung là ranh giới \"tôi\" và \"kẻ khác\" bị xâm phạm ngay trong cùng một thân thể."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Chiếm hữu thường cần một điều kiện mở cửa: vật chủ yếu đuối, đau buồn, bị nguyền, tham gia nghi lễ, hoặc bị đánh bại ý chí. Có trường hợp chiếm hữu hoàn toàn, khi thực thể lạ kiểm soát toàn bộ cơ thể; có trường hợp chiếm hữu một phần, khi vật chủ và thực thể lạ giằng co. Một số câu chuyện cho phép \"đồng tồn tại\" theo thỏa thuận, nhưng vẫn đặt ra câu hỏi ai là chủ.\n\nDấu hiệu nhận biết trong truyện thường gồm thay đổi giọng nói, ký ức đứt đoạn, sức mạnh bất thường, sợ biểu tượng thánh, hoặc hành vi trái với tính cách gốc. Trong Jujutsu Kaisen, Ryomen Sukuna tồn tại trong cơ thể Yuji Itadori như một dạng chiếm hữu nguy hiểm nhưng bị kiểm soát một phần, tạo ra căng thẳng liên tục về việc ai đang nắm quyền."
+      },
+      {
+        "tieu_de": "Hệ quả & kịch tính",
+        "noi_dung": "Hệ quả lớn nhất của chiếm hữu là khủng hoảng danh tính. Người xung quanh không biết đang nói chuyện với ai; chính vật chủ cũng có thể không nhớ mình đã làm gì. Điều này tạo bi kịch rất mạnh: cơ thể của bạn có thể làm hại người bạn yêu, còn bạn chỉ đứng nhìn từ bên trong.\n\nThe Exorcist là hình ảnh kinh điển của quỷ nhập và nghi lễ trừ tà trong văn hóa đại chúng phương Tây. Supernatural dùng chiếm hữu bởi quỷ như mối đe dọa thường trực, nơi dấu hiệu nhỏ trên mắt hay hành vi có thể báo hiệu vật chủ đã bị thay. Những câu chuyện này làm nổi bật mặt kinh dị xã hội của chiếm hữu: kẻ nguy hiểm có thể đeo gương mặt của người quen."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm quỷ nhập, thần linh giáng nhập trong nghi lễ, oan hồn nhập xác, hay hai ý thức cùng chia sẻ một thân thể. Có loại ác ý hoàn toàn, có loại tạm thời để truyền đạt thông điệp, có loại là giao kèo. Mức độ kiểm soát có thể dao động từ thì thầm ảnh hưởng đến thay thế hoàn toàn nhân cách.\n\nRanh giới với ký sinh trùng: ký sinh thường là quan hệ sinh học/vật lý bám vào cơ thể; chiếm hữu nhắm vào ý thức và quyền điều khiển. Ranh giới với điều khiển tâm trí: điều khiển tâm trí có thể ép hành vi từ xa mà không cần \"ở trong\" vật chủ. Khi trọng tâm câu chuyện là \"ai đang ở trong cơ thể này?\", đó là chiếm hữu."
+      }
+    ],
+    "dac_diem": [
+      "Thực thể lạ nhập vào và chiếm quyền điều khiển cơ thể vật chủ",
+      "Bản ngã gốc có thể bị đè nén, quan sát hoặc giằng co",
+      "Thường có dấu hiệu nhận biết: giọng, ký ức, hành vi, sức mạnh bất thường",
+      "Gắn với trừ tà, phong ấn, giao kèo hoặc ý chí chống cự",
+      "Tạo nỗi sợ mất quyền sở hữu thân thể và danh tính",
+      "Khác ký sinh trùng (sinh học) và khác điều khiển tâm trí (tác động từ ngoài)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Exorcist (William Peter Blatty / William Friedkin, 1973)",
+        "chi_tiet": "Quỷ dữ chiếm hữu cơ thể Regan, trở thành hình ảnh kinh điển của quỷ nhập và trừ tà."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Ryomen Sukuna ký sinh/chiếm hữu trong thân Yuji Itadori, tạo cuộc giằng co nguy hiểm về quyền kiểm soát cơ thể."
+      },
+      {
+        "tac_pham": "Supernatural (Eric Kripke)",
+        "chi_tiet": "Quỷ thường chiếm xác con người làm vật chủ, khiến đồng minh có thể trở thành mối đe dọa bất ngờ."
+      },
+      {
+        "tac_pham": "Truyền thống trừ tà và nghi lễ nhập hồn (nhiều nền văn hóa)",
+        "chi_tiet": "Các truyền thống dân gian/tôn giáo ghi nhận hiện tượng thần hoặc linh nhập vào người, với nghi thức nhận biết và giải trừ."
+      }
+    ],
+    "bien_the": "Có thể là quỷ nhập hoàn toàn, đồng tồn tại hai ý thức, chiếm hữu tạm thời trong nghi lễ, hoặc chiếm xác sau khi chết. Cách giải trừ thường là trừ tà, phong ấn, hoặc ý chí vật chủ thắng lại.",
+    "lien_quan": [
+      "ky-sinh-trung",
+      "dieu-khien-tam-tri",
+      "linh-hon",
+      "bong-ma",
+      "tu-linh-thuat",
+      "loi-nguyen"
+    ],
+    "tags": [
+      "chiem_huu",
+      "nhap_xac",
+      "possession",
+      "quy_nhap"
+    ],
+    "nguon": [
+      "TV Tropes (Demonic Possession)",
+      "The Exorcist (William Peter Blatty, 1971)",
+      "Jujutsu Kaisen (Gege Akutami)",
+      "Supernatural (Eric Kripke)"
+    ]
+  },
+  {
+    "id": "ho-ly",
+    "ten": "Hồ Ly / Kitsune",
+    "ten_khac": [
+      "Kitsune",
+      "Hồ Ly Tinh",
+      "Cửu Vĩ Hồ",
+      "Yêu Hồ"
+    ],
+    "loai": "quai_vat",
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Yêu hồ trong truyền thuyết Đông Á (Trung Hoa, Nhật Bản, Việt Nam), thường có khả năng biến hình, mê hoặc và tu luyện linh lực; cửu vĩ hồ là biến thể nổi bật. Khác yêu tinh chung chung và khác các thú thần/linh thú không mang mô-típ hồ ly tinh.",
+    "mo_ta": "Hồ ly là linh thú/yêu hồ có trí khôn, thường biến hóa thành người và quyến rũ, lừa dối hoặc tu luyện thành tiên. Mô-típ này pha trộn vẻ đẹp, nguy hiểm và sự mơ hồ giữa yêu quái với thần linh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồ ly là mô-típ yêu hồ phổ biến ở Đông Á, đặc biệt trong truyền thuyết Trung Hoa, Nhật Bản và Việt Nam. Nó thường được miêu tả là con cáo có linh tính, sống lâu thì có thể biến hình, nói tiếng người và can thiệp vào đời người. Tùy câu chuyện, hồ ly có thể là yêu quái mê hoặc, linh thú báo ân, hoặc thực thể tu luyện tiến gần đến thần tiên.\n\nSức hấp dẫn của hồ ly nằm ở sự hai mặt. Nó vừa đẹp, thông minh, quyến rũ, vừa khó đoán và nguy hiểm. Vì vậy hồ ly thường đứng ở ranh giới giữa ham muốn và cảnh báo, giữa người và yêu, giữa thiện và tà."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Hình dạng gốc của hồ ly là cáo, nhưng dấu hiệu siêu nhiên thường là số đuôi, tuổi thọ và linh lực. Trong truyền thống Trung Hoa và Nhật Bản, cáo càng sống lâu càng mạnh, có thể mọc thêm đuôi, với cửu vĩ hồ là hình ảnh đỉnh cao. Khi biến hình, hồ ly thường hóa thành người đẹp, học giả, hoặc người quen để tiếp cận con người.\n\nMôi trường xuất hiện của hồ ly rất linh hoạt: đền miếu, rừng núi, cung đình, làng quê, hoặc ngay giữa đô thị. Chính khả năng trà trộn vào xã hội người khiến hồ ly khác nhiều quái vật chỉ ở hang tối. Nó không cần lãnh địa hoang dã; nó có thể ngồi trong triều đình hoặc bên gối nhân vật chính."
+      },
+      {
+        "tieu_de": "Tập tính & sức mạnh",
+        "noi_dung": "Sức mạnh đặc trưng của hồ ly là biến hình, ảo thuật, mê hoặc và thao túng cảm xúc. Nhiều truyện gắn hồ ly với việc quyến rũ vua chúa, hút tinh khí, hoặc gây rối loạn triều chính. Nhưng cũng có truyền thống coi hồ ly là sứ giả linh thiêng, gắn với phúc lộc và trí tuệ, đặc biệt trong hình tượng kitsune của Nhật Bản.\n\nTrong Phong Thần Diễn Nghĩa, Đát Kỷ là cửu vĩ hồ ly cải trang, biểu tượng cho sự mê hoặc nguy hiểm có thể làm đổ một triều đại. Ngược lại, kitsune trong dân gian Nhật có thể vừa nghịch ngợm vừa bảo hộ, tùy mối quan hệ với con người. Naruto lấy cảm hứng từ cửu vĩ hồ qua Kurama, cho thấy mô-típ hồ ly có thể chuyển từ tai họa sang sức mạnh đồng hành."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể phổ biến gồm yêu hồ mê hoặc, hồ ly tu tiên, cửu vĩ hồ, kitsune báo ân hoặc kitsune quấy nhiễu. Số đuôi, màu lông, độ tuổi và phẩm hạnh thường là thang đo sức mạnh. Có nơi xem hồ ly là tà, có nơi xem là linh thú trung gian giữa người và thần.\n\nRanh giới cần giữ: hồ ly là mô-típ cụ thể của văn hóa Đông Á, không nên gộp chung với mọi yêu tinh hay mọi quái vật biến hình. Khác tengu (yêu quái núi/cánh), khác kappa (thủy quái), và khác người sói/biến hình phương Tây ở biểu tượng văn hóa, động cơ và \"ngữ pháp\" câu chuyện. Khi thấy cáo linh, đuôi, mê hoặc và biến người, đó là hồ ly."
+      }
+    ],
+    "dac_diem": [
+      "Cáo linh có trí khôn, sống lâu và tích lũy linh lực",
+      "Biến hình thành người, thường gắn với vẻ đẹp và sự mê hoặc",
+      "Có thể là yêu quái gây hại hoặc linh thú bảo hộ tùy truyền thống",
+      "Cửu vĩ hồ là biến thể đỉnh cao nổi tiếng ở Đông Á",
+      "Gắn với chủ đề dục vọng, quyền lực, lừa dối và tu luyện",
+      "Khác yêu tinh chung chung ở bộ nhận diện cáo/đuôi/biến hình Đông Á"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Phong Thần Diễn Nghĩa (Xu Zhonglin)",
+        "chi_tiet": "Đát Kỷ mang hình tượng cửu vĩ hồ ly mê hoặc vua Trụ, góp phần làm sụp đổ triều Thương."
+      },
+      {
+        "tac_pham": "Dân gian Nhật Bản (Kitsune)",
+        "chi_tiet": "Kitsune có thể biến hình, nghịch ngợm hoặc trung thành, đôi khi gắn với thần Inari."
+      },
+      {
+        "tac_pham": "Dân gian Trung Hoa/Việt Nam (hồ ly tinh)",
+        "chi_tiet": "Hồ ly tinh thường xuất hiện như yêu quái hóa người, mê hoặc hoặc thử thách con người."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Kurama là Cửu Vĩ lấy cảm hứng từ cửu vĩ hồ trong truyền thuyết Đông Á, tái diễn mô-típ hồ ly như thực thể sức mạnh khổng lồ."
+      }
+    ],
+    "bien_the": "Có thể là hồ ly tinh mê hoặc, hồ ly tu tiên, cửu vĩ hồ, hoặc kitsune linh thiêng. Một số bản nhấn vào tà tính, số khác nhấn vào trí tuệ và ân nghĩa.",
+    "lien_quan": [
+      "yeu-tinh",
+      "linh-hon",
+      "bien-hinh",
+      "ao-anh",
+      "quy",
+      "tengu"
+    ],
+    "tags": [
+      "ho_ly",
+      "kitsune",
+      "cuu_vi_ho",
+      "dong_a"
+    ],
+    "nguon": [
+      "Chinese folklore (hulijing / nine-tailed fox)",
+      "Japanese folklore (kitsune)",
+      "Phong Thần Diễn Nghĩa (Xu Zhonglin)",
+      "Naruto (Masashi Kishimoto)"
+    ]
+  },
+  {
+    "id": "oni",
+    "ten": "Oni",
+    "ten_khac": [
+      "Quỷ Oni",
+      "Oni Nhật Bản",
+      "Yêu Quỷ Nhật Bản"
+    ],
+    "loai": "quai_vat",
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Quỷ/cự nhân trong truyền thuyết Nhật Bản, thường có sừng, sức mạnh lớn và gắn với trừng phạt, bạo lực hoặc núi/cõi âm. Khác quỷ (demon) khái quát phương Tây và khác giant/orc trong fantasy.",
+    "mo_ta": "Oni là yêu quỷ Nhật Bản có hình dáng to lớn, sừng và chùy sắt, tượng trưng cho sức mạnh hung bạo và sự trừng phạt. Mô-típ này vừa là quái vật bị anh hùng đánh bại, vừa là hình ảnh của nỗi sợ và tội lỗi.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Oni là một trong những hình tượng quái vật quen thuộc nhất của Nhật Bản. Trong dân gian, oni thường được mô tả là sinh vật to lớn, hung dữ, có sừng, răng nanh, mặc khố hổ và mang chùy sắt kanabō. Chúng xuất hiện trong truyện cổ tích, lễ hội, hình ảnh đền chùa và cả văn hóa đại chúng hiện đại.\n\nOni không chỉ là \"quái vật mạnh\". Nó còn mang nghĩa biểu tượng: đại diện cho tai họa, bệnh tật, sự hung bạo hoặc những điều con người muốn xua đuổi. Vì vậy oni vừa là kẻ thù trong truyện anh hùng, vừa là hình ảnh được dùng trong nghi lễ để dạy và cảnh báo."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Oni thường có thân hình vượt người thường, da đỏ hoặc xanh, tóc rối, sừng và móng sắc. Vũ khí đặc trưng là chùy sắt kanabō, gắn với câu nói dân gian \"oni với chùy sắt\" (oni ni kanabō) — nghĩa là kẻ vốn mạnh lại còn có thêm thứ khiến nó mạnh hơn. Dáng vẻ này tạo cảm giác áp bức trực diện, khác với các loại ma mờ ảo.\n\nTrong truyện kể, oni sống ở núi hoang, hang sâu, đảo xa hoặc cõi âm. Chúng cũng có thể xuất hiện ở ranh giới làng mạc vào những đêm lễ hội hay lúc tai ương đến. Dù nơi ở thay đổi, oni thường gắn với không gian nguy hiểm nằm ngoài trật tự cộng đồng."
+      },
+      {
+        "tieu_de": "Tập tính & vai trò",
+        "noi_dung": "Oni trong truyện cổ tích thường bắt người, cướp bóc, phá hoại và bị anh hùng trừng trị. Truyện Momotarō là ví dụ nổi tiếng: Momotarō đến đảo của oni để đánh bại bọn quỷ và giành lại kho báu. Ở vai trò này, oni là thử thách rõ ràng cho lòng dũng cảm và trật tự xã hội.\n\nNhưng oni không chỉ có một vai trò. Trong một số hình ảnh Phật giáo và dân gian, oni có thể là kẻ canh giữ địa ngục hoặc kẻ thi hành hình phạt. Trong văn hóa hiện đại, Demon Slayer (Kimetsu no Yaiba) biến oni thành loài quỷ ăn người với nhiều cấp độ, nhưng vẫn giữ những dấu hiệu quen thuộc như sức mạnh siêu nhiên và nỗi sợ bóng đêm. Sự biến đổi này cho thấy oni là mô-típ linh hoạt nhưng vẫn có lõi nhận diện rõ."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của oni gồm oni đỏ/xanh, oni núi, oni trừng phạt ở địa ngục, hoặc oni hiện đại mang tính nhân vật hơn là quái vật đơn thuần. Một số tác phẩm cho oni trí khôn, cảm xúc và bi kịch, nhưng không làm mất bản chất nguy hiểm của chúng.\n\nRanh giới với \"quỷ\" nói chung cần rõ: oni là hình tượng Nhật Bản có nhận diện hình thể và văn hóa riêng. Nó khác demon phương Tây ở bối cảnh tôn giáo và biểu tượng; khác giant/orc ở chỗ không phải chủng tộc fantasy kiểu phương Tây mà là yêu quỷ dân gian Nhật. Khi một quái vật mang sừng, kanabō, sắc đỏ/xanh và gắn với truyền thuyết Nhật, đó thường là oni."
+      }
+    ],
+    "dac_diem": [
+      "Yêu quỷ Nhật Bản có sừng, thân lớn, răng nanh và sức mạnh hung bạo",
+      "Thường mang chùy sắt kanabō, biểu tượng của sức mạnh vượt trội",
+      "Gắn với núi hoang, đảo xa, cõi âm hoặc lễ xua đuổi tai họa",
+      "Có thể là quái vật bị anh hùng đánh bại hoặc kẻ thi hành trừng phạt",
+      "Mang ý nghĩa biểu tượng về bạo lực, tai ương và nỗi sợ xã hội",
+      "Khác demon phương Tây và khác giant/orc ở bối cảnh Nhật Bản"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện dân gian Momotarō (Nhật Bản)",
+        "chi_tiet": "Momotarō đến đảo Onigashima để đánh bại bọn oni và giải cứu dân làng."
+      },
+      {
+        "tac_pham": "Dân gian Nhật Bản / lễ Setsubun",
+        "chi_tiet": "Oni là hình ảnh bị xua đuổi trong nghi lễ ném đậu để cầu may và đẩy tai họa ra khỏi nhà."
+      },
+      {
+        "tac_pham": "Demon Slayer: Kimetsu no Yaiba (Koyoharu Gotouge)",
+        "chi_tiet": "Oni là quỷ ăn người với sức mạnh siêu nhiên, tái hiện mô-típ oni như mối đe dọa đêm tối."
+      },
+      {
+        "tac_pham": "Nioh (Team Ninja)",
+        "chi_tiet": "Trò chơi dùng nhiều loại oni/yokai Nhật Bản làm kẻ địch, giữ đặc trưng hung bạo và dị dạng."
+      }
+    ],
+    "bien_the": "Có thể là oni đỏ/xanh trong dân gian, oni canh giữ địa ngục, hoặc oni hiện đại được nhân hóa. Kích thước và trí khôn thay đổi theo tác phẩm.",
+    "lien_quan": [
+      "quy",
+      "dai-quy",
+      "tengu",
+      "kappa",
+      "giant",
+      "troll"
+    ],
+    "tags": [
+      "oni",
+      "quy_nhat",
+      "yokai",
+      "nhat_ban"
+    ],
+    "nguon": [
+      "Japanese folklore (oni)",
+      "Momotarō (Japanese folktale)",
+      "Demon Slayer: Kimetsu no Yaiba (Koyoharu Gotouge)",
+      "Nioh (Team Ninja)"
+    ]
+  }
+]

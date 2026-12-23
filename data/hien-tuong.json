@@ -2333,5 +2333,178 @@
       "A Returner's Magic Should Be Special (Usonan)",
       "Erased (Kei Sanbe)"
     ]
+  },
+  {
+    "id": "vong-lap-thoi-gian",
+    "ten": "Vòng Lặp Thời Gian",
+    "ten_khac": [
+      "Time Loop",
+      "Vòng Lặp Ngày",
+      "Lặp Thời Gian"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 227,
+    "so_trong_nhom": 28,
+    "the_loai": [
+      "khoa_huyen",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Hiện tượng một nhân vật hoặc nhóm bị kẹt lặp lại cùng một đoạn thời gian cho đến khi đạt điều kiện thoát. Khác hồi quy (quay về quá khứ cả đời để sửa vận mệnh) và khác ngưng đọng thời gian (đóng băng thời gian).",
+    "mo_ta": "Hiện tượng thời gian tự đặt lại sau một mốc cố định, khiến nhân vật sống lặp cùng một khoảng sự kiện. Vòng lặp thời gian biến thử-sai thành cơ chế cốt truyện và là phép thử của ký ức, lựa chọn lẫn nhân tính.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Vòng lặp thời gian là hiện tượng một đoạn thời gian bị \"cuộn lại\" lặp đi lặp lại. Nhân vật thường tỉnh dậy ở cùng một điểm bắt đầu, gặp lại các sự kiện quen thuộc, và nhận ra thế giới đang reset. Điểm khác biệt cốt lõi là ký ức: người bị kẹt trong vòng lặp nhớ các lần lặp trước, còn thế giới xung quanh thì không.\n\nMô-típ này tạo ra một sân chơi kể chuyện đặc biệt. Khi cái chết hay thất bại không còn là kết thúc, nhân vật có thể thử lại, học quy luật, sửa sai và mạo hiểm hơn. Nhưng chính sự lặp lại vô hạn cũng có thể trở thành tra tấn tâm lý, khiến vòng lặp vừa là cơ hội vừa là nhà tù."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Một vòng lặp thường có ba yếu tố: điểm bắt đầu, điểm reset, và điều kiện thoát. Điểm reset có thể là cái chết, hết một ngày, một tiếng chuông, hoặc một thất bại cụ thể. Điều kiện thoát có thể là sửa được sai lầm, cứu đúng người, hiểu ra chân lý, đánh bại kẻ gây ra vòng lặp, hoặc đơn giản là làm đủ một chuỗi hành động.\n\nPhạm vi lặp cũng khác nhau. Có vòng lặp chỉ kéo dài vài phút như trong Source Code, có vòng lặp một ngày như Groundhog Day, có vòng lặp lặp lại nhiều ngày/chu kỳ như Edge of Tomorrow. Một số tác phẩm cho phép nhiều người giữ ký ức, số khác chỉ có một người nhận ra. Những luật này quyết định vòng lặp là câu đố logic, câu chuyện trưởng thành hay cơn ác mộng kinh dị."
+      },
+      {
+        "tieu_de": "Tác động & kịch tính",
+        "noi_dung": "Vòng lặp thời gian tạo kịch tính bằng cách biến thông tin thành sức mạnh. Nhân vật biết trước lời nói, vị trí, tai nạn và phản ứng của người khác, nên có thể tối ưu từng lựa chọn. Nhưng khi mọi thứ lặp lại quá nhiều, nhân vật dễ rơi vào kiệt sức, cynicism hoặc mất cảm giác giá trị của hành động.\n\nGroundhog Day dùng vòng lặp để ép nhân vật thay đổi bản thân; Edge of Tomorrow biến nó thành cơ chế huấn luyện chiến đấu; Higurashi When They Cry dùng lặp chu kỳ để lật dần sự thật đen tối phía sau một thảm kịch. Dù thể loại khác nhau, điểm chung là vòng lặp buộc nhân vật đối mặt với hậu quả của chính mình nhiều lần hơn bất kỳ ai."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm vòng lặp một ngày, vòng lặp chết-đi-sống-lại, vòng lặp chỉ một người nhớ, vòng lặp cả nhóm nhớ, hoặc vòng lặp do máy móc/công nghệ tạo ra. Có tác phẩm dùng loop như câu đố khoa học viễn tưởng, có tác phẩm dùng như hình phạt siêu nhiên.\n\nRanh giới với hồi quy cần rõ: hồi quy thường đưa nhân vật về một điểm trong quá khứ xa của đời mình để sống lại một quãng đời dài; vòng lặp thời gian thì kẹt trong một đoạn ngắn lặp lại nhiều lần. Ranh giới với ngưng đọng thời gian cũng khác: ngưng đọng là thời gian đứng yên, còn vòng lặp là thời gian chạy rồi reset. Khi nhân vật \"thử lại\" một đoạn y hệt, đó là time loop."
+      }
+    ],
+    "dac_diem": [
+      "Một đoạn thời gian bị reset lặp lại nhiều lần",
+      "Thường có người giữ ký ức qua các lần lặp, thế giới thì không",
+      "Có điểm bắt đầu, điểm reset và điều kiện thoát vòng",
+      "Biến thử-sai thành cách học quy luật, cứu người hoặc phá án",
+      "Có thể gây kiệt sức tâm lý khi lặp quá lâu",
+      "Khác hồi quy ở quy mô (đoạn ngắn lặp lại) và khác ngưng đọng thời gian"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Groundhog Day (Harold Ramis, 1993)",
+        "chi_tiet": "Phil Connors bị kẹt lặp lại cùng một ngày, buộc phải thay đổi cách sống và ứng xử."
+      },
+      {
+        "tac_pham": "Edge of Tomorrow (Doug Liman, 2014) / All You Need Is Kill (Hiroshi Sakurazaka)",
+        "chi_tiet": "Nhân vật chết rồi quay lại điểm bắt đầu của trận chiến, dùng các lần lặp để học cách thắng."
+      },
+      {
+        "tac_pham": "Higurashi When They Cry (Ryukishi07)",
+        "chi_tiet": "Chu kỳ bi kịch lặp lại ở Hinamizawa, dần hé lộ nguyên nhân thật và cách phá vòng."
+      },
+      {
+        "tac_pham": "Source Code (Duncan Jones, 2011)",
+        "chi_tiet": "Nhân vật bị gửi lặp vào 8 phút cuối trước một vụ nổ để tìm hung thủ."
+      },
+      {
+        "tac_pham": "Russian Doll (Netflix)",
+        "chi_tiet": "Nhân vật liên tục chết và quay lại cùng một đêm, phải giải bí ẩn để thoát vòng lặp."
+      }
+    ],
+    "bien_the": "Có thể là vòng lặp một ngày, vòng lặp chết-reset, vòng lặp ngắn vài phút, hoặc vòng lặp nhiều người cùng nhớ. Nguyên nhân có thể là siêu nhiên, công nghệ, hay quy luật bí ẩn.",
+    "lien_quan": [
+      "hoi-quy",
+      "thoi-gian",
+      "ngung-dong-thoi-gian",
+      "dinh-menh",
+      "tien-tri",
+      "cai-chet"
+    ],
+    "tags": [
+      "time_loop",
+      "vong_lap",
+      "thoi_gian",
+      "reset"
+    ],
+    "nguon": [
+      "TV Tropes (Groundhog Day Loop)",
+      "Groundhog Day (Harold Ramis, 1993)",
+      "All You Need Is Kill (Hiroshi Sakurazaka)",
+      "Higurashi When They Cry (Ryukishi07)"
+    ]
+  },
+  {
+    "id": "chiem-huu",
+    "ten": "Chiếm Hữu / Nhập Xác",
+    "ten_khac": [
+      "Possession",
+      "Nhập Hồn",
+      "Chiếm Xác",
+      "Quỷ Nhập"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 229,
+    "so_trong_nhom": 29,
+    "the_loai": [
+      "kinh_di",
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Hiện tượng một thực thể khác (linh hồn, quỷ, thần, ý thức) nhập vào và chiếm quyền điều khiển cơ thể hoặc vật chủ. Khác ký sinh trùng (ký sinh sinh học) và khác điều khiển tâm trí (tác động từ ngoài, không nhất thiết nhập xác).",
+    "mo_ta": "Hiện tượng một ý thức lạ xâm nhập và nắm quyền cơ thể người khác, đẩy bản ngã gốc vào trạng thái bị đè nén hoặc quan sát bất lực. Chiếm hữu là mô-típ kinh dị về mất quyền sở hữu chính thân thể mình.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Chiếm hữu (nhập xác) là hiện tượng một thực thể bên ngoài xâm nhập vào cơ thể một vật chủ và giành quyền điều khiển. Vật chủ vẫn có thể còn đó — bị nhốt bên trong, bị suy yếu, hoặc thỉnh thoảng vùng lên — nhưng hành động của cơ thể không còn hoàn toàn là của họ. Đây là một trong những mô-típ kinh dị cổ nhất vì nó đánh vào nỗi sợ rất trực tiếp: mất quyền sở hữu chính mình.\n\nMô-típ này xuất hiện từ nghi lễ trừ tà, truyện dân gian đến kinh dị hiện đại. Tùy truyền thống, thực thể chiếm hữu có thể là quỷ, linh hồn, thần, oan hồn hoặc ý thức siêu nhiên khác. Điểm chung là ranh giới \"tôi\" và \"kẻ khác\" bị xâm phạm ngay trong cùng một thân thể."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Chiếm hữu thường cần một điều kiện mở cửa: vật chủ yếu đuối, đau buồn, bị nguyền, tham gia nghi lễ, hoặc bị đánh bại ý chí. Có trường hợp chiếm hữu hoàn toàn, khi thực thể lạ kiểm soát toàn bộ cơ thể; có trường hợp chiếm hữu một phần, khi vật chủ và thực thể lạ giằng co. Một số câu chuyện cho phép \"đồng tồn tại\" theo thỏa thuận, nhưng vẫn đặt ra câu hỏi ai là chủ.\n\nDấu hiệu nhận biết trong truyện thường gồm thay đổi giọng nói, ký ức đứt đoạn, sức mạnh bất thường, sợ biểu tượng thánh, hoặc hành vi trái với tính cách gốc. Trong Jujutsu Kaisen, Ryomen Sukuna tồn tại trong cơ thể Yuji Itadori như một dạng chiếm hữu nguy hiểm nhưng bị kiểm soát một phần, tạo ra căng thẳng liên tục về việc ai đang nắm quyền."
+      },
+      {
+        "tieu_de": "Hệ quả & kịch tính",
+        "noi_dung": "Hệ quả lớn nhất của chiếm hữu là khủng hoảng danh tính. Người xung quanh không biết đang nói chuyện với ai; chính vật chủ cũng có thể không nhớ mình đã làm gì. Điều này tạo bi kịch rất mạnh: cơ thể của bạn có thể làm hại người bạn yêu, còn bạn chỉ đứng nhìn từ bên trong.\n\nThe Exorcist là hình ảnh kinh điển của quỷ nhập và nghi lễ trừ tà trong văn hóa đại chúng phương Tây. Supernatural dùng chiếm hữu bởi quỷ như mối đe dọa thường trực, nơi dấu hiệu nhỏ trên mắt hay hành vi có thể báo hiệu vật chủ đã bị thay. Những câu chuyện này làm nổi bật mặt kinh dị xã hội của chiếm hữu: kẻ nguy hiểm có thể đeo gương mặt của người quen."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm quỷ nhập, thần linh giáng nhập trong nghi lễ, oan hồn nhập xác, hay hai ý thức cùng chia sẻ một thân thể. Có loại ác ý hoàn toàn, có loại tạm thời để truyền đạt thông điệp, có loại là giao kèo. Mức độ kiểm soát có thể dao động từ thì thầm ảnh hưởng đến thay thế hoàn toàn nhân cách.\n\nRanh giới với ký sinh trùng: ký sinh thường là quan hệ sinh học/vật lý bám vào cơ thể; chiếm hữu nhắm vào ý thức và quyền điều khiển. Ranh giới với điều khiển tâm trí: điều khiển tâm trí có thể ép hành vi từ xa mà không cần \"ở trong\" vật chủ. Khi trọng tâm câu chuyện là \"ai đang ở trong cơ thể này?\", đó là chiếm hữu."
+      }
+    ],
+    "dac_diem": [
+      "Thực thể lạ nhập vào và chiếm quyền điều khiển cơ thể vật chủ",
+      "Bản ngã gốc có thể bị đè nén, quan sát hoặc giằng co",
+      "Thường có dấu hiệu nhận biết: giọng, ký ức, hành vi, sức mạnh bất thường",
+      "Gắn với trừ tà, phong ấn, giao kèo hoặc ý chí chống cự",
+      "Tạo nỗi sợ mất quyền sở hữu thân thể và danh tính",
+      "Khác ký sinh trùng (sinh học) và khác điều khiển tâm trí (tác động từ ngoài)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Exorcist (William Peter Blatty / William Friedkin, 1973)",
+        "chi_tiet": "Quỷ dữ chiếm hữu cơ thể Regan, trở thành hình ảnh kinh điển của quỷ nhập và trừ tà."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Ryomen Sukuna ký sinh/chiếm hữu trong thân Yuji Itadori, tạo cuộc giằng co nguy hiểm về quyền kiểm soát cơ thể."
+      },
+      {
+        "tac_pham": "Supernatural (Eric Kripke)",
+        "chi_tiet": "Quỷ thường chiếm xác con người làm vật chủ, khiến đồng minh có thể trở thành mối đe dọa bất ngờ."
+      },
+      {
+        "tac_pham": "Truyền thống trừ tà và nghi lễ nhập hồn (nhiều nền văn hóa)",
+        "chi_tiet": "Các truyền thống dân gian/tôn giáo ghi nhận hiện tượng thần hoặc linh nhập vào người, với nghi thức nhận biết và giải trừ."
+      }
+    ],
+    "bien_the": "Có thể là quỷ nhập hoàn toàn, đồng tồn tại hai ý thức, chiếm hữu tạm thời trong nghi lễ, hoặc chiếm xác sau khi chết. Cách giải trừ thường là trừ tà, phong ấn, hoặc ý chí vật chủ thắng lại.",
+    "lien_quan": [
+      "ky-sinh-trung",
+      "dieu-khien-tam-tri",
+      "linh-hon",
+      "bong-ma",
+      "tu-linh-thuat",
+      "loi-nguyen"
+    ],
+    "tags": [
+      "chiem_huu",
+      "nhap_xac",
+      "possession",
+      "quy_nhap"
+    ],
+    "nguon": [
+      "TV Tropes (Demonic Possession)",
+      "The Exorcist (William Peter Blatty, 1971)",
+      "Jujutsu Kaisen (Gege Akutami)",
+      "Supernatural (Eric Kripke)"
+    ]
   }
 ]

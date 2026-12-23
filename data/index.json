@@ -451,173 +451,6 @@
     "so_muc": 4
   },
   {
-    "id": "rong",
-    "ten": "Rồng phương Tây",
-    "loai": "quai_vat",
-    "so_toan_cuc": 29,
-    "so_trong_nhom": 1,
-    "ma_ho_so": "№29QV1",
-    "tags": [
-      "rong",
-      "rong_phuong_tay",
-      "huyen_thoai",
-      "kho_bao"
-    ],
-    "so_vi_du": 5,
-    "so_muc": 4
-  },
-  {
-    "id": "kaiju",
-    "ten": "Quái Thú Khổng Lồ",
-    "loai": "quai_vat",
-    "so_toan_cuc": 30,
-    "so_trong_nhom": 2,
-    "ma_ho_so": "№30QV2",
-    "tags": [
-      "kaiju",
-      "quai_thu_khong_lo",
-      "monster",
-      "khoa_huyen",
-      "tham_hoa"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "ma-ca-rong",
-    "ten": "Ma Cà Rồng",
-    "loai": "quai_vat",
-    "so_toan_cuc": 31,
-    "so_trong_nhom": 3,
-    "ma_ho_so": "№31QV3",
-    "tags": [
-      "ma_ca_rong",
-      "vampire",
-      "hut_mau",
-      "bat_tu"
-    ],
-    "so_vi_du": 5,
-    "so_muc": 4
-  },
-  {
-    "id": "nguoi-soi",
-    "ten": "Người Sói",
-    "loai": "quai_vat",
-    "so_toan_cuc": 32,
-    "so_trong_nhom": 4,
-    "ma_ho_so": "№32QV4",
-    "tags": [
-      "nguoi_soi",
-      "werewolf",
-      "lycan",
-      "nguyen_rua"
-    ],
-    "so_vi_du": 5,
-    "so_muc": 4
-  },
-  {
-    "id": "xac-song",
-    "ten": "Xác Sống",
-    "loai": "quai_vat",
-    "so_toan_cuc": 33,
-    "so_trong_nhom": 5,
-    "ma_ho_so": "№33QV5",
-    "tags": [
-      "xac_song",
-      "zombie",
-      "undead",
-      "mat_the",
-      "kinh_di"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "bong-ma",
-    "ten": "Bóng Ma",
-    "loai": "quai_vat",
-    "so_toan_cuc": 34,
-    "so_trong_nhom": 6,
-    "ma_ho_so": "№34QV6",
-    "tags": [
-      "bong_ma",
-      "ghost",
-      "hon_ma",
-      "am_anh",
-      "kinh_di"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "xac-uop",
-    "ten": "Xác Ướp",
-    "loai": "quai_vat",
-    "so_toan_cuc": 35,
-    "so_trong_nhom": 7,
-    "ma_ho_so": "№35QV7",
-    "tags": [
-      "xac_uop",
-      "mummy",
-      "nguyen_rua",
-      "lang_mo",
-      "undead"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "quy",
-    "ten": "Quỷ (Demon)",
-    "loai": "quai_vat",
-    "so_toan_cuc": 36,
-    "so_trong_nhom": 8,
-    "ma_ho_so": "№36QV8",
-    "tags": [
-      "quy",
-      "demon",
-      "ac_quy",
-      "giao_keo",
-      "sieu_nhien"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 3
-  },
-  {
-    "id": "dai-quy",
-    "ten": "Đại Quỷ",
-    "loai": "quai_vat",
-    "so_toan_cuc": 37,
-    "so_trong_nhom": 9,
-    "ma_ho_so": "№37QV9",
-    "tags": [
-      "dai_quy",
-      "archdemon",
-      "dia_nguc",
-      "quan_doan",
-      "giao_keo"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 3
-  },
-  {
-    "id": "cho-dia-nguc",
-    "ten": "Chó Địa Ngục",
-    "loai": "quai_vat",
-    "so_toan_cuc": 38,
-    "so_trong_nhom": 10,
-    "ma_ho_so": "№38QV10",
-    "tags": [
-      "cho_dia_nguc",
-      "hellhound",
-      "cerberus",
-      "am_phu",
-      "quai_vat"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
     "id": "goblin",
     "ten": "Goblin",
     "loai": "chung_toc",
@@ -647,23 +480,6 @@
       "bo_lac",
       "fantasy",
       "chung_toc"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "troll",
-    "ten": "Troll",
-    "loai": "quai_vat",
-    "so_toan_cuc": 41,
-    "so_trong_nhom": 11,
-    "ma_ho_so": "№41QV11",
-    "tags": [
-      "troll",
-      "quai_vat",
-      "tai_sinh",
-      "than_thoai",
-      "fantasy"
     ],
     "so_vi_du": 4,
     "so_muc": 4
@@ -1025,6 +841,190 @@
     "so_muc": 4
   },
   {
+    "id": "rong",
+    "ten": "Rồng phương Tây",
+    "loai": "quai_vat",
+    "so_toan_cuc": 29,
+    "so_trong_nhom": 1,
+    "ma_ho_so": "№29QV1",
+    "tags": [
+      "rong",
+      "rong_phuong_tay",
+      "huyen_thoai",
+      "kho_bao"
+    ],
+    "so_vi_du": 5,
+    "so_muc": 4
+  },
+  {
+    "id": "kaiju",
+    "ten": "Quái Thú Khổng Lồ",
+    "loai": "quai_vat",
+    "so_toan_cuc": 30,
+    "so_trong_nhom": 2,
+    "ma_ho_so": "№30QV2",
+    "tags": [
+      "kaiju",
+      "quai_thu_khong_lo",
+      "monster",
+      "khoa_huyen",
+      "tham_hoa"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "ma-ca-rong",
+    "ten": "Ma Cà Rồng",
+    "loai": "quai_vat",
+    "so_toan_cuc": 31,
+    "so_trong_nhom": 3,
+    "ma_ho_so": "№31QV3",
+    "tags": [
+      "ma_ca_rong",
+      "vampire",
+      "hut_mau",
+      "bat_tu"
+    ],
+    "so_vi_du": 5,
+    "so_muc": 4
+  },
+  {
+    "id": "nguoi-soi",
+    "ten": "Người Sói",
+    "loai": "quai_vat",
+    "so_toan_cuc": 32,
+    "so_trong_nhom": 4,
+    "ma_ho_so": "№32QV4",
+    "tags": [
+      "nguoi_soi",
+      "werewolf",
+      "lycan",
+      "nguyen_rua"
+    ],
+    "so_vi_du": 5,
+    "so_muc": 4
+  },
+  {
+    "id": "xac-song",
+    "ten": "Xác Sống",
+    "loai": "quai_vat",
+    "so_toan_cuc": 33,
+    "so_trong_nhom": 5,
+    "ma_ho_so": "№33QV5",
+    "tags": [
+      "xac_song",
+      "zombie",
+      "undead",
+      "mat_the",
+      "kinh_di"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "bong-ma",
+    "ten": "Bóng Ma",
+    "loai": "quai_vat",
+    "so_toan_cuc": 34,
+    "so_trong_nhom": 6,
+    "ma_ho_so": "№34QV6",
+    "tags": [
+      "bong_ma",
+      "ghost",
+      "hon_ma",
+      "am_anh",
+      "kinh_di"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "xac-uop",
+    "ten": "Xác Ướp",
+    "loai": "quai_vat",
+    "so_toan_cuc": 35,
+    "so_trong_nhom": 7,
+    "ma_ho_so": "№35QV7",
+    "tags": [
+      "xac_uop",
+      "mummy",
+      "nguyen_rua",
+      "lang_mo",
+      "undead"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "quy",
+    "ten": "Quỷ (Demon)",
+    "loai": "quai_vat",
+    "so_toan_cuc": 36,
+    "so_trong_nhom": 8,
+    "ma_ho_so": "№36QV8",
+    "tags": [
+      "quy",
+      "demon",
+      "ac_quy",
+      "giao_keo",
+      "sieu_nhien"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 3
+  },
+  {
+    "id": "dai-quy",
+    "ten": "Đại Quỷ",
+    "loai": "quai_vat",
+    "so_toan_cuc": 37,
+    "so_trong_nhom": 9,
+    "ma_ho_so": "№37QV9",
+    "tags": [
+      "dai_quy",
+      "archdemon",
+      "dia_nguc",
+      "quan_doan",
+      "giao_keo"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 3
+  },
+  {
+    "id": "cho-dia-nguc",
+    "ten": "Chó Địa Ngục",
+    "loai": "quai_vat",
+    "so_toan_cuc": 38,
+    "so_trong_nhom": 10,
+    "ma_ho_so": "№38QV10",
+    "tags": [
+      "cho_dia_nguc",
+      "hellhound",
+      "cerberus",
+      "am_phu",
+      "quai_vat"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "troll",
+    "ten": "Troll",
+    "loai": "quai_vat",
+    "so_toan_cuc": 41,
+    "so_trong_nhom": 11,
+    "ma_ho_so": "№41QV11",
+    "tags": [
+      "troll",
+      "quai_vat",
+      "tai_sinh",
+      "than_thoai",
+      "fantasy"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
     "id": "ky-lan",
     "ten": "Kỳ Lân",
     "loai": "quai_vat",
@@ -1292,6 +1292,216 @@
       "phan_chieu",
       "kinh_di",
       "quai_vat"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "rong-phuong-dong",
+    "ten": "Rồng Phương Đông",
+    "loai": "quai_vat",
+    "so_toan_cuc": 213,
+    "so_trong_nhom": 28,
+    "ma_ho_so": "№213QV28",
+    "tags": [
+      "rong",
+      "rong_phuong_dong",
+      "long",
+      "linh_thu",
+      "nuoc"
+    ],
+    "so_vi_du": 6,
+    "so_muc": 4
+  },
+  {
+    "id": "kraken",
+    "ten": "Kraken",
+    "loai": "quai_vat",
+    "so_toan_cuc": 214,
+    "so_trong_nhom": 29,
+    "ma_ho_so": "№214QV29",
+    "tags": [
+      "kraken",
+      "hai_quai",
+      "bien",
+      "xuc_tu"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "medusa",
+    "ten": "Medusa / Gorgon",
+    "loai": "quai_vat",
+    "so_toan_cuc": 215,
+    "so_trong_nhom": 30,
+    "ma_ho_so": "№215QV30",
+    "tags": [
+      "medusa",
+      "gorgon",
+      "hoa_da",
+      "ran",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "cyclops",
+    "ten": "Cyclops",
+    "loai": "quai_vat",
+    "so_toan_cuc": 216,
+    "so_trong_nhom": 31,
+    "ma_ho_so": "№216QV31",
+    "tags": [
+      "cyclops",
+      "doc_nhan",
+      "khong_lo",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "chimera",
+    "ten": "Chimera",
+    "loai": "quai_vat",
+    "so_toan_cuc": 217,
+    "so_trong_nhom": 32,
+    "ma_ho_so": "№217QV32",
+    "tags": [
+      "chimera",
+      "di_thu",
+      "ghep",
+      "than_thoai"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "mimic",
+    "ten": "Mimic",
+    "loai": "quai_vat",
+    "so_toan_cuc": 218,
+    "so_trong_nhom": 33,
+    "ma_ho_so": "№218QV33",
+    "tags": [
+      "mimic",
+      "gia_dang",
+      "ham_nguc",
+      "quai_vat"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "jiangshi",
+    "ten": "Cương Thi (Jiangshi)",
+    "loai": "quai_vat",
+    "so_toan_cuc": 219,
+    "so_trong_nhom": 34,
+    "ma_ho_so": "№219QV34",
+    "tags": [
+      "jiangshi",
+      "cuong_thi",
+      "kinh_di",
+      "dong_a"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "kappa",
+    "ten": "Kappa",
+    "loai": "quai_vat",
+    "so_toan_cuc": 220,
+    "so_trong_nhom": 35,
+    "ma_ho_so": "№220QV35",
+    "tags": [
+      "kappa",
+      "yokai",
+      "nuoc",
+      "nhat_ban"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "tengu",
+    "ten": "Tengu",
+    "loai": "quai_vat",
+    "so_toan_cuc": 221,
+    "so_trong_nhom": 36,
+    "ma_ho_so": "№221QV36",
+    "tags": [
+      "tengu",
+      "yokai",
+      "nui",
+      "nhat_ban"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "wendigo",
+    "ten": "Wendigo",
+    "loai": "quai_vat",
+    "so_toan_cuc": 222,
+    "so_trong_nhom": 37,
+    "ma_ho_so": "№222QV37",
+    "tags": [
+      "wendigo",
+      "kinh_di",
+      "doi_khat",
+      "rung"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "yeti",
+    "ten": "Yeti",
+    "loai": "quai_vat",
+    "so_toan_cuc": 223,
+    "so_trong_nhom": 38,
+    "ma_ho_so": "№223QV38",
+    "tags": [
+      "yeti",
+      "nguoi_tuyet",
+      "bang_tuyet",
+      "cryptid"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "ho-ly",
+    "ten": "Hồ Ly / Kitsune",
+    "loai": "quai_vat",
+    "so_toan_cuc": 230,
+    "so_trong_nhom": 39,
+    "ma_ho_so": "№230QV39",
+    "tags": [
+      "ho_ly",
+      "kitsune",
+      "cuu_vi_ho",
+      "dong_a"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "oni",
+    "ten": "Oni",
+    "loai": "quai_vat",
+    "so_toan_cuc": 231,
+    "so_trong_nhom": 40,
+    "ma_ho_so": "№231QV40",
+    "tags": [
+      "oni",
+      "quy_nhat",
+      "yokai",
+      "nhat_ban"
     ],
     "so_vi_du": 4,
     "so_muc": 4
@@ -1770,6 +1980,38 @@
     "so_muc": 4
   },
   {
+    "id": "giao-uoc",
+    "ten": "Giao Ước / Khế Ước",
+    "loai": "khai_niem",
+    "so_toan_cuc": 225,
+    "so_trong_nhom": 29,
+    "ma_ho_so": "№225KN29",
+    "tags": [
+      "giao_uoc",
+      "khe_uoc",
+      "pact",
+      "rang_buoc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "the-gioi-song-song",
+    "ten": "Thế Giới Song Song",
+    "loai": "khai_niem",
+    "so_toan_cuc": 228,
+    "so_trong_nhom": 30,
+    "ma_ho_so": "№228KN30",
+    "tags": [
+      "song_song",
+      "da_vu_tru",
+      "parallel_world",
+      "multiverse"
+    ],
+    "so_vi_du": 5,
+    "so_muc": 4
+  },
+  {
     "id": "huyet-nguyet",
     "ten": "Huyết Nguyệt",
     "loai": "hien_tuong",
@@ -2193,6 +2435,54 @@
     "so_muc": 4
   },
   {
+    "id": "hoi-quy",
+    "ten": "Hồi Quy (Regression)",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 224,
+    "so_trong_nhom": 27,
+    "ma_ho_so": "№224HT27",
+    "tags": [
+      "hoi_quy",
+      "regression",
+      "thoi_gian",
+      "tro_ve"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "vong-lap-thoi-gian",
+    "ten": "Vòng Lặp Thời Gian",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 227,
+    "so_trong_nhom": 28,
+    "ma_ho_so": "№227HT28",
+    "tags": [
+      "time_loop",
+      "vong_lap",
+      "thoi_gian",
+      "reset"
+    ],
+    "so_vi_du": 5,
+    "so_muc": 4
+  },
+  {
+    "id": "chiem-huu",
+    "ten": "Chiếm Hữu / Nhập Xác",
+    "loai": "hien_tuong",
+    "so_toan_cuc": 229,
+    "so_trong_nhom": 29,
+    "ma_ho_so": "№229HT29",
+    "tags": [
+      "chiem_huu",
+      "nhap_xac",
+      "possession",
+      "quy_nhap"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
     "id": "ma-thuat",
     "ten": "Ma Thuật",
     "loai": "he_thong",
@@ -2290,22 +2580,6 @@
     "so_muc": 4
   },
   {
-    "id": "di-nang",
-    "ten": "Dị Năng",
-    "loai": "nang_luc",
-    "so_toan_cuc": 113,
-    "so_trong_nhom": 1,
-    "ma_ho_so": "№113NL1",
-    "tags": [
-      "di_nang",
-      "superpower",
-      "esper",
-      "sieu_nhien"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
     "id": "phep-nguyen-to",
     "ten": "Phép Thuật Nguyên Tố",
     "loai": "he_thong",
@@ -2317,6 +2591,219 @@
       "elemental_magic",
       "phep_thuat",
       "khac_che"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "tu-linh-thuat",
+    "ten": "Tử Linh Thuật",
+    "loai": "he_thong",
+    "so_toan_cuc": 126,
+    "so_trong_nhom": 8,
+    "ma_ho_so": "№126HE8",
+    "tags": [
+      "tu_linh",
+      "necromancy",
+      "undead",
+      "cai_chet"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "phep-cam",
+    "ten": "Phép Thuật Cấm",
+    "loai": "he_thong",
+    "so_toan_cuc": 127,
+    "so_trong_nhom": 9,
+    "ma_ho_so": "№127HE9",
+    "tags": [
+      "cam_thuat",
+      "forbidden_magic",
+      "dark_arts",
+      "ma_thuat"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "ban-tay-vang",
+    "ten": "Bàn Tay Vàng",
+    "loai": "he_thong",
+    "so_toan_cuc": 128,
+    "so_trong_nhom": 10,
+    "ma_ho_so": "№128HE10",
+    "tags": [
+      "ban_tay_vang",
+      "cheat",
+      "golden_finger",
+      "web_novel"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "ky-nang-doc-nhat",
+    "ten": "Kỹ Năng Độc Nhất",
+    "loai": "he_thong",
+    "so_toan_cuc": 129,
+    "so_trong_nhom": 11,
+    "ma_ho_so": "№129HE11",
+    "tags": [
+      "ky_nang_doc_nhat",
+      "unique_skill",
+      "litrpg",
+      "ngoai_le"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "dot-bien-gen",
+    "ten": "Đột Biến Gen",
+    "loai": "he_thong",
+    "so_toan_cuc": 130,
+    "so_trong_nhom": 12,
+    "ma_ho_so": "№130HE12",
+    "tags": [
+      "dot_bien",
+      "gen",
+      "mutation",
+      "sinh_hoc"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "y-chi",
+    "ten": "Ý Chí",
+    "loai": "he_thong",
+    "so_toan_cuc": 131,
+    "so_trong_nhom": 13,
+    "ma_ho_so": "№131HE13",
+    "tags": [
+      "y_chi",
+      "willpower",
+      "haki",
+      "tinh_than"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "cong-huong",
+    "ten": "Cộng Hưởng",
+    "loai": "he_thong",
+    "so_toan_cuc": 132,
+    "so_trong_nhom": 14,
+    "ma_ho_so": "№132HE14",
+    "tags": [
+      "cong_huong",
+      "resonance",
+      "lien_ket",
+      "dong_bo"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "bang-trang-thai",
+    "ten": "Bảng Trạng Thái",
+    "loai": "he_thong",
+    "so_toan_cuc": 162,
+    "so_trong_nhom": 15,
+    "ma_ho_so": "№162HE15",
+    "tags": [
+      "bang_trang_thai",
+      "status_screen",
+      "litrpg",
+      "he_thong",
+      "chi_so"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "nhiem-vu",
+    "ten": "Nhiệm Vụ",
+    "loai": "he_thong",
+    "so_toan_cuc": 186,
+    "so_trong_nhom": 16,
+    "ma_ho_so": "№186HE16",
+    "tags": [
+      "nhiem_vu",
+      "quest",
+      "mission",
+      "he_thong",
+      "litrpg"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "cua-hang-he-thong",
+    "ten": "Cửa Hàng Hệ Thống",
+    "loai": "he_thong",
+    "so_toan_cuc": 195,
+    "so_trong_nhom": 17,
+    "ma_ho_so": "№195HE17",
+    "tags": [
+      "cua_hang",
+      "system_shop",
+      "litrpg",
+      "he_thong",
+      "trao_doi"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "diem-kinh-nghiem",
+    "ten": "Điểm Kinh Nghiệm",
+    "loai": "he_thong",
+    "so_toan_cuc": 196,
+    "so_trong_nhom": 18,
+    "ma_ho_so": "№196HE18",
+    "tags": [
+      "exp",
+      "kinh_nghiem",
+      "level_up",
+      "he_thong",
+      "litrpg"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "hoi-chieu",
+    "ten": "Hồi Chiêu",
+    "loai": "he_thong",
+    "so_toan_cuc": 197,
+    "so_trong_nhom": 19,
+    "ma_ho_so": "№197HE19",
+    "tags": [
+      "hoi_chieu",
+      "cooldown",
+      "he_thong",
+      "can_bang",
+      "ky_nang"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
+    "id": "di-nang",
+    "ten": "Dị Năng",
+    "loai": "nang_luc",
+    "so_toan_cuc": 113,
+    "so_trong_nhom": 1,
+    "ma_ho_so": "№113NL1",
+    "tags": [
+      "di_nang",
+      "superpower",
+      "esper",
+      "sieu_nhien"
     ],
     "so_vi_du": 4,
     "so_muc": 4
@@ -2744,203 +3231,6 @@
     "so_muc": 4
   },
   {
-    "id": "tu-linh-thuat",
-    "ten": "Tử Linh Thuật",
-    "loai": "he_thong",
-    "so_toan_cuc": 126,
-    "so_trong_nhom": 8,
-    "ma_ho_so": "№126HE8",
-    "tags": [
-      "tu_linh",
-      "necromancy",
-      "undead",
-      "cai_chet"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "phep-cam",
-    "ten": "Phép Thuật Cấm",
-    "loai": "he_thong",
-    "so_toan_cuc": 127,
-    "so_trong_nhom": 9,
-    "ma_ho_so": "№127HE9",
-    "tags": [
-      "cam_thuat",
-      "forbidden_magic",
-      "dark_arts",
-      "ma_thuat"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "ban-tay-vang",
-    "ten": "Bàn Tay Vàng",
-    "loai": "he_thong",
-    "so_toan_cuc": 128,
-    "so_trong_nhom": 10,
-    "ma_ho_so": "№128HE10",
-    "tags": [
-      "ban_tay_vang",
-      "cheat",
-      "golden_finger",
-      "web_novel"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "ky-nang-doc-nhat",
-    "ten": "Kỹ Năng Độc Nhất",
-    "loai": "he_thong",
-    "so_toan_cuc": 129,
-    "so_trong_nhom": 11,
-    "ma_ho_so": "№129HE11",
-    "tags": [
-      "ky_nang_doc_nhat",
-      "unique_skill",
-      "litrpg",
-      "ngoai_le"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "dot-bien-gen",
-    "ten": "Đột Biến Gen",
-    "loai": "he_thong",
-    "so_toan_cuc": 130,
-    "so_trong_nhom": 12,
-    "ma_ho_so": "№130HE12",
-    "tags": [
-      "dot_bien",
-      "gen",
-      "mutation",
-      "sinh_hoc"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "y-chi",
-    "ten": "Ý Chí",
-    "loai": "he_thong",
-    "so_toan_cuc": 131,
-    "so_trong_nhom": 13,
-    "ma_ho_so": "№131HE13",
-    "tags": [
-      "y_chi",
-      "willpower",
-      "haki",
-      "tinh_than"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "cong-huong",
-    "ten": "Cộng Hưởng",
-    "loai": "he_thong",
-    "so_toan_cuc": 132,
-    "so_trong_nhom": 14,
-    "ma_ho_so": "№132HE14",
-    "tags": [
-      "cong_huong",
-      "resonance",
-      "lien_ket",
-      "dong_bo"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "bang-trang-thai",
-    "ten": "Bảng Trạng Thái",
-    "loai": "he_thong",
-    "so_toan_cuc": 162,
-    "so_trong_nhom": 15,
-    "ma_ho_so": "№162HE15",
-    "tags": [
-      "bang_trang_thai",
-      "status_screen",
-      "litrpg",
-      "he_thong",
-      "chi_so"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "nhiem-vu",
-    "ten": "Nhiệm Vụ",
-    "loai": "he_thong",
-    "so_toan_cuc": 186,
-    "so_trong_nhom": 16,
-    "ma_ho_so": "№186HE16",
-    "tags": [
-      "nhiem_vu",
-      "quest",
-      "mission",
-      "he_thong",
-      "litrpg"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "cua-hang-he-thong",
-    "ten": "Cửa Hàng Hệ Thống",
-    "loai": "he_thong",
-    "so_toan_cuc": 195,
-    "so_trong_nhom": 17,
-    "ma_ho_so": "№195HE17",
-    "tags": [
-      "cua_hang",
-      "system_shop",
-      "litrpg",
-      "he_thong",
-      "trao_doi"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "diem-kinh-nghiem",
-    "ten": "Điểm Kinh Nghiệm",
-    "loai": "he_thong",
-    "so_toan_cuc": 196,
-    "so_trong_nhom": 18,
-    "ma_ho_so": "№196HE18",
-    "tags": [
-      "exp",
-      "kinh_nghiem",
-      "level_up",
-      "he_thong",
-      "litrpg"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "hoi-chieu",
-    "ten": "Hồi Chiêu",
-    "loai": "he_thong",
-    "so_toan_cuc": 197,
-    "so_trong_nhom": 19,
-    "ma_ho_so": "№197HE19",
-    "tags": [
-      "hoi_chieu",
-      "cooldown",
-      "he_thong",
-      "can_bang",
-      "ky_nang"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
     "id": "chen-thanh",
     "ten": "Chén Thánh",
     "loai": "vat_pham",
@@ -3262,6 +3552,22 @@
     "so_muc": 4
   },
   {
+    "id": "ao-tang-hinh",
+    "ten": "Áo Tàng Hình",
+    "loai": "vat_pham",
+    "so_toan_cuc": 226,
+    "so_trong_nhom": 21,
+    "ma_ho_so": "№226VP21",
+    "tags": [
+      "ao_tang_hinh",
+      "invisibility",
+      "vat_pham",
+      "nguy_trang"
+    ],
+    "so_vi_du": 4,
+    "so_muc": 4
+  },
+  {
     "id": "ham-nguc",
     "ten": "Hầm Ngục",
     "loai": "dia_canh",
@@ -3465,232 +3771,6 @@
       "deserted_island",
       "dia_canh",
       "sinh_ton"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "rong-phuong-dong",
-    "ten": "Rồng Phương Đông",
-    "loai": "quai_vat",
-    "so_toan_cuc": 213,
-    "so_trong_nhom": 28,
-    "ma_ho_so": "№213QV28",
-    "tags": [
-      "rong",
-      "rong_phuong_dong",
-      "long",
-      "linh_thu",
-      "nuoc"
-    ],
-    "so_vi_du": 6,
-    "so_muc": 4
-  },
-  {
-    "id": "kraken",
-    "ten": "Kraken",
-    "loai": "quai_vat",
-    "so_toan_cuc": 214,
-    "so_trong_nhom": 29,
-    "ma_ho_so": "№214QV29",
-    "tags": [
-      "kraken",
-      "hai_quai",
-      "bien",
-      "xuc_tu"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "medusa",
-    "ten": "Medusa / Gorgon",
-    "loai": "quai_vat",
-    "so_toan_cuc": 215,
-    "so_trong_nhom": 30,
-    "ma_ho_so": "№215QV30",
-    "tags": [
-      "medusa",
-      "gorgon",
-      "hoa_da",
-      "ran",
-      "than_thoai"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "cyclops",
-    "ten": "Cyclops",
-    "loai": "quai_vat",
-    "so_toan_cuc": 216,
-    "so_trong_nhom": 31,
-    "ma_ho_so": "№216QV31",
-    "tags": [
-      "cyclops",
-      "doc_nhan",
-      "khong_lo",
-      "than_thoai"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "chimera",
-    "ten": "Chimera",
-    "loai": "quai_vat",
-    "so_toan_cuc": 217,
-    "so_trong_nhom": 32,
-    "ma_ho_so": "№217QV32",
-    "tags": [
-      "chimera",
-      "di_thu",
-      "ghep",
-      "than_thoai"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "mimic",
-    "ten": "Mimic",
-    "loai": "quai_vat",
-    "so_toan_cuc": 218,
-    "so_trong_nhom": 33,
-    "ma_ho_so": "№218QV33",
-    "tags": [
-      "mimic",
-      "gia_dang",
-      "ham_nguc",
-      "quai_vat"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "jiangshi",
-    "ten": "Cương Thi (Jiangshi)",
-    "loai": "quai_vat",
-    "so_toan_cuc": 219,
-    "so_trong_nhom": 34,
-    "ma_ho_so": "№219QV34",
-    "tags": [
-      "jiangshi",
-      "cuong_thi",
-      "kinh_di",
-      "dong_a"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "kappa",
-    "ten": "Kappa",
-    "loai": "quai_vat",
-    "so_toan_cuc": 220,
-    "so_trong_nhom": 35,
-    "ma_ho_so": "№220QV35",
-    "tags": [
-      "kappa",
-      "yokai",
-      "nuoc",
-      "nhat_ban"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "tengu",
-    "ten": "Tengu",
-    "loai": "quai_vat",
-    "so_toan_cuc": 221,
-    "so_trong_nhom": 36,
-    "ma_ho_so": "№221QV36",
-    "tags": [
-      "tengu",
-      "yokai",
-      "nui",
-      "nhat_ban"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "wendigo",
-    "ten": "Wendigo",
-    "loai": "quai_vat",
-    "so_toan_cuc": 222,
-    "so_trong_nhom": 37,
-    "ma_ho_so": "№222QV37",
-    "tags": [
-      "wendigo",
-      "kinh_di",
-      "doi_khat",
-      "rung"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "yeti",
-    "ten": "Yeti",
-    "loai": "quai_vat",
-    "so_toan_cuc": 223,
-    "so_trong_nhom": 38,
-    "ma_ho_so": "№223QV38",
-    "tags": [
-      "yeti",
-      "nguoi_tuyet",
-      "bang_tuyet",
-      "cryptid"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "hoi-quy",
-    "ten": "Hồi Quy (Regression)",
-    "loai": "hien_tuong",
-    "so_toan_cuc": 224,
-    "so_trong_nhom": 27,
-    "ma_ho_so": "№224HT27",
-    "tags": [
-      "hoi_quy",
-      "regression",
-      "thoi_gian",
-      "tro_ve"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "giao-uoc",
-    "ten": "Giao Ước / Khế Ước",
-    "loai": "khai_niem",
-    "so_toan_cuc": 225,
-    "so_trong_nhom": 29,
-    "ma_ho_so": "№225KN29",
-    "tags": [
-      "giao_uoc",
-      "khe_uoc",
-      "pact",
-      "rang_buoc"
-    ],
-    "so_vi_du": 4,
-    "so_muc": 4
-  },
-  {
-    "id": "ao-tang-hinh",
-    "ten": "Áo Tàng Hình",
-    "loai": "vat_pham",
-    "so_toan_cuc": 226,
-    "so_trong_nhom": 21,
-    "ma_ho_so": "№226VP21",
-    "tags": [
-      "ao_tang_hinh",
-      "invisibility",
-      "vat_pham",
-      "nguy_trang"
     ],
     "so_vi_du": 4,
     "so_muc": 4
