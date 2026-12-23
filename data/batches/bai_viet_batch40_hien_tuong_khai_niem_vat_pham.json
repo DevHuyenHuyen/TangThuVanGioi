@@ -1,0 +1,137 @@
+[
+  {
+    "id": "hoi-quy",
+    "ten": "Hồi Quy (Regression)",
+    "ten_khac": ["Regression", "Quay Về Quá Khứ", "Hồi Quy Thời Gian"],
+    "loai": "hien_tuong",
+    "the_loai": ["huyen_huyen", "fantasy", "mat_the"],
+    "pham_vi": "Hiện tượng nhân vật quay về một thời điểm trong quá khứ của chính cuộc đời mình, thường giữ ký ức/kinh nghiệm từ tương lai. Khác isekai (chuyển sang thế giới khác) và khác vòng lặp thời gian lặp lại một đoạn ngắn.",
+    "mo_ta": "Hiện tượng một nhân vật thức tỉnh ở quá khứ của chính mình sau khi chết, thất bại hoặc chạm mốc định mệnh. Hồi quy biến ký ức tương lai thành lợi thế và gánh nặng để sửa sai.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồi quy là hiện tượng một nhân vật quay về thời điểm trong quá khứ của chính cuộc đời mình, thường ngay sau cái chết, thất bại thảm khốc hoặc một mốc định mệnh. Điểm mấu chốt là nhân vật mang theo ký ức, kinh nghiệm hoặc thông tin từ tương lai đã sống qua. Nhờ đó, lần sống thứ hai không bắt đầu từ con số không.\n\nMô-típ này phổ biến trong web novel, manhwa và tiểu thuyết fantasy vì nó tạo ra một câu hỏi rất rõ: nếu biết trước mọi sai lầm, bạn sẽ sửa được bao nhiêu? Hồi quy hấp dẫn không chỉ vì nhân vật mạnh hơn, mà vì họ phải mang theo ký ức về một tương lai mà người khác chưa từng thấy."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Cơ chế hồi quy thường có một điểm kích hoạt: chết trận, bị phản bội, chạm vào vật phẩm, ký giao ước với thần linh, hoặc hệ thống can thiệp. Nhân vật tỉnh dậy ở thân thể trẻ hơn của mình, tại một thời điểm đủ xa để thay đổi các sự kiện then chốt. Mức độ \"mang theo\" có thể khác nhau: chỉ có ký ức, có cả kỹ năng, hoặc có cả hiểu biết về các bí mật tương lai.\n\nNhiều tác phẩm đặt giới hạn để tránh cho nhân vật quá thuận lợi. Có truyện chỉ cho hồi quy một lần, có truyện cho nhiều lần nhưng mỗi lần đều có cái giá. Cũng có trường hợp thế giới \"phản ứng\" lại thay đổi, khiến thông tin tương lai dần sai lệch. Giới hạn này giúp hồi quy vẫn còn căng thẳng."
+      },
+      {
+        "tieu_de": "Động lực & kịch tính",
+        "noi_dung": "Động lực phổ biến nhất của hồi quy là sửa sai: cứu người thân, ngăn tận thế, trả thù kẻ phản bội, hoặc tránh một kết cục đã thấy. A Returner's Magic Should Be Special dùng hồi quy như cơ hội chuẩn bị lại cho thảm họa; Erased đưa nhân vật về tuổi thơ để ngăn chuỗi bi kịch. Trong các câu chuyện như vậy, ký ức tương lai là cả lợi thế lẫn gánh nặng tâm lý.\n\nKịch tính của hồi quy nằm ở nghịch lý thay đổi. Khi nhân vật cứu một người, họ có thể vô tình đẩy người khác vào nguy hiểm. Khi họ tránh một sai lầm cũ, kẻ địch cũng hành xử khác đi. Vì vậy hồi quy không phải nút tua lại hoàn hảo; nó là cuộc đàm phán liên tục giữa cái biết trước và hệ quả mới."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của hồi quy gồm hồi quy sau chết, hồi quy theo vòng cố định, hồi quy do vật phẩm, hoặc hồi quy tập thể hiếm gặp. Một số tác phẩm gần ranh giới với time loop, nhưng hồi quy thường nhắm tới một quãng đời dài và mục tiêu sửa vận mệnh, còn time loop lặp một đoạn thời gian ngắn cho đến khi phá vòng.\n\nRanh giới với isekai cũng cần rõ: hồi quy quay về chính thế giới và chính đời mình, còn isekai chuyển sang thế giới khác. Trường hợp như Re:Zero thường được thảo luận sát ranh giới vì có yếu tố quay lại điểm lưu, nhưng trọng tâm cảm giác vẫn là \"thử lại cho đúng\". Khi dùng thẻ hồi quy, nên hỏi: nhân vật có đang quay về đời mình để sửa tương lai đã biết không."
+      }
+    ],
+    "dac_diem": [
+      "Quay về quá khứ của chính nhân vật, không đổi sang người khác mặc định",
+      "Thường giữ ký ức, kỹ năng hoặc thông tin tương lai",
+      "Động lực chính là sửa sai, trả thù, cứu người hoặc tránh tận thế",
+      "Tạo nghịch lý lựa chọn khi thay đổi quá khứ gây hệ quả mới",
+      "Thường gắn với điểm chết/chuyển mốc làm điểm quay lại",
+      "Khác isekai ở chỗ vẫn là thế giới/đời mình; khác time loop ở quy mô"
+    ],
+    "vi_du": [
+      {"tac_pham": "A Returner's Magic Should Be Special (Usonan)", "chi_tiet": "Nhân vật quay về quá khứ để chuẩn bị lại cho thảm họa từng xảy ra."},
+      {"tac_pham": "Erased (Kei Sanbe)", "chi_tiet": "Nhân vật bị đưa về quá khứ để ngăn bi kịch, tận dụng ký ức tương lai."},
+      {"tac_pham": "Re:Zero (Tappei Nagatsuki)", "chi_tiet": "Cơ chế quay lại điểm lưu tạo cảm giác sửa sai qua nhiều lần (cận biên với loop, thường được thảo luận cùng mô-típ quay về)."},
+      {"tac_pham": "Doctor Strange (Marvel, 2016)", "chi_tiet": "Vòng lặp thời gian với Stone tạo cấu trúc \"thử lại\", gần ranh giới time loop nhưng hữu ích để so với hồi quy."}
+    ],
+    "bien_the": "Có thể là hồi quy sau chết, hồi quy khi chạm vật phẩm, hồi quy do thần linh ban cho, hoặc hồi quy nhiều lần. Một số tác phẩm giới hạn số lần quay lại.",
+    "lien_quan": ["isekai", "thoi-gian", "ngung-dong-thoi-gian", "dinh-menh", "trat-tu-than"],
+    "tags": ["hoi_quy", "regression", "thoi_gian", "tro_ve"],
+    "nguon": ["TV Tropes (Peggy Sue)", "TV Tropes (Groundhog Peggy Sue)", "A Returner's Magic Should Be Special (Usonan)", "Erased (Kei Sanbe)"]
+  },
+  {
+    "id": "giao-uoc",
+    "ten": "Giao Ước / Khế Ước",
+    "ten_khac": ["Khế Ước", "Giao Kèo Siêu Nhiên", "Pact", "Covenant"],
+    "loai": "khai_niem",
+    "the_loai": ["fantasy", "than_thoai", "kinh_di"],
+    "pham_vi": "Ràng buộc siêu nhiên giữa hai hay nhiều bên thông qua lời thề, điều khoản hoặc nghi lễ, có hậu quả khi vi phạm. Khác hợp đồng linh hồn (đánh đổi linh hồn/quỷ) và khác lời nguyền một chiều.",
+    "mo_ta": "Thỏa thuận mang lực ràng buộc siêu nhiên, nơi điều khoản được bảo đảm bằng phép, thần lực hoặc luật thế giới. Giao ước biến lời hứa thành cơ chế không thể phá vỡ vô cớ.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Giao ước hay khế ước là thỏa thuận có lực ràng buộc siêu nhiên. Các bên không chỉ \"hứa\" với nhau; họ bị trói bởi phép thuật, thần lực, nghi lễ hoặc luật của thế giới. Một khi điều khoản được lập, việc vi phạm sẽ tạo ra hậu quả thực sự: mất sức mạnh, bị trừng phạt, gãy lời thề, hoặc chết.\n\nMô-típ này xuất hiện từ thần thoại tôn giáo tới fantasy hiện đại vì nó biến lời nói thành cơ chế cốt truyện. Giao ước khiến niềm tin, sự phản bội và thương lượng đều có trọng lượng. Trong thế giới có giao ước, một câu nói đúng lúc có thể mạnh hơn một thanh kiếm."
+      },
+      {
+        "tieu_de": "Điều khoản & cơ chế ràng buộc",
+        "noi_dung": "Một giao ước thường có ba phần: bên tham gia, điều khoản, và hình phạt/đền bù. Điều khoản có thể là trao quyền triệu hồi, bảo hộ, chia sẻ sức mạnh, cấm tiết lộ bí mật, hoặc đổi một dịch vụ tương lai. Lực ràng buộc đến từ thần chứng giám, bùa ấn, máu, tên thật, hoặc hệ thống ma thuật công nhận lời thề.\n\nĐiểm thú vị là giao ước vận hành như hợp đồng nhưng không phải lúc nào cũng công bằng. Bên mạnh hơn có thể viết điều khoản mơ hồ, giấu chi phí thật, hoặc lợi dụng lúc bên yếu tuyệt vọng. Fate/stay night cho thấy quan hệ Master-Servant bị ràng bởi khế ước và Command Spell; Jujutsu Kaisen dùng Binding Vow để biến tự giới hạn thành sức mạnh, đổi rủi ro lấy lợi ích."
+      },
+      {
+        "tieu_de": "Cái giá & kịch tính",
+        "noi_dung": "Giao ước tạo kịch tính vì nó khóa nhân vật vào lựa chọn. Khi đã thề, nhân vật không thể đơn giản đổi ý; họ phải tìm kẽ hở, trả giá, hoặc chấp nhận hậu quả. Điều này khiến các cảnh đàm phán quan trọng không kém chiến đấu. Một điều khoản nhỏ có thể đẩy cả câu chuyện sang hướng khác.\n\nThe Witcher nổi tiếng với Law of Surprise, dạng giao ước định mệnh tưởng nhẹ nhưng ràng buộc cực sâu. Trong thần thoại covenant, giao ước giữa thần và con người đặt ra chuẩn trung thành và phước/phạt. Cả hai cho thấy sức mạnh của giao ước không nằm ở nghi lễ hào nhoáng, mà ở việc nó biến tương lai thành món nợ phải trả."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm lời thề hiệp sĩ, khế ước triệu hồi, giao ước thần linh, khế máu, ràng buộc địa ngục, hoặc lời thề ma thuật tự áp đặt. Có giao ước công khai, có giao ước bí mật; có loại đôi bên cùng lợi, có loại là bẫy hợp pháp.\n\nRanh giới cần phân biệt với mô-típ lân cận: lời nguyền thường là áp đặt một chiều, không cần đồng thuận thực sự; hợp đồng linh hồn là dạng hẹp hơn, tập trung vào việc đánh đổi linh hồn/quyền sở hữu với quỷ hoặc thế lực đen tối. Giao ước rộng hơn: nó là cơ chế ràng buộc bằng điều khoản, có thể thiện, ác hoặc trung lập tùy bên lập khế."
+      }
+    ],
+    "dac_diem": [
+      "Có điều khoản, bên tham gia, và cái giá khi vi phạm",
+      "Được bảo đảm bằng thần lực, ma thuật, bùa ấn hoặc luật thế giới",
+      "Có thể trao quyền lợi, bảo hộ, triệu hồi hoặc hạn chế hành vi",
+      "Tạo căng thẳng kịch tính vì nhân vật bị trói bởi lời đã nói",
+      "Có thể tự nguyện hoặc bị ép ký trong tình huống bất lợi",
+      "Khác lời nguyền ở tính thỏa thuận; khác hợp đồng linh hồn ở phạm vi rộng hơn"
+    ],
+    "vi_du": [
+      {"tac_pham": "Thần thoại và Kinh Thánh (mô-típ covenant)", "chi_tiet": "Giao ước giữa thần và con người đặt điều khoản trung thành và phước/phạt."},
+      {"tac_pham": "Fate/stay night (Type-Moon)", "chi_tiet": "Quan hệ Master-Servant vận hành bằng khế ước/Command Spell có điều khoản và ràng buộc."},
+      {"tac_pham": "The Witcher (Andrzej Sapkowski)", "chi_tiet": "Luật Bất Ngờ (Law of Surprise) là dạng giao ước ràng buộc bằng điều khoản định mệnh."},
+      {"tac_pham": "Jujutsu Kaisen (Gege Akutami)", "chi_tiet": "Binding Vow cho phép đánh đổi điều kiện để tăng sức mạnh, vi phạm sẽ bị trừng phạt."}
+    ],
+    "bien_the": "Có thể là khế ước triệu hồi, lời thề hiệp sĩ, giao ước thần linh, khế máu, hoặc ràng buộc ma thuật. Mức độ công bằng phụ thuộc điều khoản và bên giữ quyền giải thích.",
+    "lien_quan": ["loi-nguyen", "phong-an", "dinh-menh", "trieu-hoi", "trat-tu-than"],
+    "tags": ["giao_uoc", "khe_uoc", "pact", "rang_buoc"],
+    "nguon": ["TV Tropes (Magically Binding Contract)", "Fate/stay night (Type-Moon)", "The Witcher (Andrzej Sapkowski)", "Jujutsu Kaisen (Gege Akutami)"]
+  },
+  {
+    "id": "ao-tang-hinh",
+    "ten": "Áo Tàng Hình",
+    "ten_khac": ["Cloak of Invisibility", "Áo Choàng Tàng Hình", "Invisibility Cloak"],
+    "loai": "vat_pham",
+    "the_loai": ["fantasy", "than_thoai", "khoa_huyen"],
+    "pham_vi": "Vật phẩm (áo choàng, mũ, bùa, thiết bị) ban khả năng tàng hình cho người dùng. Trọng tâm là vật phẩm; khác năng lực Tàng Hình (№135NL21) vốn là khả năng nội tại của nhân vật.",
+    "mo_ta": "Vật phẩm khiến người mặc hoặc kích hoạt biến mất khỏi tầm nhìn. Áo tàng hình là công cụ kinh điển cho do thám, trốn chạy và xâm nhập.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Áo tàng hình là vật phẩm che giấu hình thể người dùng khỏi mắt thường. Nó có thể là áo choàng ma thuật, mũ thần, thiết bị quang học hay bùa ngụy trang, nhưng chức năng cốt lõi giống nhau: cho phép đi qua không gian mà không bị nhìn thấy. Trong truyện, nó thường mở ra các cảnh xâm nhập, nghe lén, trốn thoát hoặc quan sát bí mật.\n\nSức hấp dẫn của áo tàng hình nằm ở sự đổi quyền lực tức thì. Một nhân vật yếu về chiến đấu vẫn có thể vượt qua lính canh, tiếp cận bí mật hoặc thoát chết chỉ nhờ không bị thấy. Nhưng tàng hình hiếm khi là thắng lợi hoàn toàn; nó chỉ đổi nguy hiểm nhìn thấy thành nguy hiểm khác."
+      },
+      {
+        "tieu_de": "Cơ chế & sử dụng",
+        "noi_dung": "Cơ chế tàng hình tùy thế giới. Bản fantasy có thể bẻ cong ánh sáng bằng phép, hòa người dùng vào bóng tối, hoặc xóa sự hiện diện khỏi nhận thức. Bản khoa học viễn tưởng giải thích bằng cloaking device, trường ngụy trang hoặc vật liệu bẻ quang. Bản thần thoại dùng bảo vật như mũ Hades để biến người đội thành vô hình.\n\nCách sử dụng phổ biến nhất là do thám và xâm nhập. Harry Potter dùng áo tàng hình để đi lại trong Hogwarts và tránh bị phát hiện. Predator biến cloaking thành công cụ săn mồi, cho kẻ săn lợi thế quan sát. Dù mục đích khác nhau, vật phẩm này luôn tạo sự bất cân xứng thông tin: một bên nhìn thấy, bên còn lại thì không."
+      },
+      {
+        "tieu_de": "Giới hạn & phản chế",
+        "noi_dung": "Áo tàng hình hay bị giới hạn để tránh phá vỡ câu chuyện. Nó có thể chỉ che hình ảnh, không che tiếng bước chân, hơi thở, mùi, dấu chân trên tuyết hay thân nhiệt. Một số bản có thời gian dùng, tiêu hao năng lượng, hoặc mất tác dụng khi người dùng tấn công. Chiếc Nhẫn trong The Lord of the Rings còn cho thấy tàng hình có thể kéo theo hệ quả nguy hiểm, không chỉ là lợi ích.\n\nPhản chế thường đến từ cảm biến nhiệt, bụi, nước, âm thanh, ma thuật dò tìm hoặc trực giác của đối thủ mạnh. Vì vậy tàng hình không đồng nghĩa bất khả xâm phạm. Nó đòi hỏi người dùng phải giữ bình tĩnh và hiểu giới hạn của vật phẩm. Một áo tàng hình tốt tạo lợi thế, nhưng một người dùng chủ quan sẽ tự lộ."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm áo choàng, nhẫn, mũ, bùa dán, giáp quang học, hoặc lớp ngụy trang chủ động. Có loại chỉ làm mờ, có loại tàng hình hoàn toàn; có loại che một người, có loại che cả vật thể lớn. Mức độ \"vô hình\" vì thế rất khác nhau giữa các tác phẩm.\n\nRanh giới cần giữ rõ với năng lực tàng hình: áo tàng hình là vật phẩm bên ngoài, có thể bị lấy mất, hỏng, hết pin hoặc bị phá phép. Năng lực tàng hình là khả năng nội tại của nhân vật. Khi viết hoặc phân loại, câu hỏi đơn giản là: nếu tước vật phẩm đi, nhân vật còn biến mất được không?"
+      }
+    ],
+    "dac_diem": [
+      "Che giấu hình thể người dùng khỏi mắt thường",
+      "Có thể có giới hạn thời gian, phạm vi hoặc điều kiện kích hoạt",
+      "Thường đi kèm nhược điểm: để lại bóng, tiếng, dấu chân, nhiệt",
+      "Tạo lợi thế chiến thuật nhưng dễ bị phản chế bằng cảm biến/ma thuật",
+      "Có thể là áo choàng, nhẫn, thiết bị công nghệ hoặc bùa",
+      "Khác năng lực tàng hình ở chỗ phụ thuộc vào vật phẩm"
+    ],
+    "vi_du": [
+      {"tac_pham": "Harry Potter (J.K. Rowling)", "chi_tiet": "Áo khoác tàng hình là bảo bối cho phép Harry ẩn thân, nhưng vẫn có giới hạn và nguy cơ bị phát hiện."},
+      {"tac_pham": "Thần thoại Hy Lạp (mũ Hades/Helm of Darkness)", "chi_tiet": "Mũ tàng hình của Hades cho phép thần/anh hùng ẩn khỏi tầm nhìn."},
+      {"tac_pham": "The Lord of the Rings (J.R.R. Tolkien)", "chi_tiet": "Chiếc Nhẫn Một khiến người đeo vô hình với thế giới thường, nhưng kéo theo hệ quả nguy hiểm."},
+      {"tac_pham": "Predator (1987)", "chi_tiet": "Thiết bị cloaking ngụy trang Predator bằng công nghệ, biến tàng hình thành công cụ săn mồi."}
+    ],
+    "bien_the": "Có thể là áo choàng ma thuật, mũ thần, thiết bị quang học, bùa ngụy trang hoặc nhẫn. Một số chỉ che hình ảnh, số khác che cả mùi/âm thanh/dấu vết.",
+    "lien_quan": ["tang-hinh", "di-vat-co-dai", "hop-pandora", "ao-anh", "cong-dich-chuyen"],
+    "tags": ["ao_tang_hinh", "invisibility", "vat_pham", "nguy_trang"],
+    "nguon": ["Harry Potter (J.K. Rowling)", "Greek mythology (Helm of Darkness)", "The Lord of the Rings (J.R.R. Tolkien)", "Predator (1987)"]
+  }
+]

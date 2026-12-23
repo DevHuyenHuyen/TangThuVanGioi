@@ -2164,7 +2164,24 @@
     ],
     "pham_vi": "Hiện tượng nhân vật quay về một thời điểm trong quá khứ của chính cuộc đời mình, thường giữ ký ức/kinh nghiệm từ tương lai. Khác isekai (chuyển sang thế giới khác) và khác vòng lặp thời gian lặp lại một đoạn ngắn.",
     "mo_ta": "Hiện tượng một nhân vật thức tỉnh ở quá khứ của chính mình sau khi chết, thất bại hoặc chạm mốc định mệnh. Hồi quy biến ký ức tương lai thành lợi thế và gánh nặng để sửa sai.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồi quy là hiện tượng một nhân vật quay về thời điểm trong quá khứ của chính cuộc đời mình, thường ngay sau cái chết, thất bại thảm khốc hoặc một mốc định mệnh. Điểm mấu chốt là nhân vật mang theo ký ức, kinh nghiệm hoặc thông tin từ tương lai đã sống qua. Nhờ đó, lần sống thứ hai không bắt đầu từ con số không.\n\nMô-típ này phổ biến trong web novel, manhwa và tiểu thuyết fantasy vì nó tạo ra một câu hỏi rất rõ: nếu biết trước mọi sai lầm, bạn sẽ sửa được bao nhiêu? Hồi quy hấp dẫn không chỉ vì nhân vật mạnh hơn, mà vì họ phải mang theo ký ức về một tương lai mà người khác chưa từng thấy."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Cơ chế hồi quy thường có một điểm kích hoạt: chết trận, bị phản bội, chạm vào vật phẩm, ký giao ước với thần linh, hoặc hệ thống can thiệp. Nhân vật tỉnh dậy ở thân thể trẻ hơn của mình, tại một thời điểm đủ xa để thay đổi các sự kiện then chốt. Mức độ \"mang theo\" có thể khác nhau: chỉ có ký ức, có cả kỹ năng, hoặc có cả hiểu biết về các bí mật tương lai.\n\nNhiều tác phẩm đặt giới hạn để tránh cho nhân vật quá thuận lợi. Có truyện chỉ cho hồi quy một lần, có truyện cho nhiều lần nhưng mỗi lần đều có cái giá. Cũng có trường hợp thế giới \"phản ứng\" lại thay đổi, khiến thông tin tương lai dần sai lệch. Giới hạn này giúp hồi quy vẫn còn căng thẳng."
+      },
+      {
+        "tieu_de": "Động lực & kịch tính",
+        "noi_dung": "Động lực phổ biến nhất của hồi quy là sửa sai: cứu người thân, ngăn tận thế, trả thù kẻ phản bội, hoặc tránh một kết cục đã thấy. A Returner's Magic Should Be Special dùng hồi quy như cơ hội chuẩn bị lại cho thảm họa; Erased đưa nhân vật về tuổi thơ để ngăn chuỗi bi kịch. Trong các câu chuyện như vậy, ký ức tương lai là cả lợi thế lẫn gánh nặng tâm lý.\n\nKịch tính của hồi quy nằm ở nghịch lý thay đổi. Khi nhân vật cứu một người, họ có thể vô tình đẩy người khác vào nguy hiểm. Khi họ tránh một sai lầm cũ, kẻ địch cũng hành xử khác đi. Vì vậy hồi quy không phải nút tua lại hoàn hảo; nó là cuộc đàm phán liên tục giữa cái biết trước và hệ quả mới."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của hồi quy gồm hồi quy sau chết, hồi quy theo vòng cố định, hồi quy do vật phẩm, hoặc hồi quy tập thể hiếm gặp. Một số tác phẩm gần ranh giới với time loop, nhưng hồi quy thường nhắm tới một quãng đời dài và mục tiêu sửa vận mệnh, còn time loop lặp một đoạn thời gian ngắn cho đến khi phá vòng.\n\nRanh giới với isekai cũng cần rõ: hồi quy quay về chính thế giới và chính đời mình, còn isekai chuyển sang thế giới khác. Trường hợp như Re:Zero thường được thảo luận sát ranh giới vì có yếu tố quay lại điểm lưu, nhưng trọng tâm cảm giác vẫn là \"thử lại cho đúng\". Khi dùng thẻ hồi quy, nên hỏi: nhân vật có đang quay về đời mình để sửa tương lai đã biết không."
+      }
+    ],
     "dac_diem": [
       "Quay về quá khứ của chính nhân vật, không đổi sang người khác mặc định",
       "Thường giữ ký ức, kỹ năng hoặc thông tin tương lai",
@@ -2179,16 +2196,16 @@
         "chi_tiet": "Nhân vật quay về quá khứ để chuẩn bị lại cho thảm họa từng xảy ra."
       },
       {
-        "tac_pham": "The Princess Imprints a Traitor (web novel/manhwa)",
-        "chi_tiet": "Mô-típ hồi quy giúp nhân vật sửa lựa chọn và tránh bi kịch đã biết."
+        "tac_pham": "Erased (Kei Sanbe)",
+        "chi_tiet": "Nhân vật bị đưa về quá khứ để ngăn bi kịch, tận dụng ký ức tương lai."
       },
       {
         "tac_pham": "Re:Zero (Tappei Nagatsuki)",
         "chi_tiet": "Cơ chế quay lại điểm lưu tạo cảm giác sửa sai qua nhiều lần (cận biên với loop, thường được thảo luận cùng mô-típ quay về)."
       },
       {
-        "tac_pham": "Erased (Kei Sanbe)",
-        "chi_tiet": "Nhân vật bị đưa về quá khứ để ngăn bi kịch, tận dụng ký ức tương lai."
+        "tac_pham": "Doctor Strange (Marvel, 2016)",
+        "chi_tiet": "Vòng lặp thời gian với Stone tạo cấu trúc \"thử lại\", gần ranh giới time loop nhưng hữu ích để so với hồi quy."
       }
     ],
     "bien_the": "Có thể là hồi quy sau chết, hồi quy khi chạm vật phẩm, hồi quy do thần linh ban cho, hoặc hồi quy nhiều lần. Một số tác phẩm giới hạn số lần quay lại.",

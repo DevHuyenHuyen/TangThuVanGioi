@@ -1662,7 +1662,24 @@
     ],
     "pham_vi": "Vật phẩm (áo choàng, mũ, bùa, thiết bị) ban khả năng tàng hình cho người dùng. Trọng tâm là vật phẩm; khác năng lực Tàng Hình (№135NL21) vốn là khả năng nội tại của nhân vật.",
     "mo_ta": "Vật phẩm khiến người mặc hoặc kích hoạt biến mất khỏi tầm nhìn. Áo tàng hình là công cụ kinh điển cho do thám, trốn chạy và xâm nhập.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Áo tàng hình là vật phẩm che giấu hình thể người dùng khỏi mắt thường. Nó có thể là áo choàng ma thuật, mũ thần, thiết bị quang học hay bùa ngụy trang, nhưng chức năng cốt lõi giống nhau: cho phép đi qua không gian mà không bị nhìn thấy. Trong truyện, nó thường mở ra các cảnh xâm nhập, nghe lén, trốn thoát hoặc quan sát bí mật.\n\nSức hấp dẫn của áo tàng hình nằm ở sự đổi quyền lực tức thì. Một nhân vật yếu về chiến đấu vẫn có thể vượt qua lính canh, tiếp cận bí mật hoặc thoát chết chỉ nhờ không bị thấy. Nhưng tàng hình hiếm khi là thắng lợi hoàn toàn; nó chỉ đổi nguy hiểm nhìn thấy thành nguy hiểm khác."
+      },
+      {
+        "tieu_de": "Cơ chế & sử dụng",
+        "noi_dung": "Cơ chế tàng hình tùy thế giới. Bản fantasy có thể bẻ cong ánh sáng bằng phép, hòa người dùng vào bóng tối, hoặc xóa sự hiện diện khỏi nhận thức. Bản khoa học viễn tưởng giải thích bằng cloaking device, trường ngụy trang hoặc vật liệu bẻ quang. Bản thần thoại dùng bảo vật như mũ Hades để biến người đội thành vô hình.\n\nCách sử dụng phổ biến nhất là do thám và xâm nhập. Harry Potter dùng áo tàng hình để đi lại trong Hogwarts và tránh bị phát hiện. Predator biến cloaking thành công cụ săn mồi, cho kẻ săn lợi thế quan sát. Dù mục đích khác nhau, vật phẩm này luôn tạo sự bất cân xứng thông tin: một bên nhìn thấy, bên còn lại thì không."
+      },
+      {
+        "tieu_de": "Giới hạn & phản chế",
+        "noi_dung": "Áo tàng hình hay bị giới hạn để tránh phá vỡ câu chuyện. Nó có thể chỉ che hình ảnh, không che tiếng bước chân, hơi thở, mùi, dấu chân trên tuyết hay thân nhiệt. Một số bản có thời gian dùng, tiêu hao năng lượng, hoặc mất tác dụng khi người dùng tấn công. Chiếc Nhẫn trong The Lord of the Rings còn cho thấy tàng hình có thể kéo theo hệ quả nguy hiểm, không chỉ là lợi ích.\n\nPhản chế thường đến từ cảm biến nhiệt, bụi, nước, âm thanh, ma thuật dò tìm hoặc trực giác của đối thủ mạnh. Vì vậy tàng hình không đồng nghĩa bất khả xâm phạm. Nó đòi hỏi người dùng phải giữ bình tĩnh và hiểu giới hạn của vật phẩm. Một áo tàng hình tốt tạo lợi thế, nhưng một người dùng chủ quan sẽ tự lộ."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể gồm áo choàng, nhẫn, mũ, bùa dán, giáp quang học, hoặc lớp ngụy trang chủ động. Có loại chỉ làm mờ, có loại tàng hình hoàn toàn; có loại che một người, có loại che cả vật thể lớn. Mức độ \"vô hình\" vì thế rất khác nhau giữa các tác phẩm.\n\nRanh giới cần giữ rõ với năng lực tàng hình: áo tàng hình là vật phẩm bên ngoài, có thể bị lấy mất, hỏng, hết pin hoặc bị phá phép. Năng lực tàng hình là khả năng nội tại của nhân vật. Khi viết hoặc phân loại, câu hỏi đơn giản là: nếu tước vật phẩm đi, nhân vật còn biến mất được không?"
+      }
+    ],
     "dac_diem": [
       "Che giấu hình thể người dùng khỏi mắt thường",
       "Có thể có giới hạn thời gian, phạm vi hoặc điều kiện kích hoạt",
@@ -1682,7 +1699,7 @@
       },
       {
         "tac_pham": "The Lord of the Rings (J.R.R. Tolkien)",
-        "chi_tiet": "Chiếc Nhẫn khiến người đeo vô hình với thế giới thường, nhưng kéo theo hệ quả nguy hiểm."
+        "chi_tiet": "Chiếc Nhẫn Một khiến người đeo vô hình với thế giới thường, nhưng kéo theo hệ quả nguy hiểm."
       },
       {
         "tac_pham": "Predator (1987)",

@@ -3581,7 +3581,7 @@
       "dong_a"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "kappa",
@@ -3597,7 +3597,7 @@
       "nhat_ban"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "tengu",
@@ -3613,7 +3613,7 @@
       "nhat_ban"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "wendigo",
@@ -3629,7 +3629,7 @@
       "rung"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "yeti",
@@ -3645,7 +3645,7 @@
       "cryptid"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "hoi-quy",
@@ -3661,7 +3661,7 @@
       "tro_ve"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "giao-uoc",
@@ -3677,7 +3677,7 @@
       "rang_buoc"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   },
   {
     "id": "ao-tang-hinh",
@@ -3693,6 +3693,6 @@
       "nguy_trang"
     ],
     "so_vi_du": 4,
-    "so_muc": 0
+    "so_muc": 4
   }
 ]

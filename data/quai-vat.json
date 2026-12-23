@@ -2763,7 +2763,24 @@
     ],
     "pham_vi": "Xác chết cứng trong dân gian/điện ảnh Hoa ngữ, thường di chuyển bằng nhảy, hút khí/huyết và bị khống chế bằng bùa pháp. Khác zombie/xác sống lây nhiễm theo dịch bệnh ở cơ chế và truyền thống văn hóa.",
     "mo_ta": "Xác chết đội mồ sống lại theo bùa chú hoặc khí xấu, cử động cứng và nhảy lò cò để tấn công người sống. Cương thi là mô-típ kinh dị dân gian Đông Á rất khác zombie hiện đại.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cương thi (jiangshi) là xác chết sống lại trong dân gian Hoa ngữ, sau này trở thành hình ảnh kinh dị quen thuộc của điện ảnh Hồng Kông. Khác với zombie phương Tây lây nhiễm như dịch bệnh, cương thi thường gắn với mộ phần, tà khí, bùa chú và nghi thức của đạo sĩ. Nó là sản phẩm của sự mất cân bằng giữa âm dương, chôn cất xấu hoặc pháp thuật.\n\nHình ảnh cương thi dễ nhận ra: thân xác cứng đờ, hai tay dang trước, nhảy lò cò về phía người sống. Mô-típ này pha trộn kinh dị với yếu tố dân gian và đôi khi hài, nhưng lõi vẫn là nỗi sợ xác chết không yên và những quy tắc siêu nhiên điều khiển cái chết."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Cương thi thường mặc quan phục hoặc đồ mai táng cũ, da tái xanh hoặc trắng xám, móng dài, mắt đờ hoặc phát quang. Điểm quan trọng nhất là cơ thể bị cứng khớp do tử khí, nên nó không đi tự nhiên mà bật nhảy hai chân. Trên trán đôi khi có lá bùa vàng dùng để khống chế.\n\n\"Sinh thái\" của cương thi gắn với nơi chết và nơi chôn: quan tài, nghĩa địa, nhà hoang, đường núi đêm hoặc đoàn vận chuyển thi thể. Trong các truyện dân gian, cương thi có thể bị tà khí kích hoạt khi chôn cất sai, mộ bị động hoặc linh hồn không siêu thoát. Vì vậy nó thường xuất hiện như hậu quả của một nghi lễ tang lễ bị lỗi, không phải như quần thể bệnh dịch tự phát."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Cương thi săn theo cảm ứng đơn giản: nghe hơi thở, ngửi mùi sống hoặc bị thu hút bởi khí người. Tùy phiên bản, nó hút khí sống (khí huyết) hoặc hút máu, làm nạn nhân suy kiệt rồi chết. Cách tấn công không tinh vi nhưng bền bỉ; sự cứng đờ khiến nó khó gãy và khó dừng khi đã lao tới.\n\nNhiều câu chuyện cho thấy cương thi có thể bị đạo sĩ điều khiển bằng bùa, chuông hoặc mệnh lệnh nghi thức. Mr. Vampire (1985) phổ biến hình ảnh đạo sĩ dẫn đường và khống chế cương thi, đồng thời cho thấy khi bùa mất tác dụng thì xác chết lập tức trở nên nguy hiểm. Kiểu săn mồi này tạo cảm giác vừa kinh dị vừa có luật lệ, khác hẳn đám zombie hỗn loạn."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của cương thi nằm ở thân thể khó tổn thương, không biết mệt và khả năng gây hoảng loạn trong không gian hẹp. Nó không cần chiến thuật, chỉ cần áp sát. Một số phiên bản mạnh hơn có thể nhảy xa, móng sắc như vũ khí, hoặc hồi phục khi hấp thụ khí sống.\n\nĐiểm yếu của cương thi thường mang tính nghi thức: bùa trấn trán, gương soi, gạo nếp, máu gà đen, kiếm gỗ đào, chuông hoặc ánh sáng/chiếu sáng nhất định tùy truyền thuyết. Việc đánh bại nó đòi hỏi hiểu đúng quy tắc dân gian, không chỉ dùng bạo lực. Điều này khiến cương thi khác zombie: xử lý nó là vấn đề trừ tà và phong ấn, không phải tiêu diệt ổ dịch."
+      }
+    ],
     "dac_diem": [
       "Cơ thể cứng đờ, thường di chuyển bằng cách nhảy",
       "Hút khí sống hoặc máu tùy phiên bản",
@@ -2778,16 +2795,16 @@
         "chi_tiet": "Cương thi là xác chết bị kích hoạt bởi tà khí hoặc bùa chú, gây hại người sống."
       },
       {
-        "tac_pham": "Mr. Vampire (1985)",
+        "tac_pham": "Mr. Vampire (Ricky Lau, 1985)",
         "chi_tiet": "Phim định hình hình ảnh cương thi nhảy và đạo sĩ trừ tà bằng bùa trong văn hóa đại chúng."
       },
       {
-        "tac_pham": "Họa Giang Hồ Chi Bất Lương Nhân (mô-típ dân gian/fiction Hoa ngữ)",
-        "chi_tiet": "Các tác phẩm võ hiệp/giả tưởng Hoa ngữ thường dùng cương thi như xác sống bị điều khiển bằng tà thuật."
+        "tac_pham": "Encounters of the Spooky Kind (Sammo Hung, 1980)",
+        "chi_tiet": "Tác phẩm góp phần đưa hình ảnh cương thi và pháp thuật dân gian vào dòng phim kinh dị hài Hoa ngữ."
       },
       {
         "tac_pham": "Darkstalkers (Capcom)",
-        "chi_tiet": "Hsien-Ko lấy cảm hứng từ cương thi, với bùa và kiểu di chuyển đặc trưng."
+        "chi_tiet": "Nhân vật Hsien-Ko lấy cảm hứng từ cương thi, với lá bùa và chuyển động đặc trưng."
       }
     ],
     "bien_the": "Có thể là cương thi hoang dã, cương thi bị đạo sĩ điều khiển, hoặc biến thể hút máu/hút khí. Trang phục quan phục nhà Thanh và bùa trán là hình ảnh phổ biến.",
@@ -2806,9 +2823,9 @@
     ],
     "nguon": [
       "Chinese folklore (jiangshi)",
-      "Mr. Vampire (1985)",
-      "Darkstalkers (Capcom)",
-      "Hong Kong hopping vampire films"
+      "Mr. Vampire (Ricky Lau, 1985)",
+      "Encounters of the Spooky Kind (Sammo Hung, 1980)",
+      "Darkstalkers (Capcom)"
     ]
   },
   {
@@ -2829,7 +2846,24 @@
     ],
     "pham_vi": "Yêu quái nước trong dân gian Nhật Bản, sống ở sông/hồ và nổi tiếng với đĩa nước trên đầu cùng các quy tắc ứng xử kỳ lạ. Là mô-típ yokai cụ thể, không gộp chung mọi thủy quái.",
     "mo_ta": "Yêu quái sông hồ Nhật Bản có hình dạng giống bò sát/ếch lai người, vừa nghịch ngợm vừa nguy hiểm. Kappa là mô-típ dân gian vừa dọa trẻ vừa mang tính quy ước kỳ dị.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kappa là một trong những yokai nổi tiếng nhất của dân gian Nhật Bản, gắn với sông, ao, hồ và các tai nạn nước. Nó thường được kể như sinh vật nhỏ bằng trẻ em, có vẻ nghịch ngợm nhưng có thể kéo người xuống nước. Vì vậy kappa vừa là nhân vật chuyện kể, vừa là lời cảnh báo an toàn gần nước.\n\nĐiểm làm kappa đặc biệt là mô-típ của nó rất \"có quy tắc\". Nó không chỉ đáng sợ, mà còn bị ràng bởi những quy ước kỳ lạ như đĩa nước trên đầu hay phép lịch sự. Điều này khiến kappa vừa nguy hiểm vừa buồn cười, rất dễ đi vào truyện dân gian và văn hóa đại chúng."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Kappa thường được mô tả có thân hình giống rùa hoặc lưỡng cư, da xanh/vàng, mỏ như mỏ vịt, tay chân có màng và lưng có mai. Đặc điểm quan trọng nhất là một chỏm lõm trên đỉnh đầu chứa nước; khi còn nước, kappa có sức mạnh và sự sống; khi nước đổ ra, nó suy yếu.\n\nMôi trường sống của kappa là vùng nước ngọt: bờ sông, ao làng, kênh tưới, hồ. Trong đời sống nông thôn, nơi có kappa thường là nơi trẻ em bị cấm bơi một mình. Sinh thái truyện kể của kappa vì thế gắn chặt với địa lý địa phương, khác với những quái vật thần thoại sống ở thế giới xa xôi."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Kappa được kể là tinh nghịch, thích trêu người, đấu vật, ăn dưa chuột, nhưng cũng có thể gây hại bằng cách kéo người hoặc vật nuôi xuống nước. Tính nguy hiểm của nó tăng lên ở những nơi nước sâu, tối và ít người qua lại. Có dị bản còn nói kappa tìm kiếm một \"bảo vật\" trong cơ thể người, phản ánh nỗi sợ dân gian mơ hồ quanh tai nạn đuối nước.\n\nĐiều thú vị là kappa có thể bị xử lý bằng nghi thức xã hội. Một câu chuyện phổ biến kể rằng nếu cúi chào kappa, nó sẽ cúi đáp lễ và làm đổ nước trên đầu, tự mất sức mạnh. Kiểu tương tác này biến cuộc gặp quái vật thành bài học về phép tắc, sự bình tĩnh và hiểu luật của đối phương."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của kappa nằm ở môi trường nước. Dưới nước, nó bơi nhanh, kéo vật nặng và tận dụng sự hoảng loạn của nạn nhân. Ngoài ra, một số dị bản cho kappa sức mạnh cơ bắp bất ngờ, đủ thắng người lớn trong trò vật nếu bị thách đúng cách.\n\nĐiểm yếu kinh điển là đĩa nước trên đầu: làm đổ nước là làm kappa yếu đi. Nó cũng bị ràng bởi tính kỷ luật kỳ quặc, như phải đáp lễ hoặc giữ lời hứa. Trong Natsume's Book of Friends, kappa xuất hiện như yokai có cá tính riêng, cho thấy mô-típ này có thể đi từ quái vật gây hại tới sinh vật dân gian đáng thương hoặc hài hước, nhưng vẫn giữ các dấu hiệu nhận diện cốt lõi."
+      }
+    ],
     "dac_diem": [
       "Sống ở sông, ao, hồ; gắn với tai nạn nước",
       "Có đĩa nước trên đầu chứa sức mạnh/sinh lực",
@@ -2844,16 +2878,16 @@
         "chi_tiet": "Kappa là yokai nước cảnh báo nguy hiểm sông hồ, vừa gây hại vừa có thể bị lừa bởi phép lịch sự."
       },
       {
+        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
+        "chi_tiet": "Kappa xuất hiện như yokai có cá tính riêng trong thế giới yêu quái Nhật Bản."
+      },
+      {
         "tac_pham": "Sarazanmai (Kunihiko Ikuhara)",
         "chi_tiet": "Kappa được dùng lại như biểu tượng dân gian Nhật trong câu chuyện hiện đại."
       },
       {
-        "tac_pham": "Pokémon (Nintendo/Game Freak)",
-        "chi_tiet": "Nhiều thiết kế thủy quái nhỏ mang cảm hứng từ kappa/yokai nước."
-      },
-      {
-        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
-        "chi_tiet": "Kappa xuất hiện như yokai có cá tính riêng trong thế giới yêu quái Nhật Bản."
+        "tac_pham": "Summer Days with Coo (Keiichi Hara, 2007)",
+        "chi_tiet": "Bộ phim đặt kappa vào đời sống hiện đại, giữ các đặc điểm dân gian như liên hệ với nước."
       }
     ],
     "bien_the": "Có thể là kappa ác độc gây chết đuối, kappa nghịch ngợm, hoặc kappa thân thiện khi được tôn trọng. Hình ảnh đĩa nước trên đầu là đặc trưng nhận dạng.",
@@ -2874,7 +2908,7 @@
       "Japanese folklore (kappa)",
       "Natsume's Book of Friends (Yuki Midorikawa)",
       "Sarazanmai (Kunihiko Ikuhara)",
-      "Pokémon (Nintendo)"
+      "Summer Days with Coo (Keiichi Hara, 2007)"
     ]
   },
   {
@@ -2895,7 +2929,24 @@
     ],
     "pham_vi": "Yêu quái núi trong dân gian Nhật Bản, thường có mũi dài hoặc mỏ quạ, cánh, và gắn với kiếm thuật/kiêu ngạo. Là mô-típ yokai cụ thể, không gộp mọi yêu quái có cánh.",
     "mo_ta": "Yêu quái núi Nhật Bản nửa người nửa chim, nổi tiếng với võ nghệ, sự kiêu ngạo và khả năng gây lạc lối người vào núi. Tengu vừa là kẻ quấy phá vừa là bậc thầy nguy hiểm.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tengu là yokai núi trong dân gian Nhật Bản, thường xuất hiện như sinh vật nửa người nửa chim với cánh, quạt và sức mạnh gió. Ở các hình ảnh quen thuộc, tengu có thể mang mũi đỏ dài hoặc mỏ quạ, tùy truyền thống và thời kỳ. Chúng gắn với rừng núi, nơi con người dễ lạc và dễ bị thử thách.\n\nTengu không chỉ là quái vật gây hại. Trong nhiều truyện, nó là kẻ trừng phạt sự kiêu ngạo, kẻ đánh lừa lữ khách, hoặc bậc thầy võ nghệ sống ẩn trên núi. Tính hai mặt này khiến tengu trở thành mô-típ phong phú: vừa đáng sợ, vừa đáng nể."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Có hai hình tượng tengu phổ biến. Karasu-tengu mang đặc điểm quạ rõ hơn với mỏ và cánh; còn daitengu thường có mặt đỏ, mũi dài, áo tu hành núi và quạt lông. Dù hình nào, tengu cũng gắn với không trung, đỉnh núi và cảm giác nhìn xuống con người từ vị trí cao.\n\nMôi trường sống của tengu là núi rừng, đường mòn hẻo lánh, đền thờ trên núi và những khu vực người phàm không nên xâm phạm. Trong truyện kể, ai đi vào lãnh địa núi với thái độ ngạo mạn có thể gặp tengu. Vì vậy sinh thái của tengu không chỉ là địa lý, mà còn là ranh giới đạo đức: núi là nơi thử bản tính con người."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Tengu có thể quấy nhiễu người đi rừng bằng ảo ảnh, tiếng động, gió mạnh hoặc khiến họ lạc đường. Một số truyện kể tengu bắt cóc người, thử thách võ sĩ, hoặc trừng phạt tăng lữ kiêu căng. Thay vì săn để ăn như thú dữ, tengu thường hành động để dạy bài học, bảo vệ núi hoặc thể hiện uy quyền.\n\nMặt khác, tengu cũng nổi tiếng trong các truyền thuyết về võ thuật. Truyền thuyết về Minamoto no Yoshitsune và Sojobo kể rằng Yoshitsune học kiếm pháp từ đại tengu ở núi Kurama. Kiểu quan hệ này cho thấy tengu có thể là thầy khắc nghiệt: trao sức mạnh hoặc kỹ năng, nhưng luôn đi kèm nguy cơ và sự thử thách."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của tengu thường gồm bay lượn, điều khiển gió, tạo ảo giác, ẩn hiện trong núi và võ nghệ vượt người. Quạt tengu là biểu tượng quen thuộc cho khả năng gây gió bão. Trong chiến đấu, tengu lợi thế ở địa hình núi rừng, nơi nó quen thuộc hơn con người.\n\nĐiểm yếu của tengu thường không phải vũ khí thông thường mà là sự kiêu hãnh. Nhiều câu chuyện dân gian xoay quanh việc đánh bại hoặc qua mặt tengu bằng mẹo, lòng khiêm nhường hoặc sự tỉnh táo. Khi nhân vật không bị kéo vào trò ngạo mạn, tengu mất đi phần sức mạnh tâm lý. Vì thế tengu là quái vật của núi và cũng là phép thử của tính cách."
+      }
+    ],
     "dac_diem": [
       "Sống trên núi, rừng sâu, gắn với con đường lạc",
       "Hình tượng mũi đỏ dài hoặc mỏ/cánh quạ tùy biến thể",
@@ -2910,19 +2961,19 @@
         "chi_tiet": "Tengu là yokai núi gắn với lạc đường, kiêu mạn và những câu chuyện tu luyện kiếm."
       },
       {
-        "tac_pham": "Noh/Kyogen và truyền thuyết Sojobo",
-        "chi_tiet": "Dai-tengu như Sojobo được xem là bậc thầy võ nghệ trên núi."
+        "tac_pham": "Truyền thuyết Sojobo và Minamoto no Yoshitsune",
+        "chi_tiet": "Đại tengu Sojobo được kể là người dạy kiếm thuật cho Yoshitsune ở núi Kurama."
+      },
+      {
+        "tac_pham": "GeGeGe no Kitaro (Shigeru Mizuki)",
+        "chi_tiet": "Tengu xuất hiện như một yokai đặc trưng trong hệ hình tượng yêu quái Nhật Bản hiện đại."
       },
       {
         "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
         "chi_tiet": "Tengu xuất hiện trong hệ sinh thái yokai với đặc trưng núi và cánh."
-      },
-      {
-        "tac_pham": "Ghost of Tsushima (Sucker Punch)",
-        "chi_tiet": "Hình ảnh mặt nạ/quái ảnh tengu được dùng như dấu ấn dân gian Nhật trong văn hóa đại chúng."
       }
     ],
-    "bien_the": "Có thể là karasu-tengu (mỏ quạ), hanataku/daitengu (mũi dài), hoặc sư phụ núi. Một số truyện biến tengu thành thần bảo hộ, số khác giữ tính quái dị nguy hiểm.",
+    "bien_the": "Có thể là karasu-tengu (mỏ quạ), daitengu (mũi dài), hoặc sư phụ núi. Một số truyện biến tengu thành thần bảo hộ, số khác giữ tính quái dị nguy hiểm.",
     "lien_quan": [
       "rung-cam",
       "yeu-tinh",
@@ -2938,9 +2989,9 @@
     ],
     "nguon": [
       "Japanese folklore (tengu)",
-      "Sojobo legends",
-      "Natsume's Book of Friends (Yuki Midorikawa)",
-      "Noh theatre tengu stories"
+      "Legend of Sojobo and Minamoto no Yoshitsune",
+      "GeGeGe no Kitaro (Shigeru Mizuki)",
+      "Natsume's Book of Friends (Yuki Midorikawa)"
     ]
   },
   {
@@ -2961,7 +3012,24 @@
     ],
     "pham_vi": "Mô-típ quái vật/linh đói khát trong truyền thuyết Algonquian và kinh dị hiện đại, gắn với mùa đông, ăn thịt người và sự tha hóa. Không dùng như nhãn chung cho mọi quái vật rừng.",
     "mo_ta": "Thực thể đói khát vô độ gắn với băng giá, rừng hoang và hành vi ăn thịt người. Wendigo là mô-típ kinh dị về sự tha hóa, cô lập và cơn đói không bao giờ no.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Wendigo là mô-típ từ truyền thuyết các dân tộc Algonquian ở Bắc Mỹ, gắn với mùa đông khắc nghiệt, nạn đói và ranh giới đạo đức bị phá vỡ khi con người bị đẩy tới cực hạn. Nó không chỉ là quái vật ăn thịt, mà còn là hình ảnh của sự tha hóa: khi cái đói thắng qua nhân tính.\n\nTrong kinh dị hiện đại, wendigo thường được biến thành sinh vật rừng săn người. Dù hình ảnh có thay đổi, lõi của mô-típ vẫn là cơn đói không thể thỏa mãn. Wendigo đáng sợ vì nó đại diện cho điều con người có thể trở thành khi bị cô lập và tuyệt vọng."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Mô tả dân gian về wendigo không hoàn toàn thống nhất, nhưng thường nhấn tới sự gầy guộc, lạnh lẽo, to lớn và đói khát vô hạn. Các phiên bản hiện đại hay thêm gạc, móng vuốt, thân thể biến dạng và vẻ ngoài thú tính để tạo hình ảnh quái vật rõ hơn. Dù thế nào, thân thể của wendigo thường trông như thiếu hụt: càng ăn càng không đầy.\n\nMôi trường của wendigo là rừng bắc, núi tuyết, vùng hoang vắng và những nơi bị cô lập bởi bão. Đây là địa hình khiến con người yếu đi nhanh: lạnh, ít thức ăn, khó gọi cứu hộ. Wendigo vì vậy gắn với sinh thái của cái chết trắng, nơi mỗi quyết định sai đều có thể đẩy một nhóm người vào hoảng loạn."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Wendigo săn bằng đói khát và nỗi sợ. Nó có thể đuổi theo nạn nhân qua rừng tuyết, mô phỏng giọng nói, hoặc chờ đến lúc nhóm người kiệt sức. Ở nhiều phiên bản, điều nguy hiểm nhất không phải chỉ bị ăn thịt, mà là bị lây nhiễm sự tha hóa: ăn thịt người hoặc đầu hàng cơn đói cũng là bước biến thành wendigo.\n\nTrong Pet Sematary, Wendigo hiện diện như thế lực đen tối gắn với khu rừng và sự ô uế. Until Dawn dùng wendigo như quái vật săn người trong môi trường núi tuyết cô lập, nơi sinh tồn và kinh dị hòa vào nhau. Dù là linh hay quái vật, wendigo thường biến việc sinh tồn thành câu hỏi đạo đức: giữ mình là người hay sống sót bằng mọi giá."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của wendigo là tốc độ, sức bền, khả năng săn trong giá lạnh và áp lực tâm lý nó tạo ra. Nạn nhân thường đã yếu trước khi bị tấn công: đói, lạnh, sợ và nghi ngờ lẫn nhau. Trong nhiều tác phẩm, wendigo còn mang sức mạnh siêu nhiên như chịu đòn tốt, di chuyển im lặng hoặc bị trói với lời nguyền vùng đất.\n\nĐiểm yếu của wendigo thay đổi theo phiên bản. Có truyện nhấn vào lửa, nghi thức, hoặc phá hủy trái tim; có truyện nhấn rằng cách chống lại thực sự là không đầu hàng sự đói khát và cô lập. Dù vậy, điểm chung là wendigo không thể bị xử lý chỉ bằng vũ lực nếu nguyên nhân xã hội của nó — nạn đói, tuyệt vọng, tham lam — vẫn còn."
+      }
+    ],
     "dac_diem": [
       "Gắn với mùa đông, đói kém, cô lập và rừng bắc",
       "Biến con người thành kẻ săn người hoặc bị chiếm hữu",
@@ -2976,16 +3044,16 @@
         "chi_tiet": "Wendigo gắn với nạn đói mùa đông, ăn thịt người và sự biến chất đạo đức."
       },
       {
+        "tac_pham": "The Wendigo (Algernon Blackwood, 1910)",
+        "chi_tiet": "Truyện kinh dị cổ điển đưa wendigo vào nỗi sợ hoang dã và sự nhỏ bé của con người trước rừng sâu."
+      },
+      {
         "tac_pham": "Pet Sematary (Stephen King)",
         "chi_tiet": "Wendigo xuất hiện như thế lực đen tối gắn với khu rừng bị nguyền."
       },
       {
         "tac_pham": "Until Dawn (Supermassive Games)",
         "chi_tiet": "Wendigo là quái vật săn người trong môi trường núi tuyết cô lập."
-      },
-      {
-        "tac_pham": "Hannibal (TV series, mùa 2)",
-        "chi_tiet": "Hình ảnh wendigo được dùng như biểu tượng của cơn đói và bản năng săn mồi."
       }
     ],
     "bien_the": "Có thể là linh chiếm hữu, người bị biến đổi thành quái vật, hoặc thực thể rừng đói khát. Hình ảnh hiện đại thường khác mô tả dân gian gốc nhưng giữ chủ đề đói khát/tha hóa.",
@@ -3004,9 +3072,9 @@
     ],
     "nguon": [
       "Algonquian folklore (wendigo)",
+      "The Wendigo (Algernon Blackwood, 1910)",
       "Pet Sematary (Stephen King)",
-      "Until Dawn (Supermassive Games)",
-      "Hannibal (TV series)"
+      "Until Dawn (Supermassive Games)"
     ]
   },
   {
@@ -3027,7 +3095,24 @@
     ],
     "pham_vi": "Sinh vật người tuyết khổng lồ trong truyền thuyết Himalaya và văn hóa đại chúng. Là mô-típ cryptid/folk; không gắn với một IP riêng và không dùng cho mọi quái vật băng tuyết.",
     "mo_ta": "Sinh vật vượn người phủ lông trắng sống ở vùng núi tuyết, thường được xem là bí ẩn chưa chứng minh. Yeti là mô-típ của thiên nhiên hoang lạnh và thứ chưa biết ngoài bản đồ con người.",
-    "bai_viet": [],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Yeti, còn gọi là Người Tuyết, là sinh vật huyền bí gắn với dãy Himalaya. Trong các câu chuyện địa phương và văn hóa đại chúng, yeti thường là sinh vật to lớn phủ lông, sống trên núi cao nơi con người khó tồn tại. Nó đứng giữa truyền thuyết, cryptid và biểu tượng của vùng hoang dã chưa được chinh phục.\n\nKhác với nhiều quái vật thần thoại có câu chuyện rõ ràng, yeti thường xuất hiện như dấu vết: một bóng người trên sườn tuyết, dấu chân lớn, tiếng gầm xa. Sự mơ hồ đó chính là sức hút của mô-típ. Yeti đại diện cho thứ có thể tồn tại ngay ngoài tầm nhìn của bản đồ hiện đại."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Yeti thường được mô tả giống vượn người hoặc người khổng lồ, đi hai chân, phủ lông dày màu trắng hoặc nâu xám. Thân hình to giúp nó chịu lạnh và di chuyển trên địa hình tuyết. Các dấu hiệu nhận diện quen thuộc là dấu chân rất lớn, sức mạnh thể chất và khả năng biến mất nhanh trong bão tuyết.\n\nMôi trường sống của yeti là núi cao, hang băng, sườn đá và thung lũng tuyết ít người lui tới. Địa hình này vừa bảo vệ yeti khỏi sự quan sát, vừa giải thích vì sao bằng chứng về nó luôn gián tiếp. Trong truyện phiêu lưu, yeti thường là một phần của hệ sinh thái cực hạn, nơi con người đã mệt mỏi trước cả khi gặp sinh vật."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Tùy phiên bản, yeti có thể là thú hoang lãnh thổ, sinh vật nhút nhát tránh người, hoặc kẻ săn mồi nguy hiểm. Các câu chuyện kinh dị nhấn vào việc nó theo dõi đoàn leo núi, tấn công khi bão cắt đường rút lui. Các câu chuyện nhân văn hơn lại cho yeti trí khôn và sự cô độc, như một sinh vật chỉ muốn được để yên.\n\nTintin in Tibet là ví dụ nổi bật khi cho yeti vẻ đáng sợ nhưng cũng có cảm xúc và hành động bảo vệ. Ngược lại, The Abominable Snowman (1957) khai thác nỗi sợ sinh vật bí ẩn trên Himalaya. Sự dao động giữa quái thú và sinh vật misunderstood khiến yeti linh hoạt hơn nhiều mô-típ quái vật một màu."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của yeti đến từ thể lực, khả năng chịu lạnh và lợi thế địa hình. Trên núi tuyết, nó có thể di chuyển dễ dàng hơn con người, chịu bão tốt hơn và dùng tiếng gầm hoặc kích thước để đe dọa. Trong các phiên bản hung hãn, một cú đập của yeti đủ gây chết người trong môi trường vốn đã nguy hiểm.\n\nĐiểm yếu của yeti thường là sự cô lập và tính bí ẩn của chính nó. Nó không có quân đội, không có công nghệ và thường tránh giao tiếp với thế giới loài người. Khi câu chuyện đặt yeti trong bối cảnh săn tìm, kẻ săn mới là mối đe dọa lớn; còn khi đặt trong bối cảnh sinh tồn, nguy hiểm thật sự là núi tuyết. Yeti vì thế vừa là quái vật, vừa là phép thử xem con người sẽ đối xử thế nào với điều chưa hiểu."
+      }
+    ],
     "dac_diem": [
       "Sống ở núi tuyết, hang băng, vùng cô lập cực lạnh",
       "Thân hình to lớn, phủ lông, dấu chân khổng lồ",
@@ -3046,12 +3131,12 @@
         "chi_tiet": "Yeti vừa đáng sợ vừa có nét nhân tính, phá khuôn quái vật đơn giản."
       },
       {
-        "tac_pham": "Monsters, Inc. (Pixar)",
-        "chi_tiet": "Abominable Snowman là biến thể thân thiện của mô-típ người tuyết."
-      },
-      {
         "tac_pham": "The Abominable Snowman (Hammer, 1957)",
         "chi_tiet": "Phim khai thác nỗi sợ sinh vật bí ẩn trên dãy Himalaya."
+      },
+      {
+        "tac_pham": "Monsters, Inc. (Pixar)",
+        "chi_tiet": "Abominable Snowman là biến thể thân thiện của mô-típ người tuyết."
       }
     ],
     "bien_the": "Có thể là thú hoang hung dữ, sinh vật thông minh hiếm gặp, hoặc người bảo vệ núi. Hình ảnh thân thiện hài hước cũng phổ biến trong văn hóa hiện đại.",
@@ -3071,8 +3156,8 @@
     "nguon": [
       "Himalayan folklore (Yeti)",
       "Tintin in Tibet (Hergé)",
-      "Monsters, Inc. (Pixar)",
-      "The Abominable Snowman (1957)"
+      "The Abominable Snowman (Hammer, 1957)",
+      "Monsters, Inc. (Pixar)"
     ]
   }
 ]
