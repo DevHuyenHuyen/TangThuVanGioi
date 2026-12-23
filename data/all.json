@@ -2647,7 +2647,8 @@
       "goblin",
       "kappa",
       "tengu",
-      "ky-lan"
+      "ky-lan",
+      "ho-ly"
     ],
     "tags": [
       "fairy",
@@ -3087,7 +3088,8 @@
       "dau-truong-co",
       "cyclops",
       "yeti",
-      "kaiju"
+      "kaiju",
+      "oni"
     ],
     "tags": [
       "giant",
@@ -4996,7 +4998,8 @@
       "eldritch",
       "sinh-vat-bong-toi",
       "quai-vat-tam-linh",
-      "sinh-vat-guong"
+      "sinh-vat-guong",
+      "chiem-huu"
     ],
     "tags": [
       "bong_ma",
@@ -5169,7 +5172,9 @@
       "dieu-khien-bong-toi",
       "tu-linh-thuat",
       "bua-ho-menh",
-      "binh-chua-linh-hon"
+      "binh-chua-linh-hon",
+      "ho-ly",
+      "oni"
     ],
     "tags": [
       "quy",
@@ -5250,7 +5255,8 @@
       "ta-than",
       "loi-nguyen",
       "cua-hang-he-thong",
-      "cho-dia-nguc"
+      "cho-dia-nguc",
+      "oni"
     ],
     "tags": [
       "dai_quy",
@@ -5416,7 +5422,8 @@
       "goblin",
       "orc",
       "basilisk",
-      "hydra"
+      "hydra",
+      "oni"
     ],
     "tags": [
       "troll",
@@ -6618,7 +6625,8 @@
       "insectoid",
       "fungal",
       "slime",
-      "dich-benh-toan-cau"
+      "dich-benh-toan-cau",
+      "chiem-huu"
     ],
     "tags": [
       "ky_sinh",
@@ -7463,7 +7471,8 @@
       "dai-hong-thuy",
       "nhan-ngu",
       "yeu-tinh",
-      "linh-hon"
+      "linh-hon",
+      "oni"
     ],
     "tags": [
       "kappa",
@@ -7546,7 +7555,9 @@
       "yeu-tinh",
       "linh-hon",
       "quy",
-      "phep-cam"
+      "phep-cam",
+      "ho-ly",
+      "oni"
     ],
     "tags": [
       "tengu",
@@ -8046,7 +8057,9 @@
       "chen-thanh",
       "vuong-mien",
       "qua-cau-tien-tri",
-      "ban-do-than"
+      "ban-do-than",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
     ],
     "tags": [
       "dinh_menh",
@@ -8139,7 +8152,8 @@
       "tuyet-vong",
       "vinh-cuu",
       "ngay-phan-xet",
-      "than-sup-do"
+      "than-sup-do",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "cai_chet",
@@ -8229,7 +8243,9 @@
       "khe-nut-khong-gian",
       "dich-chuyen",
       "tao-cong",
-      "cong-dich-chuyen"
+      "cong-dich-chuyen",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
     ],
     "tags": [
       "thoi_gian",
@@ -8612,7 +8628,9 @@
       "nhan-quyen-nang",
       "guong-than",
       "an-phong-an",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "chiem-huu",
+      "ho-ly"
     ]
   },
   {
@@ -8861,7 +8879,8 @@
       "ngoai-cam",
       "ngung-dong-thoi-gian",
       "qua-cau-tien-tri",
-      "ban-do-than"
+      "ban-do-than",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "tien_tri",
@@ -8974,7 +8993,8 @@
       "binh-chua-linh-hon",
       "di-vat-co-dai",
       "an-phong-an",
-      "hop-pandora"
+      "hop-pandora",
+      "chiem-huu"
     ],
     "tags": [
       "loi_nguyen",
@@ -10177,7 +10197,9 @@
       "than-gia",
       "yeu-tinh",
       "nhan-ngu",
-      "sinh-vat-guong"
+      "sinh-vat-guong",
+      "the-gioi-song-song",
+      "ho-ly"
     ],
     "tags": [
       "ao_anh",
@@ -11323,7 +11345,8 @@
       "dich-chuyen",
       "tao-cong",
       "guong-than",
-      "cong-dich-chuyen"
+      "cong-dich-chuyen",
+      "the-gioi-song-song"
     ],
     "tags": [
       "cong_khong_gian",
@@ -12005,7 +12028,8 @@
       "isekai",
       "dich-chuyen",
       "tao-cong",
-      "cong-dich-chuyen"
+      "cong-dich-chuyen",
+      "the-gioi-song-song"
     ],
     "tags": [
       "khe_nut",
@@ -12601,7 +12625,8 @@
       "dao-bay",
       "hoi-quy",
       "cong-khong-gian",
-      "ban-tay-vang"
+      "ban-tay-vang",
+      "the-gioi-song-song"
     ],
     "tags": [
       "isekai",
@@ -12856,7 +12881,8 @@
       "thoi-gian",
       "ngung-dong-thoi-gian",
       "dinh-menh",
-      "trat-tu-than"
+      "trat-tu-than",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "hoi_quy",
@@ -13737,7 +13763,8 @@
       "linh-hon",
       "loi-nguyen",
       "phep-cam",
-      "sach-phep"
+      "sach-phep",
+      "chiem-huu"
     ],
     "tags": [
       "tu_linh",
@@ -15117,7 +15144,8 @@
       "niem-luc",
       "doc-suy-nghi",
       "doc-ky-uc",
-      "y-chi"
+      "y-chi",
+      "chiem-huu"
     ],
     "tags": [
       "mind_control",
@@ -15378,7 +15406,8 @@
       "tang-hinh",
       "sieu-suc-manh",
       "nhan-ban",
-      "xuyen-vat-chat"
+      "xuyen-vat-chat",
+      "ho-ly"
     ],
     "tags": [
       "bien_hinh",
@@ -15545,7 +15574,8 @@
       "tien-tri",
       "he-thong-cap-do",
       "ky-nang",
-      "hoi-quy"
+      "hoi-quy",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "thoi_gian",

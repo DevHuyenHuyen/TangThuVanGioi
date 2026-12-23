@@ -509,7 +509,8 @@
       "eldritch",
       "sinh-vat-bong-toi",
       "quai-vat-tam-linh",
-      "sinh-vat-guong"
+      "sinh-vat-guong",
+      "chiem-huu"
     ],
     "tags": [
       "bong_ma",
@@ -682,7 +683,9 @@
       "dieu-khien-bong-toi",
       "tu-linh-thuat",
       "bua-ho-menh",
-      "binh-chua-linh-hon"
+      "binh-chua-linh-hon",
+      "ho-ly",
+      "oni"
     ],
     "tags": [
       "quy",
@@ -763,7 +766,8 @@
       "ta-than",
       "loi-nguyen",
       "cua-hang-he-thong",
-      "cho-dia-nguc"
+      "cho-dia-nguc",
+      "oni"
     ],
     "tags": [
       "dai_quy",
@@ -929,7 +933,8 @@
       "goblin",
       "orc",
       "basilisk",
-      "hydra"
+      "hydra",
+      "oni"
     ],
     "tags": [
       "troll",
@@ -2131,7 +2136,8 @@
       "insectoid",
       "fungal",
       "slime",
-      "dich-benh-toan-cau"
+      "dich-benh-toan-cau",
+      "chiem-huu"
     ],
     "tags": [
       "ky_sinh",
@@ -2976,7 +2982,8 @@
       "dai-hong-thuy",
       "nhan-ngu",
       "yeu-tinh",
-      "linh-hon"
+      "linh-hon",
+      "oni"
     ],
     "tags": [
       "kappa",
@@ -3059,7 +3066,9 @@
       "yeu-tinh",
       "linh-hon",
       "quy",
-      "phep-cam"
+      "phep-cam",
+      "ho-ly",
+      "oni"
     ],
     "tags": [
       "tengu",

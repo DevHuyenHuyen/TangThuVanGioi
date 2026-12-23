@@ -149,7 +149,9 @@
       "chen-thanh",
       "vuong-mien",
       "qua-cau-tien-tri",
-      "ban-do-than"
+      "ban-do-than",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
     ],
     "tags": [
       "dinh_menh",
@@ -242,7 +244,8 @@
       "tuyet-vong",
       "vinh-cuu",
       "ngay-phan-xet",
-      "than-sup-do"
+      "than-sup-do",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "cai_chet",
@@ -332,7 +335,9 @@
       "khe-nut-khong-gian",
       "dich-chuyen",
       "tao-cong",
-      "cong-dich-chuyen"
+      "cong-dich-chuyen",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
     ],
     "tags": [
       "thoi_gian",
@@ -715,7 +720,9 @@
       "nhan-quyen-nang",
       "guong-than",
       "an-phong-an",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "chiem-huu",
+      "ho-ly"
     ]
   },
   {
@@ -964,7 +971,8 @@
       "ngoai-cam",
       "ngung-dong-thoi-gian",
       "qua-cau-tien-tri",
-      "ban-do-than"
+      "ban-do-than",
+      "vong-lap-thoi-gian"
     ],
     "tags": [
       "tien_tri",
@@ -1077,7 +1085,8 @@
       "binh-chua-linh-hon",
       "di-vat-co-dai",
       "an-phong-an",
-      "hop-pandora"
+      "hop-pandora",
+      "chiem-huu"
     ],
     "tags": [
       "loi_nguyen",
@@ -2280,7 +2289,9 @@
       "than-gia",
       "yeu-tinh",
       "nhan-ngu",
-      "sinh-vat-guong"
+      "sinh-vat-guong",
+      "the-gioi-song-song",
+      "ho-ly"
     ],
     "tags": [
       "ao_anh",

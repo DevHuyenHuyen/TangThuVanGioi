@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "ao-anh",
+    "ten": "Ảo Ảnh",
+    "ten_khac": [
+      "Illusion",
+      "Huyễn Cảnh",
+      "Ảo Giác"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 82,
+    "so_trong_nhom": 26,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Ảo ảnh như thực tại giả do phép thuật, công nghệ, tâm trí hoặc thực thể tạo ra để đánh lừa cảm giác/nhận thức. Không dùng cho mọi hình ảnh minh họa hay trí tưởng tượng thông thường.",
+    "mo_ta": "Thực tại giả do phép thuật hoặc tâm trí tạo ra. Đặt câu hỏi về ranh giới giữa cái thật và cái giả.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ảo ảnh là thứ khiến mắt thấy, tai nghe, tim tin — nhưng nền tảng của nó là giả. Trong hư cấu, ảo ảnh có thể đẹp như thiên đường giả, cũng có thể đáng sợ như cơn ác mộng được dựng lên có chủ đích. Sức mạnh của nó không nằm ở việc tạo ra một con quái vật, mà ở việc khiến nạn nhân tự phản ứng với thứ không có thật.\n\nMô-típ này đặc biệt hiệu quả vì nó đánh vào niềm tin vào giác quan. Khi nhân vật không còn tin điều mình thấy, mọi quyết định đều trở nên nguy hiểm. Bước lùi có thể là vực, bước tới có thể là tường, người thân có thể là kẻ địch đội mặt nạ."
+      },
+      {
+        "tieu_de": "Cách tạo và cách vận hành",
+        "noi_dung": "Ảo ảnh có thể đến từ huyễn thuật, thần khí, công nghệ mô phỏng, khí độc, giấc mơ, hoặc thực thể thao túng tâm trí. Có loại chỉ đánh lừa một giác quan, có loại dựng cả một môi trường hoàn chỉnh. Ảo ảnh càng nhất quán càng khó phá, vì não người có xu hướng lấp đầy kẽ hở để câu chuyện phía trước có lý.\n\nMột ảo ảnh giỏi thường không bịa ra thứ quá xa lạ, mà dùng ký ức và mong muốn của nạn nhân. Nó cho họ thấy thứ họ muốn tin. Vì vậy phá ảo ảnh đôi khi không phải nhìn kỹ hơn, mà là dám nghi ngờ điều mình đang khao khát."
+      },
+      {
+        "tieu_de": "Hậu quả & cách phá",
+        "noi_dung": "Dù là giả, ảo ảnh vẫn có thể gây hậu quả thật. Nạn nhân có thể tự nhảy xuống vực, tự tấn công đồng đội, hoặc kiệt sức vì đau đớn tưởng tượng. Một số thế giới còn cho phép ảo ảnh gây sát thương nếu nạn nhân tin nó đủ mạnh. Ranh giới \"giả mà thật\" này làm mô-típ rất nguy hiểm.\n\nCách phá ảo ảnh thường là tìm điểm bất hợp lý, dùng neo thực tại, chạm vào đau thật, hoặc nhận ra quy luật vận hành của nó. Trong truyện hay, manh mối để phá ảo ảnh thường gắn với tính cách nhân vật: người tỉnh táo nhìn chi tiết sai, người nặng tình nhận ra cảm xúc bị giả tạo."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Ảo ảnh đại diện cho sự dễ bị lừa của nhận thức và ham muốn. Nó hỏi: ta đang nhìn thế giới, hay đang nhìn phiên bản ta muốn thấy? Khi gắn với quyền lực, ảo ảnh trở thành công cụ thống trị — khiến người ta sống trong nhà tù mà tưởng là nhà.\n\nRanh giới cần rõ: ảo ảnh là lớp giả che hoặc thay thực tại; giấc mơ gắn trạng thái ngủ/ý thức; sự thật là điều còn đứng vững sau khi lớp giả bị gỡ. Một số tác phẩm làm ranh giới này mờ có chủ ý, nhưng vẫn cần quy tắc nội bộ để người đọc theo dõi được trò chơi."
+      }
+    ],
+    "dac_diem": [
+      "Đánh lừa giác quan, cảm xúc hoặc nhận thức",
+      "Có thể được tạo bởi phép thuật, công nghệ, tâm trí hay thực thể",
+      "Gây hậu quả thật thông qua hành động của nạn nhân",
+      "Thường khai thác ký ức, sợ hãi và ham muốn",
+      "Có thể bị phá bằng điểm mâu thuẫn, neo thực tại hoặc ý chí",
+      "Khác sự thật ở chỗ không có nền tảng thực tại như nó trình bày"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Ma trận là ảo ảnh cấp độ toàn xã hội, khiến con người sống trong thực tại mô phỏng."
+      },
+      {
+        "tac_pham": "Inception (Christopher Nolan)",
+        "chi_tiet": "Các tầng giấc mơ được dựng như thật, buộc nhân vật dùng totem để kiểm tra thực tại."
+      },
+      {
+        "tac_pham": "Doctor Strange (Marvel)",
+        "chi_tiet": "Huyễn thuật tạo ra không gian giả, nhân bản và đánh lừa cảm giác đối thủ."
+      },
+      {
+        "tac_pham": "Naruto (Masashi Kishimoto)",
+        "chi_tiet": "Genjutsu thao túng chakra để tạo ảo ảnh, cho thấy ảo thuật cũng có quy tắc và cách hóa giải."
+      }
+    ],
+    "bien_the": "Ảo ảnh giác quan; huyễn cảnh quy mô lớn; ảo ảnh tâm linh; mô phỏng công nghệ. Có bản chỉ lừa nhìn, có bản giam nạn nhân hoàn toàn.",
+    "lien_quan": [
+      "su-that",
+      "giac-mo",
+      "ky-uc",
+      "dieu-khien-tam-tri",
+      "ao-tang-hinh",
+      "than-gia",
+      "yeu-tinh",
+      "nhan-ngu",
+      "sinh-vat-guong",
+      "the-gioi-song-song",
+      "ho-ly"
+    ],
+    "tags": [
+      "ao_anh",
+      "illusion",
+      "huyen_canh",
+      "khai_niem",
+      "nhan_thuc"
+    ],
+    "nguon": [
+      "Wikipedia (Illusion)",
+      "TV Tropes (Master of Illusion)",
+      "The Matrix",
+      "Inception"
+    ]
+  },
+  {
+    "id": "bien-hinh",
+    "ten": "Biến Hình",
+    "ten_khac": [
+      "Shapeshifting",
+      "Hóa Thân",
+      "Transformation"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 121,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "pham_vi": "Năng lực thay đổi hình dạng, cấu trúc cơ thể hoặc lớp vỏ nhận dạng của bản thân. Bao gồm hóa thú, giả dạng và biến đổi bộ phận; không đồng nhất với cải trang thủ công thông thường.",
+    "mo_ta": "Năng lực thay đổi hình dạng, kích thước hoặc bản chất cơ thể. Thường dùng để ngụy trang, chiến đấu hoặc trốn tránh.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Biến hình là năng lực thay đổi lớp vỏ của sự sống. Một nhân vật có thể thành người khác, thành thú, thành quái vật, hoặc chỉ biến một phần cơ thể thành vũ khí. Mô-típ này đánh vào nỗi bất an căn bản: mắt thấy chưa chắc là thật. Thứ đang đứng trước mặt có thể là đồng minh, kẻ thù, hay chính người đó ở một dạng khác.\n\nTrong thần thoại, biến hình gắn với thần linh và yêu quái. Trong fantasy và kinh dị, nó phục vụ ngụy trang, xâm nhập, săn mồi và sinh tồn. Sức mạnh của biến hình không chỉ là đổi hình, mà là đổi quyền tiếp cận. Khi có thể mang gương mặt khác, nhân vật có thể đi vào những nơi cơ thể cũ không bao giờ vào được."
+      },
+      {
+        "tieu_de": "Cơ chế & các dạng",
+        "noi_dung": "Biến hình có thể hoàn toàn hoặc một phần. Hoàn toàn là đổi toàn bộ cơ thể sang dạng khác. Một phần là biến tay thành vuốt, kéo dài chi, đổi giọng, đổi khuôn mặt. Có dạng bắt chước chính xác người khác, có dạng chỉ đổi sang một số hình mẫu cố định như sói, dơi, rồng. Mỗi dạng đặt ra yêu cầu khác nhau về trí nhớ, năng lượng và kiểm soát.\n\nCơ chế cũng thay đổi theo nguồn gốc. Ma thuật có thể dùng câu thần chú. Lời nguyền có thể cưỡng ép biến hình theo trăng hoặc cảm xúc. Sinh học hư cấu có thể dùng tế bào mềm dẻo, như slime hoặc sinh vật giả dạng. Dù cơ chế nào, biến hình đều phải trả lời câu hỏi: ký ức và ý thức có giữ nguyên không?"
+      },
+      {
+        "tieu_de": "Lợi ích & nguy cơ",
+        "noi_dung": "Lợi ích rõ nhất là ngụy trang và thích nghi. Biến hình giúp trốn truy nã, trà trộn, dò hỏi, hoặc chiến đấu bằng đặc tính của dạng mới. Một cơ thể chim cho khả năng bay, một cơ thể thú cho khứu giác và sức mạnh, một gương mặt quen thuộc cho quyền tiếp cận xã hội. Đây là năng lực của sự linh hoạt.\n\nNguy cơ nằm ở mất kiểm soát và mất bản sắc. Nếu biến hình quá lâu, nhân vật có thể quên hình dạng gốc. Nếu biến hình bị ép bởi lời nguyền, nó trở thành nỗi sợ. Nếu dùng để giả dạng, nó bào mòn niềm tin giữa các nhân vật. Biến hình vì thế thường đi cùng chủ đề danh tính: tôi là ai khi cơ thể tôi có thể là bất cứ ai?"
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến gồm thời gian duy trì, khối lượng cơ thể, mức độ đau đớn, và số hình dạng có thể nhớ. Một số tác phẩm yêu cầu phải từng nhìn thấy hoặc chạm vào mục tiêu mới giả dạng được. Một số khác giữ lại điểm yếu như mắt, bóng, mùi hoặc vết thương cũ, tạo cơ hội bị phát hiện.\n\nRanh giới với Ảo ảnh nằm ở vật chất. Biến hình thật làm cơ thể đổi thật; ảo ảnh chỉ đánh lừa giác quan. Ranh giới với tiến hóa cũng khác: tiến hóa là thay đổi dài hạn theo hướng thích nghi, còn biến hình thường là khả năng chuyển đổi có chủ đích hoặc bị kích hoạt. Khi trọng tâm là đổi hình dạng để hành động, đó là biến hình."
+      }
+    ],
+    "dac_diem": [
+      "Thay đổi hình dạng toàn phần hoặc một phần",
+      "Có thể dùng để giả dạng, chiến đấu, trốn tránh hoặc thích nghi",
+      "Đặt ra câu hỏi về danh tính và độ tin cậy của nhận dạng",
+      "Thường có giới hạn về thời gian, khối lượng hoặc mẫu hình dạng",
+      "Có thể tự nguyện hoặc bị cưỡng ép bởi lời nguyền/cảm xúc",
+      "Khác ảo ảnh ở chỗ cơ thể thật sự thay đổi"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Proteus và nhiều vị thần đổi hình để lẩn tránh, thử thách hoặc tiếp cận con người."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Animagus và thuốc Đa dịch cho phép biến hình hoặc giả dạng, với luật và rủi ro riêng."
+      },
+      {
+        "tac_pham": "Mystique (X-Men)",
+        "chi_tiet": "Khả năng giả dạng hoàn hảo biến ngoại hình thành công cụ do thám và xâm nhập."
+      },
+      {
+        "tac_pham": "The Thing (John Carpenter)",
+        "chi_tiet": "Sinh vật biến hình tạo nỗi sợ tột độ vì không ai biết ai còn là con người."
+      }
+    ],
+    "bien_the": "Có thể là hóa thú, giả dạng người khác, biến đổi bộ phận chiến đấu hoặc biến dạng vô định như slime. Một số bản do ma thuật, số khác do sinh học hoặc lời nguyền.",
+    "lien_quan": [
+      "nguoi-soi",
+      "ma-ca-rong",
+      "slime",
+      "loi-nguyen",
+      "thoi-mien",
+      "tang-hinh",
+      "sieu-suc-manh",
+      "nhan-ban",
+      "xuyen-vat-chat",
+      "ho-ly"
+    ],
+    "tags": [
+      "bien_hinh",
+      "shapeshift",
+      "hoa_than",
+      "gia_dang"
+    ],
+    "nguon": [
+      "Wikipedia (Shapeshifting)",
+      "TV Tropes (Shapeshifting)",
+      "X-Men",
+      "The Thing"
+    ]
+  },
+  {
+    "id": "bong-ma",
+    "ten": "Bóng Ma",
+    "ten_khac": [
+      "Ghost",
+      "Specter",
+      "Hồn Ma",
+      "U Hồn"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 34,
+    "so_trong_nhom": 6,
+    "the_loai": [
+      "kinh_di",
+      "sieu_nhien",
+      "fantasy"
+    ],
+    "pham_vi": "Hồ sơ này nói về bóng ma như dấu vết linh hồn/ý thức của người chết còn lưu lại và tác động lên thế giới sống. Không bao gồm xác sống có thân xác, cũng không bao gồm linh hồn chỉ xuất hiện như khái niệm trừu tượng không có hành vi ám ảnh.",
+    "mo_ta": "Bóng ma là tàn ảnh của người chết còn vương vấn, thường gắn với nơi chết, vật sở hữu hoặc nỗi oan chưa giải. Nó có thể chỉ là hiện tượng ám ảnh hoặc trở thành mối nguy chủ động.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Bóng ma là một trong những hình tượng kinh dị bền nhất vì nó đặt nỗi sợ ngay trong không gian quen thuộc. Không cần quái vật xa lạ từ nơi khác đến, bóng ma biến chính căn nhà, hành lang, ngôi mộ hay con đường cũ thành nơi có thứ gì đó chưa chịu rời đi. Thứ còn lại có thể là ký ức, oán hận, tình thương, hoặc một mảnh ý thức chưa buông bỏ.\n\nTrong nhiều truyền thống, bóng ma không chỉ để hù dọa. Nó là cách kể chuyện về cái chết chưa trọn vẹn: người chết oan, lời hứa chưa giữ, bí mật bị chôn giấu. Vì vậy bóng ma thường vừa là mối đe dọa vừa là dấu vết của một câu chuyện chưa được khép lại."
+      },
+      {
+        "tieu_de": "Hình thái & dấu hiệu",
+        "noi_dung": "Bóng ma thường được mô tả như bóng người mờ, thân thể trong suốt, tiếng bước chân không có người, hơi lạnh đột ngột, mùi quen thuộc hoặc đồ vật tự di chuyển. Có tác phẩm cho bóng ma giữ hình dạng như lúc sống, có tác phẩm chỉ cho thấy bóng đen, tiếng gọi hay ảo ảnh lặp lại. Mức độ hiện hình phụ thuộc vào quy luật thế giới và cường độ vương vấn.\n\nNơi bóng ma xuất hiện thường có ý nghĩa. Một căn phòng bị ám vì cái chết xảy ra ở đó; một món đồ giữ ma vì nó gắn với ký ức mạnh; một con người bị theo vì lời nguyền hoặc nợ chưa trả. Những chi tiết này giúp bóng ma không phải hiện tượng ngẫu nhiên mà là hậu quả của một mối liên kết cụ thể."
+      },
+      {
+        "tieu_de": "Tương tác & nguy hiểm",
+        "noi_dung": "Không phải bóng ma nào cũng tấn công trực tiếp. Có loại chỉ lặp lại hành động cũ như một ký ức bị kẹt, có loại cố cảnh báo người sống, có loại thao túng môi trường để gây sợ hãi. Nhưng cũng có bóng ma hấp thụ sinh lực, nhập thân, đẩy người vào ảo giác hoặc khiến nạn nhân tự gây tai nạn. Mức nguy hiểm vì thế nằm trong ý chí và quy tắc ràng buộc của nó.\n\nBóng ma thường khó đối phó bằng vũ lực thường. Đạn và dao có thể vô nghĩa nếu nó không có thân xác. Thay vào đó, nhân vật phải tìm nguồn gốc: tên thật, hài cốt, món đồ liên kết, mối oan, hoặc nghi lễ tiễn đưa. Cách giải quyết này biến truyện bóng ma thành truyện điều tra, nơi hiểu chuyện quá khứ là chìa khóa để chấm dứt hiện tại."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có bóng ma hiền lành chỉ muốn được nhớ hoặc được an táng đúng. Có bóng ma báo thù nhắm vào đúng người gây tội. Có bóng ma ô nhiễm nơi ở, trở thành tai họa lan sang cả người vô tội. Biến thể cực đoan trong kinh dị thường biến bóng ma thành thực thể ăn nỗi sợ, gần với ác linh hơn là tàn ảnh con người.\n\nÝ nghĩa cốt lõi của bóng ma là quá khứ không chịu biến mất. Nó nhắc rằng hành động bỏ dở, tội lỗi bị che giấu hoặc mất mát chưa được gọi tên sẽ còn đòi chỗ đứng. Vì vậy, xua đuổi bóng ma đôi khi không phải \"đánh thắng\", mà là sửa lại điều đã sai hoặc giúp linh hồn buông bỏ."
+      }
+    ],
+    "dac_diem": [
+      "Gắn với người chết, địa điểm, vật phẩm hoặc mối oan",
+      "Có thể vô hình, xuyên vật chất hoặc hiện hình mờ",
+      "Gây ám ảnh bằng tiếng động, ảo giác, cảm giác lạnh",
+      "Khó bị thương bởi vũ khí vật lý thông thường",
+      "Thường cần điều tra nguyên nhân để hóa giải",
+      "Có thể hiền, trung lập hoặc thù địch"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thuyết dân gian / chuyện ma",
+        "chi_tiet": "Oan hồn hiện về đòi công lý hoặc quấy nhiễu nơi mình chết, là mô-típ bóng ma phổ biến trong văn hóa Á Đông và phương Tây."
+      },
+      {
+        "tac_pham": "The Sixth Sense (1999)",
+        "chi_tiet": "Những bóng ma xuất hiện với mong muốn được lắng nghe, nhấn mạnh khía cạnh chưa hoàn tất của người chết."
+      },
+      {
+        "tac_pham": "Ju-On: The Grudge (2002)",
+        "chi_tiet": "Lời nguyền và bóng ma bám theo địa điểm, khiến nơi xảy ra bi kịch trở thành nguồn ám ảnh lan rộng."
+      },
+      {
+        "tac_pham": "Phasmophobia (Kinetic Games)",
+        "chi_tiet": "Trò chơi biến việc nhận diện dấu hiệu bóng ma thành quy trình điều tra dựa trên bằng chứng."
+      }
+    ],
+    "bien_the": "Oan hồn báo thù, bóng ma ký ức lặp lại, poltergeist gây nhiễu vật thể, hồn ma bảo vệ nơi chôn cất. Một số thế giới phân biệt ghost, wraith, specter theo mức độ thù địch và vật chất hóa.",
+    "lien_quan": [
+      "linh-hon",
+      "nguoi-chet-troi-day",
+      "loi-nguyen",
+      "bong-toi",
+      "xac-uop",
+      "bu-nhin",
+      "eldritch",
+      "sinh-vat-bong-toi",
+      "quai-vat-tam-linh",
+      "sinh-vat-guong",
+      "chiem-huu"
+    ],
+    "tags": [
+      "bong_ma",
+      "ghost",
+      "hon_ma",
+      "am_anh",
+      "kinh_di"
+    ],
+    "nguon": [
+      "Wikipedia (Ghost)",
+      "TV Tropes (Our Ghosts Are Different)",
+      "Ju-On: The Grudge",
+      "The Sixth Sense"
+    ]
+  },
+  {
+    "id": "cai-chet",
+    "ten": "Cái Chết",
+    "ten_khac": [
+      "Death",
+      "Tử Thần",
+      "Grim Reaper"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 59,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "than_thoai"
+    ],
+    "pham_vi": "Chỉ khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Không đồng nhất với một cái chết cụ thể trong truyện hay với sự hồi sinh/xác sống.",
+    "mo_ta": "Khái niệm kết thúc sự sống, thường được nhân cách hóa thành Tử Thần hoặc người dẫn linh hồn. Trong fantasy, cái chết có thể bị đánh bại, trì hoãn hoặc đánh tráo.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cái chết là khái niệm duy nhất mà mọi nhân vật đều biết nhưng không ai trải nghiệm trọn vẹn để kể lại. Vì vậy truyện thường phải nhân cách hóa nó: Tử Thần với lưỡi hái, thần Thanatos, shinigami, hoặc một người dẫn đường lặng lẽ. Nhân cách hóa giúp cái chết có thể đối thoại, thương lượng, bị lừa hoặc bị đánh bại.\n\nTrong fantasy, cái chết hiếm khi chỉ là dấu chấm hết. Nó là ranh giới có thể bị trì hoãn bằng thuốc trường sinh, bị đánh tráo bằng tế lễ, hoặc bị phá vỡ bằng lời nguyền. Một thế giới có phép thuật hồi sinh sẽ phải trả lời: nếu chết rồi sống lại, điều gì đã thực sự thay đổi?"
+      },
+      {
+        "tieu_de": "Nhân cách hóa & biểu tượng",
+        "noi_dung": "Hình ảnh Tử Thần phương Tây với áo choàng đen và lưỡi hái nhấn mạnh vai trò gặt hái và dẫn linh hồn. Thanatos trong thần thoại Hy Lạp là hiện thân trung lập của cái chết. Shinigami trong văn hóa Nhật vừa dẫn linh hồn vừa mang sắc thái riêng của tôn giáo và truyện tranh hiện đại. Dù khác vỏ bọc, các biến thể đều gán cho cái chết một ý chí hoặc một nghi thức.\n\nBiểu tượng đi kèm rất quan trọng: lưỡi hái, đồng hồ cát, hoa sen, cánh bướm, cửa ngõ, con thuyền qua sông. Mỗi biểu tượng gợi một cách nhìn về cái chết: thu hoạch, thời gian hết, biến đổi, hoặc hành trình. Khi tác phẩm chọn biểu tượng nào, nó đang chọn tông của câu chuyện."
+      },
+      {
+        "tieu_de": "Quy luật & ngoại lệ",
+        "noi_dung": "Quy luật mặc định là cái chết không thể tránh. Nhân vật có thể trì hoãn, lừa dối hoặc tạm rời ranh giới, nhưng cuối cùng vẫn phải trả giá. Những ngoại lệ — hồi sinh, bất tử, đánh tráo số phận — chỉ có sức nặng khi quy luật nền được giữ rõ. Nếu cái chết quá dễ bị bẻ, mất mát trong truyện sẽ mất trọng lượng.\n\nCái chết cũng thường đi kèm nghi thức: rửa thân, đốt, chôn, đọc kinh, hoặc dẫn đường. Việc thực hiện sai nghi thức có thể tạo ra bóng ma, xác sống hoặc lời nguyền. Nhờ vậy, nhân cách hóa cái chết không chỉ là tạo một nhân vật, mà là tạo cả một hệ luật về thế giới bên kia."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Cái chết tạo ranh giới cho mọi lựa chọn. Nó khiến hy sinh có nghĩa, khiến mất mát đau, và khiến việc kéo dài sự sống trở thành cám dỗ đạo đức. Nhân vật có thể sợ nó, tôn trọng nó, thương lượng với nó, hoặc cố vượt qua nó. Mỗi thái độ phản ánh cách tác phẩm nhìn về cuộc sống.\n\nRanh giới với các mô-típ liên quan cần rõ: linh hồn là phần tiếp tục sau chết, luân hồi là vòng tái sinh, xác sống là xác chết hồi sinh mà không có nghi thức trọn vẹn. Cái chết là cổng, không phải căn phòng bên trong. Giữ nó là ranh giới giúp truyện không lẫn giữa \\\"đi qua cổng\\\" và \\\"bị kẹt lại ở cổng\\\"."
+      }
+    ],
+    "dac_diem": [
+      "Là ranh giới cuối của sự sống, thường được nhân cách hóa",
+      "Có thể dẫn linh hồn hoặc giữ vai trò trung lập tất yếu",
+      "Gắn với nghi thức và biểu tượng gặt hái, dẫn đường",
+      "Trong fantasy có thể bị trì hoãn, lừa hoặc đánh tráo",
+      "Tạo trọng lượng cho hy sinh và mất mát",
+      "Khác với linh hồn, luân hồi hay xác sống ở chỗ là cổng chứ không phải trạng thái"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Thanatos là hiện thân của cái chết, thường được mô tả trung lập và dẫn linh hồn sang âm phủ."
+      },
+      {
+        "tac_pham": "Văn hóa phương Tây",
+        "chi_tiet": "Grim Reaper với lưỡi hái là hình ảnh tử thần phổ biến trong truyện và điện ảnh."
+      },
+      {
+        "tac_pham": "Văn hóa Nhật / shinigami",
+        "chi_tiet": "Shinigami vừa là thần chết dẫn linh hồn vừa xuất hiện phổ biến trong manga và anime hiện đại."
+      },
+      {
+        "tac_pham": "Death (Discworld, Terry Pratchett)",
+        "chi_tiet": "Tử Thần được nhân cách hóa thành nhân vật có tính cách, cho thấy cái chết có thể vừa đáng sợ vừa hài hước."
+      }
+    ],
+    "bien_the": "Tử thần trung lập dẫn đường; thần chết có ý chí; cái chết bị đánh bại hoặc thương lượng; cái chết như cổng sang thế giới khác. Có bản nhấn mạnh nghi thức, có bản nhấn mạnh tự do lựa chọn.",
+    "lien_quan": [
+      "linh-hon",
+      "luan-hoi",
+      "nghiep",
+      "su-that",
+      "me-thien-nhien",
+      "mua-mang",
+      "bong-toi",
+      "chua-lanh",
+      "cho-dia-nguc",
+      "celestial",
+      "tuyet-vong",
+      "vinh-cuu",
+      "ngay-phan-xet",
+      "than-sup-do",
+      "vong-lap-thoi-gian"
+    ],
+    "tags": [
+      "cai_chet",
+      "tu_than",
+      "nhan_cach_hoa",
+      "khai_niem",
+      "linh_hon"
+    ],
+    "nguon": [
+      "Wikipedia (Death)",
+      "TV Tropes (Death Personified)",
+      "Greek mythology (Thanatos)",
+      "Discworld"
+    ]
+  },
+  {
+    "id": "cong-khong-gian",
+    "ten": "Cổng Không Gian",
+    "ten_khac": [
+      "Portal",
+      "Cổng Dịch Chuyển",
+      "Rift"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 93,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "mat_the"
+    ],
+    "pham_vi": "Hiện tượng khe hở nối hai không gian, hai địa điểm hoặc hai thế giới cho phép đi qua. Khác với dịch chuyển tức thời cá nhân ở chỗ cổng tạo điểm nối có thể quan sát hoặc xâm nhập.",
+    "mo_ta": "Khe hở nối hai không gian hoặc hai thế giới, cho phép sinh vật và năng lượng đi qua.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Cổng không gian là một vết rách có thể đi qua. Nó nối hai nơi vốn không chạm nhau: hai thành phố, hai hành tinh, hai chiều không gian hoặc hai thế giới khác luật. Khi cổng mở ra, khoảng cách địa lý mất ý nghĩa, nhưng rủi ro lại tăng lên. Thứ đi qua cổng không chỉ là người, mà còn có quái vật, khí hậu, bệnh tật, công nghệ hoặc phép thuật.\n\nMô-típ này xuất hiện ở fantasy, khoa học viễn tưởng và mạt thế vì nó tạo ra va chạm ngay lập tức. Không cần hành trình dài, hai thế giới đã đối đầu ở ngay mép cổng. Cổng không gian vì thế thường là nguồn gốc của cuộc xâm lược, chuyến phiêu lưu hoặc thảm họa dây chuyền."
+      },
+      {
+        "tieu_de": "Cơ chế & hình thái",
+        "noi_dung": "Hình thái cổng có thể là vòng tròn phát sáng, vết nứt đen, tấm gương, cánh cửa đá hoặc xoáy năng lượng dưới biển. Cơ chế phía sau có thể là phép thuật, công nghệ, tai nạn thí nghiệm hay hiện tượng tự nhiên. Có cổng ổn định như cây cầu cố định, có cổng chỉ mở vài giây, có cổng di chuyển và nuốt bất cứ gì đi qua.\n\nĐiều quan trọng của một cổng là quy tắc qua lại. Ai đi được, mang theo gì được, đi một chiều hay hai chiều, và mở từ đâu. Truyện thường dùng những quy tắc này để tạo căng thẳng. Một cổng nhỏ chỉ cho drone qua có thể vô hại, nhưng cổng lớn cho cả đội quân hoặc quái vật khổng lồ đi qua sẽ đổi toàn bộ cán cân quyền lực."
+      },
+      {
+        "tieu_de": "Hệ quả & xung đột",
+        "noi_dung": "Cổng không gian tạo ra ba loại hệ quả quen thuộc. Thứ nhất là xâm lược: sinh vật từ bên kia tràn sang. Thứ hai là trao đổi: thương mại, tri thức, di cư hoặc liên minh giữa hai thế giới. Thứ ba là ô nhiễm: năng lượng lạ, sinh thái lạ hay luật vật lý lạ làm biến dạng khu vực quanh cổng. Dù là lợi hay hại, khu vực có cổng luôn trở thành điểm chiến lược.\n\nXung đột thường xoay quanh quyền kiểm soát. Nhà nước muốn phong tỏa, tập đoàn muốn khai thác, quân đội muốn dùng làm vũ khí, còn người dân chỉ muốn sống sót. Khi cổng xuất hiện giữa thành phố, nó cũng đặt câu hỏi về biên giới và chủ quyền. Một lối đi không xin phép có thể nguy hiểm hơn một đội quân có thể nhìn thấy."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Cổng không gian khác dịch chuyển tức thời vì nó là địa điểm hoặc hiện tượng có thể tiếp cận, canh giữ và xâm nhập. Dịch chuyển tức thời là năng lực hoặc kỹ thuật đưa một mục tiêu đi ngay; cổng là lối đi đứng yên hoặc trôi nổi mà nhiều bên có thể tranh giành. Nó cũng khác hầm ngục chỉ xuất hiện như không gian thử thách, dù đôi khi hầm ngục có thể mở ra qua cổng.\n\nBiến thể gồm cổng một chiều, cổng hai chiều, cổng ổn định và cổng tự sụp. Có truyện dùng cổng để nối hành tinh, có truyện nối địa ngục hoặc dị giới. Dù bối cảnh nào, mô-típ vẫn giữ một câu hỏi trung tâm: khi có một lối đi sang thế giới khác, ai sẽ bước qua trước và ai phải trả giá sau."
+      }
+    ],
+    "dac_diem": [
+      "Tạo điểm nối quan sát được giữa hai không gian hoặc hai thế giới",
+      "Cho phép người, sinh vật, năng lượng hoặc vật thể đi qua",
+      "Có thể ổn định, tạm thời, một chiều hoặc hai chiều",
+      "Thường trở thành tâm điểm xâm lược, giao thương hoặc phong tỏa",
+      "Mang nguy cơ ô nhiễm sinh thái và xung đột chủ quyền",
+      "Khác dịch chuyển tức thời ở chỗ là lối đi có thể tranh giành"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Cổng mở sang Upside Down cho phép sinh vật và ảnh hưởng của chiều không gian khác xâm nhập thị trấn."
+      },
+      {
+        "tac_pham": "Pacific Rim (Guillermo del Toro)",
+        "chi_tiet": "Breach dưới đáy Thái Bình Dương là cổng cho Kaiju xâm lược Trái Đất."
+      },
+      {
+        "tac_pham": "Portal (Valve)",
+        "chi_tiet": "Cơ chế tạo hai cổng liên kết không gian biến portal thành công cụ giải đố và di chuyển."
+      },
+      {
+        "tac_pham": "Stargate",
+        "chi_tiet": "Cổng cổ đại nối các hành tinh, biến du hành liên sao thành mạng lưới địa điểm có thể kiểm soát."
+      }
+    ],
+    "bien_the": "Có thể do phép thuật, công nghệ, tai nạn hoặc thiên tai không gian tạo ra. Dị bản ổn định dùng như hạ tầng; dị bản rift mất kiểm soát dùng như nguồn thảm họa và xâm lược.",
+    "lien_quan": [
+      "isekai",
+      "dai-hong-thuy",
+      "ham-nguc-xuat-hien",
+      "di-vat-nguyen-rua",
+      "nguoi-chet-troi-day",
+      "bi-canh",
+      "dao-bay",
+      "dao-hoang",
+      "thanh-pho-chim",
+      "khe-nut-khong-gian",
+      "trieu-hoi",
+      "dich-chuyen",
+      "tao-cong",
+      "guong-than",
+      "cong-dich-chuyen",
+      "the-gioi-song-song"
+    ],
+    "tags": [
+      "cong_khong_gian",
+      "portal",
+      "dich_chuyen",
+      "di_gioi"
+    ],
+    "nguon": [
+      "TV Tropes (Our Portals Are Different)",
+      "Stranger Things",
+      "Pacific Rim",
+      "Portal (Valve)"
+    ]
+  },
+  {
+    "id": "dai-quy",
+    "ten": "Đại Quỷ",
+    "ten_khac": [
+      "Archdemon",
+      "Chúa Quỷ",
+      "Devil Lord",
+      "Ma Vương Quỷ"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 37,
+    "so_trong_nhom": 9,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "pham_vi": "Hồ sơ này nói về quỷ cấp cao có vị thế thống lĩnh, danh hiệu hoặc quyền cai trị trong địa ngục/quân đoàn. Không dùng cho mọi quỷ mạnh; trọng tâm là cấp bậc và quyền lực chỉ huy.",
+    "mo_ta": "Đại quỷ là quỷ cấp cao đứng đầu quân đoàn, tầng địa ngục hoặc một thế lực tha hóa lớn. Chúng thường có tên riêng, quyền lực biểu tượng và khả năng điều phối cả những quỷ cấp thấp hơn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Nếu quỷ thường là mối nguy trực tiếp, đại quỷ là cấu trúc đứng sau mối nguy đó. Đại quỷ không chỉ mạnh hơn, mà còn có địa vị: chúng cai trị, lập giao ước, chỉ huy quân đoàn và định hình luật chơi của địa ngục hoặc chiều không gian đen tối. Trong nhiều tác phẩm, đại quỷ là mục tiêu cuối của một chiến dịch trục quỷ.\n\nSự khác biệt quan trọng giữa quỷ và đại quỷ nằm ở quy mô ảnh hưởng. Một con quỷ có thể phá hủy một gia đình hay một thị trấn; một đại quỷ có thể làm cả vương quốc sụp đổ bằng chiến tranh, dịch bệnh, giáo phái hoặc chuỗi giao kèo. Đại quỷ vì thế thường mang tính chính trị và thần học hơn quỷ thông thường."
+      },
+      {
+        "tieu_de": "Quyền lực & quân đoàn",
+        "noi_dung": "Đại quỷ thường sở hữu quyền năng cá nhân lớn như điều khiển lửa địa ngục, thao túng linh hồn, xuyên qua các cõi, hoặc biến lời nói thành khế ước ràng buộc. Nhưng thứ làm chúng nguy hiểm là quyền lực tổ chức: chúng có tước hiệu, thuộc hạ, lãnh địa và cơ chế ban thưởng. Quỷ cấp thấp có thể được thăng cấp, triệu hồi hoặc hiến tế để phục vụ mục tiêu của đại quỷ.\n\nNhiều thế giới giả tưởng xây dựng địa ngục như một triều đình hoặc quân đội. Trong cấu trúc đó, mỗi đại quỷ có lĩnh vực riêng như chiến tranh, dối trá, phẫn nộ hay tuyệt vọng. Sự phân công này giúp mô-típ đại quỷ dễ dùng trong trò chơi và tiểu thuyết dài tập, vì mỗi đại quỷ có thể tạo ra một kiểu mối đe dọa khác nhau."
+      },
+      {
+        "tieu_de": "Giao kèo, phong ấn & thất bại",
+        "noi_dung": "Đại quỷ hiếm khi tự do đi lại ở thế giới người ngay từ đầu. Chúng thường bị phong ấn, bị giới hạn bởi cánh cổng, hoặc chỉ có thể tác động thông qua giao kèo và triệu hồi. Điều này tạo ra cơ chế leo thang: nhân vật có thể thắng những thuộc hạ trước, rồi dần nhận ra mọi dấu vết đều dẫn tới một tên lớn hơn.\n\nViệc đánh bại đại quỷ thường không chỉ là đánh một trận. Nhân vật phải phá nghi lễ, tìm tên thật, đóng cổng, cắt đứt nguồn hiến tế hoặc vô hiệu khế ước. Nếu chỉ tiêu diệt hình thể tạm thời, đại quỷ có thể trở lại. Cách xây dựng này giữ được cảm giác quyền lực vượt cấp mà không phá hỏng luật của thế giới."
+      }
+    ],
+    "dac_diem": [
+      "Có cấp bậc, tên riêng hoặc lãnh địa rõ ràng",
+      "Thống lĩnh quỷ cấp thấp, giáo phái hoặc quân đoàn",
+      "Ảnh hưởng vượt khỏi một cuộc tấn công đơn lẻ",
+      "Thường gắn với giao kèo linh hồn và nghi lễ triệu hồi",
+      "Khó bị tiêu diệt hoàn toàn, thường chỉ bị phong ấn hoặc trục xuất",
+      "Đại diện cho một lĩnh vực tha hóa hoặc tội lỗi cụ thể"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Các tên như Lucifer hay Beelzebub được xem là thủ lĩnh hoặc đại quỷ, có vị thế vượt trên các quỷ nhỏ."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Archdevil và Demon Lord cai trị các tầng địa ngục hoặc vực sâu, có giáo phái, thuộc hạ và mục tiêu riêng."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Prime Evil là các chúa quỷ đại diện cho tội lỗi lớn, đứng sau các cuộc xâm lược và tha hóa thế giới Sanctuary."
+      },
+      {
+        "tac_pham": "Shin Megami Tensei",
+        "chi_tiet": "Các Demon Lord xuất hiện như thế lực cấp cao với địa vị rõ trong trật tự quỷ, không chỉ là quái vật ngẫu nhiên."
+      }
+    ],
+    "bien_the": "Có tác phẩm dùng \"devil\" cho quỷ có trật tự và \"demon\" cho quỷ hỗn mang; đại quỷ có thể thuộc một trong hai phe. Một số truyện gọi đại quỷ là ma vương, nhưng cần phân biệt với ma vương nhân loại hoặc chúa tể bóng tối không thuộc hệ quỷ.",
+    "lien_quan": [
+      "quy",
+      "ta-than",
+      "loi-nguyen",
+      "cua-hang-he-thong",
+      "cho-dia-nguc",
+      "oni"
+    ],
+    "tags": [
+      "dai_quy",
+      "archdemon",
+      "dia_nguc",
+      "quan_doan",
+      "giao_keo"
+    ],
+    "nguon": [
+      "Wikipedia (Demon)",
+      "Wikipedia (Archdemon)",
+      "Dungeons & Dragons",
+      "Diablo"
+    ]
+  },
+  {
+    "id": "dieu-khien-tam-tri",
+    "ten": "Điều Khiển Tâm Trí",
+    "ten_khac": [
+      "Mind Control",
+      "Thôi Miên Chi Phối",
+      "Brainwashing"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 118,
+    "so_trong_nhom": 5,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "khoa_huyen"
+    ],
+    "pham_vi": "Năng lực hoặc kỹ thuật ép buộc suy nghĩ, cảm xúc, ký ức hoặc hành vi của người khác. Trọng tâm là đánh cắp quyền tự quyết; không gồm thuyết phục thông thường hay ảnh hưởng xã hội bình thường.",
+    "mo_ta": "Năng lực thao túng suy nghĩ, cảm xúc hoặc hành vi của người khác, thường bị xem là đáng sợ và phi đạo đức.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Điều khiển tâm trí là năng lực can thiệp trực tiếp vào phần riêng tư nhất của một người: ý chí. Nạn nhân có thể bị ép nói ra bí mật, quay lại chống đồng đội, quên một ký ức hoặc tin rằng một mệnh lệnh là mong muốn của chính họ. Sự đáng sợ không nằm ở sát thương thể chất, mà ở việc người bị điều khiển vẫn còn nguyên cơ thể nhưng không còn làm chủ nó.\n\nMô-típ này xuất hiện nhiều trong fantasy, kinh dị và khoa học viễn tưởng vì nó tạo xung đột đạo đức ngay lập tức. Một cú đấm có thể đỡ, nhưng một mệnh lệnh cấy vào đầu thì khó nhận ra. Khi nhân vật không biết suy nghĩ nào là của mình, cả câu chuyện chuyển sang vùng bất an sâu hơn."
+      },
+      {
+        "tieu_de": "Cơ chế thao túng",
+        "noi_dung": "Có nhiều cách điều khiển tâm trí. Thôi miên dùng giọng nói, ánh mắt hoặc nhịp điệu để đưa nạn nhân vào trạng thái dễ nghe lệnh. Ký sinh tâm trí dùng sinh vật hoặc công nghệ bám vào não. Ma thuật có thể cấy bùa chú, ký ức giả hoặc liên kết chủ tớ. Dù hình thức nào, cơ chế thường gồm ba bước: tiếp cận, cài lệnh và duy trì.\n\nMức độ kiểm soát cũng khác nhau. Có loại chỉ gây gợi ý nhẹ, khiến nạn nhân nghiêng về một lựa chọn. Có loại chiếm hoàn toàn hành vi như điều khiển rối. Có loại tinh vi hơn: để nạn nhân vẫn nghĩ mình tự do, chỉ chạm vào vài quyết định then chốt. Kiểu cuối thường đáng sợ nhất vì khó bị phát hiện."
+      },
+      {
+        "tieu_de": "Dấu hiệu & cách chống lại",
+        "noi_dung": "Dấu hiệu của điều khiển tâm trí có thể là ánh mắt trống, phản ứng chậm, nói lặp câu chữ, mất khoảng ký ức hoặc hành vi trái tính cách rõ rệt. Tuy nhiên truyện hay thường làm dấu hiệu mờ đi để tạo nghi ngờ. Người bạn đứng cạnh có thể đã bị cài lệnh từ lúc nào.\n\nCách chống lại phụ thuộc vào luật thế giới. Ý chí mạnh, đau đớn bất ngờ, bùa bảo hộ, thiết bị chặn sóng hoặc phá vỡ liên kết với kẻ điều khiển đều có thể dùng được. Quan trọng là chống điều khiển phải có giá: nếu phá quá dễ, mối đe dọa biến mất; nếu không thể phá, nhân vật mất quyền lựa chọn. Cân bằng này quyết định sức căng của mô-típ."
+      },
+      {
+        "tieu_de": "Ranh giới & hệ quả",
+        "noi_dung": "Điều khiển tâm trí khác ngoại cảm ở điểm tác động. Ngoại cảm có thể đọc hoặc cảm nhận; điều khiển tâm trí can thiệp và ra lệnh. Nó cũng khác thuyết phục hay thao túng cảm xúc thông thường, vì nạn nhân bị tước quyền phản kháng thực sự. Khi sự đồng ý không còn tự do, đó là điều khiển.\n\nHệ quả sau khi thoát điều khiển thường rất nặng. Nạn nhân phải sống với ký ức về việc mình đã làm dưới lệnh người khác. Đồng đội có thể tha thứ nhưng khó quên. Vì vậy mô-típ này không chỉ phục vụ phản diện, mà còn mở ra câu chuyện về tội lỗi, niềm tin và ranh giới của bản ngã."
+      }
+    ],
+    "dac_diem": [
+      "Đánh cắp quyền tự quyết bằng mệnh lệnh, thôi miên hoặc cấy ký ức",
+      "Có thể kiểm soát hoàn toàn hoặc chỉ gợi ý hành vi",
+      "Khó phát hiện khi dấu hiệu bị che bằng ký ức giả",
+      "Thường bị khắc chế bởi ý chí, bảo hộ tinh thần hoặc cắt liên kết",
+      "Tạo xung đột đạo đức mạnh vì nạn nhân có thể làm hại người thân",
+      "Khác ngoại cảm và thuyết phục thường ở mức độ tước đoạt ý chí"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Jessica Jones (Marvel)",
+        "chi_tiet": "Kilgrave ra lệnh bằng lời nói khiến người khác buộc phải làm theo, làm nổi bật sự kinh hoàng của mất tự do ý chí."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời nguyền Imperius điều khiển hành động nạn nhân và được xem là một trong các phép thuật đen bị cấm."
+      },
+      {
+        "tac_pham": "Inception (Christopher Nolan)",
+        "chi_tiet": "Ý tưởng được cấy vào giấc mơ để nạn nhân tin đó là quyết định của chính mình, dạng tinh vi của thao túng tâm trí."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Thủ thuật Jedi mind trick cho thấy phiên bản nhẹ hơn của gợi ý tâm trí, hiệu quả tùy vào ý chí mục tiêu."
+      }
+    ],
+    "bien_the": "Có thể là thôi miên, bùa chú, ký sinh, sóng não, công nghệ hoặc pheromone. Mức độ từ gợi ý nhẹ đến chiếm hữu hoàn toàn.",
+    "lien_quan": [
+      "ngoai-cam",
+      "thoi-mien",
+      "ky-uc",
+      "loi-nguyen",
+      "linh-hon",
+      "android",
+      "ky-sinh-trung",
+      "y-thuc",
+      "tu-do-y-chi",
+      "ao-anh",
+      "niem-luc",
+      "doc-suy-nghi",
+      "doc-ky-uc",
+      "y-chi",
+      "chiem-huu"
+    ],
+    "tags": [
+      "mind_control",
+      "tam_tri",
+      "thoi_mien",
+      "thao_tung"
+    ],
+    "nguon": [
+      "TV Tropes (Mind Control)",
+      "Harry Potter",
+      "Jessica Jones",
+      "Inception"
+    ]
+  },
+  {
+    "id": "dinh-menh",
+    "ten": "Định Mệnh",
+    "ten_khac": [
+      "Destiny",
+      "Sứ Mệnh",
+      "Thiên Mệnh"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 58,
+    "so_trong_nhom": 2,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Chỉ mô-típ định mệnh/sứ mệnh cá nhân được báo trước hoặc an bài, thường gắn với lời tiên tri và lựa chọn của nhân vật. Không đồng nhất với số phận chung của thế giới hay khái niệm duyên nghiệp nói chung.",
+    "mo_ta": "Khác với vận mệnh chung, định mệnh là sứ mệnh hoặc con đường đã an bài cho một cá nhân. Thường gắn với lời tiên tri và xung đột giữa tuân theo hay chống lại nó.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Định mệnh là cách truyện đặt một câu hỏi rất cũ: cuộc đời này đã được viết sẵn hay nhân vật tự viết? Khác với lời tiên tri nói về thế giới nói chung, định mệnh thường khoanh vùng vào một người. Người đó được gọi là người được chọn, kẻ sẽ cứu thế giới, hoặc kẻ sẽ gây ra tai họa.\n\nSức căng của mô-típ nằm ở chỗ vừa hứa hẹn ý nghĩa vừa tước đi tự do. Nếu mọi thứ đã an bài, nỗ lực của nhân vật là thật hay chỉ là diễn lại? Nếu có thể chống lại, lời tiên tri còn đáng tin không? Những câu hỏi này khiến định mệnh là công cụ mạnh cho cả fantasy sử thi lẫn bi kịch cá nhân."
+      },
+      {
+        "tieu_de": "Nguồn gốc & hình thức báo trước",
+        "noi_dung": "Định mệnh thường đến qua lời tiên tri, lời giải thích của thần linh, dấu hiệu huyền thoại, vật phẩm kế thừa hoặc lời kể từ quá khứ. Truyền thông càng trang trọng, tính ràng buộc càng lớn. Một lời sấm từ đền thờ khó phủ nhận hơn cảm giác mơ hồ của một bà già làng.\n\nTuy nhiên, lời báo trước luôn có khoảng trống diễn giải. Tên gọi có thể chỉ đúng một người trong nhiều ứng viên. Một chi tiết nhỏ trong lời tiên tri có thể đảo ngược ý nghĩa. Chính sự mơ hồ này tạo không gian cho nhân vật hiểu sai, cho kẻ khác thao túng, hoặc cho câu chuyện bẻ hướng ở chương cuối."
+      },
+      {
+        "tieu_de": "Chấp nhận hay phản kháng",
+        "noi_dung": "Nhân vật có thể chấp nhận định mệnh như trách nhiệm, cố trốn chạy, hoặc cố định nghĩa lại nó theo ý mình. Mỗi lựa chọn tạo một kiểu truyện khác nhau. Chấp nhận tạo biểu tượng anh hùng; trốn chạy tạo bi kịch và truy đuổi; định nghĩa lại tạo thông điệp rằng định mệnh chỉ là khung, còn nội dung do con người điền vào.\n\nMột dạng đặc biệt là tiên tri tự ứng nghiệm: nhân vật nghe lời tiên tri rồi hành động theo cách khiến nó thành sự thật. Ở dạng này, định mệnh không phải lực lượng siêu nhiên, mà là hệ quả của niềm tin. Đây là cách tinh tế để viết về sức mạnh của kỳ vọng và nỗi sợ."
+      },
+      {
+        "tieu_de": "Biến thể & ý nghĩa",
+        "noi_dung": "Có định mệnh anh hùng cứu thế giới, định mệnh bi kịch dẫn tới tội lỗi, định mệnh bị làm giả để thao túng, và định mệnh được chứng minh là chỉ một cách diễn giải sau cùng. Ranh giới với tiền triว่า cần giữ: tiền tri là năng lực biết trước, định mệnh là con đường được an bài cho một cá nhân.\n\nÝ nghĩa cốt lõi của định mệnh là câu hỏi về tự do và trách nhiệm. Dù nhân vật tuân theo hay chống lại, điều quan trọng là họ phải lựa chọn có ý thức. Một định mệnh hay không phải là cái kết đã khóa sẵn, mà là áp lực buộc nhân vật phải trả lời: mình là ai khi biết trước điều sẽ xảy ra?"
+      }
+    ],
+    "dac_diem": [
+      "Gắn với một cá nhân cụ thể而不是 tập thể",
+      "Thường được báo trước bằng tiên tri hoặc dấu hiệu",
+      "Tạo xung đột giữa tuân theo, trốn chạy và định nghĩa lại",
+      "Có thể tự ứng nghiệm qua chính hành động của nhân vật",
+      "Dễ bị thao túng vì lời báo trước luôn có khoảng mơ hồ",
+      "Đặt câu hỏi về tự do ý chí và trách nhiệm cá nhân"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời tiên tri về người được chọn để đánh bại Voldemort đặt định mệnh lên vai Harry."
+      },
+      {
+        "tac_pham": "The Matrix (Wachowskis)",
+        "chi_tiet": "Neo được xem là Đấng Cứu Thế, nhưng câu chuyện liên tục đặt nghi vấn về tính đúng của lời đó."
+      },
+      {
+        "tac_pham": "Star Wars",
+        "chi_tiet": "Lời tiên tri về việc cân bằng lực lượng dẫn Luke và sau này là Rey vào vai trò định mệnh."
+      },
+      {
+        "tac_pham": "Macbeth (Shakespeare)",
+        "chi_tiet": "Lời tiên tri của các phù thủy thúc đẩy Macbeth tự biến lời nói thành bi kịch, ví dụ điển hình của tiên tri tự ứng nghiệm."
+      }
+    ],
+    "bien_the": "Định mệnh anh hùng; định mệnh bi kịch; định mệnh bị làm giả; định mệnh tự ứng nghiệm. Có bản chứng minh định mệnh là thật, có bản chỉ là diễn giải của con người.",
+    "lien_quan": [
+      "tien-tri",
+      "tien-kien",
+      "tu-do-y-chi",
+      "dinh-menh-than",
+      "me-cung",
+      "hoi-quy",
+      "giao-uoc",
+      "tri-tue",
+      "ban-than",
+      "celestial",
+      "thoi-gian",
+      "nghiep",
+      "luan-hoi",
+      "khe-uoc",
+      "thien-dao",
+      "tien-tri-ung-nghiem",
+      "chen-thanh",
+      "vuong-mien",
+      "qua-cau-tien-tri",
+      "ban-do-than",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
+    ],
+    "tags": [
+      "dinh_menh",
+      "tien_tri",
+      "nguoi_duoc_chon",
+      "khai_niem",
+      "tu_do_y_chi"
+    ],
+    "nguon": [
+      "Wikipedia (Destiny)",
+      "TV Tropes (Chosen One)",
+      "Harry Potter",
+      "Macbeth"
+    ]
+  },
+  {
+    "id": "giant",
+    "ten": "Người Khổng Lồ",
+    "ten_khac": [
+      "Giant",
+      "Cự Nhân",
+      "Jötunn"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 154,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Bao gồm cự nhân như chủng tộc hoặc nhóm xã hội trong thần thoại và fantasy. Không bao gồm người bị phóng to tạm thời bởi phép thuật, công nghệ hay đột biến cá biệt không tạo thành mô-típ chủng loài.",
+    "mo_ta": "Người khổng lồ là chủng tộc có kích thước vượt xa con người, gắn với sức mạnh vật lý và cảnh quan hùng vĩ. Họ có thể là cư dân núi, chiến binh cổ xưa, hoặc lực lượng tự nhiên được nhân cách hóa.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Người khổng lồ là mô-típ vừa đơn giản vừa mạnh về hình ảnh: chỉ cần kích thước cũng đủ tạo cảm giác nguy hiểm và huyền thoại. Trong dân gian và thần thoại, cự nhân thường sống ở nơi con người khó tiếp cận như đỉnh núi, hang sâu, đảo xa hoặc vùng băng. Sự xuất hiện của họ thường đánh dấu ranh giới giữa thế giới thường và thế giới khổng lồ, cổ xưa hơn.\n\nTuy nhiên, không phải mọi người khổng lồ đều là quái vật ngốc nghếch. Fantasy hiện đại và thần thoại Bắc Âu cho thấy cự nhân có thể có xã hội, luật lệ, tôn giáo, nghề rèn và lịch sử chính trị. Vì vậy mô-típ này có thể đi từ truyện cổ tích đơn giản đến sử thi về các chủng tộc nguyên sơ."
+      },
+      {
+        "tieu_de": "Sinh học & hình thái",
+        "noi_dung": "Đặc điểm nổi bật nhất của người khổng lồ là kích thước và sức mạnh. Tỷ lệ cơ thể có thể chỉ lớn hơn người vài lần, hoặc lớn đến mức một bước chân cũng thay đổi địa hình. Vũ khí, quần áo, kiến trúc và thức ăn của họ đều phải theo tỷ lệ tương ứng, tạo nên cảm giác thế giới tách biệt khỏi con người.\n\nKích thước lớn mang cả lợi thế lẫn giới hạn. Người khổng lồ có thể ném đá, bẻ cây, phá cổng thành và chịu lực rất tốt. Nhưng họ cũng dễ trở thành mục tiêu, khó ẩn mình, tiêu tốn nhiều tài nguyên và gặp bất lợi trong không gian hẹp. Các tác phẩm hay dùng những giới hạn này để tránh biến cự nhân thành mối đe dọa không thể xử lý."
+      },
+      {
+        "tieu_de": "Văn hóa & xã hội",
+        "noi_dung": "Trong các truyện cổ tích, người khổng lồ thường sống cô lập, canh giữ kho báu hoặc lãnh địa. Trong fantasy thế giới hóa, họ có thể có vương quốc riêng với phân tầng xã hội. Ví dụ quen thuộc là hệ thống giant nhiều loại, mỗi loại gắn với một môi trường như đồi, băng, lửa, mây hay bão. Điều này biến người khổng lồ thành một hệ sinh thái văn hóa, không chỉ là một sinh vật lớn.\n\nVăn hóa cự nhân thường đề cao sức mạnh, truyền thống gia tộc, các cuộc thi vật và trí nhớ lâu dài. Một số tác phẩm cho họ nghề rèn khổng lồ, khả năng xây công trình đá hoặc liên hệ với nguyên tố tự nhiên. Nhờ vậy, người khổng lồ có thể đóng vai người bảo vệ lãnh thổ, đồng minh cổ xưa, hoặc đối thủ có danh dự."
+      },
+      {
+        "tieu_de": "Quan hệ với các loài khác",
+        "noi_dung": "Người khổng lồ thường đứng ở mép xung đột với con người và thần linh. Với con người, họ có thể là mối nguy của mùa màng, đàn gia súc và thành trì; cũng có thể là chủng tộc bị săn đuổi khỏi đất sống. Với thần linh, nhất là trong thần thoại Bắc Âu, cự nhân không chỉ là kẻ thù mà còn là lực lượng nguyên sơ cần thiết để thế giới vận hành.\n\nTrong truyện hiện đại, người khổng lồ cũng có thể là nạn nhân của định kiến. Cơ thể quá lớn khiến họ bị xem là quái vật trước khi được hiểu như một cộng đồng. Khi được viết theo hướng này, mô-típ cự nhân mở ra câu hỏi về lãnh thổ, quyền tồn tại và cách xã hội phản ứng với những sinh thể vượt khỏi chuẩn mực của mình."
+      }
+    ],
+    "dac_diem": [
+      "Kích thước và sức mạnh vượt xa con người",
+      "Sống ở núi, băng, hang động hoặc vùng biên thế giới",
+      "Vũ khí, công trình và sinh hoạt theo tỷ lệ khổng lồ",
+      "Có thể đơn độc hoặc có xã hội phân tầng",
+      "Thường gắn với thiên nhiên nguyên sơ và truyền thuyết cổ",
+      "Vừa có thể là mối nguy, đồng minh hoặc lực lượng trung lập"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Bắc Âu",
+        "chi_tiet": "Jötnar là các cự nhân gắn với băng, lửa và hỗn mang, vừa đối đầu với thần Aesir vừa có quan hệ huyết thống và liên minh với họ."
+      },
+      {
+        "tac_pham": "Jack and the Beanstalk (truyện dân gian Anh)",
+        "chi_tiet": "Người khổng lồ trên mây là chủ nhân của lâu đài và kho báu, tạo hình ảnh cự nhân nguy hiểm trong truyện cổ tích."
+      },
+      {
+        "tac_pham": "Attack on Titan (Hajime Isayama)",
+        "chi_tiet": "Titan đặt ra nỗi sợ quy mô cơ thể và đồng thời mở rộng câu hỏi về nguồn gốc, chiến tranh và bản chất của chủng tộc khổng lồ."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Giants có hệ thống phân loại hill, frost, fire, stone, cloud và storm, mỗi loại có văn hóa và địa bàn riêng."
+      }
+    ],
+    "bien_the": "Cự nhân cổ tích thường đơn giản và hung bạo. Cự nhân thần thoại có thể là thần hoặc lực lượng tự nhiên. Cự nhân fantasy có thể có vương quốc, tôn giáo và phân loại theo nguyên tố. Một số tác phẩm hiện đại biến người khổng lồ thành chủng tộc bị cô lập hoặc bị quân sự hóa.",
+    "lien_quan": [
+      "dwarf",
+      "orc",
+      "troll",
+      "basilisk",
+      "dau-truong-co",
+      "cyclops",
+      "yeti",
+      "kaiju",
+      "oni"
+    ],
+    "tags": [
+      "giant",
+      "cu_nhan",
+      "than_thoai",
+      "fantasy",
+      "chung_toc"
+    ],
+    "nguon": [
+      "Wikipedia (Giant)",
+      "Wikipedia (Jötunn)",
+      "D&D Beyond (Giants)",
+      "Poetic Edda"
+    ]
+  },
+  {
+    "id": "hoi-quy",
+    "ten": "Hồi Quy (Regression)",
+    "ten_khac": [
+      "Regression",
+      "Quay Về Quá Khứ",
+      "Hồi Quy Thời Gian"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 224,
+    "so_trong_nhom": 27,
+    "the_loai": [
+      "huyen_huyen",
+      "fantasy",
+      "mat_the"
+    ],
+    "pham_vi": "Hiện tượng nhân vật quay về một thời điểm trong quá khứ của chính cuộc đời mình, thường giữ ký ức/kinh nghiệm từ tương lai. Khác isekai (chuyển sang thế giới khác) và khác vòng lặp thời gian lặp lại một đoạn ngắn.",
+    "mo_ta": "Hiện tượng một nhân vật thức tỉnh ở quá khứ của chính mình sau khi chết, thất bại hoặc chạm mốc định mệnh. Hồi quy biến ký ức tương lai thành lợi thế và gánh nặng để sửa sai.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Hồi quy là hiện tượng một nhân vật quay về thời điểm trong quá khứ của chính cuộc đời mình, thường ngay sau cái chết, thất bại thảm khốc hoặc một mốc định mệnh. Điểm mấu chốt là nhân vật mang theo ký ức, kinh nghiệm hoặc thông tin từ tương lai đã sống qua. Nhờ đó, lần sống thứ hai không bắt đầu từ con số không.\n\nMô-típ này phổ biến trong web novel, manhwa và tiểu thuyết fantasy vì nó tạo ra một câu hỏi rất rõ: nếu biết trước mọi sai lầm, bạn sẽ sửa được bao nhiêu? Hồi quy hấp dẫn không chỉ vì nhân vật mạnh hơn, mà vì họ phải mang theo ký ức về một tương lai mà người khác chưa từng thấy."
+      },
+      {
+        "tieu_de": "Cơ chế & điều kiện",
+        "noi_dung": "Cơ chế hồi quy thường có một điểm kích hoạt: chết trận, bị phản bội, chạm vào vật phẩm, ký giao ước với thần linh, hoặc hệ thống can thiệp. Nhân vật tỉnh dậy ở thân thể trẻ hơn của mình, tại một thời điểm đủ xa để thay đổi các sự kiện then chốt. Mức độ \"mang theo\" có thể khác nhau: chỉ có ký ức, có cả kỹ năng, hoặc có cả hiểu biết về các bí mật tương lai.\n\nNhiều tác phẩm đặt giới hạn để tránh cho nhân vật quá thuận lợi. Có truyện chỉ cho hồi quy một lần, có truyện cho nhiều lần nhưng mỗi lần đều có cái giá. Cũng có trường hợp thế giới \"phản ứng\" lại thay đổi, khiến thông tin tương lai dần sai lệch. Giới hạn này giúp hồi quy vẫn còn căng thẳng."
+      },
+      {
+        "tieu_de": "Động lực & kịch tính",
+        "noi_dung": "Động lực phổ biến nhất của hồi quy là sửa sai: cứu người thân, ngăn tận thế, trả thù kẻ phản bội, hoặc tránh một kết cục đã thấy. A Returner's Magic Should Be Special dùng hồi quy như cơ hội chuẩn bị lại cho thảm họa; Erased đưa nhân vật về tuổi thơ để ngăn chuỗi bi kịch. Trong các câu chuyện như vậy, ký ức tương lai là cả lợi thế lẫn gánh nặng tâm lý.\n\nKịch tính của hồi quy nằm ở nghịch lý thay đổi. Khi nhân vật cứu một người, họ có thể vô tình đẩy người khác vào nguy hiểm. Khi họ tránh một sai lầm cũ, kẻ địch cũng hành xử khác đi. Vì vậy hồi quy không phải nút tua lại hoàn hảo; nó là cuộc đàm phán liên tục giữa cái biết trước và hệ quả mới."
+      },
+      {
+        "tieu_de": "Biến thể & ranh giới",
+        "noi_dung": "Biến thể của hồi quy gồm hồi quy sau chết, hồi quy theo vòng cố định, hồi quy do vật phẩm, hoặc hồi quy tập thể hiếm gặp. Một số tác phẩm gần ranh giới với time loop, nhưng hồi quy thường nhắm tới một quãng đời dài và mục tiêu sửa vận mệnh, còn time loop lặp một đoạn thời gian ngắn cho đến khi phá vòng.\n\nRanh giới với isekai cũng cần rõ: hồi quy quay về chính thế giới và chính đời mình, còn isekai chuyển sang thế giới khác. Trường hợp như Re:Zero thường được thảo luận sát ranh giới vì có yếu tố quay lại điểm lưu, nhưng trọng tâm cảm giác vẫn là \"thử lại cho đúng\". Khi dùng thẻ hồi quy, nên hỏi: nhân vật có đang quay về đời mình để sửa tương lai đã biết không."
+      }
+    ],
+    "dac_diem": [
+      "Quay về quá khứ của chính nhân vật, không đổi sang người khác mặc định",
+      "Thường giữ ký ức, kỹ năng hoặc thông tin tương lai",
+      "Động lực chính là sửa sai, trả thù, cứu người hoặc tránh tận thế",
+      "Tạo nghịch lý lựa chọn khi thay đổi quá khứ gây hệ quả mới",
+      "Thường gắn với điểm chết/chuyển mốc làm điểm quay lại",
+      "Khác isekai ở chỗ vẫn là thế giới/đời mình; khác time loop ở quy mô"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "A Returner's Magic Should Be Special (Usonan)",
+        "chi_tiet": "Nhân vật quay về quá khứ để chuẩn bị lại cho thảm họa từng xảy ra."
+      },
+      {
+        "tac_pham": "Erased (Kei Sanbe)",
+        "chi_tiet": "Nhân vật bị đưa về quá khứ để ngăn bi kịch, tận dụng ký ức tương lai."
+      },
+      {
+        "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+        "chi_tiet": "Cơ chế quay lại điểm lưu tạo cảm giác sửa sai qua nhiều lần (cận biên với loop, thường được thảo luận cùng mô-típ quay về)."
+      },
+      {
+        "tac_pham": "Doctor Strange (Marvel, 2016)",
+        "chi_tiet": "Vòng lặp thời gian với Stone tạo cấu trúc \"thử lại\", gần ranh giới time loop nhưng hữu ích để so với hồi quy."
+      }
+    ],
+    "bien_the": "Có thể là hồi quy sau chết, hồi quy khi chạm vật phẩm, hồi quy do thần linh ban cho, hoặc hồi quy nhiều lần. Một số tác phẩm giới hạn số lần quay lại.",
+    "lien_quan": [
+      "isekai",
+      "thoi-gian",
+      "ngung-dong-thoi-gian",
+      "dinh-menh",
+      "trat-tu-than",
+      "vong-lap-thoi-gian"
+    ],
+    "tags": [
+      "hoi_quy",
+      "regression",
+      "thoi_gian",
+      "tro_ve"
+    ],
+    "nguon": [
+      "TV Tropes (Peggy Sue)",
+      "TV Tropes (Groundhog Peggy Sue)",
+      "A Returner's Magic Should Be Special (Usonan)",
+      "Erased (Kei Sanbe)"
+    ]
+  },
+  {
+    "id": "isekai",
+    "ten": "Dị Giới Chuyển Sinh",
+    "ten_khac": [
+      "Isekai",
+      "Chuyển Sinh Dị Giới",
+      "Dị Thế Giới",
+      "Xuyên Không Dị Giới"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 190,
+    "so_trong_nhom": 24,
+    "the_loai": [
+      "fantasy",
+      "huyen_huyen",
+      "litrpg"
+    ],
+    "pham_vi": "Chỉ hiện tượng/mô-típ chuyển sang thế giới khác có vai trò khởi đầu hoặc trục chính của cốt truyện. Không bao gồm du lịch giữa các quốc gia trong cùng thế giới, và không đồng nhất với mọi dạng xuyên thời gian.",
+    "mo_ta": "Dị giới chuyển sinh là mô-típ nhân vật rời thế giới cũ để sống ở một thế giới khác, thường bằng triệu hồi, cổng không gian, chết rồi tái sinh hoặc mắc kẹt. Nó tạo ra cú sốc luật lệ mới và cơ hội viết lại thân phận.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Dị giới chuyển sinh đưa một nhân vật quen với thế giới này sang một thế giới vận hành bằng quy tắc khác. Phép thuật có thật, quái vật là mối nguy thường ngày, hoặc xã hội phân cấp bằng cấp độ và nghề nghiệp. Cú chuyển này cho phép câu chuyện vừa khám phá thế giới mới vừa nhìn lại thế giới cũ qua ký ức của nhân vật.\n\nSức hút của isekai nằm ở \"bắt đầu lại\". Nhân vật có thể bỏ thân phận cũ, mang theo tri thức hiện đại, hoặc nhận cơ hội sống lần hai. Nhưng thế giới mới không chỉ là phần thưởng. Nó có luật, nguy hiểm và giá trị khác, buộc nhân vật phải thích nghi thay vì chỉ hưởng lợi thế."
+      },
+      {
+        "tieu_de": "Cơ chế chuyển thế giới",
+        "noi_dung": "Có nhiều kiểu isekai. Triệu hồi anh hùng đưa nhân vật sang thế giới khác theo nghi lễ. Chuyển sinh xảy ra sau cái chết, thường với ký ức kiếp trước. Xuyên cổng/cửa ảo đưa nhân vật qua ranh giới không gian. Cũng có trường hợp bị mắc kẹt trong game hoặc thế giới sách. Mỗi cơ chế đặt câu hỏi khác nhau: có thể quay về không, thân thể cũ còn không, và ai chịu trách nhiệm cho cú chuyển này?\n\nLợi thế ban đầu cũng đa dạng. Nhân vật có thể có hệ thống, kiến thức khoa học, kỹ năng game, hay chỉ có kinh nghiệm sống. Có tác phẩm cho lợi thế áp đảo, có tác phẩm cho nhân vật yếu hơn người bản địa. Mức lợi thế quyết định isekai là fantasy wish-fulfillment, sinh tồn, hay chính trị thế giới mới."
+      },
+      {
+        "tieu_de": "Xung đột & thích nghi",
+        "noi_dung": "Xung đột trung tâm là va chạm giữa hai bộ quy tắc. Nhân vật quen quyền con người, công nghệ, tiền tệ hiện đại hoặc đạo đức hiện đại phải đối mặt với nô lệ, quái vật, quý tộc, giáo hội và phép thuật. Sự hiểu biết từ thế giới cũ có thể là lợi thế, nhưng cũng có thể gây ngạo mạn hoặc hiểu sai hoàn cảnh.\n\nThích nghi không chỉ là học phép. Nhân vật phải kiếm chỗ đứng xã hội, học ngôn ngữ, hiểu luật lực lượng và xây quan hệ mới. Một isekai hay thường khiến thế giới mới có giá thật: nhân vật có thể mất người mới quen, mắc sai lầm chính trị, hoặc nhận ra mình không còn là trung tâm như tưởng."
+      },
+      {
+        "tieu_de": "Biến thể & chủ đề",
+        "noi_dung": "Isekai có biến thể chuyển sinh thành người, thành quái vật, thành nhân vật phản diện, hoặc bị triệu hồi cùng cả lớp. Có bản thiên xây dựng vương quốc, bản thiên phiêu lưu tổ đội, bản thiên sinh tồn tối tăm. Dù biến thể nào, mô-típ vẫn hỏi cùng một câu: khi mọi thứ quen thuộc bị bỏ lại, con người giữ lại phần nào của chính mình?\n\nChủ đề phổ biến là cơ hội thứ hai, lạc lõng, tự do và trách nhiệm. Thế giới mới có thể đẹp hơn, nhưng cũng có thể tàn nhẫn hơn. Isekai hiệu quả khi không dùng thế giới mới chỉ làm phông cho nhân vật thắng dễ, mà để nhân vật phải trả lời sống ra sao khi được viết lại cuộc đời."
+      }
+    ],
+    "dac_diem": [
+      "Nhân vật rời thế giới gốc sang thế giới khác",
+      "Thường giữ ký ức, tri thức hoặc thân phận tinh thần cũ",
+      "Có thể đi kèm hệ thống, cheat, triệu hồi hoặc tái sinh",
+      "Xung đột đến từ khác biệt luật lệ và giá trị giữa hai thế giới",
+      "Mở ra chủ đề cơ hội thứ hai và thích nghi",
+      "Có nhiều biến thể từ phiêu lưu nhẹ đến sinh tồn đen tối"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Mushoku Tensei (Rifujin na Magonote)",
+        "chi_tiet": "Nhân vật tái sinh ở thế giới phép thuật và dùng ký ức kiếp trước để sống lại một cuộc đời khác."
+      },
+      {
+        "tac_pham": "Re:Zero (Tappei Nagatsuki)",
+        "chi_tiet": "Subaru bị đưa tới dị giới nhưng lợi thế đi kèm cái giá tâm lý nặng, làm nổi bật mặt tối của isekai."
+      },
+      {
+        "tac_pham": "Spirited Away (Hayao Miyazaki)",
+        "chi_tiet": "Chihiro lạc vào thế giới linh hồn và phải thích nghi với luật lệ lạ để cứu cha mẹ và trở về."
+      },
+      {
+        "tac_pham": "Digimon Adventure",
+        "chi_tiet": "Nhóm trẻ bị cuốn vào Digital World, đại diện cho isekai nhóm bị đưa sang thế giới khác mà không chuẩn bị trước."
+      }
+    ],
+    "bien_the": "Triệu hồi anh hùng; tái sinh sau chết; xuyên vào game/sách; bị mắc kẹt ở thế giới khác; chuyển sinh thành quái vật hoặc phản diện. Lợi thế có thể rất lớn hoặc gần như không có.",
+    "lien_quan": [
+      "ham-nguc-xuat-hien",
+      "khe-nut-khong-gian",
+      "luan-hoi",
+      "thuc-tinh-toan-cau",
+      "dao-bay",
+      "hoi-quy",
+      "cong-khong-gian",
+      "ban-tay-vang",
+      "the-gioi-song-song"
+    ],
+    "tags": [
+      "isekai",
+      "chuyen_sinh",
+      "di_gioi",
+      "xuyen_khong",
+      "fantasy"
+    ],
+    "nguon": [
+      "Wikipedia (Isekai)",
+      "TV Tropes (Isekai)",
+      "Mushoku Tensei",
+      "Re:Zero"
+    ]
+  },
+  {
+    "id": "kappa",
+    "ten": "Kappa",
+    "ten_khac": [
+      "Hà Đồng",
+      "Thủy Đồng",
+      "Kappa Nhật Bản"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 220,
+    "so_trong_nhom": 35,
+    "the_loai": [
+      "than_thoai",
+      "kinh_di",
+      "fantasy"
+    ],
+    "pham_vi": "Yêu quái nước trong dân gian Nhật Bản, sống ở sông/hồ và nổi tiếng với đĩa nước trên đầu cùng các quy tắc ứng xử kỳ lạ. Là mô-típ yokai cụ thể, không gộp chung mọi thủy quái.",
+    "mo_ta": "Yêu quái sông hồ Nhật Bản có hình dạng giống bò sát/ếch lai người, vừa nghịch ngợm vừa nguy hiểm. Kappa là mô-típ dân gian vừa dọa trẻ vừa mang tính quy ước kỳ dị.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Kappa là một trong những yokai nổi tiếng nhất của dân gian Nhật Bản, gắn với sông, ao, hồ và các tai nạn nước. Nó thường được kể như sinh vật nhỏ bằng trẻ em, có vẻ nghịch ngợm nhưng có thể kéo người xuống nước. Vì vậy kappa vừa là nhân vật chuyện kể, vừa là lời cảnh báo an toàn gần nước.\n\nĐiểm làm kappa đặc biệt là mô-típ của nó rất \"có quy tắc\". Nó không chỉ đáng sợ, mà còn bị ràng bởi những quy ước kỳ lạ như đĩa nước trên đầu hay phép lịch sự. Điều này khiến kappa vừa nguy hiểm vừa buồn cười, rất dễ đi vào truyện dân gian và văn hóa đại chúng."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Kappa thường được mô tả có thân hình giống rùa hoặc lưỡng cư, da xanh/vàng, mỏ như mỏ vịt, tay chân có màng và lưng có mai. Đặc điểm quan trọng nhất là một chỏm lõm trên đỉnh đầu chứa nước; khi còn nước, kappa có sức mạnh và sự sống; khi nước đổ ra, nó suy yếu.\n\nMôi trường sống của kappa là vùng nước ngọt: bờ sông, ao làng, kênh tưới, hồ. Trong đời sống nông thôn, nơi có kappa thường là nơi trẻ em bị cấm bơi một mình. Sinh thái truyện kể của kappa vì thế gắn chặt với địa lý địa phương, khác với những quái vật thần thoại sống ở thế giới xa xôi."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Kappa được kể là tinh nghịch, thích trêu người, đấu vật, ăn dưa chuột, nhưng cũng có thể gây hại bằng cách kéo người hoặc vật nuôi xuống nước. Tính nguy hiểm của nó tăng lên ở những nơi nước sâu, tối và ít người qua lại. Có dị bản còn nói kappa tìm kiếm một \"bảo vật\" trong cơ thể người, phản ánh nỗi sợ dân gian mơ hồ quanh tai nạn đuối nước.\n\nĐiều thú vị là kappa có thể bị xử lý bằng nghi thức xã hội. Một câu chuyện phổ biến kể rằng nếu cúi chào kappa, nó sẽ cúi đáp lễ và làm đổ nước trên đầu, tự mất sức mạnh. Kiểu tương tác này biến cuộc gặp quái vật thành bài học về phép tắc, sự bình tĩnh và hiểu luật của đối phương."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của kappa nằm ở môi trường nước. Dưới nước, nó bơi nhanh, kéo vật nặng và tận dụng sự hoảng loạn của nạn nhân. Ngoài ra, một số dị bản cho kappa sức mạnh cơ bắp bất ngờ, đủ thắng người lớn trong trò vật nếu bị thách đúng cách.\n\nĐiểm yếu kinh điển là đĩa nước trên đầu: làm đổ nước là làm kappa yếu đi. Nó cũng bị ràng bởi tính kỷ luật kỳ quặc, như phải đáp lễ hoặc giữ lời hứa. Trong Natsume's Book of Friends, kappa xuất hiện như yokai có cá tính riêng, cho thấy mô-típ này có thể đi từ quái vật gây hại tới sinh vật dân gian đáng thương hoặc hài hước, nhưng vẫn giữ các dấu hiệu nhận diện cốt lõi."
+      }
+    ],
+    "dac_diem": [
+      "Sống ở sông, ao, hồ; gắn với tai nạn nước",
+      "Có đĩa nước trên đầu chứa sức mạnh/sinh lực",
+      "Vừa tinh nghịch vừa có thể gây hại con người",
+      "Bị hóa giải bằng quy tắc ứng xử (cúi chào làm đổ nước...)",
+      "Có thể kéo người xuống nước hoặc thách đấu vật",
+      "Khác thủy quái chung chung ở bộ nhận diện dân gian rõ ràng"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian Nhật Bản",
+        "chi_tiet": "Kappa là yokai nước cảnh báo nguy hiểm sông hồ, vừa gây hại vừa có thể bị lừa bởi phép lịch sự."
+      },
+      {
+        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
+        "chi_tiet": "Kappa xuất hiện như yokai có cá tính riêng trong thế giới yêu quái Nhật Bản."
+      },
+      {
+        "tac_pham": "Sarazanmai (Kunihiko Ikuhara)",
+        "chi_tiet": "Kappa được dùng lại như biểu tượng dân gian Nhật trong câu chuyện hiện đại."
+      },
+      {
+        "tac_pham": "Summer Days with Coo (Keiichi Hara, 2007)",
+        "chi_tiet": "Bộ phim đặt kappa vào đời sống hiện đại, giữ các đặc điểm dân gian như liên hệ với nước."
+      }
+    ],
+    "bien_the": "Có thể là kappa ác độc gây chết đuối, kappa nghịch ngợm, hoặc kappa thân thiện khi được tôn trọng. Hình ảnh đĩa nước trên đầu là đặc trưng nhận dạng.",
+    "lien_quan": [
+      "bien",
+      "dai-hong-thuy",
+      "nhan-ngu",
+      "yeu-tinh",
+      "linh-hon",
+      "oni"
+    ],
+    "tags": [
+      "kappa",
+      "yokai",
+      "nuoc",
+      "nhat_ban"
+    ],
+    "nguon": [
+      "Japanese folklore (kappa)",
+      "Natsume's Book of Friends (Yuki Midorikawa)",
+      "Sarazanmai (Kunihiko Ikuhara)",
+      "Summer Days with Coo (Keiichi Hara, 2007)"
+    ]
+  },
+  {
+    "id": "khe-nut-khong-gian",
+    "ten": "Khe Nứt Không Gian",
+    "ten_khac": [
+      "Rift",
+      "Dimensional Tear",
+      "Vết Rách Không Gian"
+    ],
+    "loai": "hien_tuong",
+    "so_toan_cuc": 101,
+    "so_trong_nhom": 17,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "kinh_di"
+    ],
+    "pham_vi": "Vết rách trong kết cấu không gian làm lộ ra hoặc nối sang chiều khác, khoảng không khác hay vùng hư vô. Trọng tâm là sự rách vỡ và mất ổn định; khác Cổng Không Gian ở chỗ khe nứt thường nguy hiểm, khó kiểm soát và có thể lan rộng.",
+    "mo_ta": "Vết rách trong kết cấu không gian, nối các chiều hoặc thế giới khác nhau và để thế lực lạ xâm nhập.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Khe nứt không gian là dấu hiệu cho thấy kết cấu của thế giới đã bị tổn thương. Ở nơi đó, khoảng cách, hướng và ranh giới giữa các lớp thực tại không còn khớp với nhau. Một bức tường có thể nhìn thấu sang bầu trời khác, một vết nứt giữa không trung có thể rò ra gió lạ, tiếng vọng hoặc sinh vật không thuộc thế giới này. Khác với một cánh cổng được dựng có chủ đích, khe nứt thường mang cảm giác tai nạn và mất kiểm soát.\n\nMô-típ này tạo ra nỗi sợ rất trực quan: thế giới không chỉ bị tấn công từ bên ngoài, mà bản thân nó đang rách ra. Nhân vật có thể đứng trên đất quen thuộc và vẫn thấy thực tại bong lớp. Vì vậy khe nứt không gian thường xuất hiện trong kinh dị, khoa học viễn tưởng và fantasy như dấu hiệu của một thảm họa lớn hơn."
+      },
+      {
+        "tieu_de": "Nguồn gốc & cơ chế",
+        "noi_dung": "Khe nứt có thể hình thành do phép thuật quá tải, thí nghiệm thất bại, va chạm năng lượng, sự sụp đổ của phong ấn hoặc vết thương để lại sau chiến tranh thần linh. Cơ chế chung là một điểm chịu lực vượt ngưỡng và không còn tự hàn lại. Ban đầu nó có thể chỉ là méo ánh sáng, tiếng ù hoặc vật thể biến mất. Khi mở rộng, nó trở thành lối thông sang nơi khác.\n\nNhiều truyện cho khe nứt có quy luật riêng. Có loại chỉ mở vào giờ nhất định, có loại hút vật chất quanh nó, có loại phun ra sinh vật rồi khép lại. Người nghiên cứu có thể đo được nhiệt, bức xạ hoặc dao động mana, nhưng hiểu biết đó không đồng nghĩa kiểm soát. Càng can thiệp sai, khe nứt càng có thể lan theo mạng lưới không gian như vết nứt trên kính."
+      },
+      {
+        "tieu_de": "Hệ quả & nguy hiểm",
+        "noi_dung": "Hệ quả trực tiếp là xâm nhập. Sinh vật lạ, khí hậu lạ, luật vật lý lạ hoặc mảnh vỡ từ chiều khác lọt sang. Một khu phố có thể bị đảo trọng lực cục bộ, một khu rừng có thể mọc thêm thực vật không có trong sinh thái bản địa. Nếu khe nứt nối với hư vô, nó còn có thể nuốt vật chất và xóa dấu vết. Nguy hiểm không nằm ở việc nó tồn tại, mà ở việc nó làm ranh giới thật giả trở nên mỏng.\n\nVề xã hội, khe nứt biến khu vực xung quanh thành vùng cách ly. Quân đội dựng vành đai, nhà nghiên cứu dựng trạm quan sát, dân thường sơ tán. Đồng thời nó cũng hấp dẫn những kẻ săn tài nguyên và phe phái muốn vũ khí hóa thứ bên kia. Như mọi thảm họa có lợi nhuận, khe nứt vừa là hiểm họa vừa là miếng mồi."
+      },
+      {
+        "tieu_de": "Ranh giới & biến thể",
+        "noi_dung": "Khe nứt không gian gần với Cổng Không Gian nhưng khác ở tính ổn định. Cổng thường được hình dung như lối đi có thể dùng; khe nứt là vết thương còn đang rách. Một khe nứt có thể được gia cố thành cổng, nhưng trạng thái tự nhiên của nó là nguy hiểm và khó đoán. Nó cũng khác lỗ hổng cốt truyện thông thường vì phải là hiện tượng có quy tắc trong thế giới.\n\nBiến thể gồm vết rách nhỏ rò rỉ năng lượng, vết rách lớn nuốt cả khu vực, và mạng lưới khe nứt lan theo thành phố. Có bản chỉ nối hai thế giới, có bản mở ra chuỗi chiều không gian. Dù quy mô nào, mô-típ vẫn hỏi cùng một điều: điều gì xảy ra khi lớp vỏ của thực tại không còn kín."
+      }
+    ],
+    "dac_diem": [
+      "Là vết rách bất ổn trong kết cấu không gian",
+      "Có thể nối sang chiều khác, thế giới khác hoặc hư vô",
+      "Thường rò rỉ sinh vật, năng lượng hoặc luật vật lý lạ",
+      "Có xu hướng lan rộng hoặc mất kiểm soát khi bị can thiệp",
+      "Biến khu vực xung quanh thành vùng cách ly và tranh chấp",
+      "Khác Cổng Không Gian ở mức độ nguy hiểm và tính tự phát"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Stranger Things",
+        "chi_tiet": "Các vết rách nối Hawkins với chiều không gian Upside Down, cho phép thế lực lạ xâm nhập và làm biến dạng môi trường."
+      },
+      {
+        "tac_pham": "Doctor Strange (Marvel)",
+        "chi_tiet": "Các vết rách và va chạm chiều không gian cho thấy thực tại có thể bị xé mở khi phép thuật vượt ngưỡng an toàn."
+      },
+      {
+        "tac_pham": "Control (Remedy Entertainment)",
+        "chi_tiet": "Hiện tượng dị thường và điểm nối không gian làm rối loạn tòa nhà, tạo cảm giác thực tại bị gãy cấu trúc."
+      },
+      {
+        "tac_pham": "Nhiều web novel mạt thế",
+        "chi_tiet": "Khe nứt không gian xuất hiện khắp thành phố, từ đó quái vật tràn ra và mở đầu thời kỳ săn rift."
+      }
+    ],
+    "bien_the": "Có thể là vết rách nhỏ rò rỉ mana, khe nứt lớn thành hố nuốt, hoặc mạng lưới rift lan theo địa mạch. Một số bản có thể hàn lại, số khác chỉ có thể phong tỏa hoặc chuyển hướng.",
+    "lien_quan": [
+      "cong-khong-gian",
+      "hu-vo",
+      "pha-phong-an",
+      "thoi-gian",
+      "ham-nguc-xuat-hien",
+      "eldritch",
+      "isekai",
+      "dich-chuyen",
+      "tao-cong",
+      "cong-dich-chuyen",
+      "the-gioi-song-song"
+    ],
+    "tags": [
+      "khe_nut",
+      "khong_gian",
+      "rift",
+      "di_chieu"
+    ],
+    "nguon": [
+      "TV Tropes (Interdimensional Rift)",
+      "Stranger Things",
+      "Control (Remedy)",
+      "Marvel (multiverse rift motifs)"
+    ]
+  },
+  {
+    "id": "ky-sinh-trung",
+    "ten": "Ký Sinh Trùng",
+    "ten_khac": [
+      "Parasite",
+      "Ký sinh thể",
+      "Symbiote (một số dị bản)"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 187,
+    "so_trong_nhom": 25,
+    "the_loai": [
+      "kinh_di",
+      "khoa_huyen",
+      "fantasy"
+    ],
+    "pham_vi": "Chỉ sinh thể ký sinh chiếm hoặc phụ thuộc vật chủ theo mô-típ hư cấu. Không bao gồm ký sinh trùng y học đời thực ngoài bối cảnh mô-típ truyện.",
+    "mo_ta": "Sinh vật sống bám hoặc xâm nhập vào vật chủ để hút tài nguyên, điều khiển hành vi hoặc biến đổi cơ thể. Mô-típ ký sinh đánh vào nỗi sợ mất quyền kiểm soát thân thể và ranh giới giữa bản ngã và kẻ xâm lấn.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ký sinh trùng trong truyện không chỉ là con sống bám vào cơ thể, mà là mối đe dọa từ bên trong. Nó có thể nằm trong máu, não, cơ hoặc thậm chí thay thế một phần ý thức. Điều đáng sợ là nạn nhân vẫn đi lại nói chuyện bình thường trong khi thứ khác đã bắt đầu điều khiển từng cử động.\n\nMô-típ này khai thác nỗi sợ mất quyền làm chủ chính mình. Quái vật thông thường đứng ngoài cơ thể và có thể đánh bại bằng vũ khí, nhưng ký sinh thì đã ở trong. Muốn tiêu diệt nó thường phải chấp nhận rủi ro với vật chủ, tạo ra lựa chọn đau đớn giữa cứu người và diệt mối nguy."
+      },
+      {
+        "tieu_de": "Hình thái & cơ chế xâm nhập",
+        "noi_dung": "Ký sinh có thể là sinh vật ngoài hành tinh, nấm, sâu, bào tử hoặc thực thể ma thuật. Đường xâm nhập phổ biến là vết cắn, hạt bào tử, trứng được cấy, tiếp xúc dịch thể hoặc vật phẩm bị nhiễm. Một số dạng chỉ bám ngoài da hút máu, số khác đi sâu vào hệ thần kinh và đọc được suy nghĩ của vật chủ.\n\nCơ chế quyết định tông truyện. Ký sinh điều khiển não tạo kinh dị ý chí, ký sinh hút sinh lực tạo kinh dị suy kiệt, còn ký sinh biến đổi cơ thể tạo body horror. Khi ký sinh và vật chủ đạt thỏa thuận cộng sinh, câu chuyện chuyển sang vùng xám: sức mạnh tăng lên nhưng cái giá là danh tính bị pha trộn."
+      },
+      {
+        "tieu_de": "Biến đổi & lây lan",
+        "noi_dung": "Sự hiện diện của ký sinh thường để lại dấu hiệu: hành vi đổi thay, ký ức hổng, cơ thể phình dị dạng, vết thương không lành, hoặc giọng nói lạ. Những dấu hiệu này giúp nhân vật nhận ra có gì đó sai trước khi bùng phát. Trong nhiều tác phẩm, nhân vật phải tự quan sát mình như quan sát kẻ địch, vì bên trong chính mình đã có kẻ khác.\n\nLây lan là nguồn áp lực lớn. Một vật chủ có thể truyền ký sinh sang người khác qua cắn, chạm hoặc bào tử. Vì vậy câu chuyện thường gắn với cách ly, theo dõi tiếp xúc và quyết định khắc nghiệt với người đã nhiễm. Ký sinh không cần thông minh như quái vật lớn, chỉ cần đủ dai và đủ kín đáo."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Ký sinh trùng là công cụ tuyệt vời để viết về kiểm soát và danh tính. Nó cho phép đặt câu hỏi: nếu ký sinh biết nghĩ giống tôi, tôi còn là tôi không? Nó cũng tạo xung đột nội tâm kịch tính khi nhân vật đôi khi cần hợp tác với thứ đang chiếm cơ thể mình để sống sót.\n\nRanh giới với các mô-típ khác cần rõ. Xác sống là xác chết hồi sinh, sinh vật đột biến là cơ thể tự thay đổi do gen/virus, còn ký sinh là có thực thể khác xâm chiếm từ bên ngoài. Giữ ranh giới này giúp tác phẩm nhất quán, dù nhiều truyện hiện đại pha trộn cả ba."
+      }
+    ],
+    "dac_diem": [
+      "Xâm nhập hoặc bám vào vật chủ và phụ thuộc vào cơ thể sống",
+      "Có thể hút sinh lực, điều khiển thần kinh hoặc biến dạng cơ thể",
+      "Lây qua cắn, bào tử, trứng hoặc tiếp xúc",
+      "Gây nỗi sợ mất ý chí và mất danh tính",
+      "Đôi khi tạo cộng sinh cho sức mạnh nhưng cái giá mờ",
+      "Khó tiêu diệt mà không gây nguy hiểm cho vật chủ"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Parasyte (Hitoshi Iwaaki)",
+        "chi_tiet": "Ký sinh ngoài hành tinh chiếm não người, dẫn tới quan hệ vừa đối đầu vừa cộng sinh."
+      },
+      {
+        "tac_pham": "Alien (Ridley Scott)",
+        "chi_tiet": "Facehugger cấy thực thể vào vật chủ rồi sinh vật Alien phá cơ thể để chui ra."
+      },
+      {
+        "tac_pham": "The Last of Us (Naughty Dog)",
+        "chi_tiet": "Nấm Cordyceps chiếm thân thể con người, biến họ thành vật chủ bạo lực."
+      },
+      {
+        "tac_pham": "Venom (Marvel Comics)",
+        "chi_tiet": "Symbiote bám lấy vật chủ và cấp sức mạnh, làm mờ ranh giới ký sinh và cộng sinh."
+      }
+    ],
+    "bien_the": "Ký sinh não điều khiển ý chí; ký sinh máu hút sinh lực; nấm chiếm cơ thể; symbiote cộng sinh. Có dạng tách được khỏi vật chủ, có dạng hòa làm một không đảo ngược.",
+    "lien_quan": [
+      "sinh-vat-dot-bien",
+      "xac-song",
+      "quai-vat-tam-linh",
+      "dieu-khien-tam-tri",
+      "dao-hoang",
+      "insectoid",
+      "fungal",
+      "slime",
+      "dich-benh-toan-cau",
+      "chiem-huu"
+    ],
+    "tags": [
+      "ky_sinh",
+      "parasite",
+      "kiem_soat_co_the",
+      "kinh_di",
+      "quai_vat"
+    ],
+    "nguon": [
+      "TV Tropes (Puppeteer Parasite)",
+      "TV Tropes (Body Horror)",
+      "Parasyte",
+      "Alien"
+    ]
+  },
+  {
+    "id": "linh-hon",
+    "ten": "Linh Hồn",
+    "ten_khac": [
+      "Soul",
+      "Tâm hồn",
+      "Hồn phách"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 64,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "mo_ta": "Bản thể phi vật chất được xem là cốt lõi của sự sống, ý thức hoặc nhân cách. Trong hư cấu, linh hồn có thể rời thân xác, bị đánh cắp, giao dịch, phong ấn hoặc dùng làm nguồn sức mạnh.",
+    "pham_vi": "Chỉ linh hồn như bản thể/khái niệm siêu nhiên của sinh thể trong hư cấu và thần thoại. Không đồng nhất với ma hay bóng ma (dạng hiện diện sau chết có hành vi riêng), và không dùng cho nghĩa ẩn dụ thông thường như 'linh hồn của tác phẩm'.",
+    "dac_diem": [
+      "Được xem là lõi của nhân cách, ký ức hoặc sự sống",
+      "Có thể tách khỏi thân xác tạm thời hoặc vĩnh viễn",
+      "Có thể bị tổn thương, phong ấn, chia cắt hoặc nuốt chửng",
+      "Thường là mục tiêu của giao kèo, nghi lễ, hồi sinh hoặc nguyền rủa",
+      "Giá trị đạo đức cao: mất linh hồn đồng nghĩa mất bản ngã"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Trường sinh linh giá được tạo bằng cách xé linh hồn và giấu mảnh linh hồn trong vật chứa."
+      },
+      {
+        "tac_pham": "Doctor Faustus (Christopher Marlowe)",
+        "chi_tiet": "Faust giao kèo bán linh hồn để đổi lấy tri thức và quyền năng trong thời hạn định sẵn."
+      },
+      {
+        "tac_pham": "Spirited Away (Studio Ghibli)",
+        "chi_tiet": "Yubaba lấy tên và trói buộc linh hồn/con người, biến danh tính thành thứ có thể bị chiếm đoạt."
+      },
+      {
+        "tac_pham": "Dark Souls (FromSoftware)",
+        "chi_tiet": "Linh hồn vừa là tiền tệ vừa là năng lượng tăng trưởng, gắn trực tiếp với sức mạnh và sự tồn tại."
+      },
+      {
+        "tac_pham": "Bleach (Tite Kubo)",
+        "chi_tiet": "Linh hồn có cấu trúc riêng, có thể chiến đấu, bị ăn mòn hoặc bị tách khỏi thân xác."
+      }
+    ],
+    "bien_the": "Có truyền thống xem linh hồn là bất tử và thiêng liêng; có truyền thống chia hồn phách nhiều phần; trong game/fantasy hiện đại linh hồn có thể bị lượng hóa thành tài nguyên. Mức độ gắn với đạo đức, tôn giáo hay cơ chế sức mạnh thay đổi theo tác phẩm.",
+    "tags": [
+      "linh_hon",
+      "soul",
+      "ban_nga",
+      "tieng_linh"
+    ],
+    "nguon": [
+      "Wikipedia (Soul)",
+      "TV Tropes (Our Souls Are Different)",
+      "Doctor Faustus (Christopher Marlowe)"
+    ],
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Linh hồn là mô-típ dùng để chỉ phần cốt lõi không nhìn thấy của một sinh thể: nơi được cho là chứa nhân cách, ý chí, ký ức hoặc sự sống. Khi thân xác bị phá hủy, linh hồn thường được kể như thứ còn lại, đi sang thế giới khác, bị mắc kẹt, hoặc tan biến. Vì vậy khái niệm này giúp các câu chuyện nói về cái chết mà vẫn giữ được một chủ thể để tiếp tục kể.\n\nTrong hư cấu, linh hồn không chỉ là ý niệm tôn giáo. Nó còn là một \"vật thể\" có thể tương tác: bị nhìn thấy, bị tấn công, bị chia tách, bị cất vào vật chứa. Cách viết này biến linh hồn thành trung tâm của nhiều xung đột đạo đức. Nếu linh hồn có thể mua bán hay đánh cắp, thì bản ngã con người cũng trở thành thứ có thể bị chiếm hữu."
+      },
+      {
+        "tieu_de": "Định nghĩa & cơ chế",
+        "noi_dung": "Các tác phẩm định nghĩa linh hồn theo ba cách chính. Cách thứ nhất xem linh hồn là bản sắc tinh thần: mất linh hồn là mất chính mình. Cách thứ hai xem linh hồn là năng lượng sống: nó nuôi cơ thể, phép thuật hoặc sự bất tử. Cách thứ ba xem linh hồn là thực thể có cấu trúc, có thể gồm nhiều phần như hồn, phách, ấn ký hoặc mảnh ký ức. Mỗi cách kéo theo hệ quả khác nhau cho cái chết, hồi sinh và hình phạt.\n\nCơ chế phổ biến gồm tách hồn khỏi xác, du hồn, nhập xác, phong ấn, trao đổi và hấp thụ. Một số hệ thống đặt quy tắc rõ: linh hồn cần vật chứa, cần tên thật, cần nghi lễ hoặc cần sự đồng ý. Khi quy tắc càng rõ, linh hồn càng giống một dạng tài nguyên siêu nhiên. Khi quy tắc mơ hồ, linh hồn giữ được tính thiêng và bí ẩn. Ranh giới giữa linh hồn, tinh thần và xác sống cũng thay đổi: một cơ thể không linh hồn có thể là vỏ rỗng, zombie, hoặc người bị đánh mất cảm xúc."
+      },
+      {
+        "tieu_de": "Biểu hiện trong tác phẩm",
+        "noi_dung": "Trong thần thoại và tôn giáo, linh hồn thường gắn với phán xét sau chết, luân hồi hoặc cứu rỗi. Trong gothic và kinh dị, linh hồn bị mắc kẹt, bị ăn hoặc bị ràng buộc vào vật thể, tạo ra bóng ma, lời nguyền và giao kèo. Trong fantasy, linh hồn là mục tiêu của pháp sư hắc ám, quỷ, thần chết hoặc các nghi lễ hồi sinh. Những câu chuyện này dùng linh hồn để đặt ra giới hạn đạo đức cho sức mạnh.\n\nTrong hư cấu hiện đại và game, linh hồn thường được hiển thị như chỉ số hoặc vật phẩm. Nhân vật thu thập linh hồn để lên cấp, mở khóa kỹ năng hoặc đổi lấy sức mạnh. Cách thể hiện này làm mô-típ dễ hiểu và tạo tiến trình rõ ràng, nhưng vẫn giữ bóng dáng câu hỏi cũ: khi linh hồn của người khác trở thành tài nguyên, nhân vật đang trả giá bằng điều gì. Vì vậy linh hồn có thể vừa là cơ chế trò chơi, vừa là ẩn dụ về sự tha hóa."
+      },
+      {
+        "tieu_de": "Hệ quả & biến thể",
+        "noi_dung": "Hệ quả lớn nhất của mô-típ linh hồn là định nghĩa lại cái chết và danh tính. Nếu linh hồn còn tồn tại, cái chết chỉ là sự tách rời tạm thời. Nếu linh hồn có thể ghép lại, con người có thể hồi sinh nhưng có thể không còn nguyên vẹn. Nếu linh hồn bị chia mảnh, ký ức và nhân cách cũng bị phân tán. Những khả năng này tạo ra các câu chuyện về chuộc lỗi, ám ảnh, bất tử và đánh đổi.\n\nBiến thể phổ biến gồm linh hồn bất tử thiêng liêng, linh hồn như năng lượng ma thuật, và linh hồn như dữ liệu có thể lưu trữ. Cũng có các hệ thống chia linh hồn thành nhiều phần, khiến việc mất một phần không đồng nghĩa chết ngay nhưng làm biến dạng con người. Dù ở biến thể nào, linh hồn vẫn là nơi câu chuyện đặt câu hỏi: điều gì làm một sinh thể vẫn là chính họ."
+      }
+    ],
+    "lien_quan": [
+      "bat-tu",
+      "cai-chet",
+      "binh-chua-linh-hon",
+      "quai-vat-tam-linh",
+      "rung-cam",
+      "jiangshi",
+      "kappa",
+      "tengu",
+      "chien-tranh",
+      "ban-than",
+      "ma-ca-rong",
+      "bong-ma",
+      "cho-dia-nguc",
+      "fae",
+      "android",
+      "cyborg",
+      "construct",
+      "eldritch",
+      "sinh-vat-bong-toi",
+      "luan-hoi",
+      "khe-uoc",
+      "ky-uc",
+      "y-thuc",
+      "vinh-cuu",
+      "nguoi-chet-troi-day",
+      "thien-kiep",
+      "tu-luyen",
+      "khi",
+      "dieu-khien-tam-tri",
+      "hoi-phuc",
+      "niem-luc",
+      "phong-an",
+      "doc-ky-uc",
+      "dieu-khien-bong-toi",
+      "tu-linh-thuat",
+      "phep-cam",
+      "y-chi",
+      "cong-huong",
+      "bua-ho-menh",
+      "nhan-quyen-nang",
+      "guong-than",
+      "an-phong-an",
+      "di-vat-nguyen-rua",
+      "chiem-huu",
+      "ho-ly"
+    ]
+  },
+  {
+    "id": "loi-nguyen",
+    "ten": "Lời Nguyền",
+    "ten_khac": [
+      "Curse",
+      "Hex",
+      "Nguyền Rủa"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 68,
+    "so_trong_nhom": 12,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "pham_vi": "Hiệu ứng nguyền rủa siêu nhiên kéo dài, gắn với điều kiện kích hoạt hoặc điều kiện hóa giải. Không bao gồm mọi phép thuật gây hại tức thời; lời nguyền nhấn mạnh tính dai dẳng và ràng buộc.",
+    "mo_ta": "Phép thuật trừng phạt kéo dài, có thể truyền qua nhiều thế hệ. Thường có điều kiện hóa giải hoặc cái giá phải trả.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Lời nguyền là hình phạt không kết thúc ở một cú đánh. Nó bám vào người, vật, dòng máu hoặc nơi chốn, rồi tiếp tục gây hại theo thời gian. Khác với phép tấn công trực tiếp, lời nguyền tạo cảm giác bị truy đuổi bởi một thứ vô hình: ngày nào cũng ở đó, âm thầm và khó thoát.\n\nSức mạnh kể chuyện của lời nguyền nằm ở điều kiện. Nó thường có nguyên nhân, có luật, và có cách phá. Vì vậy nhân vật không chỉ bị hại mà còn phải điều tra: ai nguyền, vì sao, và cái giá để gỡ là gì. Lời nguyền biến tai họa thành câu đố."
+      },
+      {
+        "tieu_de": "Hình thức & cách lây",
+        "noi_dung": "Lời nguyền có thể đặt trực tiếp bằng lời nói, nghi lễ, vật phẩm, hoặc vết máu. Nó có thể nhắm vào một người cụ thể, một gia tộc, một vùng đất, hoặc bất kỳ ai chạm vào món đồ bị nguyền. Mức độ lan cũng khác nhau: có loại chỉ hành hạ một nạn nhân, có loại truyền qua thế hệ như món nợ không xin phép.\n\nHình phạt của nguyền rất đa dạng: bệnh tật lạ, bất tử đau đớn, biến hình, xui rủi liên tục, hoặc bị tách khỏi người mình yêu. Dạng tinh vi nhất là nguyền có điều kiện kích hoạt — chỉ phát tác khi trăng tròn, khi nói dối, khi yêu ai đó. Điều kiện này làm lời nguyền giống một bản hợp đồng méo mó hơn là một đòn phép đơn giản."
+      },
+      {
+        "tieu_de": "Hóa giải & cái giá",
+        "noi_dung": "Phá lời nguyền hiếm khi chỉ là niệm câu thần chú. Nó có thể đòi phải hoàn thành điều kiện, trả lại món đồ, sửa một lỗi cũ, hoặc trả một cái giá tương đương. Nhiều câu chuyện cổ tích dùng \"nụ hôn tình yêu đích thực\" như cách hóa giải, nhưng các phiên bản tối hơn thường đòi thứ đắt hơn: ký ức, tuổi thọ, hoặc mạng sống khác.\n\nCái giá quan trọng vì nó giữ đạo đức của câu chuyện. Nếu hóa giải quá dễ, lời nguyền chỉ là bất tiện. Nếu hóa giải đòi hy sinh thật, nhân vật phải cân nhắc mình đang cứu ai và bằng cách nào. Đôi khi cách phá nguyền tệ hơn chính lời nguyền, tạo ra lựa chọn không có đáp án sạch."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Lời nguyền thường tượng trưng cho hậu quả kéo dài của một lỗi lầm. Nó có thể là công lý méo mó, sự trả thù, hoặc di sản của bạo lực vượt qua đời người gây ra. Vì vậy lời nguyền hay gắn với chủ đề gia tộc, tội lỗi và tha thứ.\n\nRanh giới cần rõ: lời nguyền nhấn mạnh tính kéo dài và điều kiện; phép gây hại tức thời không phải lời nguyền. Nó cũng khác nghiệp ở chỗ nghiệp là quy luật nhân quả rộng, còn lời nguyền thường là tác động có chủ đích hoặc có nghi thức. Tách rõ giúp tránh dùng một nhãn cho mọi hiệu ứng xấu."
+      }
+    ],
+    "dac_diem": [
+      "Hiệu ứng kéo dài, dai dẳng, không kết thúc sau một lần",
+      "Thường có điều kiện kích hoạt và điều kiện hóa giải",
+      "Có thể bám vào người, vật, nơi chốn hoặc dòng máu",
+      "Mang tính trừng phạt, trả thù hoặc di sản tai họa",
+      "Hóa giải thường đòi cái giá tương xứng",
+      "Khác phép sát thương tức thời ở tính ràng buộc lâu dài"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Cổ tích Sleeping Beauty",
+        "chi_tiet": "Lời nguyền khiến công chúa ngủ trăm năm, chỉ được hóa giải khi điều kiện định mệnh xảy ra."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Các Unforgivable Curses và lời nguyền gắn với vật thể tối cho thấy nguyền có thể vừa tức hại vừa dai dẳng."
+      },
+      {
+        "tac_pham": "Jujutsu Kaisen (Gege Akutami)",
+        "chi_tiet": "Lời nguyền sinh ra từ cảm xúc tiêu cực và bám vào người/vật, tạo hệ sinh thái nguyền rõ ràng."
+      },
+      {
+        "tac_pham": "The Ring (2002)",
+        "chi_tiet": "Lời nguyền truyền qua băng video với điều kiện và thời hạn, biến nguyền thành cơ chế lan truyền."
+      }
+    ],
+    "bien_the": "Nguyền cá nhân; nguyền gia tộc; nguyền vật phẩm; nguyền địa điểm. Có bản có thể hóa giải, có bản chỉ có thể chuyển đi hoặc chịu hết.",
+    "lien_quan": [
+      "nghiep",
+      "khe-uoc",
+      "bong-ma",
+      "di-vat-nguyen-rua",
+      "rung-cam",
+      "medusa",
+      "jiangshi",
+      "wendigo",
+      "giao-uoc",
+      "ta-than",
+      "nguoi-soi",
+      "xac-uop",
+      "quy",
+      "dai-quy",
+      "bu-nhin",
+      "toi-loi",
+      "tha-hoa",
+      "tien-tri-ung-nghiem",
+      "dieu-khien-tam-tri",
+      "hoi-phuc",
+      "bien-hinh",
+      "thoi-mien",
+      "phong-an",
+      "tu-linh-thuat",
+      "phep-cam",
+      "chen-thanh",
+      "guom-than",
+      "sach-phep",
+      "bua-ho-menh",
+      "nhan-quyen-nang",
+      "binh-chua-linh-hon",
+      "di-vat-co-dai",
+      "an-phong-an",
+      "hop-pandora",
+      "chiem-huu"
+    ],
+    "tags": [
+      "loi_nguyen",
+      "curse",
+      "nguyen_rua",
+      "khai_niem",
+      "sieu_nhien"
+    ],
+    "nguon": [
+      "Wikipedia (Curse)",
+      "TV Tropes (Curse)",
+      "Sleeping Beauty",
+      "Jujutsu Kaisen"
+    ]
+  },
+  {
+    "id": "ngung-dong-thoi-gian",
+    "ten": "Ngưng Đọng Thời Gian",
+    "ten_khac": [
+      "Time Stop",
+      "Đóng Băng Thời Gian"
+    ],
+    "loai": "nang_luc",
+    "so_toan_cuc": 123,
+    "so_trong_nhom": 10,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Năng lực tạm dừng dòng thời gian trong một phạm vi hoặc với mọi đối tượng ngoại trừ người dùng. Trọng tâm là khoảng thời gian bị đóng băng; khác du hành thời gian ở chỗ không chuyển sang quá khứ/tương lai.",
+    "mo_ta": "Năng lực tạm dừng dòng thời gian trong một phạm vi, cho phép người dùng hành động tự do.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Ngưng đọng thời gian là khả năng khiến mọi thứ đứng yên trong khi người dùng vẫn tiếp tục di chuyển. Mưa treo giữa không trung, viên đạn dừng trước mặt, đối thủ đứng bất động như tượng. Chỉ một khoảnh khắc như vậy cũng đủ đảo chiều cục diện. Đây là một trong những năng lực mạnh nhất vì nó không chỉ tăng tốc người dùng, mà tạm thời tước quyền hành động của cả thế giới.\n\nSức hấp dẫn của mô-típ nằm ở cảm giác im lặng tuyệt đối. Thế giới quen thuộc vẫn ở đó nhưng bị khóa lại. Nhân vật có thể đi giữa một trận chiến đang nổ và chạm vào từng mảnh vụn đứng im. Nhưng chính sự mạnh mẽ đó khiến nó cần giới hạn nghiêm, nếu không mọi xung đột sẽ kết thúc quá sớm."
+      },
+      {
+        "tieu_de": "Cơ chế & phạm vi",
+        "noi_dung": "Cơ chế ngưng đọng thời gian có thể là phép thuật, năng lực bẩm sinh, công nghệ hoặc quy luật đặc biệt. Phạm vi ảnh hưởng rất quan trọng: chỉ một căn phòng, một khu phố, hay toàn bộ thế giới. Một số bản cho phép người dùng chọn ai được miễn nhiễm, số khác chỉ miễn nhiễm cho chính họ và vật họ chạm vào.\n\nThời lượng cũng là thông số then chốt. Có nhân vật dừng được vài giây, đủ để tránh đòn chí mạng. Có nhân vật dừng lâu hơn nhưng phải trả giá rất lớn. Ngoài ra cần quy tắc về vật lý: người dùng có thể thở không, có thể nghe không, có thể di chuyển vật nặng hay chỉ sắp đặt lại vị trí. Càng rõ quy tắc, năng lực càng thú vị."
+      },
+      {
+        "tieu_de": "Ứng dụng & chiến thuật",
+        "noi_dung": "Trong chiến đấu, time stop dùng để né đòn, đặt bẫy, giải cứu đồng đội hoặc tấn công vào điểm yếu. Nhưng cách dùng hay nhất thường không phải đấm nhiều hơn, mà dùng khoảng thời gian đóng băng để lấy thông tin và đổi vị trí. Một nhân vật thông minh có thể thắng bằng cách di chuyển ba món đồ trong năm giây ngưng đọng.\n\nNgoài chiến đấu, năng lực này mở ra câu chuyện đạo đức. Người dùng có thể cứu người trong tai nạn, nhưng cũng có thể trộm, theo dõi hoặc thao túng mà không ai biết. Vì chỉ mình họ còn chuyển động, họ mang một loại quyền lực cô độc. Không ai chứng kiến họ làm gì trong khoảng thời gian bị đóng băng."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn phổ biến là thời lượng ngắn, hồi chiêu dài, tiêu hao tinh thần hoặc gây tổn thương cơ thể. Một số hệ không cho gây sát thương trực tiếp trong lúc thời gian dừng, buộc người dùng chỉ có thể sắp đặt bẫy. Những giới hạn này tạo chiến thuật và giữ công bằng cho đối thủ.\n\nRanh giới với làm chậm thời gian nằm ở mức độ: làm chậm vẫn cho thế giới chuyển động, còn ngưng đọng là dừng gần như hoàn toàn. Ranh giới với du hành thời gian cũng rõ: ngưng đọng không đưa nhân vật tới ngày hôm qua hay tương lai, nó chỉ kéo dài một khoảnh khắc hiện tại. Khi thế giới bị đóng băng để một người hành động, đó là ngưng đọng thời gian."
+      }
+    ],
+    "dac_diem": [
+      "Tạm dừng dòng chảy thời gian trong phạm vi nhất định",
+      "Người dùng hoặc nhóm được chọn vẫn có thể hành động",
+      "Thường bị giới hạn bởi thời lượng, hồi chiêu và tiêu hao",
+      "Tạo lợi thế lớn trong né đòn, cứu hộ, đặt bẫy và trinh sát",
+      "Dễ phát sinh vấn đề đạo đức vì hành động không bị chứng kiến",
+      "Khác du hành thời gian vì không rời khỏi mốc hiện tại"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "JoJo's Bizarre Adventure (Hirohiko Araki)",
+        "chi_tiet": "The World của Dio có thể dừng thời gian trong vài giây, tạo các khoảnh khắc áp đảo cực mạnh."
+      },
+      {
+        "tac_pham": "Dio Brando / Jotaro Kujo (JoJo)",
+        "chi_tiet": "Các trận đấu xoay quanh time stop cho thấy ngay vài giây đóng băng cũng đủ thay đổi kết cục."
+      },
+      {
+        "tac_pham": "The Girl Who Leapt Through Time / các tác phẩm thời gian",
+        "chi_tiet": "Các biến thể thao túng thời gian thường đặt giới hạn nghiêm để tránh nhân vật trở nên toàn năng."
+      },
+      {
+        "tac_pham": "Nhiều fantasy và game",
+        "chi_tiet": "Phép Time Stop cho phép người chơi sắp xếp thế trận, uống thuốc hoặc đổi vị trí trước khi thời gian chạy lại."
+      }
+    ],
+    "bien_the": "Có thể dừng toàn thế giới, chỉ dừng một vùng, hoặc chỉ làm chậm cực mạnh. Một số bản cho phép mang theo người khác, số khác chỉ có người dùng được cử động.",
+    "lien_quan": [
+      "thoi-gian",
+      "dich-chuyen",
+      "tien-tri",
+      "he-thong-cap-do",
+      "ky-nang",
+      "hoi-quy",
+      "vong-lap-thoi-gian"
+    ],
+    "tags": [
+      "thoi_gian",
+      "time_stop",
+      "dong_bang",
+      "nang_luc"
+    ],
+    "nguon": [
+      "TV Tropes (Time Stands Still)",
+      "JoJo's Bizarre Adventure",
+      "Dungeons & Dragons (Time Stop)",
+      "Clockstoppers"
+    ]
+  },
+  {
+    "id": "quy",
+    "ten": "Quỷ (Demon)",
+    "ten_khac": [
+      "Demon",
+      "Ác Quỷ",
+      "Tà Ma",
+      "Fiend"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 36,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "sieu_nhien"
+    ],
+    "pham_vi": "Hồ sơ này nói về demon/quỷ như thực thể siêu nhiên có ý chí, thường gắn với cám dỗ, phá hoại, giao kèo hoặc đối kháng thần thánh. Không bao gồm hồn ma người chết, cũng không bao gồm yêu quái dân gian Việt Nam nói chung.",
+    "mo_ta": "Quỷ là thực thể siêu nhiên có ý chí, thường gắn với cám dỗ, bạo lực, tha hóa hoặc giao kèo nguy hiểm. Trong nhiều tác phẩm, quỷ đại diện cho nguy cơ đến từ dục vọng, tội lỗi hoặc thế lực đối nghịch thiêng liêng.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Quỷ là mô-típ trải rộng từ tôn giáo, dân gian đến fantasy và kinh dị hiện đại. Điểm chung của quỷ không nằm ở hình dáng cụ thể mà ở chức năng: chúng là thế lực xâm nhập, làm lệch chuẩn đạo đức, đe dọa linh hồn hoặc phá vỡ trật tự con người. Vì vậy quỷ có thể hiện ra như bóng tối, ác thú, sinh vật có sừng, hay một giọng nói đầy sức thuyết phục.\n\nỞ nhiều truyện, quỷ không chỉ tấn công thể xác. Sức nguy hiểm lớn hơn là khả năng khiến nạn nhân tự mở cửa: bằng lời hứa, bằng cơn giận, bằng tuyệt vọng hoặc bằng một giao kèo tưởng như có lợi. Mô-típ này làm quỷ trở thành phản diện của lựa chọn cá nhân, không chỉ là quái vật cần bị đánh."
+      },
+      {
+        "tieu_de": "Hình thái & năng lực",
+        "noi_dung": "Hình thái quỷ rất đa dạng. Truyền thống phương Tây thường mô tả quỷ có sừng, cánh, móng vuốt, da đỏ hoặc đen, gắn với lửa và sulfur. Kinh dị hiện đại lại chuộng hình ảnh vô hình, nhập xác, hoặc biến dạng cơ thể người. Sự khác nhau này phản ánh mục tiêu của tác phẩm: quỷ càng cụ thể thì càng phù hợp chiến đấu, quỷ càng mơ hồ thì càng phù hợp kinh dị tâm lý.\n\nNăng lực thường gặp gồm cám dỗ, nhập hồn, thao túng cảm xúc, tạo ảo giác, gây bệnh, hoặc ban sức mạnh đổi lấy cái giá. Nhiều hệ thống cũng đặt điểm yếu rõ ràng như ký hiệu thánh, tên thật, nghi lễ trục xuất, muối, bạc hoặc lời thề bị ràng buộc. Điểm yếu giúp quỷ trở thành đối tượng có thể đối đầu, dù rất nguy hiểm."
+      },
+      {
+        "tieu_de": "Giao kèo & vị trí trong thế giới",
+        "noi_dung": "Một đặc điểm nổi bật của quỷ là giao kèo. Quỷ thường đưa ra thứ nhân vật muốn — quyền lực, kiến thức, tình yêu, sự sống — rồi đổi lấy linh hồn, ký ức, tự do hoặc một nghĩa vụ tương lai. Cấu trúc này tạo kịch tính vì nguy hiểm đến từ sự đồng thuận ban đầu. Nhân vật không chỉ bị hại, mà còn phải chịu trách nhiệm với điều mình đã chọn.\n\nTrong thế giới quan nhiều tầng, quỷ có thể là cư dân của địa ngục, vực thẳm, hoặc chiều không gian khác. Chúng có thể hoạt động đơn lẻ hoặc nằm trong quân đoàn có cấp bậc. Khi xuất hiện cùng thiên thần, thần linh hay thánh tích, quỷ thường đại diện cho mặt đối nghịch trong trật tự siêu nhiên."
+      }
+    ],
+    "dac_diem": [
+      "Có ý chí và khả năng tác động lên con người",
+      "Thường gắn với cám dỗ, tha hóa hoặc giao kèo",
+      "Có thể hiện hữu vật lý, vô hình hoặc nhập xác",
+      "Sức mạnh thường đi kèm luật lệ hoặc điều kiện",
+      "Hay đối nghịch với biểu tượng thiêng liêng",
+      "Có thể bị trục xuất, phong ấn hoặc ràng buộc bởi tên thật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyền thống Abrahamic",
+        "chi_tiet": "Các demon/quỷ là thực thể sa ngã hoặc thế lực cám dỗ, đối nghịch với trật tự thần thánh."
+      },
+      {
+        "tac_pham": "Doom",
+        "chi_tiet": "Quỷ là lực lượng xâm lược từ Địa ngục, hiện thân cho bạo lực và hủy diệt quy mô lớn."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Demon là sinh vật hỗn mang từ Abyss, thường tàn phá theo bản năng và đe dọa các cõi."
+      },
+      {
+        "tac_pham": "Supernatural",
+        "chi_tiet": "Quỷ giao kèo với con người để đổi lấy linh hồn, đồng thời có thể chiếm xác và bị trục xuất bằng nghi lễ."
+      }
+    ],
+    "bien_the": "Có dị bản quỷ là ác ý thuần túy; có dị bản quỷ là sinh vật trung lập bị gọi tên bằng ngôn ngữ đạo đức của con người. Một số hệ thống phân biệt demon (hỗn mang) và devil (trật tự), nhưng cách dùng phổ thông thường gộp chung.",
+    "lien_quan": [
+      "dai-quy",
+      "ta-than",
+      "ngoai-than",
+      "loi-nguyen",
+      "rung-cam",
+      "vung-dat-chet",
+      "kraken",
+      "tengu",
+      "wendigo",
+      "cho-dia-nguc",
+      "dieu-khien-bong-toi",
+      "tu-linh-thuat",
+      "bua-ho-menh",
+      "binh-chua-linh-hon",
+      "ho-ly",
+      "oni"
+    ],
+    "tags": [
+      "quy",
+      "demon",
+      "ac_quy",
+      "giao_keo",
+      "sieu_nhien"
+    ],
+    "nguon": [
+      "Wikipedia (Demon)",
+      "TV Tropes (Our Demons Are Different)",
+      "Dungeons & Dragons",
+      "Supernatural"
+    ]
+  },
+  {
+    "id": "tengu",
+    "ten": "Tengu",
+    "ten_khac": [
+      "Thiên Cẩu",
+      "Yêu Quái Núi Tengu",
+      "Karasu Tengu"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 221,
+    "so_trong_nhom": 36,
+    "the_loai": [
+      "than_thoai",
+      "fantasy",
+      "kinh_di"
+    ],
+    "pham_vi": "Yêu quái núi trong dân gian Nhật Bản, thường có mũi dài hoặc mỏ quạ, cánh, và gắn với kiếm thuật/kiêu ngạo. Là mô-típ yokai cụ thể, không gộp mọi yêu quái có cánh.",
+    "mo_ta": "Yêu quái núi Nhật Bản nửa người nửa chim, nổi tiếng với võ nghệ, sự kiêu ngạo và khả năng gây lạc lối người vào núi. Tengu vừa là kẻ quấy phá vừa là bậc thầy nguy hiểm.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tengu là yokai núi trong dân gian Nhật Bản, thường xuất hiện như sinh vật nửa người nửa chim với cánh, quạt và sức mạnh gió. Ở các hình ảnh quen thuộc, tengu có thể mang mũi đỏ dài hoặc mỏ quạ, tùy truyền thống và thời kỳ. Chúng gắn với rừng núi, nơi con người dễ lạc và dễ bị thử thách.\n\nTengu không chỉ là quái vật gây hại. Trong nhiều truyện, nó là kẻ trừng phạt sự kiêu ngạo, kẻ đánh lừa lữ khách, hoặc bậc thầy võ nghệ sống ẩn trên núi. Tính hai mặt này khiến tengu trở thành mô-típ phong phú: vừa đáng sợ, vừa đáng nể."
+      },
+      {
+        "tieu_de": "Hình thái & sinh thái",
+        "noi_dung": "Có hai hình tượng tengu phổ biến. Karasu-tengu mang đặc điểm quạ rõ hơn với mỏ và cánh; còn daitengu thường có mặt đỏ, mũi dài, áo tu hành núi và quạt lông. Dù hình nào, tengu cũng gắn với không trung, đỉnh núi và cảm giác nhìn xuống con người từ vị trí cao.\n\nMôi trường sống của tengu là núi rừng, đường mòn hẻo lánh, đền thờ trên núi và những khu vực người phàm không nên xâm phạm. Trong truyện kể, ai đi vào lãnh địa núi với thái độ ngạo mạn có thể gặp tengu. Vì vậy sinh thái của tengu không chỉ là địa lý, mà còn là ranh giới đạo đức: núi là nơi thử bản tính con người."
+      },
+      {
+        "tieu_de": "Tập tính & săn mồi",
+        "noi_dung": "Tengu có thể quấy nhiễu người đi rừng bằng ảo ảnh, tiếng động, gió mạnh hoặc khiến họ lạc đường. Một số truyện kể tengu bắt cóc người, thử thách võ sĩ, hoặc trừng phạt tăng lữ kiêu căng. Thay vì săn để ăn như thú dữ, tengu thường hành động để dạy bài học, bảo vệ núi hoặc thể hiện uy quyền.\n\nMặt khác, tengu cũng nổi tiếng trong các truyền thuyết về võ thuật. Truyền thuyết về Minamoto no Yoshitsune và Sojobo kể rằng Yoshitsune học kiếm pháp từ đại tengu ở núi Kurama. Kiểu quan hệ này cho thấy tengu có thể là thầy khắc nghiệt: trao sức mạnh hoặc kỹ năng, nhưng luôn đi kèm nguy cơ và sự thử thách."
+      },
+      {
+        "tieu_de": "Sức mạnh & điểm yếu",
+        "noi_dung": "Sức mạnh của tengu thường gồm bay lượn, điều khiển gió, tạo ảo giác, ẩn hiện trong núi và võ nghệ vượt người. Quạt tengu là biểu tượng quen thuộc cho khả năng gây gió bão. Trong chiến đấu, tengu lợi thế ở địa hình núi rừng, nơi nó quen thuộc hơn con người.\n\nĐiểm yếu của tengu thường không phải vũ khí thông thường mà là sự kiêu hãnh. Nhiều câu chuyện dân gian xoay quanh việc đánh bại hoặc qua mặt tengu bằng mẹo, lòng khiêm nhường hoặc sự tỉnh táo. Khi nhân vật không bị kéo vào trò ngạo mạn, tengu mất đi phần sức mạnh tâm lý. Vì thế tengu là quái vật của núi và cũng là phép thử của tính cách."
+      }
+    ],
+    "dac_diem": [
+      "Sống trên núi, rừng sâu, gắn với con đường lạc",
+      "Hình tượng mũi đỏ dài hoặc mỏ/cánh quạ tùy biến thể",
+      "Gắn với kiếm thuật, quạt thần, gió và ảo ảnh",
+      "Thường trừng phạt hoặc thử thách kẻ kiêu ngạo",
+      "Có thể là yêu quái nguy hiểm hoặc sư phụ khắc nghiệt",
+      "Khác chim thần/angel ở tính yokai và bối cảnh Nhật Bản"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dân gian Nhật Bản",
+        "chi_tiet": "Tengu là yokai núi gắn với lạc đường, kiêu mạn và những câu chuyện tu luyện kiếm."
+      },
+      {
+        "tac_pham": "Truyền thuyết Sojobo và Minamoto no Yoshitsune",
+        "chi_tiet": "Đại tengu Sojobo được kể là người dạy kiếm thuật cho Yoshitsune ở núi Kurama."
+      },
+      {
+        "tac_pham": "GeGeGe no Kitaro (Shigeru Mizuki)",
+        "chi_tiet": "Tengu xuất hiện như một yokai đặc trưng trong hệ hình tượng yêu quái Nhật Bản hiện đại."
+      },
+      {
+        "tac_pham": "Natsume's Book of Friends (Yuki Midorikawa)",
+        "chi_tiet": "Tengu xuất hiện trong hệ sinh thái yokai với đặc trưng núi và cánh."
+      }
+    ],
+    "bien_the": "Có thể là karasu-tengu (mỏ quạ), daitengu (mũi dài), hoặc sư phụ núi. Một số truyện biến tengu thành thần bảo hộ, số khác giữ tính quái dị nguy hiểm.",
+    "lien_quan": [
+      "rung-cam",
+      "yeu-tinh",
+      "linh-hon",
+      "quy",
+      "phep-cam",
+      "ho-ly",
+      "oni"
+    ],
+    "tags": [
+      "tengu",
+      "yokai",
+      "nui",
+      "nhat_ban"
+    ],
+    "nguon": [
+      "Japanese folklore (tengu)",
+      "Legend of Sojobo and Minamoto no Yoshitsune",
+      "GeGeGe no Kitaro (Shigeru Mizuki)",
+      "Natsume's Book of Friends (Yuki Midorikawa)"
+    ]
+  },
+  {
+    "id": "thoi-gian",
+    "ten": "Thời Gian",
+    "ten_khac": [
+      "Time",
+      "Chronos",
+      "Thời Khắc"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 60,
+    "so_trong_nhom": 4,
+    "the_loai": [
+      "fantasy",
+      "khoa_huyen",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Khái niệm thời gian như quy luật hoặc sức mạnh chi phối nhân quả, dòng chảy và sự biến đổi. Bao gồm thao túng thời gian trong hư cấu; không bao gồm thời gian lịch sử thông thường ngoài bối cảnh mô-típ.",
+    "mo_ta": "Chiều thứ tư chi phối mọi thứ. Trong fantasy và sci-fi, thời gian là nguồn sức mạnh (dừng, tua, du hành) hoặc một thực thể tối cao.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Thời gian là trục vô hình mà mọi câu chuyện phải dựa vào: nhân vật lớn lên, vương quốc sụp đổ, lời hứa được giữ hoặc bị lãng quên. Trong đời thường thời gian chỉ đi một chiều, nhưng trong fantasy và khoa học viễn tưởng nó trở thành thứ có thể chạm tới, đàm phán, thậm chí chiến đấu. Khi thời gian bị biến thành công cụ kể chuyện, mỗi giây đều có giá.\n\nMô-típ này mạnh vì nó gắn trực tiếp với mất mát và hối tiếc. Muốn quay lại sửa sai là khát vọng rất người, nhưng cái giá của việc bẻ cong dòng chảy thường lớn hơn lợi ích. Vì vậy thời gian không chỉ là sức mạnh, mà còn là bài kiểm tra về nhân quả và chấp nhận."
+      },
+      {
+        "tieu_de": "Cách thể hiện trong truyện",
+        "noi_dung": "Thời gian có thể xuất hiện như quy luật tự nhiên, như một vị thần (Chronos), hoặc như một dòng năng lượng mà tu sĩ/người có năng lực lĩnh ngộ. Ở dạng quy luật, nó tạo nền cho già hóa, chết chóc và lịch sử. Ở dạng thần linh, nó có ý chí, phán xét và đôi khi đòi cống nạp. Ở dạng năng lực, nó cho nhân vật dừng, tua, tua ngược hoặc nhìn thấy tương lai.\n\nKhoa học viễn tưởng thường giải thích thời gian bằng cơ chế: cỗ máy, hố sâu, vòng lặp. Huyền huyễn lại xem nó như một đạo luật cao cấp, chỉ ai chạm ngưỡng mới hiểu. Dù dùng ngôn ngữ nào, điểm chung là thời gian hiếm khi được thao túng miễn phí; luôn có giới hạn để giữ căng thẳng."
+      },
+      {
+        "tieu_de": "Thao túng thời gian & cái giá",
+        "noi_dung": "Các dạng thao túng phổ biến gồm dừng thời gian, tua chậm, tua nhanh, quay về quá khứ, nhảy tới tương lai và tạo vòng lặp. Mỗi dạng tạo một kiểu kịch tính khác nhau: dừng thời gian cho lợi thế chiến thuật, quay về quá khứ cho bi kịch sửa sai, vòng lặp cho câu chuyện học hỏi qua lặp lại.\n\nCái giá là thứ giữ mô-típ này đứng vững. Thay đổi quá khứ có thể tạo nghịch lý, xóa mất người thân, hoặc làm dòng thời gian phân nhánh. Ngay cả dừng thời gian vài giây cũng có thể gây kiệt sức, già hóa ngược, hoặc trả nợ bằng tuổi thọ. Khi không có cái giá, thời gian trở thành nút bẻ mọi xung đột và câu chuyện mất sức nặng."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Thời gian đại diện cho nhân quả: mọi hành động để lại dấu vết và không phải dấu vết nào cũng xóa được. Nhân vật càng muốn thắng thời gian, càng lộ rõ điều họ sợ mất. Vì vậy những câu chuyện hay về thời gian thường không nói về đồng hồ hay cỗ máy, mà nói về lựa chọn và sự chấp nhận.\n\nRanh giới với các mô-típ liên quan cần rõ: tiên tri/tiên kiến là nhìn trước khả năng, định mệnh là con đường được gắn cho một người, còn thời gian là quy luật bao trùm cho cả hai. Giữ ranh giới này giúp tác phẩm không biến mọi thứ thành một khái niệm mơ hồ duy nhất."
+      }
+    ],
+    "dac_diem": [
+      "Là quy luật nền chi phối nhân quả và biến đổi",
+      "Có thể bị dừng, tua, lặp hoặc du hành trong hư cấu",
+      "Thường gắn với cái giá: tuổi thọ, nghịch lý, nhánh rẽ",
+      "Xuất hiện như quy luật, thần linh hoặc năng lực",
+      "Tạo xung đột giữa sửa sai và chấp nhận hậu quả",
+      "Khác với tiên tri/định mệnh vì là trục bao trùm chứ không chỉ dự báo"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp",
+        "chi_tiet": "Chronos là hiện thân của thời gian, gắn với sự trôi đi không thể cưỡng lại."
+      },
+      {
+        "tac_pham": "Doctor Who (BBC)",
+        "chi_tiet": "Du hành thời gian mở ra vô số lựa chọn nhưng luôn kéo theo hệ quả cho dòng lịch sử."
+      },
+      {
+        "tac_pham": "Steins;Gate",
+        "chi_tiet": "Thay đổi quá khứ tạo ra các dòng thế giới khác nhau và buộc nhân vật trả giá bằng mất mát cá nhân."
+      },
+      {
+        "tac_pham": "Interstellar (Christopher Nolan)",
+        "chi_tiet": "Thời gian giãn nở khác nhau theo môi trường, biến thời gian thành lực đe dọa cảm xúc lẫn khoa học."
+      }
+    ],
+    "bien_the": "Dòng thời gian tuyến tính; vòng lặp thời gian; đa dòng thời gian; thời gian như thực thể. Có bản cho phép sửa quá khứ, có bản chỉ cho phép quan sát hoặc trả giá rất đắt.",
+    "lien_quan": [
+      "ngung-dong-thoi-gian",
+      "tien-kien",
+      "tien-tri",
+      "dinh-menh",
+      "hoi-quy",
+      "dinh-menh-than",
+      "vinh-cuu",
+      "khe-nut-khong-gian",
+      "dich-chuyen",
+      "tao-cong",
+      "cong-dich-chuyen",
+      "vong-lap-thoi-gian",
+      "the-gioi-song-song"
+    ],
+    "tags": [
+      "thoi_gian",
+      "nhan_qua",
+      "time",
+      "khai_niem",
+      "quy_luat"
+    ],
+    "nguon": [
+      "Wikipedia (Time)",
+      "TV Tropes (Time Travel)",
+      "Chronos (Greek mythology)",
+      "Doctor Who"
+    ]
+  },
+  {
+    "id": "tien-tri",
+    "ten": "Tiên Tri",
+    "ten_khac": [
+      "Prophecy",
+      "Lời Sấm",
+      "Dự Ngôn"
+    ],
+    "loai": "khai_niem",
+    "so_toan_cuc": 67,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Lời dự báo về tương lai có tính ràng buộc trong cốt truyện, thường mơ hồ và cần diễn giải. Không bao gồm dự đoán thông thường bằng dữ liệu hay suy luận logic không mang yếu tố tiên tri.",
+    "mo_ta": "Lời dự báo tương lai, thường mơ hồ và tự ứng nghiệm. Là công cụ cốt truyện và nguồn bi kịch khi nhân vật cố tránh né nó.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tiên tri là lời nói về tương lai vang vào hiện tại. Nó có thể đến từ thần linh, giấc mơ, ngôi đền, hoặc một người mang năng lực nhìn thấy điều chưa xảy ra. Sức mạnh của tiên tri không nằm ở việc đúng ngay lập tức, mà ở việc nó thay đổi cách mọi người hành động từ lúc nghe thấy nó.\n\nTrong truyện, tiên tri thường mơ hồ. Nó dùng ẩn dụ, thiếu chủ ngữ, hoặc đúng theo nghĩa mà không ai ngờ tới. Chính khoảng mơ hồ đó tạo kịch tính: nhân vật phải đoán, và mỗi cách đoán đều có thể đẩy họ đến đúng kết cục mà họ muốn tránh."
+      },
+      {
+        "tieu_de": "Cách vận hành & diễn giải",
+        "noi_dung": "Một lời tiên tri thường có ba lớp: điều được nói ra, điều người nghe hiểu, và điều thực sự xảy ra. Sự lệch giữa ba lớp này là động cơ của nhiều bi kịch. Oedipus chạy trốn lời sấm để không giết cha cưới mẹ, nhưng chính việc chạy trốn lại đưa anh tới nơi lời sấm thành thật.\n\nTiên tri cũng có thể là công cụ quyền lực. Ai kiểm soát cách diễn giải lời sấm sẽ kiểm soát hành động của đám đông. Một triều đình có thể dựng vua theo lời tiên tri, hoặc loại bỏ một đứa trẻ vì sợ nó ứng nghiệm. Vì vậy tiên tri không chỉ là siêu nhiên, mà còn là chính trị của niềm tin."
+      },
+      {
+        "tieu_de": "Tự ứng nghiệm & phản kháng",
+        "noi_dung": "Tiên tri tự ứng nghiệm xảy ra khi nỗ lực tránh né chính là nguyên nhân tạo ra kết quả. Mô-típ này đặt câu hỏi về tự do ý chí: nếu biết trước tương lai, ta có thật sự chọn khác được không? Có truyện trả lời \"không\" để tạo bi kịch, có truyện trả lời \"có\" nhưng phải trả giá rất lớn.\n\nCũng có những tiên tri chỉ là một khả năng. Trong các thế giới đa nhánh, lời tiên tri có thể là cảnh báo về một tương lai có xác suất cao, không phải kết cục cố định. Khi đó giá trị của tiên tri là cho nhân vật cơ hội chuẩn bị, không phải xiềng xích. Cách tác phẩm chọn cơ chế này sẽ quyết định giọng kể: định mệnh hay hy vọng."
+      },
+      {
+        "tieu_de": "Ý nghĩa & ranh giới",
+        "noi_dung": "Tiên tri là cách kể chuyện về nỗi sợ tương lai. Con người muốn biết trước để an tâm, nhưng biết trước đôi khi lại làm mất tự do. Một lời tiên tri tốt không tặng đáp án; nó buộc nhân vật bộc lộ bản chất khi đứng trước điều chưa xảy ra.\n\nRanh giới cần rõ: tiên tri là lời dự báo/cơ chế báo trước, tiên kiến là khả năng nhìn thấy, còn định mệnh là con đường gắn với một cá nhân. Ba thứ liên quan nhưng không giống nhau. Khi phân biệt rõ, truyện sẽ tránh việc dùng \"tiên tri\" cho mọi thứ liên quan tới tương lai."
+      }
+    ],
+    "dac_diem": [
+      "Dự báo tương lai bằng lời sấm, giấc mơ hoặc dấu hiệu",
+      "Thường mơ hồ và có nhiều cách diễn giải",
+      "Có thể tự ứng nghiệm do chính nỗ lực tránh né",
+      "Dễ trở thành công cụ chính trị hoặc tôn giáo",
+      "Tạo căng thẳng giữa biết trước và tự do lựa chọn",
+      "Khác tiên kiến (năng lực) và định mệnh (sứ mệnh cá nhân)"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Thần thoại Hy Lạp (Oedipus)",
+        "chi_tiet": "Lời sấm về việc Oedipus giết cha cưới mẹ thành hiện thực chính vì hành trình trốn tránh nó."
+      },
+      {
+        "tac_pham": "Harry Potter (J.K. Rowling)",
+        "chi_tiet": "Lời tiên tri về Harry và Voldemort định hình cách hai bên hành động, góp phần tạo ra kẻ thù của nhau."
+      },
+      {
+        "tac_pham": "Macbeth (Shakespeare)",
+        "chi_tiet": "Lời tiên tri của các phù thủy gieo tham vọng và đẩy Macbeth vào chuỗi hành động tự hủy."
+      },
+      {
+        "tac_pham": "Dune (Frank Herbert)",
+        "chi_tiet": "Khả năng thấy trước tương lai cho Paul quyền lực nhưng cũng bẫy anh trong những viễn cảnh khó thoát."
+      }
+    ],
+    "bien_the": "Lời sấm thần thánh; tiên tri tự ứng nghiệm; tiên tri giả để thao túng; tiên tri như cảnh báo xác suất. Có bản tuyệt đối, có bản có thể đổi bằng lựa chọn.",
+    "lien_quan": [
+      "dinh-menh",
+      "tien-kien",
+      "giac-mo",
+      "thoi-gian",
+      "dinh-menh-than",
+      "tu-do-y-chi",
+      "tien-tri-ung-nghiem",
+      "ngoai-cam",
+      "ngung-dong-thoi-gian",
+      "qua-cau-tien-tri",
+      "ban-do-than",
+      "vong-lap-thoi-gian"
+    ],
+    "tags": [
+      "tien_tri",
+      "prophecy",
+      "loi_sam",
+      "khai_niem",
+      "tuong_lai"
+    ],
+    "nguon": [
+      "Wikipedia (Prophecy)",
+      "TV Tropes (Self-Fulfilling Prophecy)",
+      "Oedipus myth",
+      "Harry Potter"
+    ]
+  },
+  {
+    "id": "troll",
+    "ten": "Troll",
+    "ten_khac": [
+      "Quái Khổng Lồ Núi",
+      "Bridge Troll",
+      "Quỷ Núi"
+    ],
+    "loai": "quai_vat",
+    "so_toan_cuc": 41,
+    "so_trong_nhom": 11,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Chỉ mô-típ troll trong dân gian Bắc Âu và fantasy: quái vật lớn, hung bạo hoặc lù đù, gắn với núi/cầu/hang và điểm yếu trước ánh sáng hoặc lửa. Không bao gồm người khổng lồ (giant) có văn minh riêng hay hành vi troll trên internet.",
+    "mo_ta": "Troll là quái vật lớn xác, sức mạnh thô bạo, thường sống ở núi, rừng sâu hoặc dưới cầu. Trong fantasy, troll nổi bật với khả năng hồi phục nhanh nhưng thường có điểm yếu trước lửa hoặc ánh sáng mặt trời.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Troll là sinh vật quen thuộc của dân gian Scandinavia và fantasy hiện đại. Ở truyện cổ, troll có thể là kẻ khổng lồ độc ác sống trong núi, cũng có thể là quái vật canh cầu đòi tiền qua đường. Dù hình dạng thay đổi, troll thường đại diện cho nguy hiểm thô ráp nằm ở rìa khu dân cư: nơi hoang dã, tối tăm và ít luật lệ con người chạm tới.\n\nTrong fantasy trò chơi và tiểu thuyết, troll được chuẩn hóa thành quái vật cận chiến mạnh, lì và đáng sợ vì khó giết hẳn. Hình ảnh này giữ được tinh thần dân gian — thứ gì đó to lớn, xấu xí, khó nói lý — nhưng thêm cơ chế rõ ràng để tạo thử thách chiến đấu."
+      },
+      {
+        "tieu_de": "Hình thái & tập tính",
+        "noi_dung": "Troll thường được mô tả to lớn hơn người, da sần sùi như đá hoặc vỏ cây, tay dài, mùi hôi và trí khôn hạn chế. Một số dị bản có nhiều đầu, mắt nhỏ kém nhìn ban ngày, hoặc cơ thể biến dạng. Nơi ở quen thuộc là hang núi, gầm cầu, đầm lầy và rừng rậm, những chỗ cách ly khỏi làng mạc.\n\nTập tính của troll thiên về lãnh thổ và bản năng. Chúng có thể ăn thịt người, bắt gia súc, chặn đường đòi cống nạp hoặc tấn công kẻ xâm nhập. Trong các truyện cổ tích, troll đôi khi bị đánh bại bằng mưu mẹo hơn là sức mạnh, nhấn mạnh sự tương phản giữa cơ thể khổng lồ và đầu óc đơn giản."
+      },
+      {
+        "tieu_de": "Năng lực & điểm yếu",
+        "noi_dung": "Năng lực nổi bật nhất của troll trong fantasy hiện đại là hồi phục. Vết cắt có thể khép lại, chi bị đứt có thể mọc lại, khiến việc chỉ gây sát thương thông thường không đủ. Một số thiết lập còn cho troll càng bị thương càng hung hãn. Sức mạnh cơ bắp lớn giúp troll dùng gậy, đá hoặc tay không để phá giáp và tường.\n\nĐiểm yếu kinh điển là lửa và axit, dùng để ngăn mô tái sinh. Dị bản Bắc Âu còn có troll hóa đá khi gặp ánh sáng mặt trời, tạo giới hạn tự nhiên theo thời gian ngày đêm. Những điểm yếu này làm troll trở thành quái vật đáng sợ nhưng có cách giải, phù hợp với truyện phiêu lưu và game."
+      },
+      {
+        "tieu_de": "Vai trò trong truyện",
+        "noi_dung": "Troll thường đóng vai quái vật chướng ngại: canh cầu, canh hang, canh đường núi hoặc phục vụ kẻ mạnh hơn. Trong vai trò này, nó kiểm tra khả năng chiến thuật của nhân vật, đặc biệt là việc dùng lửa và kiểm soát không gian. Gặp troll không chỉ là đánh mạnh hơn, mà là biết kết liễu đúng cách.\n\nỞ các dị bản hiện đại, troll cũng có thể được nhân hóa như một chủng tộc có văn hóa thô sơ, tôn giáo hoặc xã hội bộ lạc. Khi đó ranh giới với giant và orc cần được giữ rõ: troll nổi bật ở khả năng tái sinh và hình ảnh quái vật hang núi, không phải ở đế chế hay nghề rèn quy mô lớn."
+      }
+    ],
+    "dac_diem": [
+      "Thân hình lớn, sức mạnh cơ bắp và độ lì cao",
+      "Thường sống ở hang, núi, rừng sâu hoặc dưới cầu",
+      "Nổi bật với khả năng hồi phục/tái sinh nhanh",
+      "Điểm yếu phổ biến là lửa, axit hoặc ánh sáng mặt trời",
+      "Hành vi hung hãn, lãnh thổ rõ ràng, trí khôn thường hạn chế",
+      "Có thể là quái vật đơn lẻ hoặc bộ lạc quái vật"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Truyện dân gian Bắc Âu",
+        "chi_tiet": "Troll xuất hiện như sinh vật núi hoặc quái vật dưới cầu, thường bị người thường qua mặt bằng mưu trí."
+      },
+      {
+        "tac_pham": "The Hobbit (J.R.R. Tolkien)",
+        "chi_tiet": "Ba con troll bắt đoàn người lùn và Bilbo, rồi hóa đá khi bị kéo dài thời gian đến lúc mặt trời mọc."
+      },
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Troll có khả năng tái sinh mạnh, buộc người chơi dùng lửa hoặc axit để ngăn nó đứng dậy."
+      },
+      {
+        "tac_pham": "The Witcher 3: Wild Hunt",
+        "chi_tiet": "Troll được mô tả đa dạng hơn, có cá thể ngốc nghếch nhưng cũng có cá thể biết nói chuyện và giữ lời hứa."
+      }
+    ],
+    "bien_the": "Troll dân gian Bắc Âu có thể là sinh vật núi gần với cự nhân. Troll fantasy hiện đại thường là quái vật tái sinh. Bridge troll là biến thể truyện cổ tích canh đường và đòi thử thách.",
+    "lien_quan": [
+      "giant",
+      "goblin",
+      "orc",
+      "basilisk",
+      "hydra",
+      "oni"
+    ],
+    "tags": [
+      "troll",
+      "quai_vat",
+      "tai_sinh",
+      "than_thoai",
+      "fantasy"
+    ],
+    "nguon": [
+      "Wikipedia (Troll)",
+      "D&D Beyond (Troll)",
+      "The Hobbit",
+      "Norse folklore"
+    ]
+  },
+  {
+    "id": "tu-linh-thuat",
+    "ten": "Tử Linh Thuật",
+    "ten_khac": [
+      "Necromancy",
+      "Chiêu Hồn Thuật",
+      "Thuật Gọi Xác"
+    ],
+    "loai": "he_thong",
+    "so_toan_cuc": 126,
+    "so_trong_nhom": 8,
+    "the_loai": [
+      "fantasy",
+      "kinh_di",
+      "huyen_huyen"
+    ],
+    "pham_vi": "Hệ ma thuật hoặc kỹ thuật tác động lên cái chết, thi thể, linh hồn và xác sống. Trọng tâm là điều khiển/khai thác lực lượng tử vong; không bao gồm chữa trị y khoa hay tang lễ thông thường.",
+    "mo_ta": "Ma thuật điều khiển cái chết, triệu hồi người chết và tạo ra undead. Thường bị xem là tà thuật.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Tử linh thuật là hệ ma thuật đặt tay vào ranh giới bị cấm: cái chết. Người dùng nó có thể gọi xác sống, sai khiến linh hồn, hút sinh lực, nói chuyện với người chết hoặc biến nghĩa địa thành quân đội. Trong nhiều thế giới, đây không chỉ là một trường phái phép thuật mà còn là dấu hiệu đạo đức nguy hiểm.\n\nSức hút của tử linh thuật nằm ở sự nghịch đảo. Nơi người khác thấy kết thúc, tử linh sư thấy nguyên liệu, ký ức và sức mạnh. Nhưng càng làm chủ cái chết, họ càng dễ đánh mất ranh giới với sự sống. Mô-típ này vì vậy luôn đi cùng câu hỏi: điều gì còn là tôn trọng khi cái chết bị biến thành công cụ?"
+      },
+      {
+        "tieu_de": "Cơ chế & phương thức",
+        "noi_dung": "Tử linh thuật có thể vận hành bằng linh hồn, máu, khế ước, xác chết, hoặc năng lượng tử khí. Có người dùng chú ngữ để kéo linh hồn về trả lời. Có người dựng hài cốt thành chiến binh. Có người khâu thi thể và cấy lõi điều khiển. Dù phương thức khác nhau, điểm chung là cái chết bị mở ra như một hệ thống có thể khai thác.\n\nChi phí của tử linh thuật thường rất nặng. Nó có thể đòi tế phẩm, làm ô nhiễm linh hồn người dùng, hoặc khiến xác sống phản phệ. Một số thế giới phân biệt necromancy trắng và đen: nói chuyện với người chết để tìm sự thật khác với bắt họ phục vụ. Sự phân biệt này giúp mô-típ không chỉ còn là tà ác một màu."
+      },
+      {
+        "tieu_de": "Ứng dụng & vai trò",
+        "noi_dung": "Trong chiến đấu, tử linh sư có lợi thế số lượng. Họ biến kẻ ngã xuống thành quân tiếp viện, khiến chiến trường càng kéo dài càng có lợi cho mình. Ngoài chiến đấu, tử linh thuật còn dùng để truy hỏi người chết, giữ ký ức, bảo vệ mộ phần hoặc nghiên cứu ranh giới linh hồn. Vì vậy không phải mọi tử linh sư đều là phản diện; một số được viết như người gác ranh giới.\n\nTuy nhiên xã hội trong truyện thường không dung nạp. Xác người thân bị gọi dậy là nỗi xúc phạm lớn. Lính chết không biết mệt là nỗi sợ chiến tranh. Sự tiện lợi của tử linh thuật khiến người thường lo rằng hôm nay kẻ chết là công cụ, ngày mai người sống cũng sẽ thành nguyên liệu."
+      },
+      {
+        "tieu_de": "Giới hạn & ranh giới",
+        "noi_dung": "Giới hạn của tử linh thuật nằm ở chất lượng vật chứa, sức mạnh linh hồn và khả năng khống chế. Xác càng hư hại càng khó dùng, linh hồn càng mạnh càng dễ phản kháng. Nhiều hệ cũng đặt giới hạn đạo đức hoặc pháp luật: dùng tử linh thuật có thể bị truy nã, bị thần phạt hoặc làm linh hồn người dùng mục nát.\n\nRanh giới với Hồi Phục và Hồi Sinh cần rõ. Tử linh thuật có thể làm xác đứng dậy, nhưng đó chưa chắc là sống lại như người ban đầu. Nó cũng khác triệu hồi thông thường vì đối tượng thường gắn với chết chóc, hài cốt hoặc linh hồn. Khi cái chết là nguyên liệu và hệ thống vận hành, đó là tử linh thuật."
+      }
+    ],
+    "dac_diem": [
+      "Khai thác cái chết, thi thể, linh hồn hoặc năng lượng tử vong",
+      "Có thể tạo undead, gọi linh, hút sinh lực hoặc truy hỏi người chết",
+      "Thường bị xã hội xem là tà thuật hoặc lĩnh vực cấm kỵ",
+      "Có cái giá về đạo đức, linh hồn người dùng và nguy cơ phản phệ",
+      "Mạnh về chiến tranh tiêu hao vì biến cái chết thành quân số",
+      "Khác hồi sinh ở chỗ thường tạo phục vụ/điều khiển, không trả lại sự sống nguyên vẹn"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Dungeons & Dragons",
+        "chi_tiet": "Trường phái Necromancy điều khiển undead, nói chuyện với người chết và thao túng năng lượng sự sống/cái chết."
+      },
+      {
+        "tac_pham": "Diablo",
+        "chi_tiet": "Necromancer triệu hồi bộ xương, xác sống và dùng phép thuật tử vong trong chiến đấu."
+      },
+      {
+        "tac_pham": "Overlord (Kugane Maruyama)",
+        "chi_tiet": "Ainz Ooal Gown dùng phép tử linh quy mô lớn, biến tử linh thuật thành sức mạnh quân sự áp đảo."
+      },
+      {
+        "tac_pham": "The Elder Scrolls",
+        "chi_tiet": "Necromancy là nhánh ma thuật gây tranh cãi, gắn với xác sống, linh hồn và cấm thuật ở nhiều vùng."
+      }
+    ],
+    "bien_the": "Có thể là chiêu hồn hỏi chuyện, tạo quân đoàn undead, luyện thi, hút sinh lực hoặc necromancy chữa trị hiếm gặp. Một số thế giới chia thành tử linh trắng và đen.",
+    "lien_quan": [
+      "nguoi-chet-troi-day",
+      "quy",
+      "linh-hon",
+      "loi-nguyen",
+      "phep-cam",
+      "sach-phep",
+      "chiem-huu"
+    ],
+    "tags": [
+      "tu_linh",
+      "necromancy",
+      "undead",
+      "cai_chet"
+    ],
+    "nguon": [
+      "Wikipedia (Necromancy)",
+      "TV Tropes (Necromancer)",
+      "Dungeons & Dragons",
+      "Diablo"
+    ]
+  },
+  {
+    "id": "yeu-tinh",
+    "ten": "Yêu Tinh (Fairy)",
+    "ten_khac": [
+      "Fairy",
+      "Pixie",
+      "Sprite",
+      "Fae nhỏ"
+    ],
+    "loai": "chung_toc",
+    "so_toan_cuc": 42,
+    "so_trong_nhom": 3,
+    "the_loai": [
+      "fantasy",
+      "than_thoai"
+    ],
+    "pham_vi": "Hồ sơ này nói về fairy — sinh vật nhỏ gắn với thiên nhiên trong truyền thống châu Âu. Không bao gồm goblin, jinn hay các loại yêu quái khác cùng tên trong tiếng Việt.",
+    "mo_ta": "Sinh vật nhỏ gắn với thiên nhiên và phép thuật trong truyền thống châu Âu, có thể ban phước hoặc gieo rắc trò tai quái.",
+    "bai_viet": [
+      {
+        "tieu_de": "Tổng quan",
+        "noi_dung": "Yêu Tinh trong hồ sơ này là fairy của truyền thống dân gian và văn học châu Âu: sinh thể nhỏ bé, gắn với gò đất, rừng, suối và hoa cỏ. Chúng đứng ở ranh giới giữa thiên nhiên và siêu nhiên, vừa gần gũi vừa không thể đoán trước. Một yêu tinh có thể giúp người lạc đường tìm về nhà, hoặc dẫn họ đi vòng đến lúc trời sáng thì mới nhận ra mình bị lừa.\n\nĐiểm nhận diện của mô-típ không nằm ở sức mạnh lớn, mà ở sự thất thường có quy tắc riêng. Fairy thường đáp ứng lễ nghi, lời hứa và cách đối xử hơn là lời cầu xin trực tiếp. Chúng ban phước khi được giữ ý và trả đũa khi bị đặt tên sai, bị xâm phạm chỗ ở hoặc bị cảm ơn quá lời. Vì vậy yêu tinh là cách để truyện đưa thế giới tự nhiên vào đời sống con người mà không biến nó thành công viên an toàn."
+      },
+      {
+        "tieu_de": "Hình thái & môi trường",
+        "noi_dung": "Fairy thường được miêu tả là sinh vật nhỏ hơn người, có dáng hình trẻ con hoặc thiếu nữ, đôi khi có cánh trong suốt như côn trùng. Trang phục và màu sắc gắn với hoa, lá, nấm hoặc ánh sáng mờ. Không phải dị bản nào cũng có cánh; nhiều truyện dân gian giữ chúng gần như người, chỉ khác ở kích thước và khả năng biến mất giữa lùm cây.\n\nMôi trường của yêu tinh là các gò đất thần tiên, bụi cây, bờ suối và các ranh giới dễ bị bỏ qua: đầu cầu, góc ruộng, cạnh mồ mả. Chúng không xây thành trì riêng mà cư ngụ trong những nơi con người đi qua mà không để ý. Khi chỗ ở bị phá, yêu tinh có thể rời đi hoặc đem theo cả một vùng đất đã được gắn tên. Đây là lý do nhiều truyện gắn fairy với ký ức địa phương và những lời cấm đoán rất cụ thể."
+      },
+      {
+        "tieu_de": "Tập tính & quan hệ với con người",
+        "noi_dung": "Quan hệ giữa fairy và con người được xây trên nghi lễ và sự tò mò. Truyện thường kể người được mời vào tiệc của yêu tinh, ăn một món hoặc nhận một món quà, rồi nhận ra thời gian đã trôi qua khác với ngoài đời. Ai giữ được lời hứa thì được giúp; ai nói tên thật, cảm ơn bằng lời sai hoặc mang đồ ăn từ bàn tiệc đi thì gặp rắc rối. Những quy tắc này không phải đạo đức trừu tượng mà là tập tục của một cộng đồng khác.\n\nTính trêu chọc của yêu tinh khiến chúng khó xếp vào hẳn thiện hay ác. Chúng đổi đồ vật, dịch chuyển cỏ cây, làm trẻ con mất đồ, rồi đôi khi trả lại sau một trò đùa. Mặt nguy hiểm hơn xuất hiện khi fairy bị xem thường: sự trả đũa không cần ác ý, chỉ cần đúng lề luật của chúng. Câu chuyện vì thế dùng fairy để nhắc rằng thế giới quanh con người có chủ nhân khác, và lịch sự cũng là một dạng sinh tồn."
+      },
+      {
+        "tieu_de": "Năng lực & giới hạn",
+        "noi_dung": "Phép thuật của fairy thường nhỏ về quy mô nhưng sâu về hiệu ứng. Chúng có thể làm cỏ mọc nhanh, gọi gió nhẹ, đổi hình dạng tạm thời, tạo ảo ảnh thị giác hoặc khiến người đi lạc thấy lối quen. Ảnh hưởng mạnh nhất thường đi qua cảm giác và ký ức: ai đó nhớ một con đường khác, nhớ một cái tên không có thật, hoặc quên mất mình đã hứa điều gì. Trong truyện, điều đáng sợ không phải là đạn lửa mà là nhận ra ký ức của mình đã bị chỉnh sửa.\n\nGiới hạn của mô-típ cũng rõ. Fairy yếu trước sắt theo nhiều dị bản, dễ bị đánh lừa bằng lời hứa và không thể chịu được việc bị gọi tên thật quá nhiều lần. Chúng phụ thuộc vào chỗ ở và vào sự tôn trọng của cộng đồng quanh đó. Nhờ những giới hạn này, nhân vật phàm không cần phép thuật lớn để đối thoại với yêu tinh; chỉ cần biết luật của nơi mình đứng."
+      }
+    ],
+    "dac_diem": [
+      "Sinh thể nhỏ gắn với rừng, gò đất, suối và hoa cỏ",
+      "Phép thuật thiên về ảo ảnh, cảm giác và ký ức",
+      "Thất thường nhưng phản ứng nhất quán với lễ nghi và lời hứa",
+      "Có thể ban phước, giúp đường hoặc trả đũa trò đùa quá đà",
+      "Nhiều dị bản sợ sắt, ghét bị gọi tên thật hoặc bị cảm ơn sai",
+      "Khác goblin và jinn ở nguồn gốc dân gian châu Âu và gắn tự nhiên"
+    ],
+    "vi_du": [
+      {
+        "tac_pham": "Văn hóa Celtic",
+        "chi_tiet": "Fairy gắn với các gò đất thần tiên, nơi ranh giới giữa thế giới người và thế giới tinh linh rất mỏng."
+      },
+      {
+        "tac_pham": "A Midsummer Night's Dream (William Shakespeare)",
+        "chi_tiet": "Các yêu tinh can thiệp vào tình yêu của con người, biến trò đùa thành xung đột rồi hóa giải bằng luật riêng của rừng."
+      },
+      {
+        "tac_pham": "The Spiderwick Chronicles (Holly Black & Tony DiTerlizzi)",
+        "chi_tiet": "Yêu tinh nhỏ xuất hiện cùng nhiều sinh vật phi thường khác, với quy tắc ứng xử riêng từng loài."
+      },
+      {
+        "tac_pham": "Fairy Tail (Hiro Mashima)",
+        "chi_tiet": "Tên hội pháp sư mượn hình ảnh fairy như biểu tượng của phép thuật gắn với cảm xúc và bạn bè."
+      },
+      {
+        "tac_pham": "Nhiều fantasy",
+        "chi_tiet": "Yêu tinh vừa là đồng minh nhỏ bé vừa là kẻ quấy phá, thường giữ vai trò dẫn nhân vật vào một khu rừng có luật riêng."
+      }
+    ],
+    "bien_the": "Từ sinh vật bé nhỏ dễ thương đến thế lực cổ xưa nguy hiểm. Dạng pixie/sprite thiên về trò đùa và cánh trong suốt; dạng fae cổ xưa giữ nghi lễ nghiêm ngặt và thời gian riêng. Một số bản nhấn mạnh sự sợ sắt, số khác chỉ giữ quy tắc cảm ơn và tên thật.",
+    "lien_quan": [
+      "fae",
+      "elf",
+      "me-thien-nhien",
+      "ao-anh",
+      "goblin",
+      "kappa",
+      "tengu",
+      "ky-lan",
+      "ho-ly"
+    ],
+    "tags": [
+      "fairy",
+      "yeu_tinh",
+      "fae",
+      "thien_nhien"
+    ],
+    "nguon": [
+      "Wikipedia (Fairy)",
+      "TV Tropes (Fairies)",
+      "A Midsummer Night's Dream",
+      "The Spiderwick Chronicles"
+    ]
+  }
+]
