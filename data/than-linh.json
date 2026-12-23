@@ -66,7 +66,21 @@
       "than-gia",
       "huy-diet",
       "thien-dao",
-      "can-bang"
+      "can-bang",
+      "tri-tue",
+      "mat-troi",
+      "me-thien-nhien",
+      "mua-mang",
+      "lua",
+      "sa-nga",
+      "bao-ho",
+      "ren",
+      "gnome",
+      "construct",
+      "hu-vo",
+      "hon-mang",
+      "ragnarok",
+      "ngay-phan-xet"
     ],
     "tags": [
       "sang_tao",
@@ -149,7 +163,12 @@
       "sang-tao",
       "can-bang",
       "tan-the",
-      "than-sup-do"
+      "than-sup-do",
+      "chien-tranh",
+      "lua",
+      "ngoai-than",
+      "hu-vo",
+      "ragnarok"
     ],
     "tags": [
       "huy_diet",
@@ -235,7 +254,21 @@
       "dao-bay",
       "vung-dat-chet",
       "thanh-pho-ngam",
-      "dau-truong-co"
+      "dau-truong-co",
+      "sam-set",
+      "san-ban",
+      "ren",
+      "dragonkin",
+      "centaur",
+      "lizardfolk",
+      "minotaur",
+      "celestial",
+      "ragnarok",
+      "than-sup-do",
+      "su-kien-thanh-tay",
+      "guom-than",
+      "vuong-mien",
+      "vu-khi-huy-diet"
     ],
     "tags": [
       "chien_tranh",
@@ -317,7 +350,9 @@
       "su-that",
       "sang-tao",
       "dinh-menh",
-      "than-gia"
+      "than-gia",
+      "tri-thuc-cam",
+      "ren"
     ],
     "tags": [
       "tri_tue",
@@ -399,7 +434,10 @@
       "chien-tranh",
       "mat-troi",
       "mua-mang",
-      "than-gia"
+      "than-gia",
+      "bien",
+      "gio",
+      "dieu-khien-thoi-tiet"
     ],
     "tags": [
       "sam_set",
@@ -485,7 +523,10 @@
       "thanh-pho-chim",
       "rong-phuong-dong",
       "kraken",
-      "kappa"
+      "kappa",
+      "gio",
+      "nhan-ngu",
+      "elemental"
     ],
     "tags": [
       "bien",
@@ -567,7 +608,11 @@
       "anh-sang",
       "sang-tao",
       "mat-trang",
-      "mua-mang"
+      "mua-mang",
+      "sam-set",
+      "celestial",
+      "nhat-thuc",
+      "dem-dai-vo-tan"
     ],
     "tags": [
       "mat_troi",
@@ -650,7 +695,10 @@
       "mat-troi",
       "bong-toi",
       "giac-mo",
-      "nguoi-soi"
+      "nguoi-soi",
+      "san-ban",
+      "huyet-nguyet",
+      "nhat-thuc"
     ],
     "tags": [
       "mat_trang",
@@ -732,7 +780,17 @@
       "mua-mang",
       "cai-chet",
       "can-bang",
-      "sang-tao"
+      "sang-tao",
+      "bao-ho",
+      "san-ban",
+      "chua-lanh",
+      "yeu-tinh",
+      "nhan-ngu",
+      "centaur",
+      "lizardfolk",
+      "gnome",
+      "elemental",
+      "fungal"
     ],
     "tags": [
       "me_thien_nhien",
@@ -814,7 +872,15 @@
       "me-thien-nhien",
       "sang-tao",
       "cai-chet",
-      "lua"
+      "lua",
+      "sam-set",
+      "mat-troi",
+      "gio",
+      "san-ban",
+      "harpy",
+      "ky-bang-ha",
+      "bien-doi-khi-hau",
+      "dieu-khien-thoi-tiet"
     ],
     "tags": [
       "mua_mang",
@@ -897,7 +963,12 @@
       "mat-trang",
       "anh-sang",
       "cai-chet",
-      "so-hai"
+      "so-hai",
+      "bong-ma",
+      "nhat-thuc",
+      "dem-dai-vo-tan",
+      "phep-nguyen-to",
+      "dieu-khien-bong-toi"
     ],
     "tags": [
       "bong_toi",
@@ -978,7 +1049,16 @@
       "bong-toi",
       "mat-troi",
       "su-that",
-      "niem-tin"
+      "niem-tin",
+      "bien",
+      "lua",
+      "chua-lanh",
+      "celestial",
+      "hy-vong",
+      "dem-dai-vo-tan",
+      "phep-nguyen-to",
+      "dieu-khien-bong-toi",
+      "guom-than"
     ],
     "tags": [
       "anh_sang",
@@ -1060,7 +1140,13 @@
       "anh-sang",
       "huy-diet",
       "sang-tao",
-      "mua-mang"
+      "mua-mang",
+      "bien",
+      "ren",
+      "dragonkin",
+      "elemental",
+      "phuong-hoang",
+      "phep-nguyen-to"
     ],
     "tags": [
       "lua",
@@ -1142,7 +1228,11 @@
       "sam-set",
       "bien",
       "dai-hong-thuy",
-      "mua-mang"
+      "mua-mang",
+      "nhan-ngu",
+      "harpy",
+      "elemental",
+      "dieu-khien-thoi-tiet"
     ],
     "tags": [
       "gio",
@@ -1224,7 +1314,12 @@
       "sa-nga",
       "loi-nguyen",
       "tha-hoa",
-      "dai-hong-thuy"
+      "dai-hong-thuy",
+      "co-than",
+      "than-gia",
+      "hon-mang-than",
+      "quy",
+      "dai-quy"
     ],
     "tags": [
       "ta_than",
@@ -1306,7 +1401,10 @@
       "ta-than",
       "than-sup-do",
       "tu-do-y-chi",
-      "sang-tao"
+      "sang-tao",
+      "tri-thuc-cam",
+      "toi-loi",
+      "tha-hoa"
     ],
     "tags": [
       "sa_nga",
@@ -1467,7 +1565,9 @@
       "eldritch",
       "tan-the",
       "huy-diet",
-      "giac-mo"
+      "giac-mo",
+      "ban-than",
+      "quy"
     ],
     "tags": [
       "ngoai_than",
@@ -1550,7 +1650,12 @@
       "niem-tin",
       "ao-anh",
       "sang-tao",
-      "ta-than"
+      "ta-than",
+      "chien-tranh",
+      "tri-tue",
+      "sam-set",
+      "bao-ho",
+      "su-that"
     ],
     "tags": [
       "than_gia",
@@ -1873,7 +1978,9 @@
       "mat-trang",
       "me-thien-nhien",
       "chien-tranh",
-      "mua-mang"
+      "mua-mang",
+      "centaur",
+      "minotaur"
     ],
     "tags": [
       "san_ban",

@@ -136,7 +136,20 @@
       "dinh-menh-than",
       "me-cung",
       "hoi-quy",
-      "giao-uoc"
+      "giao-uoc",
+      "tri-tue",
+      "ban-than",
+      "celestial",
+      "thoi-gian",
+      "nghiep",
+      "luan-hoi",
+      "khe-uoc",
+      "thien-dao",
+      "tien-tri-ung-nghiem",
+      "chen-thanh",
+      "vuong-mien",
+      "qua-cau-tien-tri",
+      "ban-do-than"
     ],
     "tags": [
       "dinh_menh",
@@ -219,7 +232,17 @@
       "linh-hon",
       "luan-hoi",
       "nghiep",
-      "su-that"
+      "su-that",
+      "me-thien-nhien",
+      "mua-mang",
+      "bong-toi",
+      "chua-lanh",
+      "cho-dia-nguc",
+      "celestial",
+      "tuyet-vong",
+      "vinh-cuu",
+      "ngay-phan-xet",
+      "than-sup-do"
     ],
     "tags": [
       "cai_chet",
@@ -303,7 +326,13 @@
       "tien-kien",
       "tien-tri",
       "dinh-menh",
-      "hoi-quy"
+      "hoi-quy",
+      "dinh-menh-than",
+      "vinh-cuu",
+      "khe-nut-khong-gian",
+      "dich-chuyen",
+      "tao-cong",
+      "cong-dich-chuyen"
     ],
     "tags": [
       "thoi_gian",
@@ -386,7 +415,8 @@
       "sang-tao",
       "huy-diet",
       "hon-mang",
-      "can-bang"
+      "can-bang",
+      "khe-nut-khong-gian"
     ],
     "tags": [
       "hu_vo",
@@ -467,7 +497,8 @@
       "trat-tu",
       "hon-mang-than",
       "hu-vo",
-      "sang-tao"
+      "sang-tao",
+      "can-bang"
     ],
     "tags": [
       "hon_mang",
@@ -649,7 +680,42 @@
       "rung-cam",
       "jiangshi",
       "kappa",
-      "tengu"
+      "tengu",
+      "chien-tranh",
+      "ban-than",
+      "ma-ca-rong",
+      "bong-ma",
+      "cho-dia-nguc",
+      "fae",
+      "android",
+      "cyborg",
+      "construct",
+      "eldritch",
+      "sinh-vat-bong-toi",
+      "luan-hoi",
+      "khe-uoc",
+      "ky-uc",
+      "y-thuc",
+      "vinh-cuu",
+      "nguoi-chet-troi-day",
+      "thien-kiep",
+      "tu-luyen",
+      "khi",
+      "dieu-khien-tam-tri",
+      "hoi-phuc",
+      "niem-luc",
+      "phong-an",
+      "doc-ky-uc",
+      "dieu-khien-bong-toi",
+      "tu-linh-thuat",
+      "phep-cam",
+      "y-chi",
+      "cong-huong",
+      "bua-ho-menh",
+      "nhan-quyen-nang",
+      "guong-than",
+      "an-phong-an",
+      "di-vat-nguyen-rua"
     ]
   },
   {
@@ -719,7 +785,9 @@
       "luan-hoi",
       "cai-chet",
       "loi-nguyen",
-      "dinh-menh"
+      "dinh-menh",
+      "toi-loi",
+      "thien-dao"
     ],
     "tags": [
       "nghiep",
@@ -802,7 +870,12 @@
       "nghiep",
       "linh-hon",
       "cai-chet",
-      "dinh-menh"
+      "dinh-menh",
+      "hydra",
+      "vinh-cuu",
+      "dai-hong-thuy",
+      "isekai",
+      "bat-tu"
     ],
     "tags": [
       "luan_hoi",
@@ -884,7 +957,14 @@
       "dinh-menh",
       "tien-kien",
       "giac-mo",
-      "thoi-gian"
+      "thoi-gian",
+      "dinh-menh-than",
+      "tu-do-y-chi",
+      "tien-tri-ung-nghiem",
+      "ngoai-cam",
+      "ngung-dong-thoi-gian",
+      "qua-cau-tien-tri",
+      "ban-do-than"
     ],
     "tags": [
       "tien_tri",
@@ -972,7 +1052,32 @@
       "medusa",
       "jiangshi",
       "wendigo",
-      "giao-uoc"
+      "giao-uoc",
+      "ta-than",
+      "nguoi-soi",
+      "xac-uop",
+      "quy",
+      "dai-quy",
+      "bu-nhin",
+      "toi-loi",
+      "tha-hoa",
+      "tien-tri-ung-nghiem",
+      "dieu-khien-tam-tri",
+      "hoi-phuc",
+      "bien-hinh",
+      "thoi-mien",
+      "phong-an",
+      "tu-linh-thuat",
+      "phep-cam",
+      "chen-thanh",
+      "guom-than",
+      "sach-phep",
+      "bua-ho-menh",
+      "nhan-quyen-nang",
+      "binh-chua-linh-hon",
+      "di-vat-co-dai",
+      "an-phong-an",
+      "hop-pandora"
     ],
     "tags": [
       "loi_nguyen",
@@ -1055,7 +1160,8 @@
       "loi-nguyen",
       "dinh-menh",
       "ma-thuat",
-      "linh-hon"
+      "linh-hon",
+      "trieu-hoi"
     ],
     "tags": [
       "khe_uoc",
@@ -1137,7 +1243,14 @@
       "y-thuc",
       "ky-uc",
       "so-hai",
-      "tien-tri"
+      "tien-tri",
+      "mat-trang",
+      "ngoai-than",
+      "ky-lan",
+      "eldritch",
+      "sinh-vat-bong-toi",
+      "quai-vat-tam-linh",
+      "ao-anh"
     ],
     "tags": [
       "giac_mo",
@@ -1220,7 +1333,14 @@
       "giac-mo",
       "linh-hon",
       "y-thuc",
-      "doc-ky-uc"
+      "doc-ky-uc",
+      "su-that",
+      "ao-anh",
+      "ngoai-cam",
+      "dieu-khien-tam-tri",
+      "thoi-mien",
+      "nhan-ban",
+      "cong-huong"
     ],
     "tags": [
       "ky_uc",
@@ -1303,7 +1423,9 @@
       "ky-uc",
       "linh-hon",
       "tu-do-y-chi",
-      "dieu-khien-tam-tri"
+      "dieu-khien-tam-tri",
+      "giac-mo",
+      "su-that"
     ],
     "tags": [
       "y_thuc",
@@ -1385,7 +1507,11 @@
       "dinh-menh",
       "dieu-khien-tam-tri",
       "tien-tri",
-      "y-thuc"
+      "y-thuc",
+      "sa-nga",
+      "dinh-menh-than",
+      "tien-tri-ung-nghiem",
+      "tien-kien"
     ],
     "tags": [
       "tu_do_y_chi",
@@ -1468,7 +1594,9 @@
       "than-gia",
       "so-hai",
       "hy-vong",
-      "tuyet-vong"
+      "tuyet-vong",
+      "anh-sang",
+      "bao-ho"
     ],
     "tags": [
       "niem_tin",
@@ -1550,7 +1678,9 @@
       "tuyet-vong",
       "hy-vong",
       "niem-tin",
-      "quai-vat-tam-linh"
+      "quai-vat-tam-linh",
+      "bong-toi",
+      "giac-mo"
     ],
     "tags": [
       "so_hai",
@@ -1630,7 +1760,8 @@
       "tuyet-vong",
       "niem-tin",
       "so-hai",
-      "anh-sang"
+      "anh-sang",
+      "hop-pandora"
     ],
     "tags": [
       "hy_vong",
@@ -1711,7 +1842,8 @@
       "hy-vong",
       "so-hai",
       "tha-hoa",
-      "cai-chet"
+      "cai-chet",
+      "niem-tin"
     ],
     "tags": [
       "tuyet_vong",
@@ -1877,7 +2009,10 @@
       "toi-loi",
       "loi-nguyen",
       "sa-nga",
-      "tan-the"
+      "tan-the",
+      "ta-than",
+      "tri-thuc-cam",
+      "tuyet-vong"
     ],
     "tags": [
       "tha_hoa",
@@ -1958,7 +2093,18 @@
       "trat-tu",
       "hon-mang",
       "sang-tao",
-      "huy-diet"
+      "huy-diet",
+      "chien-tranh",
+      "me-thien-nhien",
+      "hon-mang-than",
+      "trat-tu-than",
+      "hu-vo",
+      "thien-dao",
+      "tu-luyen",
+      "khi",
+      "hap-thu-nang-luong",
+      "tao-khien",
+      "y-chi"
     ],
     "tags": [
       "can_bang",
@@ -2040,7 +2186,13 @@
       "ao-anh",
       "ky-uc",
       "than-gia",
-      "y-thuc"
+      "y-thuc",
+      "tri-tue",
+      "anh-sang",
+      "tri-thuc-cam",
+      "chua-lanh",
+      "cai-chet",
+      "guong-than"
     ],
     "tags": [
       "su_that",
@@ -2124,7 +2276,11 @@
       "giac-mo",
       "ky-uc",
       "dieu-khien-tam-tri",
-      "ao-tang-hinh"
+      "ao-tang-hinh",
+      "than-gia",
+      "yeu-tinh",
+      "nhan-ngu",
+      "sinh-vat-guong"
     ],
     "tags": [
       "ao_anh",
@@ -2288,7 +2444,13 @@
       "nghiep",
       "can-bang",
       "trat-tu",
-      "dinh-menh"
+      "dinh-menh",
+      "sang-tao",
+      "trat-tu-than",
+      "ngay-phan-xet",
+      "chen-thanh",
+      "vuong-mien",
+      "thuoc-truong-sinh"
     ],
     "tags": [
       "thien_dao",

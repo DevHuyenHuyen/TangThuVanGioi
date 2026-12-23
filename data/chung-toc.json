@@ -64,7 +64,9 @@
       "orc",
       "yeu-tinh",
       "dwarf",
-      "troll"
+      "troll",
+      "fae",
+      "halfling"
     ],
     "tags": [
       "goblin",
@@ -144,7 +146,9 @@
       "goblin",
       "elf",
       "dwarf",
-      "giant"
+      "giant",
+      "troll",
+      "halfling"
     ],
     "tags": [
       "orc",
@@ -234,7 +238,8 @@
       "ao-anh",
       "goblin",
       "kappa",
-      "tengu"
+      "tengu",
+      "ky-lan"
     ],
     "tags": [
       "fairy",
@@ -409,7 +414,10 @@
       "fae",
       "orc",
       "dragonkin",
-      "rung-cam"
+      "rung-cam",
+      "yeu-tinh",
+      "halfling",
+      "centaur"
     ],
     "tags": [
       "elf",
@@ -497,7 +505,9 @@
       "giant",
       "orc",
       "halfling",
-      "thanh-pho-ngam"
+      "thanh-pho-ngam",
+      "goblin",
+      "gnome"
     ],
     "tags": [
       "dwarf",
@@ -581,7 +591,9 @@
       "elf",
       "yeu-tinh",
       "linh-hon",
-      "goblin"
+      "goblin",
+      "halfling",
+      "harpy"
     ],
     "tags": [
       "fae",
@@ -666,7 +678,8 @@
       "basilisk",
       "dau-truong-co",
       "cyclops",
-      "yeti"
+      "yeti",
+      "kaiju"
     ],
     "tags": [
       "giant",
@@ -752,7 +765,9 @@
       "cyborg",
       "golem",
       "dieu-khien-tam-tri",
-      "linh-hon"
+      "linh-hon",
+      "construct",
+      "quai-vat-ai"
     ],
     "tags": [
       "android",
@@ -836,7 +851,8 @@
       "golem",
       "xac-song",
       "ai-phan-loan",
-      "linh-hon"
+      "linh-hon",
+      "mutant"
     ],
     "tags": [
       "cyborg",
@@ -921,7 +937,8 @@
       "elf",
       "goblin",
       "fae",
-      "orc"
+      "orc",
+      "gnome"
     ],
     "tags": [
       "halfling",
@@ -1006,7 +1023,8 @@
       "centaur",
       "lizardfolk",
       "minotaur",
-      "harpy"
+      "harpy",
+      "insectoid"
     ],
     "tags": [
       "beastfolk",
@@ -1091,7 +1109,9 @@
       "elemental",
       "lua",
       "beastfolk",
-      "chien-tranh"
+      "chien-tranh",
+      "elf",
+      "harpy"
     ],
     "tags": [
       "dragonkin",
@@ -1177,7 +1197,8 @@
       "beastfolk",
       "elf",
       "chien-tranh",
-      "me-thien-nhien"
+      "me-thien-nhien",
+      "minotaur"
     ],
     "tags": [
       "centaur",
@@ -1436,7 +1457,8 @@
       "sieu-suc-manh",
       "thuc-tinh",
       "dich-benh-toan-cau",
-      "cyborg"
+      "cyborg",
+      "dot-bien-gen"
     ],
     "tags": [
       "mutant",
@@ -1609,7 +1631,8 @@
       "beastfolk",
       "fae",
       "dragonkin",
-      "medusa"
+      "medusa",
+      "griffin"
     ],
     "tags": [
       "harpy",
@@ -1695,7 +1718,8 @@
       "beastfolk",
       "lizardfolk",
       "sinh-vat-dot-bien",
-      "dich-benh-toan-cau"
+      "dich-benh-toan-cau",
+      "fungal"
     ],
     "tags": [
       "insectoid",
@@ -1781,7 +1805,9 @@
       "gio",
       "bien",
       "me-thien-nhien",
-      "golem"
+      "golem",
+      "dragonkin",
+      "phuong-hoang"
     ],
     "tags": [
       "elemental",
@@ -1867,7 +1893,9 @@
       "android",
       "linh-hon",
       "sang-tao",
-      "bu-nhin"
+      "bu-nhin",
+      "ai-phan-loan",
+      "quai-vat-ai"
     ],
     "tags": [
       "construct",

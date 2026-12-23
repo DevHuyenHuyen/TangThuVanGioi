@@ -311,7 +311,8 @@
       "phep-cam",
       "tu-linh-thuat",
       "dua-phep",
-      "loi-nguyen"
+      "loi-nguyen",
+      "da-hien-triet"
     ],
     "tags": [
       "sach_phep",
@@ -393,7 +394,8 @@
       "tu-luyen",
       "di-vat-nguyen-rua",
       "ma-thuat",
-      "sach-phep"
+      "sach-phep",
+      "thuoc-truong-sinh"
     ],
     "tags": [
       "da_hien_triet",
@@ -557,7 +559,8 @@
       "vuong-mien",
       "di-vat-nguyen-rua",
       "linh-hon",
-      "ma-thuat"
+      "ma-thuat",
+      "ban-than"
     ],
     "tags": [
       "nhan",
@@ -721,7 +724,8 @@
       "su-that",
       "cong-khong-gian",
       "linh-hon",
-      "tien-tri-ung-nghiem"
+      "tien-tri-ung-nghiem",
+      "sinh-vat-guong"
     ],
     "tags": [
       "guong",
@@ -885,7 +889,8 @@
       "loi-nguyen",
       "bat-tu",
       "quy",
-      "phong-an"
+      "phong-an",
+      "an-phong-an"
     ],
     "tags": [
       "linh_hon",
@@ -968,7 +973,9 @@
       "tao-cong",
       "khe-nut-khong-gian",
       "thoi-gian",
-      "ao-tang-hinh"
+      "ao-tang-hinh",
+      "di-vat-co-dai",
+      "ban-do-than"
     ],
     "tags": [
       "cong_dich_chuyen",
@@ -1141,7 +1148,10 @@
       "medusa",
       "cyclops",
       "mimic",
-      "ao-tang-hinh"
+      "ao-tang-hinh",
+      "vu-khi-huy-diet",
+      "ban-do-than",
+      "di-vat-nguyen-rua"
     ],
     "tags": [
       "di_vat",
@@ -1309,7 +1319,9 @@
       "loi-nguyen",
       "linh-hon",
       "binh-chua-linh-hon",
-      "di-tich-co-dai-dia-canh"
+      "di-tich-co-dai-dia-canh",
+      "di-vat-co-dai",
+      "vu-khi-huy-diet"
     ],
     "tags": [
       "phong_an",
@@ -1474,7 +1486,8 @@
       "loi-nguyen",
       "than-sup-do",
       "hy-vong",
-      "ao-tang-hinh"
+      "ao-tang-hinh",
+      "bat-tu"
     ],
     "tags": [
       "hop_pandora",
@@ -1641,7 +1654,17 @@
       "nhan-quyen-nang",
       "di-vat-co-dai",
       "linh-hon",
-      "pha-phong-an"
+      "pha-phong-an",
+      "xac-uop",
+      "golem",
+      "cong-khong-gian",
+      "bao-ma-thuat",
+      "trieu-hoi",
+      "phong-an",
+      "tao-cong",
+      "chen-thanh",
+      "da-hien-triet",
+      "thuoc-truong-sinh"
     ],
     "tags": [
       "cursed",

@@ -152,7 +152,20 @@
       "dai-hong-thuy",
       "ragnarok",
       "dich-benh-toan-cau",
-      "nguoi-chet-troi-day"
+      "nguoi-chet-troi-day",
+      "huy-diet",
+      "ngoai-than",
+      "kaiju",
+      "xac-song",
+      "ai-phan-loan",
+      "tha-hoa",
+      "thien-thach",
+      "ky-bang-ha",
+      "ngay-phan-xet",
+      "than-sup-do",
+      "tham-hoa-hat-nhan",
+      "bien-doi-khi-hau",
+      "su-kien-thanh-tay"
     ],
     "tags": [
       "tan_the",
@@ -236,7 +249,11 @@
       "cua-hang-he-thong",
       "diem-kinh-nghiem",
       "thuc-tinh-toan-cau",
-      "thap-thu-luyen"
+      "thap-thu-luyen",
+      "thuc-tinh",
+      "he-thong-cap-do",
+      "ban-tay-vang",
+      "vat-pham-he-thong"
     ],
     "tags": [
       "he_thong",
@@ -318,7 +335,11 @@
       "sieu-suc-manh",
       "he-thong-giang-lam",
       "sinh-vat-dot-bien",
-      "dot-bien-gen"
+      "dot-bien-gen",
+      "mutant",
+      "thien-kiep",
+      "di-nang",
+      "ky-nang-doc-nhat"
     ],
     "tags": [
       "thuc_tinh",
@@ -405,7 +426,17 @@
       "thanh-pho-chim",
       "rong-phuong-dong",
       "kraken",
-      "kappa"
+      "kappa",
+      "bien",
+      "gio",
+      "ta-than",
+      "kaiju",
+      "nhan-ngu",
+      "cong-khong-gian",
+      "thien-thach",
+      "ky-bang-ha",
+      "bien-doi-khi-hau",
+      "dieu-khien-thoi-tiet"
     ],
     "tags": [
       "dai_hong_thuy",
@@ -488,7 +519,9 @@
       "than-sup-do",
       "chien-tranh",
       "huy-diet",
-      "sang-tao"
+      "sang-tao",
+      "tan-the",
+      "dai-hong-thuy"
     ],
     "tags": [
       "ragnarok",
@@ -570,7 +603,8 @@
       "mat-troi",
       "mat-trang",
       "bong-toi",
-      "pha-phong-an"
+      "pha-phong-an",
+      "dem-dai-vo-tan"
     ],
     "tags": [
       "nhat_thuc",
@@ -652,7 +686,14 @@
       "co-than",
       "eldritch",
       "huyet-nguyet",
-      "nhat-thuc"
+      "nhat-thuc",
+      "bao-ma-thuat",
+      "khe-nut-khong-gian",
+      "phep-cam",
+      "di-vat-co-dai",
+      "vu-khi-huy-diet",
+      "an-phong-an",
+      "di-vat-nguyen-rua"
     ],
     "tags": [
       "phong_an",
@@ -739,7 +780,13 @@
       "bi-canh",
       "dao-bay",
       "dao-hoang",
-      "thanh-pho-chim"
+      "thanh-pho-chim",
+      "khe-nut-khong-gian",
+      "trieu-hoi",
+      "dich-chuyen",
+      "tao-cong",
+      "guong-than",
+      "cong-dich-chuyen"
     ],
     "tags": [
       "cong_khong_gian",
@@ -821,7 +868,15 @@
       "nguoi-chet-troi-day",
       "xac-song",
       "tan-the",
-      "ky-sinh-trung"
+      "ky-sinh-trung",
+      "lizardfolk",
+      "mutant",
+      "insectoid",
+      "fungal",
+      "sinh-vat-dot-bien",
+      "thien-thach",
+      "su-kien-thanh-tay",
+      "dot-bien-gen"
     ],
     "tags": [
       "dich_benh",
@@ -988,7 +1043,9 @@
       "tan-the",
       "mua-mang",
       "dai-hong-thuy",
-      "thanh-pho-ngam"
+      "thanh-pho-ngam",
+      "thien-thach",
+      "dieu-khien-thoi-tiet"
     ],
     "tags": [
       "bang_ha",
@@ -1232,7 +1289,11 @@
       "xac-song",
       "dich-benh-toan-cau",
       "tan-the",
-      "linh-hon"
+      "linh-hon",
+      "bong-ma",
+      "cong-khong-gian",
+      "tham-hoa-hat-nhan",
+      "tu-linh-thuat"
     ],
     "tags": [
       "nguoi_chet_troi_day",
@@ -1316,7 +1377,10 @@
       "ragnarok",
       "cai-chet",
       "thien-dao",
-      "sang-tao"
+      "sang-tao",
+      "huyet-nguyet",
+      "than-sup-do",
+      "su-kien-thanh-tay"
     ],
     "tags": [
       "phan_xet",
@@ -1399,7 +1463,12 @@
       "hu-vo",
       "pha-phong-an",
       "thoi-gian",
-      "ham-nguc-xuat-hien"
+      "ham-nguc-xuat-hien",
+      "eldritch",
+      "isekai",
+      "dich-chuyen",
+      "tao-cong",
+      "cong-dich-chuyen"
     ],
     "tags": [
       "khe_nut",
@@ -1482,7 +1551,11 @@
       "cai-chet",
       "chien-tranh",
       "ngay-phan-xet",
-      "tan-the"
+      "tan-the",
+      "huy-diet",
+      "sa-nga",
+      "co-than",
+      "hop-pandora"
     ],
     "tags": [
       "than_sup_do",
@@ -1566,7 +1639,8 @@
       "nguoi-chet-troi-day",
       "ai-phan-loan",
       "tan-the",
-      "vung-dat-chet"
+      "vung-dat-chet",
+      "vu-khi-huy-diet"
     ],
     "tags": [
       "hat_nhan",
@@ -1812,7 +1886,10 @@
       "dinh-menh",
       "loi-nguyen",
       "tu-do-y-chi",
-      "qua-cau-tien-tri"
+      "qua-cau-tien-tri",
+      "tien-kien",
+      "guong-than",
+      "ban-do-than"
     ],
     "tags": [
       "tien_tri",
@@ -1896,7 +1973,10 @@
       "isekai",
       "nhiem-vu",
       "ham-nguc",
-      "mimic"
+      "mimic",
+      "slime",
+      "cong-khong-gian",
+      "bao-ma-thuat"
     ],
     "tags": [
       "ham_nguc",
@@ -1982,7 +2062,9 @@
       "luan-hoi",
       "thuc-tinh-toan-cau",
       "dao-bay",
-      "hoi-quy"
+      "hoi-quy",
+      "cong-khong-gian",
+      "ban-tay-vang"
     ],
     "tags": [
       "isekai",
@@ -2065,7 +2147,12 @@
       "ham-nguc-xuat-hien",
       "thuc-tinh",
       "bang-trang-thai",
-      "tu-luyen"
+      "tu-luyen",
+      "huyet-nguyet",
+      "he-thong-giang-lam",
+      "bao-ma-thuat",
+      "isekai",
+      "di-nang"
     ],
     "tags": [
       "thuc_tinh",
@@ -2147,7 +2234,8 @@
       "tu-luyen",
       "thuc-tinh",
       "dai-hong-thuy",
-      "linh-hon"
+      "linh-hon",
+      "khi"
     ],
     "tags": [
       "thien_kiep",

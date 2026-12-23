@@ -69,7 +69,13 @@
     "bien_the": "Dị bản gồm wyvern hai chân có cánh, wyrm không chân, drake nhỏ không cánh và lindworm. Fantasy hiện đại phân biệt rồng kim loại hiền hòa với rồng sắc màu hung dữ, đồng thời có tác phẩm biến rồng thành bạn đồng hành hoặc sinh vật cần bảo tồn.",
     "lien_quan": [
       "rong-phuong-dong",
-      "chimera"
+      "chimera",
+      "dragonkin",
+      "ky-lan",
+      "phuong-hoang",
+      "griffin",
+      "hydra",
+      "basilisk"
     ],
     "tags": [
       "rong",
@@ -250,7 +256,9 @@
       "xac-song",
       "bat-tu",
       "linh-hon",
-      "jiangshi"
+      "jiangshi",
+      "bien-hinh",
+      "dieu-khien-bong-toi"
     ]
   },
   {
@@ -336,7 +344,8 @@
       "mat-trang",
       "loi-nguyen",
       "bat-tu",
-      "chimera"
+      "chimera",
+      "bien-hinh"
     ]
   },
   {
@@ -406,7 +415,11 @@
       "dich-benh-toan-cau",
       "ky-sinh-trung",
       "tan-the",
-      "jiangshi"
+      "jiangshi",
+      "ma-ca-rong",
+      "xac-uop",
+      "cyborg",
+      "sinh-vat-dot-bien"
     ],
     "tags": [
       "xac_song",
@@ -490,7 +503,13 @@
       "linh-hon",
       "nguoi-chet-troi-day",
       "loi-nguyen",
-      "bong-toi"
+      "bong-toi",
+      "xac-uop",
+      "bu-nhin",
+      "eldritch",
+      "sinh-vat-bong-toi",
+      "quai-vat-tam-linh",
+      "sinh-vat-guong"
     ],
     "tags": [
       "bong_ma",
@@ -658,7 +677,12 @@
       "vung-dat-chet",
       "kraken",
       "tengu",
-      "wendigo"
+      "wendigo",
+      "cho-dia-nguc",
+      "dieu-khien-bong-toi",
+      "tu-linh-thuat",
+      "bua-ho-menh",
+      "binh-chua-linh-hon"
     ],
     "tags": [
       "quy",
@@ -738,7 +762,8 @@
       "quy",
       "ta-than",
       "loi-nguyen",
-      "cua-hang-he-thong"
+      "cua-hang-he-thong",
+      "cho-dia-nguc"
     ],
     "tags": [
       "dai_quy",
@@ -903,7 +928,8 @@
       "giant",
       "goblin",
       "orc",
-      "basilisk"
+      "basilisk",
+      "hydra"
     ],
     "tags": [
       "troll",
@@ -988,7 +1014,8 @@
       "giac-mo",
       "yeu-tinh",
       "rong-phuong-dong",
-      "rung-cam"
+      "rung-cam",
+      "griffin"
     ],
     "tags": [
       "ky_lan",
@@ -1073,7 +1100,9 @@
       "elemental",
       "bat-tu",
       "lua",
-      "rong-phuong-dong"
+      "rong-phuong-dong",
+      "ky-lan",
+      "griffin"
     ],
     "tags": [
       "phuong_hoang",
@@ -1238,7 +1267,8 @@
       "rong",
       "basilisk",
       "troll",
-      "luan-hoi"
+      "luan-hoi",
+      "minotaur"
     ],
     "tags": [
       "hydra",
@@ -1322,7 +1352,8 @@
       "golem",
       "troll",
       "medusa",
-      "chimera"
+      "chimera",
+      "giant"
     ],
     "tags": [
       "basilisk",
@@ -1406,7 +1437,9 @@
       "ham-nguc-xuat-hien",
       "nhiem-vu",
       "ma-thuat",
-      "mimic"
+      "mimic",
+      "bien-hinh",
+      "nhan-ban"
     ],
     "tags": [
       "slime",
@@ -1488,7 +1521,13 @@
       "construct",
       "ma-thuat",
       "bu-nhin",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "android",
+      "cyborg",
+      "gnome",
+      "elemental",
+      "basilisk",
+      "trieu-hoi"
     ],
     "tags": [
       "golem",
@@ -1653,7 +1692,12 @@
       "giac-mo",
       "bong-ma",
       "khe-nut-khong-gian",
-      "linh-hon"
+      "linh-hon",
+      "co-than",
+      "ngoai-than",
+      "sinh-vat-bong-toi",
+      "quai-vat-tam-linh",
+      "pha-phong-an"
     ],
     "tags": [
       "eldritch",
@@ -1818,7 +1862,9 @@
       "giac-mo",
       "eldritch",
       "bong-ma",
-      "ky-sinh-trung"
+      "ky-sinh-trung",
+      "linh-hon",
+      "so-hai"
     ],
     "tags": [
       "quai_vat_tam_linh",
@@ -1901,7 +1947,17 @@
       "dich-benh-toan-cau",
       "xac-song",
       "ky-sinh-trung",
-      "kaiju"
+      "kaiju",
+      "mutant",
+      "insectoid",
+      "fungal",
+      "ai-phan-loan",
+      "quai-vat-ai",
+      "thuc-tinh",
+      "thien-thach",
+      "bao-ma-thuat",
+      "tham-hoa-hat-nhan",
+      "dot-bien-gen"
     ],
     "tags": [
       "dot_bien",
@@ -1983,7 +2039,11 @@
       "quai-vat-ai",
       "construct",
       "sinh-vat-dot-bien",
-      "tan-the"
+      "tan-the",
+      "android",
+      "cyborg",
+      "tham-hoa-hat-nhan",
+      "su-kien-thanh-tay"
     ],
     "tags": [
       "ai",
@@ -2067,7 +2127,11 @@
       "xac-song",
       "quai-vat-tam-linh",
       "dieu-khien-tam-tri",
-      "dao-hoang"
+      "dao-hoang",
+      "insectoid",
+      "fungal",
+      "slime",
+      "dich-benh-toan-cau"
     ],
     "tags": [
       "ky_sinh",

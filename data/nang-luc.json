@@ -67,7 +67,13 @@
       "thuc-tinh-toan-cau",
       "sieu-suc-manh",
       "dot-bien-gen",
-      "ngoai-cam"
+      "ngoai-cam",
+      "hap-thu-nang-luong",
+      "niem-luc",
+      "tao-khien",
+      "cam-nhan-nguy-hiem",
+      "nhan-ban",
+      "xuyen-vat-chat"
     ],
     "tags": [
       "di_nang",
@@ -233,7 +239,11 @@
       "khe-nut-khong-gian",
       "thoi-gian",
       "he-thong-cap-do",
-      "ky-nang"
+      "ky-nang",
+      "ngung-dong-thoi-gian",
+      "tao-cong",
+      "xuyen-vat-chat",
+      "cong-dich-chuyen"
     ],
     "tags": [
       "dich_chuyen",
@@ -316,7 +326,14 @@
       "dieu-khien-tam-tri",
       "thoi-mien",
       "ky-uc",
-      "di-nang"
+      "di-nang",
+      "tien-kien",
+      "niem-luc",
+      "cam-nhan-nguy-hiem",
+      "doc-ky-uc",
+      "xuyen-vat-chat",
+      "cong-huong",
+      "qua-cau-tien-tri"
     ],
     "tags": [
       "ngoai_cam",
@@ -399,7 +416,16 @@
       "thoi-mien",
       "ky-uc",
       "loi-nguyen",
-      "linh-hon"
+      "linh-hon",
+      "android",
+      "ky-sinh-trung",
+      "y-thuc",
+      "tu-do-y-chi",
+      "ao-anh",
+      "niem-luc",
+      "doc-suy-nghi",
+      "doc-ky-uc",
+      "y-chi"
     ],
     "tags": [
       "mind_control",
@@ -564,7 +590,15 @@
       "luan-hoi",
       "linh-hon",
       "phuong-hoang",
-      "hop-pandora"
+      "hop-pandora",
+      "ma-ca-rong",
+      "nguoi-soi",
+      "hoi-phuc",
+      "sieu-suc-manh",
+      "chen-thanh",
+      "da-hien-triet",
+      "binh-chua-linh-hon",
+      "thuoc-truong-sinh"
     ],
     "tags": [
       "bat_tu",
@@ -648,7 +682,11 @@
       "ma-ca-rong",
       "slime",
       "loi-nguyen",
-      "thoi-mien"
+      "thoi-mien",
+      "tang-hinh",
+      "sieu-suc-manh",
+      "nhan-ban",
+      "xuyen-vat-chat"
     ],
     "tags": [
       "bien_hinh",
@@ -898,7 +936,9 @@
       "tien-tri-ung-nghiem",
       "ngoai-cam",
       "dinh-menh",
-      "tu-do-y-chi"
+      "tu-do-y-chi",
+      "thoi-gian",
+      "cam-nhan-nguy-hiem"
     ],
     "tags": [
       "tien_kien",
@@ -1061,7 +1101,10 @@
       "bat-tu",
       "bay",
       "sieu-toc-do",
-      "bien-hinh"
+      "bien-hinh",
+      "mutant",
+      "thuc-tinh",
+      "di-nang"
     ],
     "tags": [
       "sieu_suc_manh",
@@ -1474,7 +1517,10 @@
       "ma-thuat",
       "phong-an",
       "can-bang",
-      "di-nang"
+      "di-nang",
+      "hap-thu-nang-luong",
+      "bay",
+      "cam-nhan-nguy-hiem"
     ],
     "tags": [
       "khien",
@@ -1556,7 +1602,10 @@
       "ngoai-cam",
       "di-nang",
       "tao-khien",
-      "thoi-mien"
+      "thoi-mien",
+      "tang-hinh",
+      "sieu-toc-do",
+      "doc-suy-nghi"
     ],
     "tags": [
       "danger_sense",
@@ -1721,7 +1770,10 @@
       "ngoai-cam",
       "ky-uc",
       "doc-ky-uc",
-      "loi-nguyen"
+      "loi-nguyen",
+      "bien-hinh",
+      "cam-nhan-nguy-hiem",
+      "cong-huong"
     ],
     "tags": [
       "thoi_mien",
@@ -1803,7 +1855,8 @@
       "slime",
       "ky-nang",
       "di-nang",
-      "ky-uc"
+      "ky-uc",
+      "sinh-vat-guong"
     ],
     "tags": [
       "nhan_ban",
@@ -1890,7 +1943,14 @@
       "me-cung",
       "bi-canh",
       "jiangshi",
-      "giao-uoc"
+      "giao-uoc",
+      "tao-khien",
+      "guom-than",
+      "dua-phep",
+      "bua-ho-menh",
+      "binh-chua-linh-hon",
+      "an-phong-an",
+      "hop-pandora"
     ],
     "tags": [
       "phong_an",
@@ -1973,7 +2033,8 @@
       "ngoai-cam",
       "dieu-khien-tam-tri",
       "thoi-mien",
-      "linh-hon"
+      "linh-hon",
+      "doc-suy-nghi"
     ],
     "tags": [
       "doc_ky_uc",
@@ -2055,7 +2116,9 @@
       "dich-chuyen",
       "khe-nut-khong-gian",
       "thoi-gian",
-      "di-vat-nguyen-rua"
+      "di-vat-nguyen-rua",
+      "xuyen-vat-chat",
+      "cong-dich-chuyen"
     ],
     "tags": [
       "tao_cong",
@@ -2138,7 +2201,8 @@
       "tao-cong",
       "bien-hinh",
       "ngoai-cam",
-      "di-nang"
+      "di-nang",
+      "bay"
     ],
     "tags": [
       "xuyen_vat_chat",
